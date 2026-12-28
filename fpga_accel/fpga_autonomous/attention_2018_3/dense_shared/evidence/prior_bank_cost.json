@@ -1,0 +1,83 @@
+{
+  "status": "FULLWIDTH_SHARED_OPERANDS_ONLY_MAPPED",
+  "reference": {
+    "resource": {
+      "LUT": 2129.0,
+      "logic_LUT": 2129.0,
+      "LUTRAM": 0.0,
+      "FF": 2.0,
+      "BRAM36eq": 424.0,
+      "DSP": 0.0
+    },
+    "primitive": {
+      "RAMB36E2": 424,
+      "RAMB18E2": 0,
+      "URAM288": 0,
+      "DSP48E2": 0,
+      "blackboxes": 0,
+      "latches": 0
+    },
+    "native": {
+      "returncode": 0,
+      "elapsed_s": 132.203,
+      "minimum": {
+        "available_physical": 2551353344,
+        "available_commit": 31133347840,
+        "memory_load_pct": 64
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    },
+    "utilization_sha256": "bbd327529d4b3c1c32322d972ef2303f7c8155beafbda38820cbb4a7d600e90d"
+  },
+  "candidate": {
+    "resource": {
+      "LUT": 3686.0,
+      "logic_LUT": 3686.0,
+      "LUTRAM": 0.0,
+      "FF": 2.0,
+      "BRAM36eq": 424.0,
+      "DSP": 0.0
+    },
+    "primitive": {
+      "RAMB36E2": 424,
+      "RAMB18E2": 0,
+      "URAM288": 0,
+      "DSP48E2": 0,
+      "blackboxes": 0,
+      "latches": 0
+    },
+    "native": {
+      "returncode": 0,
+      "elapsed_s": 139.219,
+      "minimum": {
+        "available_physical": 2834997248,
+        "available_commit": 31412736000,
+        "memory_load_pct": 63
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    },
+    "utilization_sha256": "bdee6d446980228a3f6637c04606f294b6a34d71881f982ba9082063286501b5"
+  },
+  "delta": {
+    "LUT": 1557.0,
+    "logic_LUT": 1557.0,
+    "LUTRAM": 0.0,
+    "FF": 0.0,
+    "BRAM36eq": 0.0,
+    "DSP": 0.0
+  },
+  "source_sha256": {
+    "tools\\map_fullwidth_shared_banks_r1.py": "1a0438a1998eae3561e1483856b8041db537e9a93eec8346492b0ce37e37f685",
+    "runs\\r18_operand_banking_ckpt18_r1\\core_5ns.xdc": "a4c17455266a5d45c9d2c5cc7838aec86dd1eb1be8d1a0376c35102bfeca1159",
+    "ports\\vivado2018_3_r13_keep_only_r2\\src_r13\\typed_r6\\banked_operand_store_r1.sv": "c1e72731b27b698a8712c646076a7352a71d9dd67477e2be7b3d2d3dc1a91657",
+    "runs\\fs18_1\\banked_operand_store_r1.sv": "3dd5f083d734ad0a5338c6103f49096539e7f4a236480998d4d363db695e01a2",
+    "runs\\fs18_1\\START.json": "c0dfa91ef395924697d4c8e724a14d77c162c3365da6d7bef9bb9e22f8b05251",
+    "runs\\fs18_1\\RESULT.json": "6382cc5e9b193172e7067d82e8bb785b0d1ec6096990a2082a09c41927245585"
+  }
+}

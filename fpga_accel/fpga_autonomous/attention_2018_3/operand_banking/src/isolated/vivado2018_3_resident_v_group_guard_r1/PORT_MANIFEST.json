@@ -1,0 +1,16 @@
+{
+  "status": "GROUP_GRANT_PROVIDER_AND_RESIDENT_BACKING_PREPARED",
+  "original_provider_sha256": "163b73a7645568a6652bfd4e55ed14039082060422db2823a09f2e8da4091fcc",
+  "original_prescan_sha256": "2b177cd675057fe9670bdd1c3adfed601a5315ded2662caf255e25ca83f6451b",
+  "source_sha256": {
+    "actual_V_words.mem": "927e0775e8a04471dfc6a2ebf2ab9e95551f6d7c164c46304c26b300f9615a3f",
+    "banked_operand_store_r1.sv": "7b96f9ee93f8f665647404fd3ac5a5eb5d89a8c7adffc95da1d6b044f1d7aa95",
+    "pv_head_radix_prescan_r1.sv": "2b177cd675057fe9670bdd1c3adfed601a5315ded2662caf255e25ca83f6451b",
+    "vbank_resident_group_provider_r1.sv": "0390f44800ba1dc2241d59340cc3436c6057ede61916ebc3502967bf4eb66093"
+  },
+  "generator_sha256": "95a23b47dfa9d723c37a6c1d8b62a9d8ea1d53a65fb00fcaed76b6db75ae2a1b",
+  "outputs_are_private_group_grants": true,
+  "group_size": 64,
+  "backed_by_actual_same_precision_retained_V": true,
+  "complete_core_integration_pending": true
+}

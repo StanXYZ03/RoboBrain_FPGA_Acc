@@ -1,0 +1,468 @@
+{
+  "status": "FULLWIDTH_SHARED_INTEGER_AND_WEIGHT_SLOT_EVIDENCE",
+  "gate_progress": {
+    "equal_weight_definition": true,
+    "passed": 2,
+    "total": 5,
+    "percent": 40,
+    "gates": [
+      {
+        "name": "Matched NX reference and historical cut budget",
+        "passed": true
+      },
+      {
+        "name": "Verified exact connected RTL and measured mapping for a reusable prototype",
+        "passed": true
+      },
+      {
+        "name": "An adopted partition with complete end-to-end costs and positive margin",
+        "passed": false
+      },
+      {
+        "name": "Complete placed and routed implementation with actual link and I/O",
+        "passed": false
+      },
+      {
+        "name": "Same-model dual-board net latency or energy benefit with independent validation",
+        "passed": false
+      }
+    ]
+  },
+  "research_goal_achieved": false,
+  "adopted_partition": null,
+  "exact_integer_fixture": {
+    "status": "FULLWIDTH_SHARED_NATIVE_INTEGER_PASS",
+    "packets": 864,
+    "checked_integer_dots": 103680,
+    "static_weight_words": 768,
+    "weights_written_during_static": 384,
+    "simulated_distinct_static_source_slots": 2,
+    "phases": {
+      "xelab": {
+        "returncode": 0,
+        "elapsed_s": 52.11,
+        "minimum": {
+          "available_physical": 3466485760,
+          "available_commit": 32145313792,
+          "memory_load_pct": 64
+        },
+        "stop_reason": null,
+        "max_threads": 4,
+        "affinity_mask": "0xF",
+        "vivado_version": "2018.3"
+      },
+      "xsim": {
+        "returncode": 0,
+        "elapsed_s": 109.188,
+        "minimum": {
+          "available_physical": 5460733952,
+          "available_commit": 34225553408,
+          "memory_load_pct": 64
+        },
+        "stop_reason": null,
+        "max_threads": 4,
+        "affinity_mask": "0xF",
+        "vivado_version": "2018.3"
+      }
+    },
+    "simulated_static_timing": {
+      "tile0_first_command": 1135,
+      "tile1_first_command": 1551,
+      "busy_issue_span": 832,
+      "tile_boundary_issue_gap": 8,
+      "end_to_retire": 21
+    },
+    "scope": "Dot products and original scales, after X preload. No static W40/FP32 output or full system cost."
+  },
+  "operand_store_synthesis": {
+    "status": "FULLWIDTH_SHARED_OPERANDS_ONLY_MAPPED",
+    "reference": {
+      "resource": {
+        "LUT": 2129.0,
+        "logic_LUT": 2129.0,
+        "LUTRAM": 0.0,
+        "FF": 2.0,
+        "BRAM36eq": 424.0,
+        "DSP": 0.0
+      },
+      "primitive": {
+        "RAMB36E2": 424,
+        "RAMB18E2": 0,
+        "URAM288": 0,
+        "DSP48E2": 0,
+        "blackboxes": 0,
+        "latches": 0
+      },
+      "native": {
+        "returncode": 0,
+        "elapsed_s": 132.203,
+        "minimum": {
+          "available_physical": 2551353344,
+          "available_commit": 31133347840,
+          "memory_load_pct": 64
+        },
+        "stop_reason": null,
+        "max_threads": 4,
+        "affinity_mask": "0xF",
+        "vivado_version": "2018.3"
+      },
+      "utilization_sha256": "bbd327529d4b3c1c32322d972ef2303f7c8155beafbda38820cbb4a7d600e90d"
+    },
+    "candidate": {
+      "resource": {
+        "LUT": 3686.0,
+        "logic_LUT": 3686.0,
+        "LUTRAM": 0.0,
+        "FF": 2.0,
+        "BRAM36eq": 424.0,
+        "DSP": 0.0
+      },
+      "primitive": {
+        "RAMB36E2": 424,
+        "RAMB18E2": 0,
+        "URAM288": 0,
+        "DSP48E2": 0,
+        "blackboxes": 0,
+        "latches": 0
+      },
+      "native": {
+        "returncode": 0,
+        "elapsed_s": 139.219,
+        "minimum": {
+          "available_physical": 2834997248,
+          "available_commit": 31412736000,
+          "memory_load_pct": 63
+        },
+        "stop_reason": null,
+        "max_threads": 4,
+        "affinity_mask": "0xF",
+        "vivado_version": "2018.3"
+      },
+      "utilization_sha256": "bdee6d446980228a3f6637c04606f294b6a34d71881f982ba9082063286501b5"
+    },
+    "delta": {
+      "LUT": 1557.0,
+      "logic_LUT": 1557.0,
+      "LUTRAM": 0.0,
+      "FF": 0.0,
+      "BRAM36eq": 0.0,
+      "DSP": 0.0
+    },
+    "source_sha256": {
+      "tools\\map_fullwidth_shared_banks_r1.py": "1a0438a1998eae3561e1483856b8041db537e9a93eec8346492b0ce37e37f685",
+      "runs\\r18_operand_banking_ckpt18_r1\\core_5ns.xdc": "a4c17455266a5d45c9d2c5cc7838aec86dd1eb1be8d1a0376c35102bfeca1159",
+      "ports\\vivado2018_3_r13_keep_only_r2\\src_r13\\typed_r6\\banked_operand_store_r1.sv": "c1e72731b27b698a8712c646076a7352a71d9dd67477e2be7b3d2d3dc1a91657",
+      "runs\\fs18_1\\banked_operand_store_r1.sv": "3dd5f083d734ad0a5338c6103f49096539e7f4a236480998d4d363db695e01a2",
+      "runs\\fs18_1\\START.json": "c0dfa91ef395924697d4c8e724a14d77c162c3365da6d7bef9bb9e22f8b05251",
+      "runs\\fs18_1\\RESULT.json": "6382cc5e9b193172e7067d82e8bb785b0d1ec6096990a2082a09c41927245585"
+    }
+  },
+  "planned_system": {
+    "conditional_all_FPGA": {
+      "clock_MHz": 200,
+      "useful_DDR_GB_s": 8,
+      "weight_words_per_cycle": 1,
+      "link_Mbps": 900,
+      "projections_run_by_NX": [],
+      "assumed_each_NX_projection_ms": 0,
+      "matrix_feeder_scope": "N96 x K128 two local buffers",
+      "batches": [
+        {
+          "ops": [
+            {
+              "shape": [
+                128,
+                1024,
+                3072
+              ],
+              "weight_bytes": 3342336,
+              "tiles": 256,
+              "array_issue_cycles": 106496,
+              "one_way_load_floor_cycles": 98304,
+              "paired_slots_matrix_cycles": 106880
+            },
+            {
+              "shape": [
+                128,
+                1024,
+                1024
+              ],
+              "weight_bytes": 1114112,
+              "tiles": 88,
+              "array_issue_cycles": 36608,
+              "one_way_load_floor_cycles": 32768,
+              "paired_slots_matrix_cycles": 36992
+            },
+            {
+              "shape": [
+                128,
+                1024,
+                4096
+              ],
+              "weight_bytes": 4456448,
+              "tiles": 344,
+              "array_issue_cycles": 143104,
+              "one_way_load_floor_cycles": 131072,
+              "paired_slots_matrix_cycles": 143488
+            },
+            {
+              "shape": [
+                128,
+                4096,
+                1024
+              ],
+              "weight_bytes": 4456448,
+              "tiles": 352,
+              "array_issue_cycles": 146432,
+              "one_way_load_floor_cycles": 131072,
+              "paired_slots_matrix_cycles": 146816
+            }
+          ],
+          "repeats": 18
+        },
+        {
+          "ops": [
+            {
+              "shape": [
+                32,
+                4096,
+                4096
+              ],
+              "weight_bytes": 17825792,
+              "tiles": 1376,
+              "array_issue_cycles": 176128,
+              "one_way_load_floor_cycles": 524288,
+              "paired_slots_matrix_cycles": 524416
+            },
+            {
+              "shape": [
+                32,
+                4096,
+                2560
+              ],
+              "weight_bytes": 11141120,
+              "tiles": 864,
+              "array_issue_cycles": 110592,
+              "one_way_load_floor_cycles": 327680,
+              "paired_slots_matrix_cycles": 327808
+            }
+          ],
+          "repeats": 3
+        }
+      ],
+      "static_ms": 51.8592,
+      "merger_matrix_ms_each": 4.26112,
+      "attention_ms": 15.46992,
+      "ingress_ms": 4.6603377777777775,
+      "early_returns": [
+        {
+          "layer": 12,
+          "payload_bytes": 327680,
+          "device_ready_ms": 27.103377777777776,
+          "transport_start_ms": 27.103377777777776,
+          "transport_end_ms": 30.016088888888888,
+          "NX_projection_start_ms": null,
+          "NX_projection_finished_ms": null
+        },
+        {
+          "layer": 18,
+          "payload_bytes": 327680,
+          "device_ready_ms": 49.546417777777776,
+          "transport_start_ms": 49.546417777777776,
+          "transport_end_ms": 52.459128888888884,
+          "NX_projection_start_ms": null,
+          "NX_projection_finished_ms": null
+        },
+        {
+          "layer": 24,
+          "payload_bytes": 327680,
+          "device_ready_ms": 71.98945777777777,
+          "transport_start_ms": 71.98945777777777,
+          "transport_end_ms": 74.90216888888888,
+          "NX_projection_start_ms": null,
+          "NX_projection_finished_ms": null
+        }
+      ],
+      "required_NX_window_before_unpaid_work_ms": 74.90216888888888
+    },
+    "conditional_mid_projections_on_NX": {
+      "clock_MHz": 200,
+      "useful_DDR_GB_s": 8,
+      "weight_words_per_cycle": 1,
+      "link_Mbps": 900,
+      "projections_run_by_NX": [
+        12,
+        18
+      ],
+      "assumed_each_NX_projection_ms": 12,
+      "matrix_feeder_scope": "N96 x K128 two local buffers",
+      "batches": [
+        {
+          "ops": [
+            {
+              "shape": [
+                128,
+                1024,
+                3072
+              ],
+              "weight_bytes": 3342336,
+              "tiles": 256,
+              "array_issue_cycles": 106496,
+              "one_way_load_floor_cycles": 98304,
+              "paired_slots_matrix_cycles": 106880
+            },
+            {
+              "shape": [
+                128,
+                1024,
+                1024
+              ],
+              "weight_bytes": 1114112,
+              "tiles": 88,
+              "array_issue_cycles": 36608,
+              "one_way_load_floor_cycles": 32768,
+              "paired_slots_matrix_cycles": 36992
+            },
+            {
+              "shape": [
+                128,
+                1024,
+                4096
+              ],
+              "weight_bytes": 4456448,
+              "tiles": 344,
+              "array_issue_cycles": 143104,
+              "one_way_load_floor_cycles": 131072,
+              "paired_slots_matrix_cycles": 143488
+            },
+            {
+              "shape": [
+                128,
+                4096,
+                1024
+              ],
+              "weight_bytes": 4456448,
+              "tiles": 352,
+              "array_issue_cycles": 146432,
+              "one_way_load_floor_cycles": 131072,
+              "paired_slots_matrix_cycles": 146816
+            }
+          ],
+          "repeats": 18
+        },
+        {
+          "ops": [
+            {
+              "shape": [
+                32,
+                4096,
+                4096
+              ],
+              "weight_bytes": 17825792,
+              "tiles": 1376,
+              "array_issue_cycles": 176128,
+              "one_way_load_floor_cycles": 524288,
+              "paired_slots_matrix_cycles": 524416
+            },
+            {
+              "shape": [
+                32,
+                4096,
+                2560
+              ],
+              "weight_bytes": 11141120,
+              "tiles": 864,
+              "array_issue_cycles": 110592,
+              "one_way_load_floor_cycles": 327680,
+              "paired_slots_matrix_cycles": 327808
+            }
+          ],
+          "repeats": 1
+        }
+      ],
+      "static_ms": 43.33696,
+      "merger_matrix_ms_each": 4.26112,
+      "attention_ms": 15.46992,
+      "ingress_ms": 4.6603377777777775,
+      "early_returns": [
+        {
+          "layer": 12,
+          "payload_bytes": 524288,
+          "device_ready_ms": 22.842257777777778,
+          "transport_start_ms": 22.842257777777778,
+          "transport_end_ms": 27.502595555555555,
+          "NX_projection_start_ms": 27.502595555555555,
+          "NX_projection_finished_ms": 39.50259555555556
+        },
+        {
+          "layer": 18,
+          "payload_bytes": 524288,
+          "device_ready_ms": 41.02417777777778,
+          "transport_start_ms": 41.02417777777778,
+          "transport_end_ms": 45.684515555555556,
+          "NX_projection_start_ms": 45.684515555555556,
+          "NX_projection_finished_ms": 57.684515555555556
+        },
+        {
+          "layer": 24,
+          "payload_bytes": 327680,
+          "device_ready_ms": 63.467217777777776,
+          "transport_start_ms": 63.467217777777776,
+          "transport_end_ms": 66.37992888888888,
+          "NX_projection_start_ms": null,
+          "NX_projection_finished_ms": null
+        }
+      ],
+      "required_NX_window_before_unpaid_work_ms": 66.37992888888888
+    },
+    "paired_NX_removable_ms": null,
+    "paired_dual_board_latency_ms": null,
+    "paired_dual_board_energy_J": null
+  },
+  "open_items": [
+    "Connect the archived static FP32 accumulator in correct group-major order.",
+    "Qualify the static weight slot publisher and all physical data movement.",
+    "Measure the exact same-image NX tail and two asynchronous intermediate projections.",
+    "Route full resource-balanced core and benchmark both boards."
+  ],
+  "report": "reports/FULLWIDTH_SHARED_K32_R1_CN.md",
+  "evidence_sha256": {
+    "ports/vivado2018_3_r13_keep_only_r2/PORT_MANIFEST.json": "37604218358d5bc6b34a82bfbb5ef4b193d0b9a43cf9da2b9984c18e1b44b2f5",
+    "ports/vivado2018_3_r13_keep_only_r2/src_r13/typed_r6/banked_dot_array_live_r1.sv": "896ddcbeefdfa302f2757f90809d271806ef0f0c4f4783607a703e36d5a664d3",
+    "ports/vivado2018_3_r13_keep_only_r2/src_r13/typed_r6/banked_operand_store_r1.sv": "c1e72731b27b698a8712c646076a7352a71d9dd67477e2be7b3d2d3dc1a91657",
+    "ports/vivado2018_3_r13_keep_only_r2/src_r13/typed_r6/packed_mac8_control_r1.sv": "6dcaa053e75aaf371130c936625f75907e9246b20fb4fbbac58f5a0a26544344",
+    "ports/vivado2018_3_r13_keep_only_r2/src_r13/typed_r6/packed_mac8_shared_datapath_r1.sv": "7d438abf8cd8e7b9c62cb2171dcd1a34a860d6ed17e435c0677309a3e8116a43",
+    "reports/FULLWIDTH_SHARED_K32_R1_CN.md": "84a41497fb1fb10d2885b3a6df0ab4b439f0a15039d05f9e97172a8767a69efd",
+    "reports/post_k32_early_egress_r1/RESULT.json": "44940c9b036f4ce6e12e67878c1d3025accbf6ac57855b17ee56049c31c2983e",
+    "reports/post_k32_weight_tiles_r1/RESULT.json": "17f09408119f3d00677106d3e9efe875f2748262bff39c89eb8c8a902e91c99b",
+    "reports/resident_kv_system_handoff_r1/FPGA_HANDOFF_RESULT.json": "9ebfc489d1e340b809c71bcdbd60e8c03a1110d68a9cb9311963c30b493d6c66",
+    "runs/fb18_1/a/MAPPED_PRIMITIVES.tsv": "1fe069e8acef7983542f106ec0b117bc2a560c8b52a814a841bc9437607bd4cc",
+    "runs/fb18_1/a/run.tcl": "aae90f8bb0f16f92d20cc64add21bc30e032280c8ebc0ede166cda465e5b41eb",
+    "runs/fb18_1/a/synth_console.log": "8ae4755065072afc64827ddeffb9b9b1c08bd5262aaf18b9d8e2af38e41ec9f4",
+    "runs/fb18_1/a/utilization.rpt": "bbd327529d4b3c1c32322d972ef2303f7c8155beafbda38820cbb4a7d600e90d",
+    "runs/fb18_1/b/MAPPED_PRIMITIVES.tsv": "1fe069e8acef7983542f106ec0b117bc2a560c8b52a814a841bc9437607bd4cc",
+    "runs/fb18_1/b/run.tcl": "aae90f8bb0f16f92d20cc64add21bc30e032280c8ebc0ede166cda465e5b41eb",
+    "runs/fb18_1/b/synth_console.log": "c40c80f6a54b6b7e9d5edbcdd4a67da90e6ab5351c0c46306fb1999a00ae9f59",
+    "runs/fb18_1/b/utilization.rpt": "bdee6d446980228a3f6637c04606f294b6a34d71881f982ba9082063286501b5",
+    "runs/fb18_1/RESULT.json": "8c72edf39d7e837c42a03ccb8dfa707aa06b830de34903da613451f039bc1d92",
+    "runs/fb18_1/START.json": "55c428ae8cdd2e2bb4821101b2ba4bab972a93fd225cb282c40b64017e92f0f2",
+    "runs/fs18_1/banked_dot_array_live_r1.sv": "813cac0c822853131efbbc1783063cdcb94779cef6259f6ed8ca4305d6375a86",
+    "runs/fs18_1/banked_operand_store_r1.sv": "3dd5f083d734ad0a5338c6103f49096539e7f4a236480998d4d363db695e01a2",
+    "runs/fs18_1/glbl.v": "c48753ff3481f46872a09160eee14b5596b37444c1bf2b84bf2acd922e7c982d",
+    "runs/fs18_1/packed_mac8_control_r1.sv": "6dcaa053e75aaf371130c936625f75907e9246b20fb4fbbac58f5a0a26544344",
+    "runs/fs18_1/packed_mac8_shared_datapath_r1.sv": "7d438abf8cd8e7b9c62cb2171dcd1a34a860d6ed17e435c0677309a3e8116a43",
+    "runs/fs18_1/RESULT.json": "6382cc5e9b193172e7067d82e8bb785b0d1ec6096990a2082a09c41927245585",
+    "runs/fs18_1/START.json": "c0dfa91ef395924697d4c8e724a14d77c162c3365da6d7bef9bb9e22f8b05251",
+    "runs/fs18_1/tb_fullwidth_shared_array_r1.sv": "5a4ae354b881bb51c1d1ee809323ca017e76e063d027ed1c9503c71572704228",
+    "runs/fs18_1/unit.prj": "56ee91ded8c80d422f7ac7658dda8e65fa84cce1640bc63fcf7fc628803be26d",
+    "runs/fs18_1/xelab_console.log": "052c02633ef4e5b85161303d2c770911989f5be4cf6d2fdd5db8fb6d7cb0b9bd",
+    "runs/fs18_1/xsim_console.log": "0c98474dd8cfb95274498dea4c3684e87701d076420d519482e7ae0020ea03f5",
+    "runs/r18_operand_banking_ckpt18_r1/core_5ns.xdc": "a4c17455266a5d45c9d2c5cc7838aec86dd1eb1be8d1a0376c35102bfeca1159",
+    "tests/fullwidth_shared_r1/tb_fullwidth_shared_array_r1.sv": "5a4ae354b881bb51c1d1ee809323ca017e76e063d027ed1c9503c71572704228",
+    "tools/audit_post_k32_weight_tiles_r1.py": "c73039de105fd45c0e26965b01a14ba63a30fc54190ae62fc7f6150ff202f00d",
+    "tools/map_fullwidth_shared_banks_r1.py": "1a0438a1998eae3561e1483856b8041db537e9a93eec8346492b0ce37e37f685",
+    "tools/reconcile_visual_budget_r1.py": "0c69e6d1b9a0f9c3a59ba9644c4c3f352f75acf1ce40b319ef894dd1a5e63c6e",
+    "tools/run_fullwidth_shared_array_r1.py": "bbed36a5c26a818c0405b3a20fa30df4aa1102220a4f5badb73ce0c9d38ee170",
+    "tools/seal_fullwidth_shared_k32_r1.py": "fa8dc52cbfd694a1a2899111adcd7772eae7e6eb19020594d236a65eace39775"
+  }
+}

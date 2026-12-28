@@ -1,0 +1,36 @@
+{
+  "source_sha256": {
+    "$ARCHIVE/runs\\layer15_full_shard_axis_board_impl_r9\\packed_mac8.sv": "7810f012e19b2bab48c75cd5829147f9eccd7383c07a08e11023cb2bacd9c2d0",
+    "$ARCHIVE/runs\\layer15_full_shard_axis_board_impl_r9\\shard_swiglu.sv": "4765ab70dd00a1ef1ff9d885122f73f9661aef5cc941bc4c93cd5c02210cc55d",
+    "$ARCHIVE/runs\\layer15_full_shard_axis_board_impl_r9\\shard_swiglu_quantized_group.sv": "008cb53c4a2fb157317fef744b134f35ad8d5b8cc49469cc25a48e566419aed1",
+    "$ARCHIVE/runs\\layer15_full_shard_axis_board_impl_r9\\dual_mode_scaled_mac_r1.sv": "247dceab4f61fce6508ed955f7d6a491493bb0e1b68e0e19dfdf37f15d3c454d",
+    "$ARCHIVE/runs\\layer15_full_shard_axis_board_impl_r9\\paired_mode_scaled_mac_r3.sv": "409d0797e679c001e68acadaead95f2828f489704ddddc2c6ab574303291ac36",
+    "$ARCHIVE/runs\\layer15_full_shard_axis_board_impl_r9\\sigmoid_q24.hex": "328f57fc92cdb7bfd5642e701ea6d06364e9a2552af8af49a2c4a439cf1994e0",
+    "$ARCHIVE/runs\\layer15_full_shard_axis_board_impl_r9\\shard_dma_batch_axis.sv": "95f477ad8af1a60781f9980c7b96d219c0eb6ab2a7eac4c12ab0be3e90d4b5cf",
+    "$ARCHIVE/runs\\layer15_full_shard_axis_board_impl_r9\\q8_weight_pair_loader.sv": "66d661dc4962543b0a10ff82bb4b61ae862054743a2f5def6a7443a04ad0d7fc",
+    "$ARCHIVE/runs\\layer15_full_shard_axis_board_impl_r9\\resident_q8_g32_compact.sv": "e2b8d04e94ef1412fd82c59811477ecd6d3a87ee18046e0468fb88a8cef0d7bd",
+    "$ARCHIVE/runs\\layer15_full_shard_axis_board_impl_r9\\tiled_q8_projection.sv": "d5fcca67faa08ca7bf955b976841c88881e6863a3ec776880c4eceb610a295cf",
+    "$ARCHIVE/runs\\layer15_full_shard_axis_board_impl_r9\\full_ffn_shard.sv": "cd4564ecd18803ae91be085baba0b8997aa129d93661ae097e1708feba381520",
+    "$ARCHIVE/runs\\layer15_full_shard_axis_board_impl_r9\\shard_axis_adapter.sv": "49dc5e6f301b0e0d4b6661429b0bcd668abf6eac7e87e5ae93c038141289cb76",
+    "$ARCHIVE/runs\\layer15_full_shard_axis_board_impl_r9\\shard_quantize_g32.sv": "bcc8b37cc37a64727e9299912fec3aab7228e16a02baa5c40a4ac5b812baf736",
+    "$ARCHIVE/runs\\layer15_full_shard_axis_board_impl_r9\\fp_pair_unit_ap_fadd_8_no_dsp_32_ip.tcl": "66f9f917868d4487fa2aab992d3a7a0c84454dabce334fd53dbf6a3d23e6a602",
+    "$ARCHIVE/runs\\layer15_full_shard_axis_board_impl_r9\\fp_pair_unit_ap_fmul_4_med_dsp_32_ip.tcl": "2a48cbf875bb1de37316f438af38eb0d6378c0188e41deddf8707190fc8c54a4",
+    "$ARCHIVE/runs\\layer15_full_shard_axis_board_impl_r9\\pv_final_reciprocal_fdiv_32ns_32ns_32_16_no_dsp_1_ip.tcl": "8834a4fb375929ac9340b87dd4cd837e7b13bb1e0e8f06ec5c3c086be37b2e5e",
+    "$ARCHIVE/runs\\layer15_full_shard_axis_board_impl_r9\\shard_stream_bd.v": "e5e26d4d6c079275b9139a62119a4095d68c9c9218947aa8faf6602f3c54b87a",
+    "$ARCHIVE/runs\\layer15_full_shard_axis_board_impl_r9\\create_zcu102_bd.tcl": "5a9be4ee2d3f7393d95b6c82cc2ec772a8dfe259ecc5f30b851ff3cd772cc4ff",
+    "$ARCHIVE/runs\\layer15_full_shard_axis_board_impl_r9\\layer15_zcu102_top.v": "722900c13b0c5d5d1fec25cac18131c392f7cc1e83c2cd92bc645d32b0be27ca"
+  },
+  "recovered_from": "$ARCHIVE/runs\\layer15_full_shard_axis_board_impl_r9",
+  "checkpoints_sha256": {
+    "board_mapped.dcp": "76c428aac60f09bb1f3d95f604498fde4283d2ec6871b9ec627a51f1c2d24db9",
+    "incremental_reference.dcp": "d3f80067df52b348c9eb851a8c7b8f02a682434dc07b7944c6e338e21223f9ad"
+  },
+  "generated_tcl_sha256": "ce807813935fb4939ad2c800151a542c22523a698be26ca9f959c69f216edb5e",
+  "route_tcl_sha256": "d0ee1b623f4177512482a923a139b46d9609fae9bfa3d78d2994053bd7ed357f",
+  "placement_directive": "Default",
+  "prelaunch_memory": {
+    "available_physical": 7447080960,
+    "available_commit": 37716721664,
+    "memory_load_pct": 56
+  }
+}

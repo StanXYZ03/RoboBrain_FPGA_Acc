@@ -1,0 +1,23 @@
+{
+  "status": "LOCAL_POSITIVE_AND_FAULT_CHECKS_PASS",
+  "cases": {
+    "vsr-zs-train-2930": {
+      "checked_fp32_words": 102400,
+      "rejections": {
+        "last_row_float": "captured FP32 words differ at source row 24",
+        "last_row_tag": "DMA response belongs to a different command or owner",
+        "zero_cycles": "captured cycle counter is zero at source row 32"
+      }
+    },
+    "vsr-zs-train-3344": {
+      "checked_fp32_words": 122880,
+      "rejections": {
+        "last_row_float": "captured FP32 words differ at source row 4",
+        "last_row_tag": "DMA response belongs to a different command or owner",
+        "zero_cycles": "captured cycle counter is zero at source row 32"
+      }
+    }
+  },
+  "all_cycles_synthetic": true,
+  "physical_trials": 0
+}

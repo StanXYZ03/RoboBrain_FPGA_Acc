@@ -1,0 +1,80 @@
+{
+  "status": "ACTUAL_GAPPED_WITNESS_AND_EXACT_STORE_SCOREBOARD_PASS",
+  "results": {
+    "R18": {
+      "witness_stalls": 1,
+      "accepted_words": 6373,
+      "all_stress_stalls": 1747,
+      "dense_legal_K_coverage": 11,
+      "checked_beats": 9600,
+      "cycles": 8553,
+      "native": [
+        {
+          "returncode": 0,
+          "elapsed_s": 9.047,
+          "minimum": {
+            "available_physical": 6676553728,
+            "available_commit": 35653459968,
+            "memory_load_pct": 59
+          },
+          "stop_reason": null,
+          "max_threads": 4,
+          "affinity_mask": "0xF",
+          "vivado_version": "2018.3"
+        },
+        {
+          "returncode": 0,
+          "elapsed_s": 10.047,
+          "minimum": {
+            "available_physical": 6610681856,
+            "available_commit": 35541475328,
+            "memory_load_pct": 59
+          },
+          "stop_reason": null,
+          "max_threads": 4,
+          "affinity_mask": "0xF",
+          "vivado_version": "2018.3"
+        }
+      ]
+    },
+    "R20": {
+      "witness_stalls": 0,
+      "accepted_words": 6373,
+      "all_stress_stalls": 1747,
+      "dense_legal_K_coverage": 11,
+      "checked_beats": 9600,
+      "cycles": 8543,
+      "native": [
+        {
+          "returncode": 0,
+          "elapsed_s": 9.063,
+          "minimum": {
+            "available_physical": 6645182464,
+            "available_commit": 35646078976,
+            "memory_load_pct": 59
+          },
+          "stop_reason": null,
+          "max_threads": 4,
+          "affinity_mask": "0xF",
+          "vivado_version": "2018.3"
+        },
+        {
+          "returncode": 0,
+          "elapsed_s": 10.047,
+          "minimum": {
+            "available_physical": 6597185536,
+            "available_commit": 35589570560,
+            "memory_load_pct": 59
+          },
+          "stop_reason": null,
+          "max_threads": 4,
+          "affinity_mask": "0xF",
+          "vivado_version": "2018.3"
+        }
+      ]
+    }
+  },
+  "matching_bench_sha256": "8001a839e9964740d69b164d0aaa7ad5efca19fefb6063f77145dc9aa54f54a1",
+  "source_sha256": "5a56101d4fe6c20ac6334835623a72969e8ef134054f6f2f243f6f25e7b4a1d8",
+  "addressed_scope": "Local write policy, exact storage and pressure; no full R20 Attention or routed claim"
+}

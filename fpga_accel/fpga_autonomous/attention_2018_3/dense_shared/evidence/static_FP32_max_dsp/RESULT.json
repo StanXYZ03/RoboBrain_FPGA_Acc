@@ -1,0 +1,47 @@
+{
+  "status": "SHARED_STATIC_AND_ATTENTION_ARRAY_WITH_NATIVE_FP32_PASS",
+  "phases": {
+    "xelab": {
+      "returncode": 0,
+      "elapsed_s": 111.156,
+      "minimum": {
+        "available_physical": 1017491456,
+        "available_commit": 29395922944,
+        "memory_load_pct": 61
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    },
+    "xsim": {
+      "returncode": 0,
+      "elapsed_s": 174.266,
+      "minimum": {
+        "available_physical": 5338374144,
+        "available_commit": 34293075968,
+        "memory_load_pct": 60
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    }
+  },
+  "fp32_packets": 208,
+  "fp32_scalar_checks": 24960,
+  "fp32_active_scalars": 20480,
+  "FP32_output_paused_cycles": 21,
+  "first_FP32": 1510,
+  "last_FP32": 2151,
+  "issue_gaps_above_8": 1,
+  "native_issue_timestamps": [
+    1137,
+    1593,
+    872,
+    48,
+    21
+  ],
+  "original_static_FP32_backend": true,
+  "scope": "Existing static FP32 arithmetic and QK/PV integer mode on shared datapath. No complete model."
+}

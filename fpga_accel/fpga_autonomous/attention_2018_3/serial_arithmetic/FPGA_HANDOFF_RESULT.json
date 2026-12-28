@@ -1,0 +1,586 @@
+{
+  "status": "SERIALIZED_ARITHMETIC_HARDWARE_PROOF",
+  "validated_physical_component": true,
+  "system_net_gain_measured": false,
+  "system_acceptance": {
+    "equal_weight_definition": true,
+    "passed": 2,
+    "total": 5,
+    "percent": 40,
+    "gates": [
+      {
+        "name": "Matched NX reference and historical cut budget",
+        "passed": true
+      },
+      {
+        "name": "Verified exact connected RTL and measured mapping for a reusable prototype",
+        "passed": true
+      },
+      {
+        "name": "An adopted partition with complete end-to-end costs and positive margin",
+        "passed": false
+      },
+      {
+        "name": "Complete placed and routed implementation with actual link and I/O",
+        "passed": false
+      },
+      {
+        "name": "Same-model dual-board net latency or energy benefit with independent validation",
+        "passed": false
+      }
+    ]
+  },
+  "prior_component_manifest_sha256": "8764195f3a9805787386f98e975920b82cf6b2d60ee55d94110f50c9418c2cbf",
+  "component_metrics": {
+    "native_cycles": [
+      [
+        0,
+        2454,
+        2454
+      ],
+      [
+        1,
+        2442,
+        4770
+      ]
+    ],
+    "static": {
+      "values": 24960,
+      "separate": 1014,
+      "parallel_shared": 1006,
+      "serialized": 1735,
+      "tile_starts": [
+        1137,
+        2005,
+        1672,
+        72,
+        47
+      ]
+    },
+    "mapped": {
+      "candidate": {
+        "LUT": 1316.0,
+        "logic_LUT": 1168.0,
+        "LUTRAM": 148.0,
+        "FF": 1255.0,
+        "BRAM36eq": 0.0,
+        "DSP": 3.0
+      },
+      "same_geometry_separate": {
+        "LUT": 2522.0,
+        "logic_LUT": 2459.0,
+        "LUTRAM": 63.0,
+        "FF": 4460.0,
+        "BRAM36eq": 0.0,
+        "DSP": 9.0
+      },
+      "previous_shared": {
+        "LUT": 2128.0,
+        "logic_LUT": 1866.0,
+        "LUTRAM": 262.0,
+        "FF": 2071.0,
+        "BRAM36eq": 0.0,
+        "DSP": 6.0
+      },
+      "conditional_overlay": {
+        "LUT": 263553.0,
+        "DSP": 2158.0
+      },
+      "capacity": {
+        "LUT": 274080,
+        "DSP": 2520
+      }
+    },
+    "routed": {
+      "resources": {
+        "LUT": 1263.0,
+        "logic_LUT": 1160.0,
+        "LUTRAM": 103.0,
+        "FF": 1244.0,
+        "BRAM36eq": 0.0,
+        "DSP": 3.0
+      },
+      "completion": {
+        "routable": 2178,
+        "routed": 2178,
+        "errors": 0
+      },
+      "slack": {
+        "setup": 1.604,
+        "hold": 0.013
+      },
+      "checkpoint_sha256": "fce2647083998b9ea37fba2ac9b978330c4043b02eccafbaadc0584570c86ca6"
+    },
+    "gate": {
+      "waves": [
+        [
+          0,
+          2454,
+          0
+        ],
+        [
+          1,
+          4770,
+          0
+        ]
+      ],
+      "exact": true
+    }
+  },
+  "conditional_resource_headroom": {
+    "LUT": 10527,
+    "DSP": 362
+  },
+  "conditional_latency": {
+    "clock_MHz": 200,
+    "useful_DDR_GB_s": 8,
+    "weight_words_per_cycle": 1,
+    "link_Mbps": 900,
+    "parallel": {
+      "required_window_ms": 66.3799288888889,
+      "layer_linear_ms": 39.07584,
+      "one_projection_matmul_ms": 4.26112,
+      "attention_ms": 15.46992
+    },
+    "serialized": {
+      "required_window_ms": 105.31880888888888,
+      "layer_linear_ms": 78.01344,
+      "one_projection_matmul_ms": 4.2624,
+      "attention_ms": 15.46992
+    },
+    "extra_ms": 38.93887999999998
+  },
+  "report": "RESULT_CN.md",
+  "files": {
+    "RESULT_CN.md": {
+      "sha256": "d4e313add2dabd09447508184e0e3b98e1f01f66c0c1a03a70ef64ad1691fea9"
+    },
+    "INTERFACE_CN.md": {
+      "sha256": "15d97b39f48ee7a1266f2e1c3966883bbaaf5edafec6ada7be2ba3954d9fd447"
+    },
+    "RESULT.json": {
+      "sha256": "32ada4b9de5edef0f51e99d40f89537307bf7c938d8fb7439cbc803cfd8bf812",
+      "source": "runs/df18_1/RESULT.json"
+    },
+    "START.json": {
+      "sha256": "3da01f2e17eb70b2d57dd980cf85b1effe30180a719afee968fb81a333419159",
+      "source": "runs/df18_1/START.json"
+    },
+    "restart/RESULT.json": {
+      "sha256": "e88795b6413cd09e46f6f12bfe9f670c43692de1f7f5179aa66ea49da7c851a1",
+      "source": "runs/dr18_1/RESULT.json"
+    },
+    "restart/START.json": {
+      "sha256": "19edf417ff3705908a38dcc4a39426dc2f415e8cc31999f3b980e5d06ecb04c6",
+      "source": "runs/dr18_1/START.json"
+    },
+    "reference/physical_result.md": {
+      "sha256": "53a9ec8dc54fe3a20c9cf6f284a692f0e8b9e2cda4bd4dd120d2eb5720c053a8",
+      "source": "deliveries/local2018_3_shared_arithmetic_proof_r1/RESULT_CN.md"
+    },
+    "reference/capacity_inputs.json": {
+      "sha256": "2f31a6f6413a3f613fb0b9fd2cc8fe136531ed973771283c9fdaec5274bd4190",
+      "source": "reports/static_fp32_closeout_cost_r1/RESULT.json"
+    },
+    "reference/asymmetric_comparator.json": {
+      "sha256": "4294c829ef793891216ca199aea2f4941d424d29b02d76482120e3a65716e750",
+      "source": "runs/dx18_1/RESULT.json"
+    },
+    "reference/system_latency_sensitivity.json": {
+      "sha256": "2507a02bf3a276fb38b4a415ddb3fc5b48da8d26fa7ef19c8ce9123062a3a0df",
+      "source": "reports/serialized_arithmetic_budget_r1/RESULT.json"
+    },
+    "native/unit.prj": {
+      "sha256": "58bf659b9ea23a0d723cba3392243de59917b3c3ff45bc3197b1ed47a0781a0f",
+      "source": "runs/df18_1/t/unit.prj"
+    },
+    "native/dual_mode_scaled_mac_r1.sv": {
+      "sha256": "1ef0015bacd9a3a2d2b355e52b403316e6d1f7fd8c930de446c06c3d7e8a29c3",
+      "source": "runs/df18_1/t/dual_mode_scaled_mac_r1.sv"
+    },
+    "native/scale_pair_compare_r1.sv": {
+      "sha256": "b587f9fb603f2cc7e4d0561073360c9cbadec55ca0b4eb2094210fc166c0c0fa",
+      "source": "runs/df18_1/t/scale_pair_compare_r1.sv"
+    },
+    "native/scale_delta_dsp3_r1.sv": {
+      "sha256": "dc29f33506c7fe44eb673834343fda8177083ea388b65328badfb14fcb8c8c0a",
+      "source": "runs/df18_1/t/scale_delta_dsp3_r1.sv"
+    },
+    "native/fp_pair_unit.v": {
+      "sha256": "a863b3b752e20597afb1a1bb313035fd19d98d403f2167b10f51cb01a6f5cb38",
+      "source": "runs/df18_1/t/fp_pair_unit.v"
+    },
+    "native/fp_pair_unit_ap_fadd_8_no_dsp_32.vhd": {
+      "sha256": "907ba634d65933725ed8d03b861e76d25dd47abfe81c5cf12d58e37fcb912a5c",
+      "source": "runs/df18_1/t/fp_pair_unit_ap_fadd_8_no_dsp_32.vhd"
+    },
+    "native/fp_pair_unit_ap_fmul_4_med_dsp_32.vhd": {
+      "sha256": "494362daaf0a08e25e1a62b73226fd99dbfd3984dd1ca81ea7a23f3eb63d70e6",
+      "source": "runs/df18_1/t/fp_pair_unit_ap_fmul_4_med_dsp_32.vhd"
+    },
+    "native/fp_pair_unit_ap_sitofp_4_no_dsp_32.vhd": {
+      "sha256": "05c0679823cec4d68f6bc66cdbca8bbe21ada5d414348f8687e3c41613939a5c",
+      "source": "runs/df18_1/t/fp_pair_unit_ap_sitofp_4_no_dsp_32.vhd"
+    },
+    "native/fp_pair_unit_faddbkb.v": {
+      "sha256": "25b4fd26abad908db6e42691d54e594e862b4fcfbd0059d133370c8fcadaf460",
+      "source": "runs/df18_1/t/fp_pair_unit_faddbkb.v"
+    },
+    "native/fp_pair_unit_fmulcud.v": {
+      "sha256": "66469368c9795f9aa5a77509cb84764b5126605a07441f52263d6fad5c2a79bd",
+      "source": "runs/df18_1/t/fp_pair_unit_fmulcud.v"
+    },
+    "native/fp_pair_unit_sitodEe.v": {
+      "sha256": "c9087ab716973ed9de7a63d982f9e6a569fe77926ac4827bf8dbe2a9a3d047a3",
+      "source": "runs/df18_1/t/fp_pair_unit_sitodEe.v"
+    },
+    "native/tb_scale_pair_compare_r1.sv": {
+      "sha256": "51c39a8ad7a67ccc986f2dc774994c1a548d14d4a4818e88fb24f564cf6a45ca",
+      "source": "runs/df18_1/t/tb_scale_pair_compare_r1.sv"
+    },
+    "native/glbl.v": {
+      "sha256": "c48753ff3481f46872a09160eee14b5596b37444c1bf2b84bf2acd922e7c982d",
+      "source": "runs/df18_1/t/glbl.v"
+    },
+    "native/paired_mode_scaled_mac_r3.sv": {
+      "sha256": "5f42c8cf96ac84189d3dc650219d6a0f1fa76da60962b43c135d424a1972445c",
+      "source": "runs/df18_1/t/paired_mode_scaled_mac_r3.sv"
+    },
+    "native/pair_gold.mem": {
+      "sha256": "7d5985bad05171571231f39432d723ea50878773f3f818894fa287a6e6c729fd",
+      "source": "runs/df18_1/t/pair_gold.mem"
+    },
+    "native/pair_input.mem": {
+      "sha256": "7ed7f1356d0747fd18dd2650df8549899f055f9a68504ea8fbab334bd564c28f",
+      "source": "runs/df18_1/t/pair_input.mem"
+    },
+    "native/xsim_console.log": {
+      "sha256": "93d7be94b2486f21a8d0e93345a68a2030270fc09769324aa90cc49a824546fe",
+      "source": "runs/df18_1/t/xsim_console.log"
+    },
+    "static/unit.prj": {
+      "sha256": "0a8b846c9e97f215cfd501a5cc919d2ec5856481b71009950487e113a5bf3c6b",
+      "source": "runs/df18_1/s/unit.prj"
+    },
+    "static/tb_fullwidth_shared_array_r1.sv": {
+      "sha256": "48d71d2746d8455cd0ea13a13467b374207058a13755a1390bb98daa29ff5684",
+      "source": "runs/df18_1/s/tb_fullwidth_shared_array_r1.sv"
+    },
+    "static/banked_dot_array_live_r1.sv": {
+      "sha256": "813cac0c822853131efbbc1783063cdcb94779cef6259f6ed8ca4305d6375a86",
+      "source": "runs/df18_1/s/banked_dot_array_live_r1.sv"
+    },
+    "static/banked_operand_store_r1.sv": {
+      "sha256": "3dd5f083d734ad0a5338c6103f49096539e7f4a236480998d4d363db695e01a2",
+      "source": "runs/df18_1/s/banked_operand_store_r1.sv"
+    },
+    "static/packed_mac8_control_r1.sv": {
+      "sha256": "6dcaa053e75aaf371130c936625f75907e9246b20fb4fbbac58f5a0a26544344",
+      "source": "runs/df18_1/s/packed_mac8_control_r1.sv"
+    },
+    "static/packed_mac8_shared_datapath_r1.sv": {
+      "sha256": "7d438abf8cd8e7b9c62cb2171dcd1a34a860d6ed17e435c0677309a3e8116a43",
+      "source": "runs/df18_1/s/packed_mac8_shared_datapath_r1.sv"
+    },
+    "static/glbl.v": {
+      "sha256": "c48753ff3481f46872a09160eee14b5596b37444c1bf2b84bf2acd922e7c982d",
+      "source": "runs/df18_1/s/glbl.v"
+    },
+    "static/banked_accumulator_stream.sv": {
+      "sha256": "371ad8673fb2adde4a8a12a073092b34bf67bd4e161887fbdec3163a098ee4eb",
+      "source": "runs/df18_1/s/banked_accumulator_stream.sv"
+    },
+    "static/fp_pair_unit.v": {
+      "sha256": "c8e67204dd4a52419d7e37f21dbf29662a87d7f5f3e9453b0c40f3ad1daf5b04",
+      "source": "runs/df18_1/s/fp_pair_unit.v"
+    },
+    "static/fp_pair_unit_ap_fadd_8_no_dsp_32.vhd": {
+      "sha256": "907ba634d65933725ed8d03b861e76d25dd47abfe81c5cf12d58e37fcb912a5c",
+      "source": "runs/df18_1/s/fp_pair_unit_ap_fadd_8_no_dsp_32.vhd"
+    },
+    "static/fp_pair_unit_ap_fmul_4_med_dsp_32.vhd": {
+      "sha256": "494362daaf0a08e25e1a62b73226fd99dbfd3984dd1ca81ea7a23f3eb63d70e6",
+      "source": "runs/df18_1/s/fp_pair_unit_ap_fmul_4_med_dsp_32.vhd"
+    },
+    "static/fp_pair_unit_ap_sitofp_4_no_dsp_32.vhd": {
+      "sha256": "05c0679823cec4d68f6bc66cdbca8bbe21ada5d414348f8687e3c41613939a5c",
+      "source": "runs/df18_1/s/fp_pair_unit_ap_sitofp_4_no_dsp_32.vhd"
+    },
+    "static/fp_pair_unit_faddbkb.v": {
+      "sha256": "25b4fd26abad908db6e42691d54e594e862b4fcfbd0059d133370c8fcadaf460",
+      "source": "runs/df18_1/s/fp_pair_unit_faddbkb.v"
+    },
+    "static/fp_pair_unit_fmulcud.v": {
+      "sha256": "66469368c9795f9aa5a77509cb84764b5126605a07441f52263d6fad5c2a79bd",
+      "source": "runs/df18_1/s/fp_pair_unit_fmulcud.v"
+    },
+    "static/fp_pair_unit_sitodEe.v": {
+      "sha256": "c9087ab716973ed9de7a63d982f9e6a569fe77926ac4827bf8dbe2a9a3d047a3",
+      "source": "runs/df18_1/s/fp_pair_unit_sitodEe.v"
+    },
+    "static/dual_mode_scaled_mac_r1.sv": {
+      "sha256": "1ef0015bacd9a3a2d2b355e52b403316e6d1f7fd8c930de446c06c3d7e8a29c3",
+      "source": "runs/df18_1/s/dual_mode_scaled_mac_r1.sv"
+    },
+    "static/paired_mode_scaled_mac_r3.sv": {
+      "sha256": "5f42c8cf96ac84189d3dc650219d6a0f1fa76da60962b43c135d424a1972445c",
+      "source": "runs/df18_1/s/paired_mode_scaled_mac_r3.sv"
+    },
+    "static/fp_gold.mem": {
+      "sha256": "4619ed8a4710e5bf3e647ffa49300538bfb923898ed6112f4ad4fa78534a6a35",
+      "source": "runs/df18_1/s/fp_gold.mem"
+    },
+    "static/xsim_console.log": {
+      "sha256": "c8f34f3c80332db481dd1a3dd95db0d885e234d714139ac16ed81bb236eea523",
+      "source": "runs/df18_1/s/xsim_console.log"
+    },
+    "gate/unit.prj": {
+      "sha256": "e427e0c2f02c9afc53d7b6a93e5c7b41fa6a19058353a6abf00eb47d3023afa3",
+      "source": "runs/df18_1/g/unit.prj"
+    },
+    "gate/tb_scale_pair_compare_r1.sv": {
+      "sha256": "f86e22d07c30f7ec52773630685918f30cbe213a3653e182004adb2e33662cc2",
+      "source": "runs/df18_1/g/tb_scale_pair_compare_r1.sv"
+    },
+    "gate/raw.v": {
+      "sha256": "03f1490dcc55772e304a3b2a628593307561212b3514f1f7b975c2d50af899a9",
+      "source": "runs/df18_1/g/raw.v"
+    },
+    "gate/pair_gold.mem": {
+      "sha256": "7d5985bad05171571231f39432d723ea50878773f3f818894fa287a6e6c729fd",
+      "source": "runs/df18_1/g/pair_gold.mem"
+    },
+    "gate/pair_input.mem": {
+      "sha256": "7ed7f1356d0747fd18dd2650df8549899f055f9a68504ea8fbab334bd564c28f",
+      "source": "runs/df18_1/g/pair_input.mem"
+    },
+    "gate/xsim_console.log": {
+      "sha256": "8b006e7fda24221ba27ed897f20c45e38996b27833cdc74168324cc3a88f655f",
+      "source": "runs/df18_1/g/xsim_console.log"
+    },
+    "restart/native/unit.prj": {
+      "sha256": "fe8737135e18dca9da588a9837238ad137f349d90947da69efdff75b8e7e7bfc",
+      "source": "runs/dr18_1/t/unit.prj"
+    },
+    "restart/native/dual_mode_scaled_mac_r1.sv": {
+      "sha256": "1ef0015bacd9a3a2d2b355e52b403316e6d1f7fd8c930de446c06c3d7e8a29c3",
+      "source": "runs/dr18_1/t/dual_mode_scaled_mac_r1.sv"
+    },
+    "restart/native/scale_pair_compare_r1.sv": {
+      "sha256": "b587f9fb603f2cc7e4d0561073360c9cbadec55ca0b4eb2094210fc166c0c0fa",
+      "source": "runs/dr18_1/t/scale_pair_compare_r1.sv"
+    },
+    "restart/native/scale_delta_dsp3_r1.sv": {
+      "sha256": "dc29f33506c7fe44eb673834343fda8177083ea388b65328badfb14fcb8c8c0a",
+      "source": "runs/dr18_1/t/scale_delta_dsp3_r1.sv"
+    },
+    "restart/native/fp_pair_unit.v": {
+      "sha256": "a863b3b752e20597afb1a1bb313035fd19d98d403f2167b10f51cb01a6f5cb38",
+      "source": "runs/dr18_1/t/fp_pair_unit.v"
+    },
+    "restart/native/fp_pair_unit_ap_fadd_8_no_dsp_32.vhd": {
+      "sha256": "907ba634d65933725ed8d03b861e76d25dd47abfe81c5cf12d58e37fcb912a5c",
+      "source": "runs/dr18_1/t/fp_pair_unit_ap_fadd_8_no_dsp_32.vhd"
+    },
+    "restart/native/fp_pair_unit_ap_fmul_4_med_dsp_32.vhd": {
+      "sha256": "494362daaf0a08e25e1a62b73226fd99dbfd3984dd1ca81ea7a23f3eb63d70e6",
+      "source": "runs/dr18_1/t/fp_pair_unit_ap_fmul_4_med_dsp_32.vhd"
+    },
+    "restart/native/fp_pair_unit_ap_sitofp_4_no_dsp_32.vhd": {
+      "sha256": "05c0679823cec4d68f6bc66cdbca8bbe21ada5d414348f8687e3c41613939a5c",
+      "source": "runs/dr18_1/t/fp_pair_unit_ap_sitofp_4_no_dsp_32.vhd"
+    },
+    "restart/native/fp_pair_unit_faddbkb.v": {
+      "sha256": "25b4fd26abad908db6e42691d54e594e862b4fcfbd0059d133370c8fcadaf460",
+      "source": "runs/dr18_1/t/fp_pair_unit_faddbkb.v"
+    },
+    "restart/native/fp_pair_unit_fmulcud.v": {
+      "sha256": "66469368c9795f9aa5a77509cb84764b5126605a07441f52263d6fad5c2a79bd",
+      "source": "runs/dr18_1/t/fp_pair_unit_fmulcud.v"
+    },
+    "restart/native/fp_pair_unit_sitodEe.v": {
+      "sha256": "c9087ab716973ed9de7a63d982f9e6a569fe77926ac4827bf8dbe2a9a3d047a3",
+      "source": "runs/dr18_1/t/fp_pair_unit_sitodEe.v"
+    },
+    "restart/native/tb_scale_pair_compare_r1.sv": {
+      "sha256": "51c39a8ad7a67ccc986f2dc774994c1a548d14d4a4818e88fb24f564cf6a45ca",
+      "source": "runs/dr18_1/t/tb_scale_pair_compare_r1.sv"
+    },
+    "restart/native/glbl.v": {
+      "sha256": "c48753ff3481f46872a09160eee14b5596b37444c1bf2b84bf2acd922e7c982d",
+      "source": "runs/dr18_1/t/glbl.v"
+    },
+    "restart/native/paired_mode_scaled_mac_r3.sv": {
+      "sha256": "5f42c8cf96ac84189d3dc650219d6a0f1fa76da60962b43c135d424a1972445c",
+      "source": "runs/dr18_1/t/paired_mode_scaled_mac_r3.sv"
+    },
+    "restart/native/tb_serialized_abort_r3.sv": {
+      "sha256": "2d1fa66eee58befc060cc31436434fd55f83323e67e818e78f0e266a8551fae3",
+      "source": "runs/dr18_1/t/tb_serialized_abort_r3.sv"
+    },
+    "restart/native/pair_gold.mem": {
+      "sha256": "7d5985bad05171571231f39432d723ea50878773f3f818894fa287a6e6c729fd",
+      "source": "runs/dr18_1/t/pair_gold.mem"
+    },
+    "restart/native/pair_input.mem": {
+      "sha256": "7ed7f1356d0747fd18dd2650df8549899f055f9a68504ea8fbab334bd564c28f",
+      "source": "runs/dr18_1/t/pair_input.mem"
+    },
+    "restart/native/xsim_console.log": {
+      "sha256": "4b64ab6c9576d35ad547fc6baf9091ee277591fc7cfc1d7e34e97c0e70fb385b",
+      "source": "runs/dr18_1/t/xsim_console.log"
+    },
+    "restart/gate/unit.prj": {
+      "sha256": "4c127dd23365c3376a827cdb4f165052dc8619c3b4ea2c22c2754aeae804b5a8",
+      "source": "runs/dr18_1/g/unit.prj"
+    },
+    "restart/gate/tb_scale_pair_compare_r1.sv": {
+      "sha256": "f86e22d07c30f7ec52773630685918f30cbe213a3653e182004adb2e33662cc2",
+      "source": "runs/dr18_1/g/tb_scale_pair_compare_r1.sv"
+    },
+    "restart/gate/raw.v": {
+      "sha256": "03f1490dcc55772e304a3b2a628593307561212b3514f1f7b975c2d50af899a9",
+      "source": "runs/dr18_1/g/raw.v"
+    },
+    "restart/gate/tb_serialized_abort_r3.sv": {
+      "sha256": "2d1fa66eee58befc060cc31436434fd55f83323e67e818e78f0e266a8551fae3",
+      "source": "runs/dr18_1/g/tb_serialized_abort_r3.sv"
+    },
+    "restart/gate/pair_gold.mem": {
+      "sha256": "7d5985bad05171571231f39432d723ea50878773f3f818894fa287a6e6c729fd",
+      "source": "runs/dr18_1/g/pair_gold.mem"
+    },
+    "restart/gate/pair_input.mem": {
+      "sha256": "7ed7f1356d0747fd18dd2650df8549899f055f9a68504ea8fbab334bd564c28f",
+      "source": "runs/dr18_1/g/pair_input.mem"
+    },
+    "restart/gate/xsim_console.log": {
+      "sha256": "7228a8534915f9075612fbbd3c5e22f94a747a7cd32a4816ad4f30fe436195df",
+      "source": "runs/dr18_1/g/xsim_console.log"
+    },
+    "physical/core.xdc": {
+      "sha256": "a4c17455266a5d45c9d2c5cc7838aec86dd1eb1be8d1a0376c35102bfeca1159",
+      "source": "runs/df18_1/b/core.xdc"
+    },
+    "physical/dual_mode_scaled_mac_r1.sv": {
+      "sha256": "1ef0015bacd9a3a2d2b355e52b403316e6d1f7fd8c930de446c06c3d7e8a29c3",
+      "source": "runs/df18_1/b/dual_mode_scaled_mac_r1.sv"
+    },
+    "physical/fp_pair_unit.v": {
+      "sha256": "a863b3b752e20597afb1a1bb313035fd19d98d403f2167b10f51cb01a6f5cb38",
+      "source": "runs/df18_1/b/fp_pair_unit.v"
+    },
+    "physical/fp_pair_unit_ap_fadd_8_no_dsp_32_ip.tcl": {
+      "sha256": "66f9f917868d4487fa2aab992d3a7a0c84454dabce334fd53dbf6a3d23e6a602",
+      "source": "runs/df18_1/b/fp_pair_unit_ap_fadd_8_no_dsp_32_ip.tcl"
+    },
+    "physical/fp_pair_unit_ap_fmul_4_med_dsp_32_ip.tcl": {
+      "sha256": "2a48cbf875bb1de37316f438af38eb0d6378c0188e41deddf8707190fc8c54a4",
+      "source": "runs/df18_1/b/fp_pair_unit_ap_fmul_4_med_dsp_32_ip.tcl"
+    },
+    "physical/fp_pair_unit_ap_sitofp_4_no_dsp_32_ip.tcl": {
+      "sha256": "c7cea2b555a999014a88d77832429d25085b36b1b282414ea6c20b43b0f064b5",
+      "source": "runs/df18_1/b/fp_pair_unit_ap_sitofp_4_no_dsp_32_ip.tcl"
+    },
+    "physical/fp_pair_unit_faddbkb.v": {
+      "sha256": "25b4fd26abad908db6e42691d54e594e862b4fcfbd0059d133370c8fcadaf460",
+      "source": "runs/df18_1/b/fp_pair_unit_faddbkb.v"
+    },
+    "physical/fp_pair_unit_fmulcud.v": {
+      "sha256": "66469368c9795f9aa5a77509cb84764b5126605a07441f52263d6fad5c2a79bd",
+      "source": "runs/df18_1/b/fp_pair_unit_fmulcud.v"
+    },
+    "physical/fp_pair_unit_sitodEe.v": {
+      "sha256": "c9087ab716973ed9de7a63d982f9e6a569fe77926ac4827bf8dbe2a9a3d047a3",
+      "source": "runs/df18_1/b/fp_pair_unit_sitodEe.v"
+    },
+    "physical/INPUTS.json": {
+      "sha256": "3192357a6b4f5f70bcb8e9de8d0e052bda0bc45f01d242fae52efba04789d1ce",
+      "source": "runs/df18_1/b/INPUTS.json"
+    },
+    "physical/MAPPED_PRIMITIVES.tsv": {
+      "sha256": "016652b4cd250be5a3bfcac788046bcf6ab99c647c98807faff376617f7e2a0a",
+      "source": "runs/df18_1/b/MAPPED_PRIMITIVES.tsv"
+    },
+    "physical/mapped_setup.rpt": {
+      "sha256": "9a48ee06955b09dbebc528b0d46f462a3773d62391c017da9f09cf4d535d6081",
+      "source": "runs/df18_1/b/mapped_setup.rpt"
+    },
+    "physical/mapped_utilization.rpt": {
+      "sha256": "9b8d82a47a00b1423adae55f7c9c9f1bb9dc548a5b76e196acf23983dd4116be",
+      "source": "runs/df18_1/b/mapped_utilization.rpt"
+    },
+    "physical/paired_mode_scaled_mac_r3.sv": {
+      "sha256": "5f42c8cf96ac84189d3dc650219d6a0f1fa76da60962b43c135d424a1972445c",
+      "source": "runs/df18_1/b/paired_mode_scaled_mac_r3.sv"
+    },
+    "physical/route.tcl": {
+      "sha256": "8487725e9d343f189894ebbaa46cfdfd3cd3838b8b7a1c1781b76176062785aa",
+      "source": "runs/df18_1/b/route.tcl"
+    },
+    "physical/routed.dcp": {
+      "sha256": "fce2647083998b9ea37fba2ac9b978330c4043b02eccafbaadc0584570c86ca6",
+      "source": "runs/df18_1/b/routed.dcp"
+    },
+    "physical/routed_drc.rpt": {
+      "sha256": "92965850a9543561533f7eea1402930dc6b1b4ab7970167614aba20793040bde",
+      "source": "runs/df18_1/b/routed_drc.rpt"
+    },
+    "physical/routed_hold.rpt": {
+      "sha256": "443502fb1bef2a947a4559fc1dadbfaac2f08ed280c2c05425dc2647ccf788b5",
+      "source": "runs/df18_1/b/routed_hold.rpt"
+    },
+    "physical/routed_setup.rpt": {
+      "sha256": "a7688aacab50edb7df599ba91dac9692199ef28729953f8d8b8e4debd72d7c28",
+      "source": "runs/df18_1/b/routed_setup.rpt"
+    },
+    "physical/routed_utilization.rpt": {
+      "sha256": "c1aadd3fe087eba18c07f09a26c91b8c86a89018e012e1293f3198c9869d37ca",
+      "source": "runs/df18_1/b/routed_utilization.rpt"
+    },
+    "physical/route_console.log": {
+      "sha256": "68192ecaa6d5616d40346a935e766d1ae51d308aeb485d5c83ba0f99caa0e806",
+      "source": "runs/df18_1/b/route_console.log"
+    },
+    "physical/route_status.rpt": {
+      "sha256": "0eaa492307c06af06708312e312cdc9d5ae0f4b205f60b82f71d0a0feffecdb1",
+      "source": "runs/df18_1/b/route_status.rpt"
+    },
+    "physical/scale_delta_dsp3_r1.sv": {
+      "sha256": "dc29f33506c7fe44eb673834343fda8177083ea388b65328badfb14fcb8c8c0a",
+      "source": "runs/df18_1/b/scale_delta_dsp3_r1.sv"
+    },
+    "physical/scale_pair_compare_r1.sv": {
+      "sha256": "b587f9fb603f2cc7e4d0561073360c9cbadec55ca0b4eb2094210fc166c0c0fa",
+      "source": "runs/df18_1/b/scale_pair_compare_r1.sv"
+    },
+    "physical/synth.tcl": {
+      "sha256": "3535ab515ea850650e615717c15730c5837c22b25d5593b1f7b06f551fa4983e",
+      "source": "runs/df18_1/b/synth.tcl"
+    },
+    "physical/synth_console.log": {
+      "sha256": "7b289e3614e331833456621960996882f2af7fbb0885b20f33be492278eea4f3",
+      "source": "runs/df18_1/b/synth_console.log"
+    },
+    "physical/timing_summary.rpt": {
+      "sha256": "b35ebaa1f2ccb1b4ba2629e90e515f748bbe1eafd60e58456726cc5a23d36ed5",
+      "source": "runs/df18_1/b/timing_summary.rpt"
+    },
+    "reproduction/qualify_serialized_dual_scale_r3.py": {
+      "sha256": "13ff8640221736a655884799a27bd6e0264ed23a4e6980c97c38766ad0702add",
+      "source": "tools/qualify_serialized_dual_scale_r3.py"
+    },
+    "reproduction/check_serialized_abort_r3.py": {
+      "sha256": "0f387b9546c5d09f7cade118406b8fc82c1e4c6c9c68dd08255f4e4c656194cb",
+      "source": "tools/check_serialized_abort_r3.py"
+    },
+    "reproduction/publish_serialized_scale_r3.py": {
+      "sha256": "eacecc1578f007170c448586b26c908e73576a6784744dd222310f2d7293b48b",
+      "source": "tools/publish_serialized_scale_r3.py"
+    },
+    "reproduction/audit_serialized_arithmetic_budget_r3.py": {
+      "sha256": "2c71f98312c3e35416390213c4412ca8d48dfa79dfc94eed4562bceceda41e4f",
+      "source": "tools/audit_serialized_arithmetic_budget_r3.py"
+    }
+  }
+}

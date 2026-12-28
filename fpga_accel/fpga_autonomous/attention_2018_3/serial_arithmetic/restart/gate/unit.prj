@@ -1,0 +1,4 @@
+sv xil_defaultlib "tb_scale_pair_compare_r1.sv"
+verilog xil_defaultlib "raw.v"
+
+sv xil_defaultlib "tb_serialized_abort_r3.sv"

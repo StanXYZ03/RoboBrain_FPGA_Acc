@@ -1,0 +1,23 @@
+{
+  "status": "ZCU102_PS_PLATFORM_FILES_VERIFIED",
+  "actual_clock_hdl_hz": 199980001.99980006,
+  "expected_exported_clock_hz": 199980010.0,
+  "mmcm": {
+    "DIVCLK_DIVIDE": 1.0,
+    "CLKFBOUT_MULT_F": 12.0,
+    "CLKOUT0_DIVIDE_F": 6.0,
+    "CLKIN1_PERIOD": 10.001
+  },
+  "registers": "0xA0000000",
+  "include_bitstream": false,
+  "physical_clock_measured": false,
+  "hwh_bd_evidence": "d9c30ce9146e209c630edd2a40d532d541b1e293d85aefdaef168ff7595f6a59",
+  "sha256": {
+    "layer15_zcu102.hwh": "e65127df839043b87187be362db503ec48a6bbfff825a8d778865bd274fff874",
+    "layer15_zcu102.hwdef": "2d5f07fb673bda583f2fa76cb6551dd49d8bd999bb88e3a8f624493691ca8e8e",
+    "psu_init.c": "3d496c5b20c75a9c244464a4c936db86a58c322567f832b2ccacf897f28922b5",
+    "psu_init.h": "d38b9868a9f451e73e3542a0c3e39708a847177067cacf1c63f445659b855041",
+    "psu_init.tcl": "83fb47cb9df0fdba7b5170c4c797757ed886a51c5a63b385b93d9bfc5b620d59",
+    "layer15_zcu102_pl_clock_0_clk_wiz.v": "74d937b3902592ff3ef2127ef72382d1618d9e01af080ce03621dd14ba311e37"
+  }
+}

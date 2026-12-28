@@ -60,7 +60,7 @@ python3 -B -m unittest discover -s selector_research_runs/2026-11-02-stage-rule-
 | 六通道解码矩阵核 | [六通道 HLS](../fpga_accel/q8q8_gemv_stream6_hls/)、[系统集成](../fpga_accel/q8q8_stream6_system/build_system.tcl)、[实现报告](../fpga_accel/q8q8_stream6_system/REPORT_CN.md) | 六通道矩阵核和最小 PS 系统通过 200 MHz 布局布线。六通道是并行计算和访存路径，不是六份独立 DDR 带宽。 |
 | 权重读取与压缩 | [DDR 探针](../fpga_accel/ddr_read_probe/)、[双缓冲](../fpga_accel/sparse_q8_research/buffering.py)、[2:4 压缩](../fpga_accel/sparse_q8_research/sparse24.py)、[结果](../fpga_accel/sparse_q8_research/BUFFER_AND_PRUNING_FOLLOWUP_CN.md) | 双缓冲让传输和计算重叠，剪枝减少传输量。仿真周期、内存带宽假设和实测时间需分别看。 |
 | 视觉编码器划分 | [代价复核](2026-11-28-NX_FPGA_COST_REVIEW_CN.md)、[稠密矩阵核](../fpga_accel/fpga_autonomous/phase2_dense/)、[注意力接口](../fpga_accel/fpga_autonomous/phase3_mass_integration_r6/INTERFACE_R2_CN.md) | 保留 RTL（电路描述）、测试与综合脚本。[验收记录](../fpga_accel/fpga_autonomous/closeout_20261207_r1/README.md) 说明哪些输入由仿真回放、哪些仍待接入。 |
-| 前馈网络分片 | [研究报告第 5、6 节](../reports/nx_fpga_technical_report_20261215/组会汇报.md) | 分别按词元或中间通道拆分。需要比较两条并行支路中较慢的一条，再加无法重叠的准备与合并时间。电脑端的第 15 层完整工程不在此快照中。 |
+| 前馈网络分片 | [研究报告第 5、6 节](../reports/nx_fpga_technical_report_20261215/组会汇报.md) | 分别按词元或中间通道拆分。需要比较两条并行支路中较慢的一条，再加无法重叠的准备与合并时间。工程见 [第 15 层前馈网络分片](../fpga_accel/fpga_autonomous/layer15_ffn_shard/README.md)。 |
 
 硬件目录保留代表性设计版本，不含所有过渡版本、生成的 IP、存储初始化数据、仿真波形或工程缓存。HLS 是将 C/C++ 转成硬件描述的高层综合；Tcl 用于在对应版本的 Vivado/Vitis 中建工程、综合与布局布线。真实工程需要匹配的工具、器件支持、许可和测试向量。缺少这些条件时先读报告，不能把局部仿真当作板端结果。
 
@@ -94,6 +94,12 @@ cd "$root"
 ```
 
 `mass_top` 是顶层展开后生成的仿真快照。以上流程核对模块和端口连接；完整回放仍需原始激励和参考输出。稠密矩阵核的 [V3 权重布局](../fpga_accel/fpga_autonomous/phase2_dense/src/weight_layout_v3.py) 和 [权重复用接口生成程序](../fpga_accel/fpga_autonomous/phase2_dense/scripts/install_reuse_rtl.py) 属于另一套工程，后者依赖已准备的 HLS 仿真工程。
+
+### 3.3 本机硬件研究归档
+
+[第 15 层前馈网络分片](../fpga_accel/fpga_autonomous/layer15_ffn_shard/README.md) 收录按行切分的 NX 计时、按通道切分的两端代码、Vivado 2018.3 电路和图 9 至图 13 的可追溯数据。主机测试可直接运行 `python3 -B fpga_accel/fpga_autonomous/layer15_ffn_shard/verify_host.py`。真实 RTL 回放、NX CUDA 编译和 ZCU102 路由的外部依赖分列在工程说明中。
+
+[视觉注意力硬件对照](../fpga_accel/fpga_autonomous/attention_2018_3/README.md) 收录稠密共享阵列、并行与串行算术、操作数银行和常驻 K/V 的代表版本。Vivado 2018.3 的归档保留原始工具报告；3.2 节另为 Vitis/Vivado 2023.2 的基础工程。第 15 层 177.8 MHz 的结果属于布局布线，联合回放的毫秒数使用 NX 单板实测和假定链路参数。双板端到端结果尚待测量。
 
 ## 4. 视觉词元选择与对照实验
 

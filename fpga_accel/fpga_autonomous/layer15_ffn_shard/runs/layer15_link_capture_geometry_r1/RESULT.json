@@ -1,0 +1,170 @@
+{
+  "status": "LOCAL_LINK_REPLAY_FIXTURES_READY",
+  "cases": {
+    "vsr-zs-train-2930": {
+      "selected_capture_rows": [
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        0,
+        8,
+        16,
+        24
+      ],
+      "reference_rows_exact_with_rtl": [
+        0
+      ],
+      "activation": {
+        "path": "reports/layer15_fpga_neuron_shard_r1/vsr-zs-train-2930_ffn_norm-15.f32",
+        "sha256": "76cdc5b200674835173bce9ed14149d9807e8d369af387a85ac7e00efd0d75f2"
+      },
+      "expected_cpu_output": {
+        "path": "runs/layer15_shard_numeric_payload_r1/vsr-zs-train-2930_down.f32",
+        "sha256": "0de9024a1eb047cbfe9aa2f29a2c5052c9d035b4177f674e5ac245b17521a3c8"
+      },
+      "rtl_anchor": [
+        {
+          "path": "runs/layer15_shard_host_wire_r4/row0.bin",
+          "sha256": "63835047a3e4f6cec304d49ee6b1d37be6bbc4b193119c99bf2b7849fb025cfa"
+        },
+        {
+          "path": "runs/layer15_shard_host_wire_r4/golden_reply0.bin",
+          "sha256": "ef094786fe70d2be3ad624a7a25d2ffa70f19a8cc18bb994a0d3bea7b5f55c8f"
+        }
+      ]
+    },
+    "vsr-zs-train-3344": {
+      "selected_capture_rows": [
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        0,
+        8,
+        16,
+        24,
+        1,
+        2,
+        3,
+        4
+      ],
+      "reference_rows_exact_with_rtl": [
+        39
+      ],
+      "activation": {
+        "path": "reports/layer15_fpga_neuron_shard_r1/vsr-zs-train-3344_ffn_norm-15.f32",
+        "sha256": "3434772b882b0152c361ea69f8b7ec3aef64c6214741b5aa0ba67f249c29484e"
+      },
+      "expected_cpu_output": {
+        "path": "runs/layer15_shard_numeric_payload_r1/vsr-zs-train-3344_down.f32",
+        "sha256": "46a85cf92b7004fc4ab8c42147dd933953001650f5d90e627e740a25af07f8e8"
+      },
+      "rtl_anchor": [
+        {
+          "path": "runs/layer15_shard_host_wire_r4/row1.bin",
+          "sha256": "07c99a2254343b55620d05a0660d158ec1c682ff13d38ce73881c189a1f4d46c"
+        },
+        {
+          "path": "runs/layer15_shard_host_wire_r4/golden_reply1.bin",
+          "sha256": "2a8d0d0fdd3abd4af474c71efc485840b93f269b52db9a19ff4b026f4b1558be"
+        }
+      ]
+    }
+  },
+  "evidence_manifests": [
+    {
+      "path": "reports/layer15_fpga_neuron_shard_r1/INPUTS.json",
+      "sha256": "d3a1fdb5c6256c483c1b29624761bb9dcfec73f1f5db691ea36557a446f07230"
+    },
+    {
+      "path": "reports/layer15_visual_split_r1/RESULT.json",
+      "sha256": "aea15832f91e9b53ff56ff904d92d820826cf6fe0c1117a727e02eeaa6c2e65a"
+    },
+    {
+      "path": "runs/layer15_shard_numeric_payload_r1/RESULT.json",
+      "sha256": "c088a915365094738cb6156d8815590c872ac28bad1476472394e582b47fc10a"
+    },
+    {
+      "path": "runs/layer15_shard_host_wire_r4/RESULT.json",
+      "sha256": "28be70879a27077164eae4568b41964bc0e6b77d469c8e6bf37000691f28558d"
+    }
+  ],
+  "output_sha256": {
+    "vsr-zs-train-2930_batch.bin": "6224858b840c49b224831e07c88f0debce20a267ee9412da028619c1d73c8dc3",
+    "vsr-zs-train-2930_expected_reply.bin": "4f1b6d7e04bcaa41ae8fd204af6764d50f509de8cb5fc94d1819c37b2e944bb2",
+    "vsr-zs-train-3344_batch.bin": "3956c1d34d48f50e6126afb6620d52890722840922b9396af64f48f8579e8e6d",
+    "vsr-zs-train-3344_expected_reply.bin": "02429cb6b6f97b8e1bd29cd464c87972177ef689c411165e7a245b4e645edb91"
+  },
+  "activation_encoding": "CPU reconstruction of CUDA-style G32 from captured normalized rows",
+  "physical_trials": 0,
+  "native_cuda_D4_bytes_verified": false
+}

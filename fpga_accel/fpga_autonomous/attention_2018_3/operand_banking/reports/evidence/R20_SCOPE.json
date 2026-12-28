@@ -1,0 +1,25 @@
+{
+  "status": "FULL_QUEUE_DISJOINT_BYPASS_REACHABILITY_CLOSED",
+  "ordinary_oldest_first_capacity2": {
+    "reachable_normalized_states": 91,
+    "explored_transitions": 182,
+    "reachable_stall_edges": 1,
+    "first_stall_offer_sequence": "110011110111111",
+    "first_stall_cycle_zero_based": 14,
+    "offered_words_in_shortest_witness": 12,
+    "maximum_back_distance": 7
+  },
+  "candidate_priority_when_full_capacity2": {
+    "reachable_states": 64,
+    "edges_checked": 128,
+    "maximum_back_distance": 7,
+    "reachable_stall_edges": 0,
+    "maximum_occupancy": 2
+  },
+  "assumptions": "One K operand word per eligible clock; source sends fixed pair order per logical column. State is actual pending word order and three live write ages, normalized by next word parity.",
+  "excluded": "Arbitrary conflicting addresses, native RTL admission and physical timing require independent tests.",
+  "source_sha256": {
+    "tools\\audit_operand_queue_policy_r1.py": "b7f833d30e0ef886b080d90d3a73f988c3e61e00f3b22a7f38fbbe839e708a1b",
+    "tools\\audit_operand_queue_gapped_r1.py": "55a815b327eb1f9a05ba675b8dd3f5a8250239067f885cc1ed251abb62c3cf05"
+  }
+}

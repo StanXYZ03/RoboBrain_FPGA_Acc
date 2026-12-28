@@ -1,0 +1,33 @@
+{
+  "pins_sha256": {
+    "down_gold.hex": "e3be748c12e5a2a6521585b03bc80f4d9837d3e677b5b720f1bae0376a22d4b0",
+    "dual_mode_scaled_mac_r1.sv": "247dceab4f61fce6508ed955f7d6a491493bb0e1b68e0e19dfdf37f15d3c454d",
+    "fp_pair_unit_ap_fadd_8_no_dsp_32.vhd": "907ba634d65933725ed8d03b861e76d25dd47abfe81c5cf12d58e37fcb912a5c",
+    "fp_pair_unit_ap_fmul_4_med_dsp_32.vhd": "494362daaf0a08e25e1a62b73226fd99dbfd3984dd1ca81ea7a23f3eb63d70e6",
+    "full_ffn_shard.sv": "f22710114fbccd56adb811b91fc6270bfea242a707514321f3138d49faa67a26",
+    "gate_gold.hex": "c959d51a9e46509615c8d2d7930b412eb6bea47ee7f80999b783d3bea45df5b2",
+    "glbl.v": "c48753ff3481f46872a09160eee14b5596b37444c1bf2b84bf2acd922e7c982d",
+    "input_g32.hex": "3c5450df69901c35029aa92387f98171a1686156aa7d45514759f633f8f24a8b",
+    "packed_mac8.sv": "7810f012e19b2bab48c75cd5829147f9eccd7383c07a08e11023cb2bacd9c2d0",
+    "paired_mode_scaled_mac_r3.sv": "409d0797e679c001e68acadaead95f2828f489704ddddc2c6ab574303291ac36",
+    "pv_final_reciprocal_fdiv_32ns_32ns_32_16_no_dsp_1_ip.vhd": "43c4be5c1a5cbe2c90c78b6d8ccf9ee050f318f3eac0cac9c094b4f4760f3aa7",
+    "quant_gold.hex": "7ac5daa57fa844f97b7906ddb6b8ccf4da180f7309ad003283166928e1096c31",
+    "resident_q8_g32_compact.sv": "4ca9dad1f05d732db7759b1e8eb34fe1815a4cf9f37e5b1575ba2d5a68d698cd",
+    "shard_axis_adapter.sv": "413f2759cd40944fe1b7c5780e02dda612b180b116052ac2aac7293e58da7f03",
+    "shard_dma_batch_axis.sv": "95f477ad8af1a60781f9980c7b96d219c0eb6ab2a7eac4c12ab0be3e90d4b5cf",
+    "shard_quantize_g32.sv": "bac764a6f855b9cbcc42c06d473c72877521200df58c8e168a7eacc0bd3a8d13",
+    "shard_swiglu.sv": "4765ab70dd00a1ef1ff9d885122f73f9661aef5cc941bc4c93cd5c02210cc55d",
+    "shard_swiglu_quantized_group.sv": "008cb53c4a2fb157317fef744b134f35ad8d5b8cc49469cc25a48e566419aed1",
+    "sigmoid_q24.hex": "328f57fc92cdb7bfd5642e701ea6d06364e9a2552af8af49a2c4a439cf1994e0",
+    "tb_shard_dma_batch_axis.sv": "af69fb13649f7bcc9024121bb7a5702bc2504476df7cd194c0ce8ad814f036c0",
+    "tiled_q8_projection.sv": "29278ce769e986229b0535718eccd9fc1aa5543105ee1cbd42acfe754e7ee534",
+    "unit.prj": "073c2e3e77268475aa340011bc28d0978d57b7c054312b196879a124ea568fc0",
+    "up_gold.hex": "0a335d27ff3ac1cf4b43d68e52f5074facd5209854a0ec239e397eb233615abc",
+    "weights.hex": "d504cc164dca92a0fe1023f2f2cfee824d3a218fbf657b63ff228665a6b605b6"
+  },
+  "source_run": "$ARCHIVE/runs\\layer15_full_shard_l64_ram_overlap_r1",
+  "fixture_replaces_compute": false,
+  "cold_load_serializer_bypassed": true,
+  "registered_banks": true,
+  "scope": "actual 32-bit stream RTL, all 2,088,960 weight bytes, two real rows, five malformed or failed frames"
+}

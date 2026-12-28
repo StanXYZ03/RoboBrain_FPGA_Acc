@@ -1,0 +1,39 @@
+{
+  "status": "FPGA_BATCH_DMA_ABI_PASS",
+  "fixture_replaces_compute": true,
+  "cold_load_serializer_bypassed": false,
+  "exact_fp32_words_transmitted": 256000,
+  "faults": 4,
+  "outer_row_responses": 5,
+  "paused_cycles": 700,
+  "core_frames": 103,
+  "first_two_row_rtl_cycles": 6838,
+  "phases": [
+    {
+      "returncode": 0,
+      "elapsed_s": 9.047,
+      "minimum": {
+        "available_physical": 7165775872,
+        "available_commit": 38672941056,
+        "memory_load_pct": 55
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    },
+    {
+      "returncode": 0,
+      "elapsed_s": 236.344,
+      "minimum": {
+        "available_physical": 7086256128,
+        "available_commit": 38576041984,
+        "memory_load_pct": 55
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    }
+  ]
+}

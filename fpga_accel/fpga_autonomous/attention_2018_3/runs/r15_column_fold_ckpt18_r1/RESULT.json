@@ -1,0 +1,55 @@
+{
+  "status": "COLUMN_FOLD_COMPOSITE_REPORTS_CLOSED_REVIEW_PENDING",
+  "source_revision": 15,
+  "variant": "EXACT_TWO_COLUMN_STRIPS_KEEP_2018_3",
+  "phases": {
+    "synthesis": {
+      "returncode": 0,
+      "elapsed_s": 3666.625,
+      "minimum": {
+        "available_physical": 171053056,
+        "available_commit": 27520004096,
+        "memory_load_pct": 52
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    },
+    "diagnostics": {
+      "returncode": 0,
+      "elapsed_s": 282.391,
+      "minimum": {
+        "available_physical": 3068030976,
+        "available_commit": 31418654720,
+        "memory_load_pct": 44
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    }
+  },
+  "candidate_adopted": false,
+  "checkpoint_sha256": "62474508afca20a1c42b26a0689d19f20fbc9782157a65a98b47c0f8a190da0d",
+  "start_sha256": "112c250d5558a0bead3113b7f93b66ce92a120befee354c352105a3fb04d9e5d",
+  "report_sha256": {
+    "control_sets.rpt": "cf02d0ce1e1cc93bd3dc7e4c86dbd8264bda199e7d28dc46531a82d4dd66463a",
+    "core_5ns.xdc": "a4c17455266a5d45c9d2c5cc7838aec86dd1eb1be8d1a0376c35102bfeca1159",
+    "high_fanout.rpt": "57ca3eb7d880d706619c75b295ba0c3d8a3b4039f474d9cd305d5261b56575eb",
+    "mapped.edf": "85ed26a5ec4b7ded0444b6089495506904a7d735f671ac7e43b4294b0b480e7c",
+    "mapped_constraints.xdc": "6aba396050e782d6a274eb54f6a28d2810b3d5ed786e5a09d8fa05a3250ca8c7",
+    "mapped_max.rpt": "f5309d4a92ec1822316e6f31b26c9337bb2b90a7ba4ca4447c9592f6abf6d226",
+    "mapped_min.rpt": "d1c73196312cc9e72cb65e0e84614f38b6ef88715831889ef77f84c3e47cf90e",
+    "pv_final_multiply_fmul_32ns_32ns_32_5_max_dsp_1_ip.tcl": "8122b8d14b4fa486ed09d22c62b216bd554a36432cf7d74f70381319e32d56e0",
+    "pv_final_reciprocal_fdiv_32ns_32ns_32_16_no_dsp_1_ip.tcl": "8834a4fb375929ac9340b87dd4cd837e7b13bb1e0e8f06ec5c3c086be37b2e5e",
+    "run_diagnostics.tcl": "dfa81a9ad2342b90a1eb3ac4e61c2165b511f596323b03348d80e7343e51784c",
+    "run_synthesis.tcl": "bac2734461672905614916fcce76784dddf7fa9a904fcd0f625af8a8320fded1",
+    "structural_counts.tsv": "385e9291f723fd4baabc5bd31f92ddfb2ce12389d50bdd88ffd54062161d7c86",
+    "synthesis_clocks.rpt": "ac9be2994eef0d1f91aed62a60cc20aa6f4a60870e1f122e1d104769a84ade4b",
+    "synth_loops.rpt": "ebab462dec2d27dfdf33f659b6128bae0947ebda2712b80cd93a3098363ab791",
+    "utilization_flat.rpt": "d4193894d7e82aa72aca9db2631b00061284d1ace306b1d786c28f4a3e6dc0aa",
+    "utilization_hier.rpt": "72a2555b360cf9e8d83b4a3ede1105ff1631b044bac39457840830962fe47601"
+  },
+  "route_IO_model_or_remaining_RTL_qualified": false
+}

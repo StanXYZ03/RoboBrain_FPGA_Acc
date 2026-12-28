@@ -1,0 +1,102 @@
+{
+  "status": "PACKED_PV_TWO_HEADER_CREDIT_EXHAUSTED",
+  "cases": {
+    "1": {
+      "1": {
+        "states": 4,
+        "transitions": 12,
+        "maximum_live_headers": 1,
+        "maximum_remaining_abstract_steps_after_unstall": 3,
+        "blocking_offer_and_ready_states": []
+      },
+      "2": {
+        "states": 4,
+        "transitions": 12,
+        "maximum_live_headers": 1,
+        "maximum_remaining_abstract_steps_after_unstall": 3,
+        "blocking_offer_and_ready_states": []
+      }
+    },
+    "2": {
+      "1": {
+        "states": 3,
+        "transitions": 12,
+        "maximum_live_headers": 1,
+        "maximum_remaining_abstract_steps_after_unstall": 2,
+        "blocking_offer_and_ready_states": [
+          {
+            "stripe": 1,
+            "accepted": 1,
+            "owners_kept": [
+              0
+            ]
+          },
+          {
+            "stripe": 1,
+            "accepted": 1,
+            "owners_kept": [
+              0
+            ]
+          },
+          {
+            "stripe": 1,
+            "accepted": 1,
+            "owners_kept": [
+              0
+            ]
+          }
+        ]
+      },
+      "2": {
+        "states": 7,
+        "transitions": 24,
+        "maximum_live_headers": 2,
+        "maximum_remaining_abstract_steps_after_unstall": 4,
+        "blocking_offer_and_ready_states": []
+      }
+    },
+    "3": {
+      "1": {
+        "states": 3,
+        "transitions": 12,
+        "maximum_live_headers": 1,
+        "maximum_remaining_abstract_steps_after_unstall": 2,
+        "blocking_offer_and_ready_states": [
+          {
+            "stripe": 1,
+            "accepted": 1,
+            "owners_kept": [
+              0
+            ]
+          },
+          {
+            "stripe": 1,
+            "accepted": 1,
+            "owners_kept": [
+              0
+            ]
+          },
+          {
+            "stripe": 1,
+            "accepted": 1,
+            "owners_kept": [
+              0
+            ]
+          }
+        ]
+      },
+      "2": {
+        "states": 9,
+        "transitions": 32,
+        "maximum_live_headers": 2,
+        "maximum_remaining_abstract_steps_after_unstall": 5,
+        "blocking_offer_and_ready_states": []
+      }
+    }
+  },
+  "contract": "Ingress offers already validated P/V group bundles in sequence. A completed strip releases a header only after its last required use. Output-ready and ingress-offer are independently stalled. Groups never mix across tiles.",
+  "limit": "Abstract strip completion is not an RTL edge count. Header/lease checks, 8-term DSP pipeline, partial cancellation and the tagged result buffer are separate gates.",
+  "source_sha256": {
+    "tools\\audit_pv_packed_credit_r1.py": "6c9ca5bb70328eb85f01243e4ce4655f1af29fcb570ac8c8637a046069d4f46a"
+  }
+}

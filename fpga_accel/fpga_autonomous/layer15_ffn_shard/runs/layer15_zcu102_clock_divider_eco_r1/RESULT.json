@@ -1,0 +1,53 @@
+{
+  "status": "DIVIDER_ECO_TIMING_PASS",
+  "phase": {
+    "returncode": 0,
+    "elapsed_s": 327.453,
+    "minimum": {
+      "available_physical": 3782434816,
+      "available_commit": 34526142464,
+      "memory_load_pct": 47
+    },
+    "stop_reason": null,
+    "max_threads": 4,
+    "affinity_mask": "0xF",
+    "vivado_version": "2018.3"
+  },
+  "clocks": {
+    "input_period_ns": 10.0,
+    "input_divider": 1.0,
+    "feedback_multiplier": 12.0,
+    "output_divider": 7.5,
+    "compute_period_ns": 6.25
+  },
+  "compute_hz": 160000000.0,
+  "timing": {
+    "registers_without_clock": 0,
+    "unconstrained_maximum_delay_pins": 0,
+    "unbound_generated_clocks": 0,
+    "combinational_loops": 0,
+    "unconstrained_due_to_constant_clock": 0,
+    "wns_ns": 0.16,
+    "setup_endpoints": 357425,
+    "whs_ns": 0.01,
+    "hold_endpoints": 357425,
+    "wpws_ns": 1.623,
+    "pulse_width_endpoints": 141879
+  },
+  "routes_preserved": true,
+  "routes": {
+    "routable": 217265,
+    "routed": 217265,
+    "errors": 0
+  },
+  "board_programmed": false,
+  "resources": {
+    "LUT": 82329.0,
+    "logic_LUT": 79242.0,
+    "LUTRAM": 3087.0,
+    "FF": 135868.0,
+    "BRAM36eq": 577.0,
+    "DSP": 248.0
+  },
+  "routed_checkpoint_sha256": "2640f0f2d4b8ff913ad68aa3bf7aa413bb82dc100d30e8da39df8dda134cf1c3"
+}

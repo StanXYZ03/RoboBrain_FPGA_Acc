@@ -1,0 +1,150 @@
+{
+  "status": "FINITE_REACHABILITY_OF_GAPPED_K_AND_BANK_CONTENTION",
+  "variants": {
+    "2": {
+      "1": {
+        "reachable_normalized_states": 10,
+        "explored_transitions": 20,
+        "reachable_stall_edges": 0,
+        "first_stall_offer_sequence": null,
+        "first_stall_cycle_zero_based": null,
+        "offered_words_in_shortest_witness": null,
+        "maximum_back_distance": 3
+      },
+      "2": {
+        "reachable_normalized_states": 10,
+        "explored_transitions": 20,
+        "reachable_stall_edges": 0,
+        "first_stall_offer_sequence": null,
+        "first_stall_cycle_zero_based": null,
+        "offered_words_in_shortest_witness": null,
+        "maximum_back_distance": 3
+      },
+      "3": {
+        "reachable_normalized_states": 10,
+        "explored_transitions": 20,
+        "reachable_stall_edges": 0,
+        "first_stall_offer_sequence": null,
+        "first_stall_cycle_zero_based": null,
+        "offered_words_in_shortest_witness": null,
+        "maximum_back_distance": 3
+      },
+      "4": {
+        "reachable_normalized_states": 10,
+        "explored_transitions": 20,
+        "reachable_stall_edges": 0,
+        "first_stall_offer_sequence": null,
+        "first_stall_cycle_zero_based": null,
+        "offered_words_in_shortest_witness": null,
+        "maximum_back_distance": 3
+      },
+      "5": {
+        "reachable_normalized_states": 10,
+        "explored_transitions": 20,
+        "reachable_stall_edges": 0,
+        "first_stall_offer_sequence": null,
+        "first_stall_cycle_zero_based": null,
+        "offered_words_in_shortest_witness": null,
+        "maximum_back_distance": 3
+      }
+    },
+    "4": {
+      "1": {
+        "reachable_normalized_states": 48,
+        "explored_transitions": 96,
+        "reachable_stall_edges": 4,
+        "first_stall_offer_sequence": "1111",
+        "first_stall_cycle_zero_based": 3,
+        "offered_words_in_shortest_witness": 4,
+        "maximum_back_distance": 5
+      },
+      "2": {
+        "reachable_normalized_states": 91,
+        "explored_transitions": 182,
+        "reachable_stall_edges": 1,
+        "first_stall_offer_sequence": "110011110111111",
+        "first_stall_cycle_zero_based": 14,
+        "offered_words_in_shortest_witness": 12,
+        "maximum_back_distance": 7
+      },
+      "3": {
+        "reachable_normalized_states": 108,
+        "explored_transitions": 216,
+        "reachable_stall_edges": 0,
+        "first_stall_offer_sequence": null,
+        "first_stall_cycle_zero_based": null,
+        "offered_words_in_shortest_witness": null,
+        "maximum_back_distance": 9
+      },
+      "4": {
+        "reachable_normalized_states": 108,
+        "explored_transitions": 216,
+        "reachable_stall_edges": 0,
+        "first_stall_offer_sequence": null,
+        "first_stall_cycle_zero_based": null,
+        "offered_words_in_shortest_witness": null,
+        "maximum_back_distance": 9
+      },
+      "5": {
+        "reachable_normalized_states": 108,
+        "explored_transitions": 216,
+        "reachable_stall_edges": 0,
+        "first_stall_offer_sequence": null,
+        "first_stall_cycle_zero_based": null,
+        "offered_words_in_shortest_witness": null,
+        "maximum_back_distance": 9
+      }
+    },
+    "8": {
+      "1": {
+        "reachable_normalized_states": 438,
+        "explored_transitions": 876,
+        "reachable_stall_edges": 136,
+        "first_stall_offer_sequence": "1111",
+        "first_stall_cycle_zero_based": 3,
+        "offered_words_in_shortest_witness": 4,
+        "maximum_back_distance": 6
+      },
+      "2": {
+        "reachable_normalized_states": 1871,
+        "explored_transitions": 3742,
+        "reachable_stall_edges": 176,
+        "first_stall_offer_sequence": "111111",
+        "first_stall_cycle_zero_based": 5,
+        "offered_words_in_shortest_witness": 6,
+        "maximum_back_distance": 10
+      },
+      "3": {
+        "reachable_normalized_states": 4266,
+        "explored_transitions": 8532,
+        "reachable_stall_edges": 85,
+        "first_stall_offer_sequence": "11111111",
+        "first_stall_cycle_zero_based": 7,
+        "offered_words_in_shortest_witness": 8,
+        "maximum_back_distance": 13
+      },
+      "4": {
+        "reachable_normalized_states": 6469,
+        "explored_transitions": 12938,
+        "reachable_stall_edges": 31,
+        "first_stall_offer_sequence": "110111101111111101111111111",
+        "first_stall_cycle_zero_based": 26,
+        "offered_words_in_shortest_witness": 24,
+        "maximum_back_distance": 15
+      },
+      "5": {
+        "reachable_normalized_states": 7690,
+        "explored_transitions": 15380,
+        "reachable_stall_edges": 8,
+        "first_stall_offer_sequence": "11011110111101111111111000011111111110111111111111",
+        "first_stall_cycle_zero_based": 49,
+        "offered_words_in_shortest_witness": 42,
+        "maximum_back_distance": 17
+      }
+    }
+  },
+  "scope": "CPU state abstraction, equal physical bank cooldown, full queue bypass; no CAD",
+  "source_sha256": {
+    "tools\\audit_operand_queue_gapped_r1.py": "55a815b327eb1f9a05ba675b8dd3f5a8250239067f885cc1ed251abb62c3cf05"
+  }
+}

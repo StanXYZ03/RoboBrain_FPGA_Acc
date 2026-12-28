@@ -1,0 +1,13 @@
+{
+  "source_sha256": {
+    "fp_pair_unit_ap_fmul_4_med_dsp_32.vhd": "494362daaf0a08e25e1a62b73226fd99dbfd3984dd1ca81ea7a23f3eb63d70e6",
+    "glbl.v": "c48753ff3481f46872a09160eee14b5596b37444c1bf2b84bf2acd922e7c982d",
+    "pv_final_reciprocal_fdiv_32ns_32ns_32_16_no_dsp_1_ip.vhd": "43c4be5c1a5cbe2c90c78b6d8ccf9ee050f318f3eac0cac9c094b4f4760f3aa7",
+    "quant_groups.hex": "7a6817cd2f6de4039855bda53433ad9ba6ee7a4df3213733aef0f30aa11331b4",
+    "quant_groups_gold.hex": "ae94078f26e210b36f556b854bf681801bd3bcf530c828fdb2336161e2da50cb",
+    "shard_quantize_g32.sv": "bcc8b37cc37a64727e9299912fec3aab7228e16a02baa5c40a4ac5b812baf736",
+    "tb_shard_quantize_g32.sv": "e569ed0ac1e3656ae6eda00c6c58bf9915a924c8fa07c4e5a322406b726752d9",
+    "unit.prj": "eb2743feb384e4780987a7035163a41729b3ddcac4391ce51b9ebacdc271208d"
+  },
+  "prefetch_baseline": "$ARCHIVE/runs\\layer15_shard_quant_prefetch_r1"
+}

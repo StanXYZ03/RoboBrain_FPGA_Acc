@@ -1,0 +1,14 @@
+{
+  "source_sha256": {
+    "fp_pair_unit_ap_fmul_4_med_dsp_32.vhd": "494362daaf0a08e25e1a62b73226fd99dbfd3984dd1ca81ea7a23f3eb63d70e6",
+    "glbl.v": "c48753ff3481f46872a09160eee14b5596b37444c1bf2b84bf2acd922e7c982d",
+    "NUMERICAL_FIXTURE.json": "12e889caac036495ba548b09cb45f791a600040dc4cc6dfbfc43fd43dd6d0ba5",
+    "shard_swiglu.sv": "4765ab70dd00a1ef1ff9d885122f73f9661aef5cc941bc4c93cd5c02210cc55d",
+    "sigmoid_q24.hex": "328f57fc92cdb7bfd5642e701ea6d06364e9a2552af8af49a2c4a439cf1994e0",
+    "swiglu_cases.hex": "88827e78a30343b04b24fd1597c46d2a1c77e84b5cc7d8eaf0a0db3dfd39c289",
+    "tb_shard_swiglu.sv": "d082fd1dff096ff10d33d7e3cc670d394d1155dede845aecad127a2de74156b0",
+    "unit.prj": "c41f7f7d8d8726e737de95da124acbedf140945a27a981f9b38887a55e1bc01e"
+  },
+  "reference": "$ARCHIVE/runs\\layer15_shard_swiglu_sim_r1",
+  "previous_result": "a64facf4e255fbb0fcc1483eae2c53db168c1769a1953ab5a7bb87dfbcd05957"
+}

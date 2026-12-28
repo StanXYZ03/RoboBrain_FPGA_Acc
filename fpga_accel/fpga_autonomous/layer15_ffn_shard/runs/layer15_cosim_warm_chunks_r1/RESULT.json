@@ -1,0 +1,131 @@
+{
+  "status": "REAL_WARM_CHUNK_RTL_PASS",
+  "fp32_words": 38400,
+  "cold_loader_preloaded": true,
+  "chunk_cycles": {
+    "1": 17010,
+    "2": 34018,
+    "4": 68034,
+    "8": 136066
+  },
+  "row_cycles": [
+    [
+      1,
+      0,
+      17010,
+      16281
+    ],
+    [
+      2,
+      0,
+      17010,
+      16281
+    ],
+    [
+      2,
+      1,
+      17008,
+      16281
+    ],
+    [
+      4,
+      0,
+      17010,
+      16281
+    ],
+    [
+      4,
+      1,
+      17008,
+      16281
+    ],
+    [
+      4,
+      2,
+      17008,
+      16281
+    ],
+    [
+      4,
+      3,
+      17008,
+      16281
+    ],
+    [
+      8,
+      0,
+      17010,
+      16281
+    ],
+    [
+      8,
+      1,
+      17008,
+      16281
+    ],
+    [
+      8,
+      2,
+      17008,
+      16281
+    ],
+    [
+      8,
+      3,
+      17008,
+      16281
+    ],
+    [
+      8,
+      4,
+      17008,
+      16281
+    ],
+    [
+      8,
+      5,
+      17008,
+      16281
+    ],
+    [
+      8,
+      6,
+      17008,
+      16281
+    ],
+    [
+      8,
+      7,
+      17008,
+      16281
+    ]
+  ],
+  "phase": [
+    {
+      "returncode": 0,
+      "elapsed_s": 41.094,
+      "minimum": {
+        "available_physical": 4833579008,
+        "available_commit": 35870113792,
+        "memory_load_pct": 62
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    },
+    {
+      "returncode": 0,
+      "elapsed_s": 1401.828,
+      "minimum": {
+        "available_physical": 5241688064,
+        "available_commit": 36456570880,
+        "memory_load_pct": 63
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    }
+  ]
+}

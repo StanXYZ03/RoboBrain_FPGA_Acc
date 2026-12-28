@@ -1,0 +1,43 @@
+{
+  "status": "ACTUAL_EXACT_ZERO_AND_TAIL_SCREEN",
+  "cases": {
+    "normal": {
+      "valid_codes": 6720,
+      "zero_codes": 28,
+      "valid_row_groups": 210,
+      "all_zero_row_groups": 0,
+      "valid_G32_groups": 21,
+      "all_zero_G32_groups": 0,
+      "all_zero_four_position_beats_across_active_rows": 0,
+      "actual_qk_frames_fitting_one_48_column_strip": 1
+    },
+    "shapes": {
+      "valid_codes": 44000,
+      "zero_codes": 128,
+      "valid_row_groups": 1375,
+      "all_zero_row_groups": 0,
+      "valid_G32_groups": 250,
+      "all_zero_G32_groups": 0,
+      "all_zero_four_position_beats_across_active_rows": 0,
+      "actual_qk_frames_fitting_one_48_column_strip": 20
+    },
+    "head352": {
+      "valid_codes": 123904,
+      "zero_codes": 560,
+      "valid_row_groups": 3872,
+      "all_zero_row_groups": 0,
+      "valid_G32_groups": 396,
+      "all_zero_G32_groups": 0,
+      "all_zero_four_position_beats_across_active_rows": 0,
+      "actual_qk_frames_fitting_one_48_column_strip": 0
+    }
+  },
+  "no_skip_RTL_performed": true,
+  "measured_scope": "Valid P8 in existing clustered/repeated fixed-point fixtures",
+  "source_sha256": {
+    "runs\\r15_column_fold_normal_2018_3_r1\\transactions.tsv": "e4114a1ac455b50559088481392969b97fe16f9ec83b7c070407c4f0fba2d938",
+    "runs\\r15_column_fold_shapes_2018_3_r1\\transactions.tsv": "51e06d96161478e00fb1b5158ab0bdb13c8880f1ae2b44f4e67a2c1965db075c",
+    "runs\\r15_column_fold_head352_2018_3_r1\\transactions.tsv": "70aa54b22e696520a3430fb63d25545c21eea005cf0fc1e5e0b9f55f1e5fc61b",
+    "tools\\audit_probability_exact_skip_r1.py": "4ff2dfd357cdf2b3bf211f43c663a8666a21e589c88ee545f6dfdbfeae40edf6"
+  }
+}

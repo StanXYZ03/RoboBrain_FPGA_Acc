@@ -1,0 +1,40 @@
+{
+  "status": "SHARD_NUMERIC_CPU_AUDIT_PASS",
+  "source_case_rows": {
+    "vsr-zs-train-2930": 68,
+    "vsr-zs-train-3344": 72
+  },
+  "source_input_sha256": {
+    "gate_tail256.q8": "e33446df4b56b03fe000e43bd48cef5cfbb887edbeeb6b025200ffcaee1e9c18",
+    "up_tail256.q8": "251f5bd9685301dc958cd707b48cb81e4aefa5b3bac7a5d58620c5749d5c8f73",
+    "down_tail256.q8": "e0ba14ca033ad5405306f8937ee4bdd2a2b53ade4547b93c21ae652578d4d781",
+    "vsr-zs-train-2930_ffn_norm-15.f32": "76cdc5b200674835173bce9ed14149d9807e8d369af387a85ac7e00efd0d75f2",
+    "vsr-zs-train-3344_ffn_norm-15.f32": "3434772b882b0152c361ea69f8b7ec3aef64c6214741b5aa0ba67f249c29484e"
+  },
+  "source_model_sha256": "835b78ff8c298acc358d682d3bf44d620d084a4ccd4c90da07e4e1afba3349eb",
+  "compiled_cpp_sha256": "25eeafc02d4147fb7e3ece3fe78efdbeae838b2da70b3423a4142f539024fabc",
+  "sigmoid_rom_sha256": "328f57fc92cdb7bfd5642e701ea6d06364e9a2552af8af49a2c4a439cf1994e0",
+  "binary_sha256": "95d8b44ccf9de734ac75b837b5f7702ffea20b0989f29e266f8d4da23af0b689",
+  "formal_examples_match_previous_independent_reference": 2,
+  "fp32_down_values": 358400,
+  "q8_codes": 35840,
+  "max_relative_l2": 7.54680972027822e-07,
+  "max_absolute_difference": 1.4901161193847656e-07,
+  "q8_codes_differing": 0,
+  "scales_differing": 1080,
+  "csv_sha256": {
+    "vsr-zs-train-2930.csv": "4e3a253e4b0121c577c4cb0816027774ba703930a6e79066efc36f2caa82f346",
+    "vsr-zs-train-3344.csv": "d89517febcfb2893a8b02ff1eda063b2f8109e51a55b9ef134d38860c8f2bb13"
+  },
+  "command_flags": [
+    "-std=c++14",
+    "-O2",
+    "-ffp-contract=off",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-static"
+  ],
+  "actual_fpga_execution": false,
+  "actual_nx_execution": false
+}

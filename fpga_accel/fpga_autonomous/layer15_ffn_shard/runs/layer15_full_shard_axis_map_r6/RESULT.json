@@ -1,0 +1,42 @@
+{
+  "status": "MAPPED",
+  "phase": {
+    "returncode": 0,
+    "elapsed_s": 892.141,
+    "minimum": {
+      "available_physical": 701665280,
+      "available_commit": 31190302720,
+      "memory_load_pct": 61
+    },
+    "stop_reason": null,
+    "max_threads": 4,
+    "affinity_mask": "0xF",
+    "vivado_version": "2018.3"
+  },
+  "primitives": {
+    "RAMB36E2": 568,
+    "RAMB18E2": 8,
+    "DSP48E2": 248,
+    "blackboxes": 0,
+    "latches": 0
+  },
+  "resources": {
+    "LUT": 78128.0,
+    "logic_LUT": 75936.0,
+    "LUTRAM": 2192.0,
+    "FF": 129622.0,
+    "BRAM36eq": 572.0,
+    "DSP": 248.0
+  },
+  "estimated_setup_ns": 1.213,
+  "estimated_hold_ns": 0.033,
+  "mapped_dcp_sha256": "9c60a3ece38c2fef1fe3c2c7e02103aa852026aaefba32263dd4b40430177aef",
+  "setup_arc_audit": {
+    "saved_dot_enable_pins": 672,
+    "projection_retire_phase_cells": 3,
+    "retire_phase_startpoints_to_saved_dot_enable": 0
+  },
+  "old_setup_arc_removed_in_mapped_netlist": true,
+  "board_operations": 0,
+  "nx_fpga_e2e_measured": false
+}

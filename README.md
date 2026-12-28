@@ -19,6 +19,8 @@ ZCU102 部分研究了三种分工：解码阶段的权重读取与矩阵运算�
 | 解码与存储 | [kv_handoff](fpga_accel/kv_handoff/) 验证注意力缓存的导出和恢复；[ddr_read_probe](fpga_accel/ddr_read_probe/) 提供 DDR 读取带宽测试电路。 |
 | 矩阵加速器 | [q8q8_gemv_stream6_hls](fpga_accel/q8q8_gemv_stream6_hls/) 实现六通道矩阵向量乘法核；[q8q8_stream6_system](fpga_accel/q8q8_stream6_system/) 提供系统集成脚本；[sparse_q8_research](fpga_accel/sparse_q8_research/) 收录双缓冲与 2:4 结构化剪枝实验。 |
 | 视觉编码电路 | [phase2_dense](fpga_accel/fpga_autonomous/phase2_dense/) 包含稠密矩阵运算电路和测试；[phase3_mass_integration_r6](fpga_accel/fpga_autonomous/phase3_mass_integration_r6/) 包含注意力概率计算与缓存控制电路。 |
+| 第 15 层前馈分片 | [layer15_ffn_shard](fpga_accel/fpga_autonomous/layer15_ffn_shard/) 收录 NX 输入行对照、9,472＋256 通道分片、RTL、PS/DMA、布局布线及联合回放。 |
+| 视觉注意力硬件对照 | [attention_2018_3](fpga_accel/fpga_autonomous/attention_2018_3/) 保存共享稠密阵列、QK/PV、Softmax、概率缓存和常驻 K/V 的 Vivado 2018.3 资料。 |
 | 部署与评测 | [deployment](deployment/) 保存 ZCU102 处理器端的部署工程；[evaluation](evaluation/) 和 [configs](configs/) 保存评测程序与实验配置。 |
 | 实验记录 | [NX 实测数据](fpga_accel/system_redesign/artifacts/final_eval_score_r1/) 包含逐次计时与评分汇总；[板间通信分析](fpga_accel/system_redesign/artifacts/pcie_gen2_review_r1/) 包含各分工方案的传输量与时间预算。 |
 
@@ -33,4 +35,4 @@ python3 -B scripts/check_published_results.py
 python3 -B fpga_accel/system_redesign/pcie_gen2_review.py
 ```
 
-本分支未包含模型权重、原始数据集、板端运行库和厂商生成的 IP。报告第 5、6 节所述的语言模型第 15 层前馈网络分片，目前收录了设计说明和时延分析，完整硬件工程尚未归档。
+本分支未包含模型权重、原始数据集、板端运行库和厂商生成的 IP。第 15 层分片的布局布线、NX 单板计时和双板条件复算可独立核查。真实激活、权重夹具与上板条件见各工程 README。

@@ -1,0 +1,347 @@
+{
+  "status": "MODEL_RATE_AND_MEMORY_WIDTH_FRONTIER",
+  "options": {
+    "1": {
+      "W_bits_per_read": 272,
+      "W_read_steps_per_beat": 8,
+      "queue_entries_for_all_eleven_dense_K_shapes": 0,
+      "no_queue_K352_stall_cycles": 0,
+      "K352_cycles_to_drain": 704,
+      "physical_capacity_estimate_RAMB36eq_conservative": 232,
+      "physical_capacity_estimate_RAMB36eq_when_RAMB18_fits": 232.0,
+      "PV_direct_stream_model": {
+        "ingress_stalls": 0,
+        "total_edges_to_drain": 64,
+        "max_queued_words": 0,
+        "last_write_addresses_checked": 64
+      },
+      "modeled_buffer_payload_bits": 0,
+      "zero_stall_limits_by_K": {
+        "32": {
+          "ingress_stalls": 0,
+          "total_edges_to_drain": 64,
+          "max_queued_words": 0,
+          "last_write_addresses_checked": 64
+        },
+        "64": {
+          "ingress_stalls": 0,
+          "total_edges_to_drain": 128,
+          "max_queued_words": 0,
+          "last_write_addresses_checked": 128
+        },
+        "96": {
+          "ingress_stalls": 0,
+          "total_edges_to_drain": 192,
+          "max_queued_words": 0,
+          "last_write_addresses_checked": 192
+        },
+        "128": {
+          "ingress_stalls": 0,
+          "total_edges_to_drain": 256,
+          "max_queued_words": 0,
+          "last_write_addresses_checked": 256
+        },
+        "160": {
+          "ingress_stalls": 0,
+          "total_edges_to_drain": 320,
+          "max_queued_words": 0,
+          "last_write_addresses_checked": 320
+        },
+        "192": {
+          "ingress_stalls": 0,
+          "total_edges_to_drain": 384,
+          "max_queued_words": 0,
+          "last_write_addresses_checked": 384
+        },
+        "224": {
+          "ingress_stalls": 0,
+          "total_edges_to_drain": 448,
+          "max_queued_words": 0,
+          "last_write_addresses_checked": 448
+        },
+        "256": {
+          "ingress_stalls": 0,
+          "total_edges_to_drain": 512,
+          "max_queued_words": 0,
+          "last_write_addresses_checked": 512
+        },
+        "288": {
+          "ingress_stalls": 0,
+          "total_edges_to_drain": 576,
+          "max_queued_words": 0,
+          "last_write_addresses_checked": 576
+        },
+        "320": {
+          "ingress_stalls": 0,
+          "total_edges_to_drain": 640,
+          "max_queued_words": 0,
+          "last_write_addresses_checked": 640
+        },
+        "352": {
+          "ingress_stalls": 0,
+          "total_edges_to_drain": 704,
+          "max_queued_words": 0,
+          "last_write_addresses_checked": 704
+        }
+      }
+    },
+    "2": {
+      "W_bits_per_read": 136,
+      "W_read_steps_per_beat": 4,
+      "queue_entries_for_all_eleven_dense_K_shapes": 1,
+      "no_queue_K352_stall_cycles": 352,
+      "K352_cycles_to_drain": 707,
+      "physical_capacity_estimate_RAMB36eq_conservative": 136,
+      "physical_capacity_estimate_RAMB36eq_when_RAMB18_fits": 136.0,
+      "PV_direct_stream_model": {
+        "ingress_stalls": 0,
+        "total_edges_to_drain": 65,
+        "max_queued_words": 0,
+        "last_write_addresses_checked": 64
+      },
+      "modeled_buffer_payload_bits": 408,
+      "zero_stall_limits_by_K": {
+        "32": {
+          "ingress_stalls": 0,
+          "total_edges_to_drain": 67,
+          "max_queued_words": 1,
+          "last_write_addresses_checked": 64
+        },
+        "64": {
+          "ingress_stalls": 0,
+          "total_edges_to_drain": 131,
+          "max_queued_words": 1,
+          "last_write_addresses_checked": 128
+        },
+        "96": {
+          "ingress_stalls": 0,
+          "total_edges_to_drain": 195,
+          "max_queued_words": 1,
+          "last_write_addresses_checked": 192
+        },
+        "128": {
+          "ingress_stalls": 0,
+          "total_edges_to_drain": 259,
+          "max_queued_words": 1,
+          "last_write_addresses_checked": 256
+        },
+        "160": {
+          "ingress_stalls": 0,
+          "total_edges_to_drain": 323,
+          "max_queued_words": 1,
+          "last_write_addresses_checked": 320
+        },
+        "192": {
+          "ingress_stalls": 0,
+          "total_edges_to_drain": 387,
+          "max_queued_words": 1,
+          "last_write_addresses_checked": 384
+        },
+        "224": {
+          "ingress_stalls": 0,
+          "total_edges_to_drain": 451,
+          "max_queued_words": 1,
+          "last_write_addresses_checked": 448
+        },
+        "256": {
+          "ingress_stalls": 0,
+          "total_edges_to_drain": 515,
+          "max_queued_words": 1,
+          "last_write_addresses_checked": 512
+        },
+        "288": {
+          "ingress_stalls": 0,
+          "total_edges_to_drain": 579,
+          "max_queued_words": 1,
+          "last_write_addresses_checked": 576
+        },
+        "320": {
+          "ingress_stalls": 0,
+          "total_edges_to_drain": 643,
+          "max_queued_words": 1,
+          "last_write_addresses_checked": 640
+        },
+        "352": {
+          "ingress_stalls": 0,
+          "total_edges_to_drain": 707,
+          "max_queued_words": 1,
+          "last_write_addresses_checked": 704
+        }
+      }
+    },
+    "4": {
+      "W_bits_per_read": 68,
+      "W_read_steps_per_beat": 2,
+      "queue_entries_for_all_eleven_dense_K_shapes": 2,
+      "no_queue_K352_stall_cycles": 1056,
+      "K352_cycles_to_drain": 711,
+      "physical_capacity_estimate_RAMB36eq_conservative": 88,
+      "physical_capacity_estimate_RAMB36eq_when_RAMB18_fits": 88.0,
+      "PV_direct_stream_model": {
+        "ingress_stalls": 0,
+        "total_edges_to_drain": 67,
+        "max_queued_words": 0,
+        "last_write_addresses_checked": 64
+      },
+      "modeled_buffer_payload_bits": 952,
+      "zero_stall_limits_by_K": {
+        "32": {
+          "ingress_stalls": 0,
+          "total_edges_to_drain": 71,
+          "max_queued_words": 2,
+          "last_write_addresses_checked": 64
+        },
+        "64": {
+          "ingress_stalls": 0,
+          "total_edges_to_drain": 135,
+          "max_queued_words": 2,
+          "last_write_addresses_checked": 128
+        },
+        "96": {
+          "ingress_stalls": 0,
+          "total_edges_to_drain": 199,
+          "max_queued_words": 2,
+          "last_write_addresses_checked": 192
+        },
+        "128": {
+          "ingress_stalls": 0,
+          "total_edges_to_drain": 263,
+          "max_queued_words": 2,
+          "last_write_addresses_checked": 256
+        },
+        "160": {
+          "ingress_stalls": 0,
+          "total_edges_to_drain": 327,
+          "max_queued_words": 2,
+          "last_write_addresses_checked": 320
+        },
+        "192": {
+          "ingress_stalls": 0,
+          "total_edges_to_drain": 391,
+          "max_queued_words": 2,
+          "last_write_addresses_checked": 384
+        },
+        "224": {
+          "ingress_stalls": 0,
+          "total_edges_to_drain": 455,
+          "max_queued_words": 2,
+          "last_write_addresses_checked": 448
+        },
+        "256": {
+          "ingress_stalls": 0,
+          "total_edges_to_drain": 519,
+          "max_queued_words": 2,
+          "last_write_addresses_checked": 512
+        },
+        "288": {
+          "ingress_stalls": 0,
+          "total_edges_to_drain": 583,
+          "max_queued_words": 2,
+          "last_write_addresses_checked": 576
+        },
+        "320": {
+          "ingress_stalls": 0,
+          "total_edges_to_drain": 647,
+          "max_queued_words": 2,
+          "last_write_addresses_checked": 640
+        },
+        "352": {
+          "ingress_stalls": 0,
+          "total_edges_to_drain": 711,
+          "max_queued_words": 2,
+          "last_write_addresses_checked": 704
+        }
+      }
+    },
+    "8": {
+      "W_bits_per_read": 34,
+      "W_read_steps_per_beat": 1,
+      "queue_entries_for_all_eleven_dense_K_shapes": 4,
+      "no_queue_K352_stall_cycles": 2464,
+      "K352_cycles_to_drain": 719,
+      "physical_capacity_estimate_RAMB36eq_conservative": 88,
+      "physical_capacity_estimate_RAMB36eq_when_RAMB18_fits": 64.0,
+      "PV_direct_stream_model": {
+        "ingress_stalls": 0,
+        "total_edges_to_drain": 71,
+        "max_queued_words": 0,
+        "last_write_addresses_checked": 64
+      },
+      "modeled_buffer_payload_bits": 2040,
+      "zero_stall_limits_by_K": {
+        "32": {
+          "ingress_stalls": 0,
+          "total_edges_to_drain": 79,
+          "max_queued_words": 4,
+          "last_write_addresses_checked": 64
+        },
+        "64": {
+          "ingress_stalls": 0,
+          "total_edges_to_drain": 143,
+          "max_queued_words": 4,
+          "last_write_addresses_checked": 128
+        },
+        "96": {
+          "ingress_stalls": 0,
+          "total_edges_to_drain": 207,
+          "max_queued_words": 4,
+          "last_write_addresses_checked": 192
+        },
+        "128": {
+          "ingress_stalls": 0,
+          "total_edges_to_drain": 271,
+          "max_queued_words": 4,
+          "last_write_addresses_checked": 256
+        },
+        "160": {
+          "ingress_stalls": 0,
+          "total_edges_to_drain": 335,
+          "max_queued_words": 4,
+          "last_write_addresses_checked": 320
+        },
+        "192": {
+          "ingress_stalls": 0,
+          "total_edges_to_drain": 399,
+          "max_queued_words": 4,
+          "last_write_addresses_checked": 384
+        },
+        "224": {
+          "ingress_stalls": 0,
+          "total_edges_to_drain": 463,
+          "max_queued_words": 4,
+          "last_write_addresses_checked": 448
+        },
+        "256": {
+          "ingress_stalls": 0,
+          "total_edges_to_drain": 527,
+          "max_queued_words": 4,
+          "last_write_addresses_checked": 512
+        },
+        "288": {
+          "ingress_stalls": 0,
+          "total_edges_to_drain": 591,
+          "max_queued_words": 4,
+          "last_write_addresses_checked": 576
+        },
+        "320": {
+          "ingress_stalls": 0,
+          "total_edges_to_drain": 655,
+          "max_queued_words": 4,
+          "last_write_addresses_checked": 640
+        },
+        "352": {
+          "ingress_stalls": 0,
+          "total_edges_to_drain": 719,
+          "max_queued_words": 4,
+          "last_write_addresses_checked": 704
+        }
+      }
+    }
+  },
+  "scope": "Cycle model and block-width arithmetic. Tool measurements for beats 1 and 4 are separate; beats 2 and 8 have no native evidence here.",
+  "AMD_primary_reference": "https://docs.amd.com/r/en-US/ug573-ultrascale-memory-resources/Simple-Dual-Port-Block-RAM",
+  "source_sha256": {
+    "tools\\audit_operand_beats_frontier_r1.py": "e8384817ff66de91846b154582c49023d992c409c4ecf5b52c49d2d2ba3c1129",
+    "tools\\audit_operand_bank_schedule_r1.py": "e16208bbba19ec080c7942ecd9057a4c99e945e01e6b59840b8a64c747b1ceed"
+  }
+}

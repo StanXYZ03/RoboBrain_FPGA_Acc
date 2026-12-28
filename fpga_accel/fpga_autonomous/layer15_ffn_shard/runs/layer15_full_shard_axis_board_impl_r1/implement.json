@@ -1,0 +1,13 @@
+{
+  "returncode": 98,
+  "elapsed_s": 933.234,
+  "minimum": {
+    "available_physical": 478310400,
+    "available_commit": 30790316032,
+    "memory_load_pct": 57
+  },
+  "stop_reason": "sustained_low_memory",
+  "max_threads": 4,
+  "affinity_mask": "0xF",
+  "vivado_version": "2018.3"
+}

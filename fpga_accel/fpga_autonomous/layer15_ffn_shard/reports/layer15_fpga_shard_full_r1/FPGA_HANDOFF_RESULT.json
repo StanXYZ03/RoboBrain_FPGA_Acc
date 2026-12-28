@@ -1,0 +1,759 @@
+{
+  "status": "TIMING_QUALIFIED_168MHZ_AND_160MHZ_IMAGES_PHYSICAL_COMPARISON_PENDING",
+  "date_shanghai": "2026-12-12",
+  "target": "xczu9eg-ffvb1156-2-e, Vivado 2018.3",
+  "model": {
+    "sha256": "835b78ff8c298acc358d682d3bf44d620d084a4ccd4c90da07e4e1afba3349eb",
+    "precision": "Q8_0",
+    "vision": "existing K32",
+    "ffn_layer": 15,
+    "fpga_ffn_channels": [
+      9472,
+      9728
+    ]
+  },
+  "board_program_operations": 0,
+  "paired_physical_nx_fpga_runs": 0,
+  "verified_end_to_end_ms": null,
+  "verified_end_to_end_speedup_percent": null,
+  "timing_qualified_hardware_image": {
+    "path": "runs/layer15_zcu102_clock_divider_eco_bit_r2/layer15_zcu102.bit",
+    "sha256": "742c1ce84bd68a728c99aaaa9ff4f5c5d377e9bdbc42739110b6807d878ce225",
+    "device": "xczu9eg-ffvb1156-2-e",
+    "bitstream_bytes": 26510903,
+    "nominal_compute_hz": 168421052.63157895,
+    "timing_report_compute_hz": 168406871.00033683,
+    "timing": {
+      "registers_without_clock": 0,
+      "unconstrained_maximum_delay_pins": 0,
+      "unbound_generated_clocks": 0,
+      "combinational_loops": 0,
+      "unconstrained_due_to_constant_clock": 0,
+      "wns_ns": 0.113,
+      "setup_endpoints": 360631,
+      "whs_ns": 0.0,
+      "hold_endpoints": 360631,
+      "wpws_ns": 1.467,
+      "pulse_width_endpoints": 143472
+    },
+    "routed_nets": {
+      "routable": 217911,
+      "routed": 217911,
+      "errors": 0
+    },
+    "routed_resources": {
+      "LUT": 82036.0,
+      "logic_LUT": 78949.0,
+      "LUTRAM": 3087.0,
+      "FF": 137461.0,
+      "BRAM36eq": 577.0,
+      "DSP": 248.0
+    },
+    "bitstream_drc": {
+      "errors": 0,
+      "warnings": 160,
+      "advisories": 6,
+      "PDRC_153_reported": false
+    },
+    "programmed_on_board": false
+  },
+  "results": {
+    "direct_complete_rtl": {
+      "path": "runs/layer15_full_shard_l64_ram_r1/RESULT.json",
+      "sha256": "49ed2a2b2eaced107ab8b265d4b38e715fb0153a0f0a8f00662e27c62acb1b34"
+    },
+    "batch_framing_and_max_rows_rtl": {
+      "path": "runs/layer15_full_shard_batch_axis_abi_ram_r1/RESULT.json",
+      "sha256": "36e29dc7f9c1dde0323ef1a2764de0bea289d08bf51c5b276d402bd909489892"
+    },
+    "batch_with_complete_arithmetic_rtl": {
+      "path": "runs/layer15_full_shard_batch_axis_seed_ram_r1/RESULT.json",
+      "sha256": "89689cf89a94089c5db6c89c49460bd28ad23c54c4e6db449aa35544e9bb2618"
+    },
+    "full_capture_reference_precision": {
+      "path": "runs/layer15_shard_numeric_all_rows_r1/RESULT.json",
+      "sha256": "6ae24fedeffb6ec710cece692dace52182757ff4ef888a4c96e62d8638b5b1d9"
+    },
+    "board_block_design": {
+      "path": "runs/layer15_full_shard_axis_bd_r1/RESULT.json",
+      "sha256": "78b494908cd2152ee9558870d83af277fefb68817dbd71c9acfe50f4ab0813af"
+    },
+    "board_use_protocol_files": {
+      "path": "runs/layer15_shard_host_wire_r4/RESULT.json",
+      "sha256": "28be70879a27077164eae4568b41964bc0e6b77d469c8e6bf37000691f28558d"
+    },
+    "ps_aarch64_client": {
+      "path": "runs/layer15_zcu102_ps_client_r2/zcu102_shard_exchange.elf",
+      "sha256": "80a8ba3ce3f41b98a1e8d84cb3258b6aa4c2544db0c83b982fc766806b1580c5"
+    },
+    "pc_parallel_harness_fixture": {
+      "path": "runs/layer15_shard_host_wire_r4/cpp_parallel_fixture.log",
+      "sha256": "ee7384dbc0d8d334237de0c32ee9750df33828f3219b947e4ff599f880319aa1"
+    },
+    "original_weight_byte_layout": {
+      "path": "runs/layer15_q8_prefix_layout_r1/RESULT.json",
+      "sha256": "98b0b52a7dfe77af42bfdbe4cea8ae2096c9295e6c61da19d01ba765c8968690"
+    },
+    "lossless_encoding_cpu_check": {
+      "path": "runs/layer15_lossless_output_tiles_r1/RESULT.json",
+      "sha256": "0e0e7227a86555673a8d31711b352353e024dc051ba1d4d5b244b834133149a4"
+    },
+    "board_implementation_start": {
+      "path": "runs/layer15_full_shard_axis_board_impl_r1/START.json",
+      "sha256": "f5da928779465e02c9f9e614ae1c8a239ba217ee47f886a17127c96322b0f433"
+    },
+    "board_block_design_r2_failed": {
+      "path": "runs/layer15_full_shard_axis_bd_r2/FAILURE.json",
+      "sha256": "c210bac0d4771f892d603fb9eb93881dfeb73a3385dbf37578ce6b1b585170a2"
+    },
+    "mapped_synchronous_ram_core": {
+      "path": "runs/layer15_full_shard_axis_map_r2/RESULT.json",
+      "sha256": "97b3bd10ab35baf07e8397f6b186cdcb6f62acffa787ae2ee7b2f2be17ba949b"
+    },
+    "mapped_structural_drc": {
+      "path": "runs/layer15_full_shard_axis_map_r2/mapped_structural_drc.rpt",
+      "sha256": "2284a8397ee5cc4bfb927847b1f186cb46ea88fdec60aa93e8a67f3a15949425"
+    },
+    "early_scale_projection_comparison": {
+      "path": "runs/layer15_shard_feedback_pair_r2/RESULT.json",
+      "sha256": "4e881ad0cc3111b9d01854be3658831888165391415d4d0b3202a3ae8e242d48"
+    },
+    "pipelined_swiglu": {
+      "path": "runs/layer15_shard_swiglu_pipeline_r1/RESULT.json",
+      "sha256": "00b5808c21b023c166743ec0be03aa4fcb216a79ae8011a955b31f54e1791401"
+    },
+    "lossless_encoding_rtl": {
+      "path": "runs/layer15_lossless_tile_pack_r1/RESULT.json",
+      "sha256": "8013b876bc534aa65c87d9b77ea12bbffda899244d2e530961d1a4763f028813"
+    },
+    "link_pipeline_with_arm_targets": {
+      "path": "runs/layer15_shard_link_pipeline_r1/RESULT.json",
+      "sha256": "dbe5dc7b10372b8585f38d2df2fc95a09f7e4175d5d73b12b2d5cd9841e2be7c"
+    },
+    "source_layer15_hybrid_replay": {
+      "path": "ports/layer15_fpga_shard_hybrid_r1/paired_layer15.cpp",
+      "sha256": "47feb0817d1d3297ef0f1ac361f9893525e333130fe7ca0ddcc2474157d1d8a8"
+    },
+    "nx_link_arm64": {
+      "path": "runs/layer15_zcu102_ps_client_r7/nx_fpga_link_measure.elf",
+      "sha256": "86b7732871b0866eeb87ce7dd53333fff395255857e21f140778aa7a8a906626"
+    },
+    "ps_arm64_pipeline": {
+      "path": "runs/layer15_zcu102_ps_client_r7/zcu102_shard_exchange.elf",
+      "sha256": "9e21180f283cb01fa39563f14d365c4b079e628ac05f87a369adae437598c55f"
+    },
+    "registered_board_clock_and_dma": {
+      "path": "runs/layer15_full_shard_axis_bd_r4/RESULT.json",
+      "sha256": "d9c30ce9146e209c630edd2a40d532d541b1e293d85aefdaef168ff7595f6a59"
+    },
+    "candidate_complete_rtl": {
+      "path": "runs/layer15_full_shard_l64_ram_overlap_r1/RESULT.json",
+      "sha256": "ed6a9df6c62fa42e11e52dcc5e202f46bcf6fcf2c82ca566595042d47f37801f"
+    },
+    "candidate_warm_stream_rtl": {
+      "path": "runs/layer15_full_shard_batch_axis_seed_ram_overlap_r1/RESULT.json",
+      "sha256": "f3101f6f90406851329a7828d3826507fa3a8b6a826ecf4d4e518dd2a326cf83"
+    },
+    "lossless_reply_axis": {
+      "path": "runs/layer15_lossless_reply_axis_r1/RESULT.json",
+      "sha256": "bbc463424656a6d9652f50462fdd4edf3b2e00ab9640dec30ca02bdf668723af"
+    },
+    "lossless_reply_codec": {
+      "path": "runs/layer15_lossless_reply_codec_r1/test.log",
+      "sha256": "0d773504ac97196cf4381969985f1c2e3a332bdd2ac6c9a7583d5bbf1a4f206d"
+    },
+    "hybrid_board_interface": {
+      "path": "ports/layer15_fpga_shard_hybrid_r1/README_CN.md",
+      "sha256": "6714323dd19bf1d1742fd3502737d30eeb505f33e41b2e4c8ed6d0632088e780"
+    },
+    "hybrid_exact_fp32_payload": {
+      "path": "runs/layer15_shard_link_pipeline_r2/test.log",
+      "sha256": "5bf0c2348c069f8fb8d6646f15618bc3d9a3cf556f8324e2a595c33424a5fd88"
+    },
+    "candidate_computation_mapping": {
+      "path": "runs/layer15_full_shard_axis_map_r3/RESULT.json",
+      "sha256": "76da62dd5d34f15dd763f41e217798fc7806f69633944ea93c5c0a36a2ec34b8"
+    },
+    "candidate_swiglu_and_quantizer_critical_paths": {
+      "path": "runs/layer15_full_shard_axis_map_r3/mapped_setup.rpt",
+      "sha256": "c8f669f9815448a0cbd96ae63618e367ef40d9549a36921a63811278adb94075"
+    },
+    "dedicated_ps_platform": {
+      "path": "runs/layer15_zcu102_ps_platform_r1/RESULT.json",
+      "sha256": "2bfcc978f5e2a6cb56e22e5e2f7feef2a824a7a36efda1d279b53c18ab65f4e7"
+    },
+    "shell_checkpoint": {
+      "path": "runs/layer15_full_shard_axis_board_impl_r5/SHELL_READY.json",
+      "sha256": "1f05a6a2622e5a047512bc95142068c2d2ad4b57a8df1a444ac28c7abcb8c3fb"
+    },
+    "board_two_part_mapping_started": {
+      "path": "runs/layer15_full_shard_axis_board_impl_r5/START.json",
+      "sha256": "d9ce996269ccfdc3b80918cd956c3d4d559889fde447ff88443761e16692e0c6"
+    },
+    "board_mapped_resources": {
+      "path": "runs/layer15_full_shard_axis_board_impl_r5/board_mapped_utilization.rpt",
+      "sha256": "9a9c04333f7528591432afa97a402e141fcc4a4ca1bbf0260cbc8b2cd1a9540e"
+    },
+    "quantizer_scan_prefetch": {
+      "path": "runs/layer15_shard_quant_prefetch_r1/RESULT.json",
+      "sha256": "547315fd76ca3f885fb0179f2952d8711ca72eb4c3ca5a697693055edeec6119"
+    },
+    "prior_shell_tcl_read_failure": {
+      "path": "runs/layer15_full_shard_axis_board_impl_r4/FAILURE.json",
+      "sha256": "79dafff3fdb99f6a857e6bed7e942fb3aca62aed070d75e0f38b5a17cd4e9a32"
+    },
+    "first_whole_board_place_route_exit": {
+      "path": "runs/layer15_full_shard_axis_board_impl_r5/implement.json",
+      "sha256": "df7eead9487ffbc6a52461305b27d8b37267f40f68696459917e19223bef1642"
+    },
+    "whole_board_placed_route_reference": {
+      "path": "runs/layer15_full_shard_axis_board_impl_r5/board_placed.dcp",
+      "sha256": "57610463e3f3f95154a6c64a603275c2d86ec76dec17e73fed49e1a20d98df4b"
+    },
+    "whole_board_alternate_routing_attempt": {
+      "path": "runs/layer15_full_shard_axis_board_impl_r6/START.json",
+      "sha256": "7a2b68747c6d3b6ed9bac60591edbae98faf03ed96e774b9bba9f4f057a857bc"
+    },
+    "serial_cold_frame_write_verification": {
+      "path": "runs/layer15_shard_serial_cold_load_r1/RESULT.json",
+      "sha256": "af9b19ec016912efdc3d86b4209e91b9ea0170433beec580595c7fa68aa8366e"
+    },
+    "serial_loader_projection_verification": {
+      "path": "runs/layer15_shard_serial_projection_r1/RESULT.json",
+      "sha256": "351e922b895f7794fa0d7ca89d611de04d5450176a7152c4bef0337955a593c0"
+    },
+    "serial_loader_integration_syntax": {
+      "path": "runs/layer15_shard_serial_path_syntax_r1/RESULT.json",
+      "sha256": "0c23d9807e064ec619f5f70b3d87a0c21ced82222ffc31b77459c33833a8a71e"
+    },
+    "nx_paired_replay_first_syntax_failure": {
+      "path": "runs/layer15_fpga_shard_hybrid_syntax_r1/RESULT.json",
+      "sha256": "18b492b2b77d2512a7af6db3e6664abc702c7a389d418e2e0f46a78422965b27"
+    },
+    "nx_paired_replay_r2_syntax": {
+      "path": "runs/layer15_fpga_shard_hybrid_syntax_r4/RESULT.json",
+      "sha256": "a54d05af41b2e5594a4af988d0e75a34c13bd6469644d710c0d1ee60ca4081da"
+    },
+    "nx_paired_replay_frozen_api": {
+      "path": "runs/layer15_fpga_shard_hybrid_syntax_r2/FROZEN_API.json",
+      "sha256": "e7704150b22cea9a5c64f595937a0b2dacee0ba281f9bf443bdd78cb7c3a22f5"
+    },
+    "nx_paired_replay_archived_command": {
+      "path": "runs/layer15_fpga_shard_hybrid_nx_build_plan_r3/COMMAND.json",
+      "sha256": "683b8713d12d1ff4d936c1c101e7fc9d7ccfab96a205733e1909c78c9bb2c68a"
+    },
+    "nx_paired_replay_current_source_fingerprints": {
+      "path": "runs/layer15_fpga_shard_hybrid_nx_build_plan_r3/LOCAL_SOURCE_SHA256.json",
+      "sha256": "dce7d548941215479fe7350dbf176308cd5e40c80a9ad37a880df1459320fa79"
+    },
+    "paired_phase_review_fixtures": {
+      "path": "runs/layer15_paired_phase_audit_test_r1/RESULT.json",
+      "sha256": "3907061d0e0d252578795267666d8e76a5e232f92f7b40b021601177a6320d4e"
+    },
+    "wide_loader_route_retry_log": {
+      "path": "runs/layer15_full_shard_axis_board_impl_r6/implement_console.log",
+      "sha256": "ea6ae2b2cd9226a85d9a9d907a80f5749038a8458fb2d05c173c298da574fe2f"
+    },
+    "wide_loader_route_retry_exit": {
+      "path": "runs/layer15_full_shard_axis_board_impl_r6/implement.json",
+      "sha256": "da619d4596c5874a3efd2f9d2ffdc6e6b86dc15c3d89739805026d28f4d88919"
+    },
+    "wide_loader_route_retry_review": {
+      "path": "runs/layer15_zcu102_physical_review_r3/RESULT.json",
+      "sha256": "01d76c243b6621104f00846b5493b10f4f26c185182b4cbbec98dff9610a82d0"
+    },
+    "lossless_payload_alignment_all_rows": {
+      "path": "runs/layer15_shard_numeric_payload_r1/RESULT.json",
+      "sha256": "c088a915365094738cb6156d8815590c872ac28bad1476472394e582b47fc10a"
+    },
+    "lossless_payload_reference_commands": {
+      "path": "runs/layer15_shard_numeric_payload_r1/COMMANDS.json",
+      "sha256": "bc92593f4e634a64369f3d8db91be1862df8825f8b19c6177cdb97fe8047277f"
+    },
+    "lossless_formats_independent_exact_decode": {
+      "path": "runs/layer15_lossless_output_tiles_r2/RESULT.json",
+      "sha256": "2940fcde18ae8ab9e7959990674065fd1a6abcd65566b2bb9fd033219e6159b2"
+    },
+    "real_narrow_load_and_full_projection_rtl": {
+      "path": "runs/layer15_full_shard_batch_axis_ram_overlap_serial_load_r1/RESULT.json",
+      "sha256": "e292bfeebcaab39e6f29195c3f7177949f8dbbebbff66791d65f0d8ceade12b0"
+    },
+    "real_narrow_load_and_full_projection_rtl_log": {
+      "path": "runs/layer15_full_shard_batch_axis_ram_overlap_serial_load_r1/xsim_console.log",
+      "sha256": "b9e657918c06a126d088dc540f6b6c82b615fe9b9d8f9130162ddb14d90f049b"
+    },
+    "narrow_loader_compute_synthesis": {
+      "path": "runs/layer15_full_shard_axis_map_r4/RESULT.json",
+      "sha256": "0dad145583bc9c86da9f1b282e771382c3bf60ff3c37062b3e15d4e67934a818"
+    },
+    "narrow_loader_board_interfaces": {
+      "path": "runs/layer15_full_shard_axis_bd_r5/RESULT.json",
+      "sha256": "92f77a853c8e1756a2ef26bc2de2000fc15b6a8d8e20809194060e5fa98eddc0"
+    },
+    "narrow_loader_board_assembly_inputs": {
+      "path": "runs/layer15_full_shard_axis_board_impl_r7/START.json",
+      "sha256": "e2cadbb72bc759ab92e60e3b466723b7a2e30c64d2362cc937d592b10525d67b"
+    },
+    "narrow_loader_reused_shell_hash": {
+      "path": "runs/layer15_full_shard_axis_board_impl_r7/SHELL_READY.json",
+      "sha256": "22c74348498bfcbc591343c301f4d168254a76a51656e76c12a3200b5e2d59a0"
+    },
+    "narrow_loader_board_mapped_utilization": {
+      "path": "runs/layer15_full_shard_axis_board_impl_r7/board_mapped_utilization.rpt",
+      "sha256": "4b7df8b141204d857f9c33df8bf835dbfabd238e649a64286973526d734c7830"
+    },
+    "narrow_loader_board_mapped_timing": {
+      "path": "runs/layer15_full_shard_axis_board_impl_r7/board_mapped_timing_summary.rpt",
+      "sha256": "c7c3ecb66a21223cc93c25c6dc5c4e67b0eff19756b4b1fa12cb9b5ce2bb4398"
+    },
+    "narrow_loader_board_mapped_structural_drc": {
+      "path": "runs/layer15_full_shard_axis_board_impl_r7/board_mapped_structural_drc.rpt",
+      "sha256": "c67dd63057b5d739fd55554a51a180f7842786f7c943f530e49b69e6b15fbb2b"
+    },
+    "lossless_reply_overlap_continuous_simulation": {
+      "path": "runs/layer15_lossless_reply_overlap_r1/CONTINUOUS_REVIEW.json",
+      "sha256": "2eb3dd7586c23217d168735add4414f96dedc77d333db7e1e501e1ea421577ff"
+    },
+    "direct_lossless_fp32_payload_test": {
+      "path": "runs/layer15_lossless_payload_direct_r1/test.log",
+      "sha256": "7484f4e722161a4536c64f6a5f38d1055847f88685c5265dc0aba9558e22e2d2"
+    },
+    "direct_lossless_fp32_payload_commands": {
+      "path": "runs/layer15_lossless_payload_direct_r1/COMMANDS.json",
+      "sha256": "758d77f438db11a06a870a4ee28ffca349679676e79ce85cef7d20c738929f7e"
+    },
+    "narrow_loader_board_mapping_independent_review": {
+      "path": "runs/layer15_zcu102_physical_review_r5/RESULT.json",
+      "sha256": "576b11f512cd9be890ca18e156ebd7dcde4031f8f1a038c1dbb6b4d8c75a1993"
+    },
+    "narrow_loader_board_placement": {
+      "path": "runs/layer15_full_shard_axis_board_impl_r7/PLACEMENT_REVIEW.json",
+      "sha256": "bd7f9b4983a0c325171111dfaa2f4b499a01186327ea731423f9253e6a98308d"
+    },
+    "narrow_loader_final_routed_review_200mhz": {
+      "path": "runs/layer15_zcu102_physical_review_r4/RESULT.json",
+      "sha256": "7c948c0a9b2e3adb52db5dc1477af3d82fac0ade2b49df3e2dba68d4fc437643"
+    },
+    "narrow_loader_setup_critical_paths_200mhz": {
+      "path": "runs/layer15_full_shard_axis_board_impl_r7/board_setup.rpt",
+      "sha256": "68b2850ec8672b7458fe0457b7189d3ab54b6e8c1c3f96903beb71952ccf13ce"
+    },
+    "narrow_loader_clock_coverage_200mhz": {
+      "path": "runs/layer15_full_shard_axis_board_impl_r7/board_clock_coverage.rpt",
+      "sha256": "4226126e8ab703f01d67472ddece307970a4157a6e97f92dc5919af8d7729eb9"
+    },
+    "quant_maximum_pipeline_component_rtl": {
+      "path": "runs/layer15_shard_quant_scan_pipeline_r1/RESULT.json",
+      "sha256": "3a3e3210c14645502d8703b66b6e1081b556ceaa3c28e05c21a984e72176bd63"
+    },
+    "lossless_reply_overlap_paused_simulation": {
+      "path": "runs/layer15_lossless_reply_overlap_r2/RESULT.json",
+      "sha256": "036298af56c3cd09478f949f70b23a057095e75cf9ffbdf7ae1d572acfaaa39e"
+    },
+    "qualified_160mhz_clock_divider": {
+      "path": "runs/layer15_zcu102_clock_divider_eco_r1/RESULT.json",
+      "sha256": "fcb5634835f1b5fdd82c88c900682a7032c4a1b30924950dadcac669b803f80b"
+    },
+    "qualified_160mhz_bit_generation": {
+      "path": "runs/layer15_zcu102_clock_divider_eco_bit_r1/RESULT.json",
+      "sha256": "aa585eba62bb3de23aac328d12551131558005b004ebd42ed2505c79d394a4b7"
+    },
+    "qualified_160mhz_bit_container": {
+      "path": "runs/layer15_zcu102_clock_divider_eco_bit_r1/BITSTREAM_HEADER_REVIEW.json",
+      "sha256": "219b4fe89f4b1e94fc06714bcad4dfd279affd89e0dc87733f1fa84ca8b090c3"
+    },
+    "physical_device_attachment_check": {
+      "path": "runs/layer15_zcu102_clock_divider_eco_bit_r1/LOCAL_DEVICE_CHECK.json",
+      "sha256": "86d9c57734399bc7332d1ac281f7092f8b88c0532bfec4e616ea15fef93989b7"
+    },
+    "bitstream_clock_buffer_sink_audit": {
+      "path": "runs/layer15_zcu102_clock_buffer_audit_r2/RESULT.json",
+      "sha256": "e898446c54878ec28f9e7106169aa5c1925b1a08d94881bf48d4d0fa0532c45d"
+    },
+    "bitstream_clock_buffer_sink_table": {
+      "path": "runs/layer15_zcu102_clock_buffer_audit_r2/clock_buffer_sinks.tsv",
+      "sha256": "581da7ead295704d7d62f2d5dfdf5a7d3feee369e0aaa8d0175e2100bc14f2ba"
+    },
+    "quant_pipeline_full_RTL_receipt_start": {
+      "path": "runs/layer15_full_shard_batch_axis_ram_overlap_serial_load_pipelined_scan_r1/START.json",
+      "sha256": "7c69af27222dd0422ae570e0a9eab42c846b3ebef594f06a3a0c81c6a3f5a7c5"
+    },
+    "quant_pipeline_component_synthesis_ab": {
+      "path": "runs/layer15_shard_quant_scan_ppa_r1/RESULT.json",
+      "sha256": "3ec2d1264f58033ac003434d05161ee5629a3340dedda036fdee0538b215eb09"
+    },
+    "quant_pipeline_component_routed_ab": {
+      "path": "runs/layer15_shard_quant_scan_route_r1/RESULT.json",
+      "sha256": "6d0322e4f8456d1d6563885e5514e7fda31eed7d445de90a94a4c69a2ae068c4"
+    },
+    "quant_pipeline_full_rtl_pass": {
+      "path": "runs/layer15_full_shard_batch_axis_ram_overlap_serial_load_pipelined_scan_r1/RESULT.json",
+      "sha256": "95b94faff78972a9f154851f423a9f396337e1c25951a571b3697f984cc65851"
+    },
+    "quant_pipeline_full_rtl_pass_log": {
+      "path": "runs/layer15_full_shard_batch_axis_ram_overlap_serial_load_pipelined_scan_r1/xsim_console.log",
+      "sha256": "e8a3c41946d1222b9d5217a7c714247ac6a0b36e3df70db9a23f56fbc177ea83"
+    },
+    "quant_pipeline_full_compute_synthesis": {
+      "path": "runs/layer15_full_shard_axis_map_r5/RESULT.json",
+      "sha256": "d4d67e62d05ee34e6718e9fe8912dc1f9878fea8e8f6e0989f6fd465e21124b6"
+    },
+    "quant_pipeline_full_board_interfaces": {
+      "path": "runs/layer15_full_shard_axis_bd_r6/RESULT.json",
+      "sha256": "479a654faad555e6c3bc52e08544be7abeab3c6d1de431ca51f838c00ac6427b"
+    },
+    "quant_pipeline_incremental_board_inputs": {
+      "path": "runs/layer15_full_shard_axis_board_impl_r8/START.json",
+      "sha256": "e6f08c1ca1ce845e48e8d87c28fc4b4b633a4b1b389c5127bdc331232c8d268b"
+    },
+    "transport_overlap_model": {
+      "path": "runs/layer15_shard_transport_window_r1/RESULT.json",
+      "sha256": "ef75bac29ce5f8a2f74c9fd3cad7812519d0ac13fc87feb3d38df3f1c5fd5410"
+    },
+    "transport_worker_reuse": {
+      "path": "runs/layer15_shard_transport_workers_r3/RESULT.json",
+      "sha256": "c215fb4838f7aa3206d396e56fa0b81274d5fc694137abcea3b5e111abce3c31"
+    },
+    "transport_worker_reuse_elf": {
+      "path": "runs/layer15_shard_transport_workers_r2/zcu102_shard_exchange.elf",
+      "sha256": "6cb9c6fe5064c00e263cb42e10a288b4f74d0eb319db8c14b8834c8af8bd92d1"
+    },
+    "hardware_handoff_dma_metadata": {
+      "path": "runs/layer15_zcu102_platform_review_r1/RESULT.json",
+      "sha256": "d383cf4a38f1b9a11419fa7387750a51ab51530b80ed47e76850d2ae3d40af73"
+    },
+    "latest_local_pnp": {
+      "path": "runs/layer15_shard_transport_workers_r3/LOCAL_DEVICE_CHECK.json",
+      "sha256": "8a15d53b7c576dc56d8f3f8b08a41ea530f40651a08d78cc3ce308dbf5577c79"
+    },
+    "recorded_nx_neighbor_check": {
+      "path": "runs/layer15_shard_transport_workers_r3/NX_LOCAL_NEIGHBOR_CHECK.json",
+      "sha256": "9a2b0cfba12672c008a210376639a9ef15e47e6c6b98d137aea67a854909a91f"
+    },
+    "full_geometry_link_replay": {
+      "path": "runs/layer15_link_capture_geometry_r1/RESULT.json",
+      "sha256": "e119b2dd91db5b0e9813c3a52535421763857914e0edb473599aaf5cd05af7c2"
+    },
+    "full_geometry_link_verifier_test": {
+      "path": "runs/layer15_link_capture_geometry_r1/LOCAL_VERIFIER_TEST.json",
+      "sha256": "d50a6d517621823ed28a1df70bf069fc43ec1ef752f5853b37a6ce38fe2a86c6"
+    },
+    "g32_incremental_routed_review_200mhz": {
+      "path": "runs/layer15_zcu102_physical_review_r6/RESULT.json",
+      "sha256": "14715e3b8b5785ac984a1f484f500ee6075c3d522bcaf79edddb6753a477df5e"
+    },
+    "g32_incremental_routed_path_200mhz": {
+      "path": "runs/layer15_full_shard_axis_board_impl_r8/board_setup.rpt",
+      "sha256": "95a75beb1983bcfb4213409c300939f4d4e222ae6f75f8664c076f80330a0fc6"
+    },
+    "g32_incremental_routed_reuse": {
+      "path": "runs/layer15_full_shard_axis_board_impl_r8/board_routed_reuse.rpt",
+      "sha256": "8f837e6e468f3579df95abe7e71a31d8d27e2fb0d889597a5f9762c68b50553f"
+    },
+    "g32_incremental_routed_checkpoint": {
+      "path": "runs/layer15_full_shard_axis_board_impl_r8/board_routed.dcp",
+      "sha256": "d3f80067df52b348c9eb851a8c7b8f02a682434dc07b7944c6e338e21223f9ad"
+    },
+    "latest_local_classified_device_ids": {
+      "path": "runs/layer15_shard_transport_workers_r3/LOCAL_DEVICE_IDS_CLASSIFIED.json",
+      "sha256": "3b5fcae1b742d5e2ee52fbf33ded46bdf722e092251f4854496a2a99fd6ea7ee"
+    },
+    "transport_worker_overlap_regression": {
+      "path": "runs/layer15_shard_transport_worker_overlap_r1/test.log",
+      "sha256": "5bf0c2348c069f8fb8d6646f15618bc3d9a3cf556f8324e2a595c33424a5fd88"
+    },
+    "g32_168mhz_divider_timing": {
+      "path": "runs/layer15_zcu102_clock_divider_eco_r2/RESULT.json",
+      "sha256": "e78ebbea7f4784e615bd602ae7416f0bae6b71c94e2236800d309be2ba7b85b1"
+    },
+    "g32_168mhz_bitstream_build": {
+      "path": "runs/layer15_zcu102_clock_divider_eco_bit_r2/RESULT.json",
+      "sha256": "767c58d32ea87a6106dc2cf678b0588162c1eb5e1ecc542b32168f051f055741"
+    },
+    "g32_168mhz_bitstream_header": {
+      "path": "runs/layer15_zcu102_clock_divider_eco_bit_r2/BITSTREAM_HEADER_REVIEW.json",
+      "sha256": "008883a65f00a1af7edd0b8382c138df9a91cee1af6de2db6ba2c6a08144d486"
+    },
+    "g32_168mhz_bitstream_generation_log": {
+      "path": "runs/layer15_zcu102_clock_divider_eco_bit_r2/generate_bit_console.log",
+      "sha256": "e9549060dac777adbd779b763fe515ec63d3c54b361c975da01903c485148262"
+    },
+    "g32_168mhz_routed_clock_coverage": {
+      "path": "runs/layer15_zcu102_clock_divider_eco_r2/board_clock_coverage.rpt",
+      "sha256": "1ee258a8a5c223b3a61e717145acf68760fa8f66bdf56b76ca9136a9052389c4"
+    },
+    "active_local_physical_device_check": {
+      "path": "runs/layer15_zcu102_clock_divider_eco_bit_r2/LOCAL_DEVICE_CHECK.json",
+      "sha256": "532363e512026067ec538ca6a351a80e9331503e76117fc4629a1881a914017a"
+    },
+    "first_160mhz_header_crosscheck": {
+      "path": "runs/layer15_zcu102_clock_divider_eco_bit_r1/BITSTREAM_HEADER_REVIEW_REPLAY.json",
+      "sha256": "66c10bec4584701c7b05a8e4176daa25d84ff29afea7a9ba465eff4618aa647b"
+    },
+    "chinese_result_report": {
+      "path": "reports/layer15_fpga_shard_full_r1/RESULT_CN.md",
+      "sha256": "af6bd9888d4bc743d9192349117bf3043ba12bf4601a3ea0e41a24684708a602"
+    }
+  },
+  "source_sha256": {
+    "ports/layer15_fpga_shard_full_r1/audit_lossless_fp32_tiles.py": "9b2995356e3e5267fd684fe2dbf965b08b76e6aea19bcd73b168732e53d60b6a",
+    "ports/layer15_fpga_shard_full_r1/audit_shard_numeric.cpp": "4e180d3de3a5c25c9760c7e4c75cdc2bc974458d4c3fdc0959dbee8f601f6c4d",
+    "ports/layer15_fpga_shard_full_r1/capture_cuda_d4.cpp": "220d89804f3acde08b6d683609f54dc8125d308dc3ebd7c3a889c02c187116a6",
+    "ports/layer15_fpga_shard_full_r1/create_zcu102_bd.tcl": "5a9be4ee2d3f7393d95b6c82cc2ec772a8dfe259ecc5f30b851ff3cd772cc4ff",
+    "ports/layer15_fpga_shard_full_r1/full_ffn_shard.sv": "3fde814c92851d6c65672872ca213aa2b864a265d543b11f117cc71d9d9664fe",
+    "ports/layer15_fpga_shard_full_r1/hybrid_shard_run.hpp": "a0eac4d92c1466fba8e5dd9f88df97cd1df6c810a2315464f0e60b5355365224",
+    "ports/layer15_fpga_shard_full_r1/implement_zcu102_bd.tcl": "141e0d0854fa998e8684d7a7de5d9b1fca67936c27bc192e8fba6e1ea6b0f0a0",
+    "ports/layer15_fpga_shard_full_r1/make_full_fixture.py": "2a20602ecaf4391d636ca0766ac9dbf601738523a7d8dacffa456c159ea4ba90",
+    "ports/layer15_fpga_shard_full_r1/packed_mac8.sv": "7810f012e19b2bab48c75cd5829147f9eccd7383c07a08e11023cb2bacd9c2d0",
+    "ports/layer15_fpga_shard_full_r1/resident_q8_g32_compact.sv": "4ca9dad1f05d732db7759b1e8eb34fe1815a4cf9f37e5b1575ba2d5a68d698cd",
+    "ports/layer15_fpga_shard_full_r1/review_board_evidence.py": "8094d650e641c4752a746135203abadd31675f0cb678ed6bf79c2b7ca4e79a35",
+    "ports/layer15_fpga_shard_full_r1/run_axis_map.py": "0470eae657069e3b73f9e658d25acca3c038df5d99bab2b6f45b4d6658f7e6f4",
+    "ports/layer15_fpga_shard_full_r1/run_axis_sim.py": "c0d3971c3fb79f426921f814695966a98a85f21515004341a4d810f7efaf9451",
+    "ports/layer15_fpga_shard_full_r1/run_full_sim.py": "8c09ca82dcb1bba29e8364885fe9e0ba826ad9333eac927c8e4a626926ebf8b7",
+    "ports/layer15_fpga_shard_full_r1/shard_axis_adapter.sv": "4d676bf4518fe90ee14177b8ca07be15c220c103cdac8dd298ecf808638412b1",
+    "ports/layer15_fpga_shard_full_r1/shard_dma.hpp": "01601d4f2bb842b943e474e2170a3b0e0507e239ddf692e7a0b4d3ceaa32e3c8",
+    "ports/layer15_fpga_shard_full_r1/shard_dma_batch_axis.sv": "95f477ad8af1a60781f9980c7b96d219c0eb6ab2a7eac4c12ab0be3e90d4b5cf",
+    "ports/layer15_fpga_shard_full_r1/shard_quantize_g32.sv": "bac764a6f855b9cbcc42c06d473c72877521200df58c8e168a7eacc0bd3a8d13",
+    "ports/layer15_fpga_shard_full_r1/shard_stream_bd.v": "e5e26d4d6c079275b9139a62119a4095d68c9c9218947aa8faf6602f3c54b87a",
+    "ports/layer15_fpga_shard_full_r1/shard_swiglu.sv": "f55f1ace95938dd87b68da336993e429cae2ff0bf6411deb552664ef87ccee11",
+    "ports/layer15_fpga_shard_full_r1/shard_swiglu_quantized_group.sv": "008cb53c4a2fb157317fef744b134f35ad8d5b8cc49469cc25a48e566419aed1",
+    "ports/layer15_fpga_shard_full_r1/shard_wire.hpp": "ec49c9dcc71da65b5735edea4b6b61528b75da1c381c53547a1eed15c6d92060",
+    "ports/layer15_fpga_shard_full_r1/shard_wire.py": "d13decf6c34d2d5f3f32b818ba4541184f238e258f10a6ac4fae9000f0a10f71",
+    "ports/layer15_fpga_shard_full_r1/split_layer15_q8.py": "03dd3cd09cec3c01776f63cc825bd868651ff764a88de1cb557e3755c51c68f3",
+    "ports/layer15_fpga_shard_full_r1/tb_axis_fixture_core.sv": "3edb929cd4659d8267e695bdd350735cf8d9eca5664b0cdb305b1607bd99d3af",
+    "ports/layer15_fpga_shard_full_r1/tb_full_ffn_shard.sv": "b2252af588c78d7f3a03261bd764bba96f14f27b87ed44b06429f2863b8892b4",
+    "ports/layer15_fpga_shard_full_r1/tb_shard_axis_adapter.sv": "1ca49629915600b6f451fbcc9424f52e6206c31208f9c071cc8d63f0658d31fe",
+    "ports/layer15_fpga_shard_full_r1/tb_shard_dma_batch_axis.sv": "74b6ffc4e1a0c64dcb86f3965bdec33ec3b7a221fb637c9856a0d66a69f73f2c",
+    "ports/layer15_fpga_shard_full_r1/test_shard_wire.cpp": "a160ffc2d80964c45274af48e6901f4044cf861f97b113ec9d82ef07dccf7861",
+    "ports/layer15_fpga_shard_full_r1/tiled_q8_projection.sv": "56242588b2cb549212d76e5edf5b7c624943b0a2335f83d5a285b14d5911bb30",
+    "ports/layer15_fpga_shard_full_r1/verify_shard_wire.py": "b4bcf0f32360af2e13cb009cfd6ac52d606bcb6e79caab5e984cb97bbeb7b87e",
+    "ports/layer15_fpga_shard_full_r1/zcu102_shard_exchange.cpp": "82327a01c83f9056b474c663f1761e0ac0c50a02fa7d8615d728bd5c90e29f01",
+    "ports/layer15_fpga_shard_full_r2/full_ffn_shard.sv": "f22710114fbccd56adb811b91fc6270bfea242a707514321f3138d49faa67a26",
+    "ports/layer15_fpga_shard_full_r2/shard_axis_adapter.sv": "413f2759cd40944fe1b7c5780e02dda612b180b116052ac2aac7293e58da7f03",
+    "ports/layer15_fpga_shard_lossless_r1/fp32_tile_pack.sv": "33859d4f3ca52e30f598071976a764188ce5bbaff603748de0b56a53d69697e7",
+    "ports/layer15_fpga_shard_lossless_r1/run_sim.py": "50b2e72b6bb1d2c17ea7f59b5890fca253bf8e74a25a37eb884a5363a139fa5e",
+    "ports/layer15_fpga_shard_lossless_r1/tb_fp32_tile_pack.sv": "f4afe968b1b67eeafd788c3d49b489b11be878b318872e39d286c0f919046fe0",
+    "ports/layer15_fpga_shard_full_r1/assemble_zcu102_partitions.tcl": "35ef2e1828512ab576db381ee61476f00dd29f5491245d4d6513a374d0b3a9f3",
+    "ports/layer15_fpga_shard_full_r1/linux_shard_link.hpp": "a78613551d9cb48dbae9638a9155faaa41c1288c727797935271b87897526cca",
+    "ports/layer15_fpga_shard_full_r1/nx_fpga_link_measure.cpp": "c95f1e7150ba260569ad54e17073db7425e6edecb9f2bd3cd9e2d5b42dd09797",
+    "ports/layer15_fpga_shard_full_r1/route_zcu102.tcl": "e5992ded27bff7ee53ae423225787333d8624cfa09cb7460aec01c2f695c9143",
+    "ports/layer15_fpga_shard_full_r1/shard_link_pipeline.hpp": "e45b51f136b76adc2e04d71e22bb9dfcb3ed8bcc99a4d889a361c3594c82b14c",
+    "ports/layer15_fpga_shard_full_r1/synth_zcu102_shell.tcl": "b094ce3b4597bc078543a1ec5a8ae1cb7b18b1acc88184282f1c5a9c7f90d78a",
+    "ports/layer15_fpga_shard_full_r3/dual_mode_scaled_mac_r1.sv": "247dceab4f61fce6508ed955f7d6a491493bb0e1b68e0e19dfdf37f15d3c454d",
+    "ports/layer15_fpga_shard_full_r3/paired_mode_scaled_mac_r3.sv": "409d0797e679c001e68acadaead95f2828f489704ddddc2c6ab574303291ac36",
+    "ports/layer15_fpga_shard_full_r3/run_feedback_pair.py": "d8a7942537a13f2ad8ae632ef96ed41dd43b2b3bdb299be5246e9a633de5c371",
+    "ports/layer15_fpga_shard_full_r3/shard_swiglu.sv": "4765ab70dd00a1ef1ff9d885122f73f9661aef5cc941bc4c93cd5c02210cc55d",
+    "ports/layer15_fpga_shard_full_r3/tiled_q8_projection.sv": "29278ce769e986229b0535718eccd9fc1aa5543105ee1cbd42acfe754e7ee534",
+    "ports/layer15_fpga_shard_hybrid_r1/paired_layer15.cpp": "47feb0817d1d3297ef0f1ac361f9893525e333130fe7ca0ddcc2474157d1d8a8",
+    "ports/layer15_fpga_shard_full_r1/layer15_zcu102_top.v": "722900c13b0c5d5d1fec25cac18131c392f7cc1e83c2cd92bc645d32b0be27ca",
+    "ports/layer15_fpga_shard_hybrid_r1/Makefile": "18a1bf47e2fb51113359c2c631535d6aa39650c123141ffee41c7e2eb2fc43fa",
+    "ports/layer15_fpga_shard_hybrid_r1/README_CN.md": "6714323dd19bf1d1742fd3502737d30eeb505f33e41b2e4c8ed6d0632088e780",
+    "ports/layer15_fpga_shard_hybrid_r1/review_pairs.py": "89771a7edd3e6e06f2c5f4e586b2f26532ef9fa2e17066b56543138de14f5600",
+    "ports/layer15_fpga_shard_hybrid_r1/robobrain-shard.dtsi": "633088980b391d5f809e9529c6904aa1eddc48d33c463491895b4e91c6618ad6",
+    "ports/layer15_fpga_shard_hybrid_r1/robobrain_shard_uio.c": "c4404fa980911eface22f18a15f05670c437ff9dbaa72b2998b40814c1962ee0",
+    "ports/layer15_fpga_shard_lossless_r2/lossless_reply.hpp": "c3f77627680ef1f4f91581890093360156075199aeef67899be36dd739611248",
+    "ports/layer15_fpga_shard_lossless_r2/run_reply_sim.py": "1d7809df200b7dff714c32a16b4fa5c074ae7a3c6fc75733ca92bffd5b47b927",
+    "ports/layer15_fpga_shard_lossless_r2/shard_lossless_reply_axis.sv": "1298d35820e09da1ea317d02914dbd6769f31630a3d738957410d33eb318a510",
+    "ports/layer15_fpga_shard_lossless_r2/tb_lossless_reply.sv": "644b19b04387cd804acaaed3ad550677759cf8620a1c549b7eb1633b63ea5c30",
+    "ports/layer15_fpga_shard_lossless_r2/test_lossless_reply.cpp": "f7afdee07d1e55b8651025183298f3579090b32a5a8f0af8ae87db9393b47756",
+    "ports/layer15_fpga_shard_full_r4/shard_quantize_g32.sv": "714b48efca6d1772ed4643696c2c09254cadc9b5de28d34a36badf96b1286786",
+    "ports/layer15_fpga_shard_full_r5/full_ffn_shard.sv": "cd4564ecd18803ae91be085baba0b8997aa129d93661ae097e1708feba381520",
+    "ports/layer15_fpga_shard_full_r5/q8_weight_pair_loader.sv": "66d661dc4962543b0a10ff82bb4b61ae862054743a2f5def6a7443a04ad0d7fc",
+    "ports/layer15_fpga_shard_full_r5/resident_q8_g32_compact.sv": "e2b8d04e94ef1412fd82c59811477ecd6d3a87ee18046e0468fb88a8cef0d7bd",
+    "ports/layer15_fpga_shard_full_r5/run_cold_pair_sim.py": "5aa81c53cace1a1ff79f88ac59315ac18610b558ec44c4c95759cdafdf5f8d84",
+    "ports/layer15_fpga_shard_full_r5/shard_axis_adapter.sv": "49dc5e6f301b0e0d4b6661429b0bcd668abf6eac7e87e5ae93c038141289cb76",
+    "ports/layer15_fpga_shard_full_r5/tb_q8_weight_pair_loader.sv": "7eaee96c8f857c1b778b79e3652de962291d68d4b0438a2b24a90a01d53313e6",
+    "ports/layer15_fpga_shard_full_r5/tiled_q8_projection.sv": "97f3ba171c6c85235b19f6557f9e15d7fbd2458ed0cefc029a21059a3220d603",
+    "ports/layer15_fpga_shard_full_r1/resume_zcu102_route.py": "49672e02bf37a13a2416288a2e1c97f240c4cc5392035cc50045cce11ef74752",
+    "ports/layer15_fpga_shard_hybrid_r2/paired_layer15.cpp": "707f8e7321905b1748bd0cc1af359c157f8512664fb001aaab91787aba5f1068",
+    "ports/layer15_fpga_shard_hybrid_r2/build_nx.py": "1a895a12654c264b9aac415b28ed8da83a8b86ce5b0ca0d0a1c5ade19a819e9c",
+    "ports/layer15_fpga_shard_hybrid_r2/README_CN.md": "e1d927c93f04fd79bc2a755647e4d2c67491d4413fedee609a4c4cbfad9debd6",
+    "ports/layer15_fpga_shard_hybrid_r2/review_pairs.py": "3d996e1bfac2f6b37f70d996e5eede23666d4570a471d9c2e070900632687b71",
+    "ports/layer15_fpga_shard_lossless_r3/shard_lossless_reply_axis.sv": "f82f53380bac37dfc959ce680e01c76a194f9db6b1fab1c1ff715d83bfd23013",
+    "ports/layer15_fpga_shard_lossless_r3/tb_lossless_reply.sv": "9f5150b4ebbc0255bf0e4be45be39c78ab66dea9ada606dab44a25dc8e9acea5",
+    "ports/layer15_fpga_shard_lossless_r3/run_reply_comparison.py": "0f3384718da1daad09f11660ec1ef809e14d558686386a29c54dca7486168090",
+    "ports/layer15_fpga_shard_lossless_r3/lossless_reply.hpp": "8c49f05263f64c4a36fe19e93bbb62932da212aa2e4fd226a97ba8afad719c8c",
+    "ports/layer15_fpga_shard_lossless_r3/test_lossless_reply.cpp": "9b50750bdffb146773cabd2563f8bbca10597f6b9dc7c5d9c9c6f9294b9de688",
+    "ports/layer15_fpga_shard_full_r1/clock_divider_eco.py": "5adbc88cf7286752d9a0dee531b398fa4dc4a71b6cf15097770c3cf9577ced5d",
+    "ports/layer15_fpga_shard_full_r6/shard_quantize_g32.sv": "bcc8b37cc37a64727e9299912fec3aab7228e16a02baa5c40a4ac5b812baf736",
+    "ports/layer15_fpga_shard_full_r6/run_quant_scan_sim.py": "5a58e5ffa3eef82b030be4456ebc6dcd80861738caedaee680529ab74a9b4729",
+    "ports/layer15_fpga_shard_full_r1/audit_board_clock_buffer.py": "8e13cbe37e6769b4cb63d552b22c542dacee22a53a194990d80b6b80d45d2584",
+    "ports/layer15_fpga_shard_full_r6/run_quant_scan_map.py": "8af1bcc1743b635abf6afd939f96ea987ef3732bcf5fc5eb53fbf4d17c823a99",
+    "ports/layer15_fpga_shard_transport_r2/shard_board_pipeline.hpp": "2946842211cdfeb7ee7e68e55f653a490505304527215c3e88f521ae118a968b",
+    "ports/layer15_fpga_shard_transport_r2/test_board_pipeline.cpp": "7a5aaad2e1af262d91a7a1fece6a734ae2d29fbc7d99e8d4c75a76bb4dda1216",
+    "ports/layer15_fpga_shard_transport_r2/zcu102_shard_exchange.cpp": "f0611ee0f3aa162213dadc631e8fda041e7c313ed0203ea1e46213c224d8ecad",
+    "ports/layer15_fpga_shard_full_r1/review_transport_window.py": "27a5d1b335c5d1e7e89106a7c5a22084b590caa5ee52df0b64dae48f415323cd",
+    "ports/layer15_fpga_shard_full_r1/review_board_platform.py": "1525fb0336a6132292864517a749396e6cab5d5caac25169927eca47c4882b3c",
+    "ports/layer15_fpga_shard_full_r1/prepare_link_replay.py": "9bb049328bacb9b4d330d35f6d700581d775978b91cf2911ed0ad767a9ab9210",
+    "ports/layer15_fpga_shard_full_r1/verify_board_image_header.py": "883d835fbfbfce033c5bdd7902a03541d305ad0b54135c8e7841b64d38c7f190"
+  },
+  "remaining": [
+    "Reach the actual ZCU102 and NX endpoints, program the timing-qualified image and check the running Linux UIO map.",
+    "Verify the cold-load and the two full-size FPGA transport fixtures, then measure sustained chunked link time.",
+    "Build and capture native CUDA D4 on the frozen NX configuration and run same-input Layer 15 pairs.",
+    "Run same-model complete-request pairs and measure the end-to-end wall clock with all transfer, merge and writeback costs."
+  ],
+  "selected_candidate": "G32 pipelined maximum scan with ordered FP32 accumulation, narrow cold loading, and the raw AXIS interface at 168.4 MHz",
+  "validation_scope": {
+    "mapped_clock_ns": 5,
+    "mapped_stage": "out_of_context_estimate",
+    "native_cuda_d4_hardware_validated": false,
+    "paired_layer15_replay_compiled_on_nx": false,
+    "paired_layer15_physical_runs": 0,
+    "full_model_physical_pairs": 0,
+    "candidate_rows_bitwise": 7680,
+    "candidate_warm_two_row_cycles": 33918,
+    "compute_block_frequency_hz": 199980010,
+    "uio_driver_compiled_on_zcu102_kernel": false,
+    "ooc_candidate_setup_ns": 0.05,
+    "ooc_candidate_hold_ns": 0.033,
+    "identified_local_jtag_adapters": 0,
+    "placed_estimated_wns_ns": 0.007,
+    "routed_hardware_qualified": true,
+    "cold_loader_fully_integrated_simulation_passed": true,
+    "paired_layer15_aarch64_syntax_pass": true,
+    "paired_layer15_frozen_ggml_headers_matched": 5,
+    "native_d4_batch_layout_check_implemented": true,
+    "wide_loader_route_retry": {
+      "first_global_iteration_minimum_overlap_nodes": 0,
+      "intermediate_setup_ns": -2.03,
+      "intermediate_hold_ns": -0.026,
+      "remaining_overlap_nodes_at_timeout": 117,
+      "elapsed_s": 5400.922,
+      "routed_checkpoint_available": false
+    },
+    "narrow_loader_exact_fp32_words": 5120,
+    "narrow_loader_cold_weight_words": 522240,
+    "narrow_loader_cold_rtl_cycles": 768011,
+    "narrow_loader_warm_two_row_rtl_cycles": 33918,
+    "narrow_loader_board_mapped_resources": {
+      "LUT": 86250,
+      "FF": 138733,
+      "BRAM36eq": 577,
+      "DSP": 248
+    },
+    "narrow_loader_board_mapped_setup_hold_ns": [
+      -0.122,
+      -0.112
+    ],
+    "lossless_reply_overlap_continuous_cycles": [
+      15190,
+      8042
+    ],
+    "lossless_reply_overlap_in_active_board_design": false,
+    "lossless_direct_payload_local_rejected_cases": 7,
+    "narrow_loader_setup_pre_route_optimized_ns": 0.014,
+    "narrow_loader_board_placed_checkpoint_sha256": "8f81f44274f98d8c38540f121a21e98ba5c3dd029bb84b2e8e377019fdf7c434",
+    "baseline_200mhz_board_setup_hold_pulse_ns": [
+      -1.088,
+      0.01,
+      0.998
+    ],
+    "baseline_200mhz_board_routed_nets": 217265,
+    "baseline_200mhz_board_unclocked_register_pins": 0,
+    "baseline_200mhz_board_routed_resources": {
+      "LUT": 82329,
+      "FF": 135868,
+      "BRAM36eq": 577,
+      "DSP": 248
+    },
+    "quant_maximum_pipeline_component_cycles": [
+      59,
+      61
+    ],
+    "lossless_reply_overlap_paused_cycles": [
+      16918,
+      8880
+    ],
+    "quant_pipeline_component_routed_setup_ns": [
+      0.046,
+      1.203
+    ],
+    "quant_pipeline_component_routed_hold_ns": [
+      0.013,
+      0.011
+    ],
+    "quant_pipeline_full_rtl_warm_cycles": 33922,
+    "quant_pipeline_full_rtl_cold_cycles": 768011,
+    "quant_pipeline_full_rtl_exact_results": 5120,
+    "quant_pipeline_compute_map_setup_hold_ns": [
+      1.303,
+      0.033
+    ],
+    "quant_pipeline_compute_resources": {
+      "LUT": 76894,
+      "FF": 127537,
+      "BRAM36eq": 572,
+      "DSP": 248
+    },
+    "transport_worker_reuse_local_cases": 12,
+    "transport_worker_reuse_aarch64_built": true,
+    "physical_link_replay_case_rows": [
+      40,
+      48
+    ],
+    "distinct_ps_dma_metadata_matched": 3,
+    "local_link_verifier_synthetic_transport_trials": 2,
+    "repaired_200mhz_board_routed_resources": {
+      "LUT": 82036.0,
+      "logic_LUT": 78949.0,
+      "LUTRAM": 3087.0,
+      "FF": 137461.0,
+      "BRAM36eq": 577.0,
+      "DSP": 248.0
+    },
+    "repaired_200mhz_board_routed_timing": {
+      "registers_without_clock": 0,
+      "unconstrained_maximum_delay_pins": 0,
+      "unbound_generated_clocks": 0,
+      "combinational_loops": 0,
+      "unconstrained_due_to_constant_clock": 0,
+      "wns_ns": -0.823,
+      "setup_endpoints": 360631,
+      "whs_ns": 0.0,
+      "hold_endpoints": 360631,
+      "wpws_ns": 0.998,
+      "pulse_width_endpoints": 143472
+    },
+    "repaired_200mhz_board_routed_nets": 217911,
+    "repaired_200mhz_board_critical_path": {
+      "launch": "compute/shard/shard/projection/receive_second_reg/C",
+      "capture": "compute/shard/shard/projection/scales[12].lane_pair/saved_dot_reg[16]/CE",
+      "logic_ns": 0.871,
+      "route_ns": 4.683,
+      "setup_endpoints_failing": 15763
+    },
+    "active_candidate_setup_ns": 0.113,
+    "active_candidate_hold_ns": 0.0,
+    "active_candidate_200mhz_qualified": false
+  },
+  "required_physical_inputs": [
+    "identified ZCU102 JTAG and independent Linux endpoint",
+    "NX frozen ggml/CUDA 11.4 build, original GGUF and five capture fixtures",
+    "device-tree and UIO build from the booted ZCU102 kernel",
+    "same-model full request wall clock and output comparison"
+  ],
+  "fallback_timing_qualified_hardware_image": {
+    "path": "runs/layer15_zcu102_clock_divider_eco_bit_r1/layer15_zcu102.bit",
+    "sha256": "aca47ba5ebd9a46afa46ec5a618348d3d9b3ac0c7cf6df076955c26765f41a5c",
+    "device": "xczu9eg-ffvb1156-2-e",
+    "nominal_compute_hz": 160000000.0,
+    "timing": {
+      "registers_without_clock": 0,
+      "unconstrained_maximum_delay_pins": 0,
+      "unbound_generated_clocks": 0,
+      "combinational_loops": 0,
+      "unconstrained_due_to_constant_clock": 0,
+      "wns_ns": 0.16,
+      "setup_endpoints": 357425,
+      "whs_ns": 0.01,
+      "hold_endpoints": 357425,
+      "wpws_ns": 1.623,
+      "pulse_width_endpoints": 141879
+    },
+    "programmed_on_board": false,
+    "PDRC_153_sink_types": {
+      "FDRE/CE": 1056
+    }
+  }
+}

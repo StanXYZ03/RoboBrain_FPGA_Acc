@@ -1,0 +1,294 @@
+{
+  "status": "NO_NET_GAIN_ON_REFILL",
+  "measurement_scope": "real layer-15 NX FFN, same original Q8, GPU-resident",
+  "cases": [
+    {
+      "case_id": "vsr-zs-train-2930",
+      "text_rows": 36,
+      "exact_visual_rows": 32,
+      "main_cuda_ctas": {
+        "separate": [
+          76,
+          76,
+          6
+        ],
+        "packed": [
+          152,
+          6
+        ]
+      },
+      "separate_ms": 8.210754,
+      "packed_ms": 8.208387,
+      "paired_saving_ms": 0.011711999999999279,
+      "positive_pairs": 34,
+      "pairs": 63,
+      "bit_exact": true,
+      "relative_l2": 0.0
+    },
+    {
+      "case_id": "vsr-zs-train-2930",
+      "text_rows": 36,
+      "exact_visual_rows": 4,
+      "main_cuda_ctas": {
+        "separate": [
+          76,
+          76,
+          6
+        ],
+        "packed": [
+          152,
+          6
+        ]
+      },
+      "separate_ms": 5.986545,
+      "packed_ms": 6.014929,
+      "paired_saving_ms": -0.024576000000000597,
+      "positive_pairs": 21,
+      "pairs": 63,
+      "bit_exact": true,
+      "relative_l2": 0.0
+    },
+    {
+      "case_id": "vsr-zs-train-2610",
+      "text_rows": 37,
+      "exact_visual_rows": 32,
+      "main_cuda_ctas": {
+        "separate": [
+          76,
+          76,
+          6
+        ],
+        "packed": [
+          152,
+          6
+        ]
+      },
+      "separate_ms": 8.223715,
+      "packed_ms": 8.208995,
+      "paired_saving_ms": 0.03945700000000052,
+      "positive_pairs": 39,
+      "pairs": 63,
+      "bit_exact": true,
+      "relative_l2": 0.0
+    },
+    {
+      "case_id": "vsr-zs-train-2610",
+      "text_rows": 37,
+      "exact_visual_rows": 11,
+      "main_cuda_ctas": {
+        "separate": [
+          76,
+          76,
+          6
+        ],
+        "packed": [
+          152,
+          6
+        ]
+      },
+      "separate_ms": 6.446132,
+      "packed_ms": 6.4549,
+      "paired_saving_ms": -0.0022079999999995437,
+      "positive_pairs": 31,
+      "pairs": 63,
+      "bit_exact": true,
+      "relative_l2": 0.0
+    },
+    {
+      "case_id": "vsr-zs-train-1561",
+      "text_rows": 38,
+      "exact_visual_rows": 32,
+      "main_cuda_ctas": {
+        "separate": [
+          76,
+          76,
+          6
+        ],
+        "packed": [
+          152,
+          6
+        ]
+      },
+      "separate_ms": 8.232323,
+      "packed_ms": 8.216451,
+      "paired_saving_ms": 0.016383999999998622,
+      "positive_pairs": 38,
+      "pairs": 63,
+      "bit_exact": true,
+      "relative_l2": 0.0
+    },
+    {
+      "case_id": "vsr-zs-train-1561",
+      "text_rows": 38,
+      "exact_visual_rows": 10,
+      "main_cuda_ctas": {
+        "separate": [
+          76,
+          76,
+          6
+        ],
+        "packed": [
+          152,
+          6
+        ]
+      },
+      "separate_ms": 6.419156,
+      "packed_ms": 6.457717,
+      "paired_saving_ms": -0.0461450000000001,
+      "positive_pairs": 19,
+      "pairs": 63,
+      "bit_exact": true,
+      "relative_l2": 0.0
+    },
+    {
+      "case_id": "vsr-zs-train-2017",
+      "text_rows": 39,
+      "exact_visual_rows": 32,
+      "main_cuda_ctas": {
+        "separate": [
+          76,
+          76,
+          6
+        ],
+        "packed": [
+          152,
+          6
+        ]
+      },
+      "separate_ms": 8.232931,
+      "packed_ms": 8.228451,
+      "paired_saving_ms": -0.005408000000000968,
+      "positive_pairs": 31,
+      "pairs": 63,
+      "bit_exact": true,
+      "relative_l2": 0.0
+    },
+    {
+      "case_id": "vsr-zs-train-2017",
+      "text_rows": 39,
+      "exact_visual_rows": 9,
+      "main_cuda_ctas": {
+        "separate": [
+          76,
+          76,
+          6
+        ],
+        "packed": [
+          152,
+          6
+        ]
+      },
+      "separate_ms": 6.44738,
+      "packed_ms": 6.449204,
+      "paired_saving_ms": -0.007712000000000607,
+      "positive_pairs": 29,
+      "pairs": 63,
+      "bit_exact": true,
+      "relative_l2": 0.0
+    },
+    {
+      "case_id": "vsr-zs-train-3344",
+      "text_rows": 40,
+      "exact_visual_rows": 32,
+      "main_cuda_ctas": {
+        "separate": [
+          76,
+          76,
+          6
+        ],
+        "packed": [
+          152,
+          6
+        ]
+      },
+      "separate_ms": 8.242083,
+      "packed_ms": 8.245859,
+      "paired_saving_ms": 0.008449000000000595,
+      "positive_pairs": 35,
+      "pairs": 63,
+      "bit_exact": true,
+      "relative_l2": 0.0
+    },
+    {
+      "case_id": "vsr-zs-train-3344",
+      "text_rows": 40,
+      "exact_visual_rows": 8,
+      "main_cuda_ctas": {
+        "separate": [
+          76,
+          76,
+          6
+        ],
+        "packed": [
+          152,
+          6
+        ]
+      },
+      "separate_ms": 6.458069,
+      "packed_ms": 6.474133,
+      "paired_saving_ms": -0.01718400000000031,
+      "positive_pairs": 26,
+      "pairs": 63,
+      "bit_exact": true,
+      "relative_l2": 0.0
+    }
+  ],
+  "one_time_weight_availability": [
+    {
+      "bytes": 26460160,
+      "name": "blk.15.ffn_gate.weight",
+      "offset": 2495646336,
+      "one_time_nx_gguf_read_ms": 194.445391,
+      "packed_nx_weight_upload_ms": 22.92921,
+      "part": "gate",
+      "separate_nx_weight_upload_ms": 14.196276,
+      "shape": [
+        2560,
+        9728
+      ],
+      "type": 8
+    },
+    {
+      "bytes": 26460160,
+      "name": "blk.15.ffn_up.weight",
+      "offset": 2522116736,
+      "one_time_nx_gguf_read_ms": 11.269147,
+      "packed_nx_weight_upload_ms": 9.71448,
+      "part": "up",
+      "separate_nx_weight_upload_ms": 8.818055,
+      "shape": [
+        2560,
+        9728
+      ],
+      "type": 8
+    },
+    {
+      "bytes": 26460160,
+      "name": "blk.15.ffn_down.weight",
+      "offset": 2469186176,
+      "one_time_nx_gguf_read_ms": 12.089506,
+      "packed_nx_weight_upload_ms": 9.763152,
+      "part": "down",
+      "separate_nx_weight_upload_ms": 9.763152,
+      "shape": [
+        9728,
+        2560
+      ],
+      "type": 8
+    },
+    {
+      "bytes": 10240,
+      "name": "blk.15.ffn_norm.weight",
+      "offset": 2522106496,
+      "one_time_nx_gguf_read_ms": 0.052289,
+      "packed_nx_weight_upload_ms": 0.170209,
+      "part": "norm",
+      "separate_nx_weight_upload_ms": 0.170209,
+      "shape": [
+        2560,
+        1
+      ],
+      "type": 0
+    }
+  ]
+}

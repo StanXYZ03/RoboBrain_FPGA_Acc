@@ -1,0 +1,46 @@
+{
+  "status": "TEMPORAL_STORE_ONLY_MAPPING_CLOSED",
+  "costs": {
+    "queued": {
+      "resources": {
+        "LUT": 7538.0,
+        "logic_LUT": 7538.0,
+        "LUTRAM": 0.0,
+        "FF": 1014.0,
+        "BRAM36eq": 88.0,
+        "DSP": 0.0
+      },
+      "primitives": {
+        "RAMB36E2": 88,
+        "RAMB18E2": 0,
+        "URAM288": 0,
+        "DSP48E2": 0,
+        "blackboxes": 0,
+        "latches": 0
+      },
+      "native": {
+        "returncode": 0,
+        "elapsed_s": 107.157,
+        "minimum": {
+          "available_physical": 3350360064,
+          "available_commit": 33768673280,
+          "memory_load_pct": 55
+        },
+        "stop_reason": null,
+        "max_threads": 4,
+        "affinity_mask": "0xF",
+        "vivado_version": "2018.3"
+      },
+      "reports_sha256": {
+        "mapped_internal_max.rpt": "3dc21aa138845b6c5f7fcf6054f05f061292e89aa512a5618c47bb05c70a4d5d",
+        "mapped_internal_min.rpt": "2dc63b669f0cc65abb56ccfdd77ffd029beeaa8a06fdd4ca0ae87bd4b88c9c4f",
+        "MAPPED_PRIMITIVES.tsv": "2f6877ee7cb58fac990f4f3a9fbbcf9e9c236e8421c81ba158189e89c3673906",
+        "utilization.rpt": "9e26a5a24aac361480c6f068a4dd3058112033d0ead1fea15abe2ee165af73da"
+      },
+      "warnings": [
+        "CRITICAL WARNING: [Common 17-741] No write access right to the local Tcl store at 'C'. XilinxTclStore is reverted to the installation area. If you want to use local Tcl Store, please change the access right and relaunch Vivado."
+      ]
+    }
+  },
+  "complete_core_or_routed_cost": false
+}

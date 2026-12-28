@@ -1,0 +1,39 @@
+{
+  "status": "FPGA_BYTE_STREAM_ABI_PASS",
+  "full_weight_image_words_verified": 522240,
+  "fixture_replaces_compute": true,
+  "exact_fp32_outputs_transmitted": 5120,
+  "failed_or_bad_frames_detected": 5,
+  "backpressure_cycles": 64,
+  "row_service_cycles": null,
+  "phases": [
+    {
+      "returncode": 0,
+      "elapsed_s": 6.046,
+      "minimum": {
+        "available_physical": 5312913408,
+        "available_commit": 38664486912,
+        "memory_load_pct": 68
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    },
+    {
+      "returncode": 0,
+      "elapsed_s": 8.062,
+      "minimum": {
+        "available_physical": 5202190336,
+        "available_commit": 38560104448,
+        "memory_load_pct": 67
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    }
+  ],
+  "fpga_board_operations": 0,
+  "actual_nx_end_to_end_measurement": false
+}

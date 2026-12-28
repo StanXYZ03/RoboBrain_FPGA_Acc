@@ -1,0 +1,70 @@
+{
+  "status": "FP32_CONNECTED_WITH_CONDITIONAL_AREA_AND_SWITCH_DEBITS",
+  "matrix_fixture_column_change_cycles": {
+    "raw": 8,
+    "with_FP32": 48
+  },
+  "conditional_local_synth_overlay": {
+    "base_plus_bank_and_scale_changes": {
+      "LUT": 210513.0,
+      "DSP": 2158.0
+    },
+    "estimates": {
+      "max": {
+        "resources": {
+          "LUT": 318033.0,
+          "DSP": 2758.0
+        },
+        "remaining": {
+          "LUT": -43953.0,
+          "DSP": -238.0
+        }
+      },
+      "medium": {
+        "resources": {
+          "LUT": 335913.0,
+          "DSP": 2518.0
+        },
+        "remaining": {
+          "LUT": -61833.0,
+          "DSP": 2.0
+        }
+      }
+    },
+    "capacity": {
+      "LUT": 274080,
+      "DSP": 2520
+    },
+    "note": "Assumes the R13 attention scope, isolated deltas and 60 copies of the pair. Arithmetic overlay only. An overlapping or redesigned backend can change it; combination area is unknown."
+  },
+  "condition_200MHz_8GBps_900Mbps": [
+    {
+      "NX_projection_layers": [],
+      "N_tile_boundaries": 1878,
+      "base_condition_ms": 74.90216888888888,
+      "conditional_extra_ms": 0.3756,
+      "conditional_sum_ms": 75.27776888888889
+    },
+    {
+      "NX_projection_layers": [
+        12,
+        18
+      ],
+      "N_tile_boundaries": 1742,
+      "base_condition_ms": 66.37992888888888,
+      "conditional_extra_ms": 0.3484,
+      "conditional_sum_ms": 66.72832888888888
+    }
+  ],
+  "cycle_note": "Charges the observed extra cycles at each internal N tile under a deliberately fixed schedule. The measured two-tile M128/K128 service, M32 projections and long K can differ. Prior exact NX time is unavailable.",
+  "source_sha256": {
+    "tools/audit_closeout_cost_r1.py": "7eb4aede15f665ecbc69fcc6250bcf8419bbbc36e954f1b237e25c8811df6ebc",
+    "reports/r13_keep_composite_review_r1/RESULT.json": "a9a81f0ea5dd07d99b93d146bbffd8503790194ee127a5e901a4e440557c4388",
+    "runs/fb18_1/RESULT.json": "8c72edf39d7e837c42a03ccb8dfa707aa06b830de34903da613451f039bc1d92",
+    "runs/xp18_2/RESULT.json": "877a4392cb8aaa6a93ce0b94cb7d6d2b64e65f178183c327365229ad75597d6b",
+    "runs/sp18_2/RESULT.json": "9c35616279cb7974772838b2603a77ca30c6dc273ac101ad1d72695519dbebd2",
+    "runs/fs18_1/RESULT.json": "6382cc5e9b193172e7067d82e8bb785b0d1ec6096990a2082a09c41927245585",
+    "runs/sc18_2/RESULT.json": "52a878c100d3c2a22a2940840773956b742ed8d6116042726592768fbf904ec7",
+    "reports/post_k32_weight_tiles_r1/RESULT.json": "17f09408119f3d00677106d3e9efe875f2748262bff39c89eb8c8a902e91c99b"
+  }
+}

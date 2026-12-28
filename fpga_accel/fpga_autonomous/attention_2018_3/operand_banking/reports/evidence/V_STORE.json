@@ -1,0 +1,92 @@
+{
+  "status": "NATIVE_ISOLATED_RESIDENT_V_STORE_QUALIFIED",
+  "V_source_words": 704,
+  "V_group_replays": 396,
+  "V_checked_68bit_beats": 152064,
+  "K_checked_68bit_beats_after_V_readback": 3072,
+  "ingress_stall_count": 0,
+  "elapsed_fixture_cycles": 4715,
+  "native_phases": {
+    "xelab": {
+      "returncode": 0,
+      "elapsed_s": 9.047,
+      "minimum": {
+        "available_physical": 6919114752,
+        "available_commit": 37410263040,
+        "memory_load_pct": 58
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    },
+    "xsim": {
+      "returncode": 0,
+      "elapsed_s": 12.047,
+      "minimum": {
+        "available_physical": 6781009920,
+        "available_commit": 37154590720,
+        "memory_load_pct": 57
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    },
+    "synthesis": {
+      "returncode": 0,
+      "elapsed_s": 106.171,
+      "minimum": {
+        "available_physical": 3624255488,
+        "available_commit": 33895219200,
+        "memory_load_pct": 58
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    }
+  },
+  "resources": {
+    "LUT": 9403.0,
+    "logic_LUT": 9403.0,
+    "LUTRAM": 0.0,
+    "FF": 1019.0,
+    "BRAM36eq": 88.0,
+    "DSP": 0.0
+  },
+  "primitives": {
+    "RAMB36E2": 88,
+    "RAMB18E2": 0,
+    "URAM288": 0,
+    "DSP48E2": 0,
+    "blackboxes": 0,
+    "latches": 0
+  },
+  "qualifier": "Isolated store with actual V words and synthetic K guard; no connected PV cycles or public owner protocol claims",
+  "evidence_sha256": {
+    "banked_operand_store_r1.sv": "7b96f9ee93f8f665647404fd3ac5a5eb5d89a8c7adffc95da1d6b044f1d7aa95",
+    "mapped_internal_max.rpt": "c817454c9185050df3dacebd0beff3cd4c626e48962ecfccdbc2f6f8796bb029",
+    "mapped_internal_min.rpt": "97e28e54a0e798b1276cde5928b3652ff7877ed025b182224da90956d78abef7",
+    "MAPPED_PRIMITIVES.tsv": "2f6877ee7cb58fac990f4f3a9fbbcf9e9c236e8421c81ba158189e89c3673906",
+    "operand_store_cost_top.sv": "f9b15631389dd8dfcc226376bc5f3bf1f7c898243118cc6d7514d5fc12919485",
+    "run.tcl": "2c88076a5e3805916de9195c8185ac5260eee798c0e925e20695500eae9d3d62",
+    "START.json": "5f749fe238d3f10350debe58e60dcf22b647e26974920be1f3e98c428b3eff13",
+    "synthesis.json": "3189be6e347961592e00ec0180e6f9e08384539af70462cfec3c04e754e549d8",
+    "synthesis_console.log": "40554bf56312cef92693a0dedcbdd11803f892c4aca46051025ba77189c5ca65",
+    "synthesis_OWNED_PROCESS.json": "a53f7c5d57ede45b7b024d31568acafe2263793df23c7c16e47e500d0b9e5d1b",
+    "tb_resident_v_store_r1.sv": "5ffb87f1e2388b4b0f308c2d5935d2932a7ab6733ea91d53d24ba854a3a522d0",
+    "utilization.rpt": "a0a6f01c227b6271e4de5df9af4c04a791e29d8524633439409945844a9b7022",
+    "vivado.log": "a5bd0564d63b038751f4741591e801c804988c13009ae1449085ad561e49b22c",
+    "webtalk.log": "e398279538acfa4355149a9a3a2a527d3bfd936a96771b7ac9a7341985f12485",
+    "webtalk_49172.backup.log": "fd2a2ec252b79279a90b8f384e2b9490f9316dc8231f5803ab2f02ee13b624d3",
+    "xelab.json": "4b132213e82a7c27ee4039a848012d7c84af7d1d4c1b4e09f1a868dced6b629d",
+    "xelab.log": "bc5cde6f6bdbb91b6c24ec8dba6328b4256d973fa5f12bb65c499e3bb8880206",
+    "xelab_console.log": "cced61d83a3165b60b97d1ea30e859297bf739bf767720c4f2679b7cc88bd43b",
+    "xelab_OWNED_PROCESS.json": "fc12c67b579cdaf265079f8f5d10ad4c34d6bfa0722e466b97cd64756cf8dbc6",
+    "xsim.json": "8a4704d6542b9bccba907c884809e1e6bcc48e2eb80776a0de1bf970749945ae",
+    "xsim.log": "c8d81c05f7f9d59537b36e46c973fd318b33f1d6cb13f7326c2d60a74247f718",
+    "xsim_console.log": "4eac10ba6b7d0b6399e5a90f0b0425d6b7d509f907e4e0bcb2745c079b0e7bff",
+    "xsim_OWNED_PROCESS.json": "50fb65ee6817267ce962647fc374100dc6339a1a50fc6f0e12939446555a6061"
+  }
+}

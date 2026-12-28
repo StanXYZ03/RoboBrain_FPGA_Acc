@@ -1,0 +1,1876 @@
+{
+  "status": "EXACT_RESIDENT_KV_AND_PARALLEL_PSCALE_LOCAL_PROTOTYPES",
+  "evidence_level": "RTL hardware prototypes and selected isolated synthesis. No complete-board performance proof.",
+  "gate_progress": {
+    "equal_weight_definition": true,
+    "passed": 2,
+    "total": 5,
+    "percent": 40,
+    "gates": [
+      {
+        "name": "Matched NX reference and historical cut budget",
+        "passed": true
+      },
+      {
+        "name": "Verified exact connected RTL and measured mapping for a reusable prototype",
+        "passed": true
+      },
+      {
+        "name": "An adopted partition with complete end-to-end costs and positive margin",
+        "passed": false
+      },
+      {
+        "name": "Complete placed and routed implementation with actual link and I/O",
+        "passed": false
+      },
+      {
+        "name": "Same-model dual-board net latency or energy benefit with independent validation",
+        "passed": false
+      }
+    ]
+  },
+  "recommended_partition": null,
+  "research_goal_achieved": false,
+  "priority_evaluation_candidate": "NX prefix and first DeepStack, FPGA post-K32 tail with early DeepStack returns",
+  "baseline_reference": "runs/resident_k_head18_r1/RESULT.json",
+  "numerical_results": {
+    "K352": {
+      "smoke": {
+        "reference_cycles": 6048,
+        "measured": {
+          "queries": [
+            {
+              "owner": "02ff441a907fff3880000000020000000000b000b0560e6",
+              "tag": 65520,
+              "groups": 11,
+              "final_packets": 160,
+              "QK_header": 743,
+              "begin": 1478,
+              "done": 3049
+            },
+            {
+              "owner": "02ff441a907fff3880000200020005000000b000b0560e6",
+              "tag": 65521,
+              "groups": 11,
+              "final_packets": 160,
+              "QK_header": 3066,
+              "begin": 3089,
+              "done": 4660
+            }
+          ],
+          "cycles": 4643,
+          "V_writes": 704,
+          "group_grants": 22,
+          "physical_read_cycles": 176,
+          "physical_68bit_words_checked": 8448,
+          "final_packets": 320,
+          "original_numeric_and_identity_channels_exact": true,
+          "original_V_staging_words_removed": 1408
+        }
+      },
+      "recovery": {
+        "reference_cycles": 6936,
+        "measured": {
+          "queries": [
+            {
+              "owner": "02ff441a907fff3880000000020000000000b000b0560e6",
+              "tag": 65520,
+              "groups": 11,
+              "final_packets": 160,
+              "QK_header": 743,
+              "begin": 1478,
+              "done": 3049
+            },
+            {
+              "owner": "02ff441a907fff3880000200020005000000b000b0560e6",
+              "tag": 65521,
+              "groups": 11,
+              "final_packets": 160,
+              "QK_header": 3066,
+              "begin": 3858,
+              "done": 5546
+            }
+          ],
+          "cycles": 5529,
+          "V_writes": 704,
+          "group_grants": 22,
+          "physical_read_cycles": 176,
+          "physical_68bit_words_checked": 8448,
+          "final_packets": 320,
+          "original_numeric_and_identity_channels_exact": true,
+          "original_V_staging_words_removed": 1408
+        }
+      },
+      "head": {
+        "reference_cycles": 84318,
+        "measured": {
+          "queries": [
+            {
+              "owner": "02ff441a907fff3880000000020000000000b000b0560e6",
+              "tag": 65520,
+              "groups": 11,
+              "final_packets": 160,
+              "QK_header": 743,
+              "begin": 1478,
+              "done": 3049
+            },
+            {
+              "owner": "02ff441a907fff3880000200020005000000b000b0560e6",
+              "tag": 65521,
+              "groups": 11,
+              "final_packets": 160,
+              "QK_header": 3066,
+              "begin": 3089,
+              "done": 4660
+            },
+            {
+              "owner": "02ff441a907fff388000040002000a000000b000b0560e6",
+              "tag": 65522,
+              "groups": 11,
+              "final_packets": 160,
+              "QK_header": 4677,
+              "begin": 4700,
+              "done": 6271
+            },
+            {
+              "owner": "02ff441a907fff388000060002000f000000b000b0560e6",
+              "tag": 65523,
+              "groups": 11,
+              "final_packets": 160,
+              "QK_header": 6288,
+              "begin": 6311,
+              "done": 7882
+            },
+            {
+              "owner": "02ff441a907fff3880000800020014000000b000b0560e6",
+              "tag": 65524,
+              "groups": 11,
+              "final_packets": 160,
+              "QK_header": 7899,
+              "begin": 7922,
+              "done": 9493
+            },
+            {
+              "owner": "02ff441a907fff3880000a00020019000000b000b0560e6",
+              "tag": 65525,
+              "groups": 11,
+              "final_packets": 160,
+              "QK_header": 9510,
+              "begin": 9533,
+              "done": 11104
+            },
+            {
+              "owner": "02ff441a907fff3880000c0002001e000000b000b0560e6",
+              "tag": 65526,
+              "groups": 11,
+              "final_packets": 160,
+              "QK_header": 11121,
+              "begin": 11144,
+              "done": 12715
+            },
+            {
+              "owner": "02ff441a907fff3880000e00020023000000b000b0560e6",
+              "tag": 65527,
+              "groups": 11,
+              "final_packets": 160,
+              "QK_header": 12732,
+              "begin": 12755,
+              "done": 14326
+            },
+            {
+              "owner": "02ff441a907fff3880001000020028000000b000b0560e6",
+              "tag": 65528,
+              "groups": 11,
+              "final_packets": 160,
+              "QK_header": 14343,
+              "begin": 14366,
+              "done": 15937
+            },
+            {
+              "owner": "02ff441a907fff388000120002002d000000b000b0560e6",
+              "tag": 65529,
+              "groups": 11,
+              "final_packets": 160,
+              "QK_header": 15954,
+              "begin": 15977,
+              "done": 17548
+            },
+            {
+              "owner": "02ff441a907fff3880001400020032000000b000b0560e6",
+              "tag": 65530,
+              "groups": 11,
+              "final_packets": 160,
+              "QK_header": 17565,
+              "begin": 17588,
+              "done": 19159
+            },
+            {
+              "owner": "02ff441a907fff3880001600020037000000b000b0560e6",
+              "tag": 65531,
+              "groups": 11,
+              "final_packets": 160,
+              "QK_header": 19176,
+              "begin": 19199,
+              "done": 20770
+            },
+            {
+              "owner": "02ff441a907fff388000180002003c000000b000b0560e6",
+              "tag": 65532,
+              "groups": 11,
+              "final_packets": 160,
+              "QK_header": 20787,
+              "begin": 20810,
+              "done": 22381
+            },
+            {
+              "owner": "02ff441a907fff3880001a00020041000000b000b0560e6",
+              "tag": 65533,
+              "groups": 11,
+              "final_packets": 160,
+              "QK_header": 22398,
+              "begin": 22421,
+              "done": 23992
+            },
+            {
+              "owner": "02ff441a907fff3880001c00020046000000b000b0560e6",
+              "tag": 65534,
+              "groups": 11,
+              "final_packets": 160,
+              "QK_header": 24009,
+              "begin": 24032,
+              "done": 25603
+            },
+            {
+              "owner": "02ff441a907fff3880001e0002004b000000b000b0560e6",
+              "tag": 65535,
+              "groups": 11,
+              "final_packets": 160,
+              "QK_header": 25620,
+              "begin": 25643,
+              "done": 27214
+            },
+            {
+              "owner": "02ff441a907fff3880002000020050000000b000b0560e6",
+              "tag": 0,
+              "groups": 11,
+              "final_packets": 160,
+              "QK_header": 27231,
+              "begin": 27254,
+              "done": 28825
+            },
+            {
+              "owner": "02ff441a907fff3880002200020055000000b000b0560e6",
+              "tag": 1,
+              "groups": 11,
+              "final_packets": 160,
+              "QK_header": 28842,
+              "begin": 28865,
+              "done": 30436
+            },
+            {
+              "owner": "02ff441a907fff388000240002005a000000b000b0560e6",
+              "tag": 2,
+              "groups": 11,
+              "final_packets": 160,
+              "QK_header": 30453,
+              "begin": 30476,
+              "done": 32047
+            },
+            {
+              "owner": "02ff441a907fff388000260002005f000000b000b0560e6",
+              "tag": 3,
+              "groups": 11,
+              "final_packets": 160,
+              "QK_header": 32064,
+              "begin": 32087,
+              "done": 33658
+            },
+            {
+              "owner": "02ff441a907fff3880002800020064000000b000b0560e6",
+              "tag": 4,
+              "groups": 11,
+              "final_packets": 160,
+              "QK_header": 33675,
+              "begin": 33698,
+              "done": 35269
+            },
+            {
+              "owner": "02ff441a907fff3880002a00020069000000b000b0560e6",
+              "tag": 5,
+              "groups": 11,
+              "final_packets": 160,
+              "QK_header": 35286,
+              "begin": 35309,
+              "done": 36880
+            },
+            {
+              "owner": "02ff441a907fff3880002c0002006e000000b000b0560e6",
+              "tag": 6,
+              "groups": 11,
+              "final_packets": 160,
+              "QK_header": 36897,
+              "begin": 36920,
+              "done": 38491
+            },
+            {
+              "owner": "02ff441a907fff3880002e00020073000000b000b0560e6",
+              "tag": 7,
+              "groups": 11,
+              "final_packets": 160,
+              "QK_header": 38508,
+              "begin": 38531,
+              "done": 40102
+            },
+            {
+              "owner": "02ff441a907fff3880003000020078000000b000b0560e6",
+              "tag": 8,
+              "groups": 11,
+              "final_packets": 160,
+              "QK_header": 40119,
+              "begin": 40142,
+              "done": 41713
+            },
+            {
+              "owner": "02ff441a907fff388000320002007d000000b000b0560e6",
+              "tag": 9,
+              "groups": 11,
+              "final_packets": 160,
+              "QK_header": 41730,
+              "begin": 41753,
+              "done": 43324
+            },
+            {
+              "owner": "02ff441a907fff3880003400020082000000b000b0560e6",
+              "tag": 10,
+              "groups": 11,
+              "final_packets": 160,
+              "QK_header": 43341,
+              "begin": 43364,
+              "done": 44935
+            },
+            {
+              "owner": "02ff441a907fff3880003600020087000000b000b0560e6",
+              "tag": 11,
+              "groups": 11,
+              "final_packets": 160,
+              "QK_header": 44952,
+              "begin": 44975,
+              "done": 46546
+            },
+            {
+              "owner": "02ff441a907fff388000380002008c000000b000b0560e6",
+              "tag": 12,
+              "groups": 11,
+              "final_packets": 160,
+              "QK_header": 46563,
+              "begin": 46586,
+              "done": 48157
+            },
+            {
+              "owner": "02ff441a907fff3880003a00020091000000b000b0560e6",
+              "tag": 13,
+              "groups": 11,
+              "final_packets": 160,
+              "QK_header": 48174,
+              "begin": 48197,
+              "done": 49768
+            },
+            {
+              "owner": "02ff441a907fff3880003c00020096000000b000b0560e6",
+              "tag": 14,
+              "groups": 11,
+              "final_packets": 160,
+              "QK_header": 49785,
+              "begin": 49808,
+              "done": 51379
+            },
+            {
+              "owner": "02ff441a907fff3880003e0002009b000000b000b0560e6",
+              "tag": 15,
+              "groups": 11,
+              "final_packets": 160,
+              "QK_header": 51396,
+              "begin": 51419,
+              "done": 52990
+            },
+            {
+              "owner": "02ff441a907fff38800040000200a0000000b000b0560e6",
+              "tag": 16,
+              "groups": 11,
+              "final_packets": 160,
+              "QK_header": 53007,
+              "begin": 53030,
+              "done": 54601
+            },
+            {
+              "owner": "02ff441a907fff38800042000200a5000000b000b0560e6",
+              "tag": 17,
+              "groups": 11,
+              "final_packets": 160,
+              "QK_header": 54618,
+              "begin": 54641,
+              "done": 56212
+            },
+            {
+              "owner": "02ff441a907fff38800044000200aa000000b000b0560e6",
+              "tag": 18,
+              "groups": 11,
+              "final_packets": 160,
+              "QK_header": 56229,
+              "begin": 56252,
+              "done": 57823
+            },
+            {
+              "owner": "02ff441a907fff38800046000200af000000b000b0160e6",
+              "tag": 19,
+              "groups": 11,
+              "final_packets": 32,
+              "QK_header": 57840,
+              "begin": 57847,
+              "done": 58994
+            }
+          ],
+          "cycles": 58977,
+          "V_writes": 704,
+          "group_grants": 396,
+          "physical_read_cycles": 3168,
+          "physical_68bit_words_checked": 152064,
+          "final_packets": 5632,
+          "original_numeric_and_identity_channels_exact": true,
+          "original_V_staging_words_removed": 25344
+        }
+      }
+    },
+    "K128": {
+      "status": "RESIDENT_KV_POST_K32_NATIVE_HEAD_PASS",
+      "arms": {
+        "resident_k": {
+          "cycles": 14798,
+          "result_sha256": "d243efdb25c9eb5437ffd600b628edbab4021a3983991673928774e67d494719"
+        },
+        "resident_kv": {
+          "cycles": 11473,
+          "result_sha256": "5304ed8450a2f5e8d2b34dee7f813c8b66abcae673f7f42d274ed12323f32470"
+        }
+      },
+      "measures": {
+        "queries": [
+          {
+            "owner": "02ff441a907fff3880000000020000000000400040560e6",
+            "tag": 65520,
+            "groups": 4,
+            "final_packets": 160,
+            "QK_header": 295,
+            "begin": 582,
+            "done": 1390
+          },
+          {
+            "owner": "02ff441a907fff3880000200020005000000400040560e6",
+            "tag": 65521,
+            "groups": 4,
+            "final_packets": 160,
+            "QK_header": 1407,
+            "begin": 1430,
+            "done": 2238
+          },
+          {
+            "owner": "02ff441a907fff388000040002000a000000400040560e6",
+            "tag": 65522,
+            "groups": 4,
+            "final_packets": 160,
+            "QK_header": 2255,
+            "begin": 2278,
+            "done": 3086
+          },
+          {
+            "owner": "02ff441a907fff388000060002000f000000400040560e6",
+            "tag": 65523,
+            "groups": 4,
+            "final_packets": 160,
+            "QK_header": 3103,
+            "begin": 3126,
+            "done": 3934
+          },
+          {
+            "owner": "02ff441a907fff3880000800020014000000400040560e6",
+            "tag": 65524,
+            "groups": 4,
+            "final_packets": 160,
+            "QK_header": 3951,
+            "begin": 3974,
+            "done": 4782
+          },
+          {
+            "owner": "02ff441a907fff3880000a00020019000000400040560e6",
+            "tag": 65525,
+            "groups": 4,
+            "final_packets": 160,
+            "QK_header": 4799,
+            "begin": 4822,
+            "done": 5630
+          },
+          {
+            "owner": "02ff441a907fff3880000c0002001e000000400040560e6",
+            "tag": 65526,
+            "groups": 4,
+            "final_packets": 160,
+            "QK_header": 5647,
+            "begin": 5670,
+            "done": 6478
+          },
+          {
+            "owner": "02ff441a907fff3880000e00020023000000400040560e6",
+            "tag": 65527,
+            "groups": 4,
+            "final_packets": 160,
+            "QK_header": 6495,
+            "begin": 6518,
+            "done": 7326
+          },
+          {
+            "owner": "02ff441a907fff3880001000020028000000400040560e6",
+            "tag": 65528,
+            "groups": 4,
+            "final_packets": 160,
+            "QK_header": 7343,
+            "begin": 7366,
+            "done": 8174
+          },
+          {
+            "owner": "02ff441a907fff388000120002002d000000400040560e6",
+            "tag": 65529,
+            "groups": 4,
+            "final_packets": 160,
+            "QK_header": 8191,
+            "begin": 8214,
+            "done": 9022
+          },
+          {
+            "owner": "02ff441a907fff3880001400020032000000400040560e6",
+            "tag": 65530,
+            "groups": 4,
+            "final_packets": 160,
+            "QK_header": 9039,
+            "begin": 9062,
+            "done": 9870
+          },
+          {
+            "owner": "02ff441a907fff3880001600020037000000400040560e6",
+            "tag": 65531,
+            "groups": 4,
+            "final_packets": 160,
+            "QK_header": 9887,
+            "begin": 9910,
+            "done": 10718
+          },
+          {
+            "owner": "02ff441a907fff388000180002003c000000400040460e6",
+            "tag": 65532,
+            "groups": 4,
+            "final_packets": 128,
+            "QK_header": 10735,
+            "begin": 10754,
+            "done": 11490
+          }
+        ],
+        "cycles": 11473,
+        "V_writes": 256,
+        "group_grants": 52,
+        "physical_read_cycles": 416,
+        "physical_68bit_words_checked": 19968,
+        "final_packets": 2048,
+        "original_numeric_and_identity_channels_exact": true,
+        "original_V_staging_words_removed": 3328
+      }
+    },
+    "parallel_scale": {
+      "status": "EXACT_PARALLEL_PSCALE_CONNECTED_SMOKE_PASS",
+      "phases": {
+        "xelab": {
+          "returncode": 0,
+          "elapsed_s": 44.093,
+          "minimum": {
+            "available_physical": 4292829184,
+            "available_commit": 32949112832,
+            "memory_load_pct": 63
+          },
+          "stop_reason": null,
+          "max_threads": 4,
+          "affinity_mask": "0xF",
+          "vivado_version": "2018.3"
+        },
+        "xsim": {
+          "returncode": 0,
+          "elapsed_s": 59.125,
+          "minimum": {
+            "available_physical": 5748133888,
+            "available_commit": 34448711680,
+            "memory_load_pct": 63
+          },
+          "stop_reason": null,
+          "max_threads": 4,
+          "affinity_mask": "0xF",
+          "vivado_version": "2018.3"
+        }
+      },
+      "legacy_cycles": 4643,
+      "parallel_cycles": 4321,
+      "last_coeff_to_scale": [
+        {
+          "owner": "02ff441a907fff3880000000020000000000b000b0560e6",
+          "tag": 65520,
+          "before": 70,
+          "after": 26
+        },
+        {
+          "owner": "02ff441a907fff3880000080020000003000b000b0560e6",
+          "tag": 65520,
+          "before": 70,
+          "after": 26
+        },
+        {
+          "owner": "02ff441a907fff3880000100020000006000b000b0560e6",
+          "tag": 65520,
+          "before": 70,
+          "after": 26
+        },
+        {
+          "owner": "02ff441a907fff3880000180020000009000b000b0540e6",
+          "tag": 65520,
+          "before": 48,
+          "after": 19
+        },
+        {
+          "owner": "02ff441a907fff3880000200020005000000b000b0560e6",
+          "tag": 65521,
+          "before": 70,
+          "after": 26
+        },
+        {
+          "owner": "02ff441a907fff3880000280020005003000b000b0560e6",
+          "tag": 65521,
+          "before": 70,
+          "after": 26
+        },
+        {
+          "owner": "02ff441a907fff3880000300020005006000b000b0560e6",
+          "tag": 65521,
+          "before": 70,
+          "after": 26
+        },
+        {
+          "owner": "02ff441a907fff3880000380020005009000b000b0540e6",
+          "tag": 65521,
+          "before": 48,
+          "after": 19
+        }
+      ],
+      "final_FP32_packets": 320,
+      "trace_sha256": {
+        "transactions.tsv": "f1af5f8f760164f0dff7e6715407a78fca990f68bf82d5823ee13a42cd39670b",
+        "typed_math.tsv": "0b842e54102374537a7b28e2c3fc504a20ae08b62f9befd0c9c2afb231c954c0",
+        "head_lifetimes.tsv": "c62003db2263efcfd90f288e28c7fd138f1f20b07cd56c73e6d937750fb562df"
+      }
+    },
+    "parallel_scale_K128": {
+      "status": "EXACT_PARALLEL_PSCALE_CONNECTED_K128_PASS",
+      "phases": {
+        "xelab": {
+          "returncode": 0,
+          "elapsed_s": 47.094,
+          "minimum": {
+            "available_physical": 4300750848,
+            "available_commit": 32879136768,
+            "memory_load_pct": 63
+          },
+          "stop_reason": null,
+          "max_threads": 4,
+          "affinity_mask": "0xF",
+          "vivado_version": "2018.3"
+        },
+        "xsim": {
+          "returncode": 0,
+          "elapsed_s": 133.235,
+          "minimum": {
+            "available_physical": 5717594112,
+            "available_commit": 34417606656,
+            "memory_load_pct": 63
+          },
+          "stop_reason": null,
+          "max_threads": 4,
+          "affinity_mask": "0xF",
+          "vivado_version": "2018.3"
+        }
+      },
+      "legacy_cycles": 11473,
+      "parallel_cycles": 10743,
+      "last_coeff_to_scale": [
+        {
+          "owner": "02ff441a907fff3880000000020000000000400040560e6",
+          "tag": 65520,
+          "before": 70,
+          "after": 26
+        },
+        {
+          "owner": "02ff441a907fff3880000080020000003000400040520e6",
+          "tag": 65520,
+          "before": 26,
+          "after": 12
+        },
+        {
+          "owner": "02ff441a907fff3880000200020005000000400040560e6",
+          "tag": 65521,
+          "before": 70,
+          "after": 26
+        },
+        {
+          "owner": "02ff441a907fff3880000280020005003000400040520e6",
+          "tag": 65521,
+          "before": 26,
+          "after": 12
+        },
+        {
+          "owner": "02ff441a907fff388000040002000a000000400040560e6",
+          "tag": 65522,
+          "before": 70,
+          "after": 26
+        },
+        {
+          "owner": "02ff441a907fff388000048002000a003000400040520e6",
+          "tag": 65522,
+          "before": 26,
+          "after": 12
+        },
+        {
+          "owner": "02ff441a907fff388000060002000f000000400040560e6",
+          "tag": 65523,
+          "before": 70,
+          "after": 26
+        },
+        {
+          "owner": "02ff441a907fff388000068002000f003000400040520e6",
+          "tag": 65523,
+          "before": 26,
+          "after": 12
+        },
+        {
+          "owner": "02ff441a907fff3880000800020014000000400040560e6",
+          "tag": 65524,
+          "before": 70,
+          "after": 26
+        },
+        {
+          "owner": "02ff441a907fff3880000880020014003000400040520e6",
+          "tag": 65524,
+          "before": 26,
+          "after": 12
+        },
+        {
+          "owner": "02ff441a907fff3880000a00020019000000400040560e6",
+          "tag": 65525,
+          "before": 70,
+          "after": 26
+        },
+        {
+          "owner": "02ff441a907fff3880000a80020019003000400040520e6",
+          "tag": 65525,
+          "before": 26,
+          "after": 12
+        },
+        {
+          "owner": "02ff441a907fff3880000c0002001e000000400040560e6",
+          "tag": 65526,
+          "before": 70,
+          "after": 26
+        },
+        {
+          "owner": "02ff441a907fff3880000c8002001e003000400040520e6",
+          "tag": 65526,
+          "before": 26,
+          "after": 12
+        },
+        {
+          "owner": "02ff441a907fff3880000e00020023000000400040560e6",
+          "tag": 65527,
+          "before": 70,
+          "after": 26
+        },
+        {
+          "owner": "02ff441a907fff3880000e80020023003000400040520e6",
+          "tag": 65527,
+          "before": 26,
+          "after": 12
+        },
+        {
+          "owner": "02ff441a907fff3880001000020028000000400040560e6",
+          "tag": 65528,
+          "before": 70,
+          "after": 26
+        },
+        {
+          "owner": "02ff441a907fff3880001080020028003000400040520e6",
+          "tag": 65528,
+          "before": 26,
+          "after": 12
+        },
+        {
+          "owner": "02ff441a907fff388000120002002d000000400040560e6",
+          "tag": 65529,
+          "before": 70,
+          "after": 26
+        },
+        {
+          "owner": "02ff441a907fff388000128002002d003000400040520e6",
+          "tag": 65529,
+          "before": 26,
+          "after": 12
+        },
+        {
+          "owner": "02ff441a907fff3880001400020032000000400040560e6",
+          "tag": 65530,
+          "before": 70,
+          "after": 26
+        },
+        {
+          "owner": "02ff441a907fff3880001480020032003000400040520e6",
+          "tag": 65530,
+          "before": 26,
+          "after": 12
+        },
+        {
+          "owner": "02ff441a907fff3880001600020037000000400040560e6",
+          "tag": 65531,
+          "before": 70,
+          "after": 26
+        },
+        {
+          "owner": "02ff441a907fff3880001680020037003000400040520e6",
+          "tag": 65531,
+          "before": 26,
+          "after": 12
+        },
+        {
+          "owner": "02ff441a907fff388000180002003c000000400040460e6",
+          "tag": 65532,
+          "before": 58,
+          "after": 23
+        },
+        {
+          "owner": "02ff441a907fff388000188002003c003000400040420e6",
+          "tag": 65532,
+          "before": 22,
+          "after": 11
+        }
+      ],
+      "final_FP32_packets": 2048,
+      "trace_sha256": {
+        "transactions.tsv": "257a09cc078e324e19b79971cf6318e918298f9da132e61f2ecf6ccd76cf4eb0",
+        "typed_math.tsv": "cf0045103506f6a61ddc2af1e4fcf6c427c9cb589b1b90354bfd0deb8b67a483",
+        "head_lifetimes.tsv": "3cab39438be28f11b64acf5c91d232a5ffb42d354370fdafcd9ea17b2b9c4cf0"
+      }
+    }
+  },
+  "resource_and_timing": {
+    "full_core_routed": null,
+    "parallel_scale_isolated": {
+      "status": "PARALLEL_PSCALE_OOC_COST_MEASURED",
+      "measurements": {
+        "serial": {
+          "resource": {
+            "LUT": 3784.0,
+            "logic_LUT": 3784.0,
+            "LUTRAM": 0.0,
+            "FF": 3474.0,
+            "BRAM36eq": 0.0,
+            "DSP": 4.0
+          },
+          "phase": {
+            "returncode": 0,
+            "elapsed_s": 89.141,
+            "minimum": {
+              "available_physical": 2716012544,
+              "available_commit": 31199961088,
+              "memory_load_pct": 63
+            },
+            "stop_reason": null,
+            "max_threads": 4,
+            "affinity_mask": "0xF",
+            "vivado_version": "2018.3"
+          },
+          "internal_setup": {
+            "slack_ns": 1.588,
+            "source": "product_pipe/product_reg/DSP_M_DATA_INST/CLK",
+            "destination": "product_pipe/rounded_reg[15]/D"
+          },
+          "internal_hold": {
+            "slack_ns": 0.092,
+            "source": "scale_pipe/exponent_reg[6]/C",
+            "destination": "scale_pipe/scale_reg[29]/D"
+          }
+        },
+        "parallel": {
+          "resource": {
+            "LUT": 4605.0,
+            "logic_LUT": 4605.0,
+            "LUTRAM": 0.0,
+            "FF": 3636.0,
+            "BRAM36eq": 0.0,
+            "DSP": 12.0
+          },
+          "phase": {
+            "returncode": 0,
+            "elapsed_s": 106.172,
+            "minimum": {
+              "available_physical": 2980208640,
+              "available_commit": 31392583680,
+              "memory_load_pct": 63
+            },
+            "stop_reason": null,
+            "max_threads": 4,
+            "affinity_mask": "0xF",
+            "vivado_version": "2018.3"
+          },
+          "internal_setup": {
+            "slack_ns": 1.588,
+            "source": "ROW_LANE[0].tail_step/product_reg/DSP_M_DATA_INST/CLK",
+            "destination": "ROW_LANE[0].tail_step/rounded_reg[15]/D"
+          },
+          "internal_hold": {
+            "slack_ns": 0.092,
+            "source": "ROW_LANE[0].convert_weight/exponent_reg[6]/C",
+            "destination": "ROW_LANE[0].convert_weight/scale_reg[29]/D"
+          }
+        }
+      },
+      "delta": {
+        "LUT": 821.0,
+        "logic_LUT": 821.0,
+        "LUTRAM": 0.0,
+        "FF": 162.0,
+        "BRAM36eq": 0.0,
+        "DSP": 8.0
+      },
+      "scope": "Identical RTL inputs and one internal 5 ns clock. Vivado 2018.3 synthesis before routing."
+    }
+  },
+  "memory_and_link_assumptions": {
+    "conditional_clock_MHz": 200,
+    "DDR_service_measured": null,
+    "dual_board_measured": false
+  },
+  "net_benefit_estimate": {
+    "historical_native_head_budget": {
+      "head_cycles": 58977,
+      "is_native_serial": true,
+      "removed_whole_intervals": [],
+      "pre_6_attention_ms": 28.30896,
+      "full_vision_attention_ms": 44.830079999999995,
+      "post_18_attention_ms": 16.52112,
+      "post_K32_head_cycles": 11473,
+      "historical_prefix_1G_margin_ms": -23.763211000000002,
+      "historical_prefix_zero_link_margin_ms": -17.387787000000003,
+      "whole_vision_margin_ms": [
+        -21.408860999999987,
+        -19.727793999999975
+      ],
+      "whole_vision_margin_with_ideal_post_ms": [
+        -7.9981409999999915,
+        -6.3170739999999785
+      ]
+    },
+    "post_K32_candidate": {
+      "geometry": {
+        "NX_retains_first_six_layers_and_first_DeepStack": true,
+        "K32_vision_rows": 128,
+        "layers_on_FPGA": 18,
+        "input_FP32_hidden_bytes": 524288,
+        "returned_FP32_merged_bytes": 983040,
+        "return_contents": [
+          "layer_12_DeepStack",
+          "layer_18_DeepStack",
+          "main_vision_projection"
+        ],
+        "omitted_transfer_items": [
+          "original selected positions and group identifiers",
+          "wire headers",
+          "per-chunk identity"
+        ],
+        "one_pass_weight_bytes_for_hypothetical_Q8_0_storage": 327548928,
+        "conditional_static_issue_cycles": 8647680,
+        "ideal_1G_tensor_bytes_only_serial_ms": 12.058624,
+        "requires_same_input_exact_post_K32_NX_removable_time": true
+      },
+      "conditional_static_ms": 43.2384,
+      "broader_injected_prefix_NX_vision_reference_min_range_ms": [
+        71.470651,
+        73.721516
+      ],
+      "exact_NX_post_K32_removable_window_ms": null,
+      "scenarios": [
+        {
+          "arm": "KV_connected_serial",
+          "native_or_modeled_K128_head_cycles": 11473,
+          "attention_ms": 16.52112,
+          "assumed_useful_DDR_GB_s": 3.2,
+          "assumed_application_Mbps": 750,
+          "one_pass_weight_ms": 102.35904,
+          "conditional_required_exact_removable_NX_ms": 134.95832533333333,
+          "apparent_remaining_against_broader_NX_reference_ms": [
+            -63.48767433333333,
+            -61.23680933333334
+          ],
+          "same_costs_without_static_weight_overlap_ms": 178.19672533333335
+        },
+        {
+          "arm": "KV_connected_serial",
+          "native_or_modeled_K128_head_cycles": 11473,
+          "attention_ms": 16.52112,
+          "assumed_useful_DDR_GB_s": 3.2,
+          "assumed_application_Mbps": 900,
+          "one_pass_weight_ms": 102.35904,
+          "conditional_required_exact_removable_NX_ms": 132.2786311111111,
+          "apparent_remaining_against_broader_NX_reference_ms": [
+            -60.80798011111111,
+            -58.557115111111116
+          ],
+          "same_costs_without_static_weight_overlap_ms": 175.51703111111112
+        },
+        {
+          "arm": "KV_connected_serial",
+          "native_or_modeled_K128_head_cycles": 11473,
+          "attention_ms": 16.52112,
+          "assumed_useful_DDR_GB_s": 3.2,
+          "assumed_application_Mbps": 1000,
+          "one_pass_weight_ms": 102.35904,
+          "conditional_required_exact_removable_NX_ms": 130.938784,
+          "apparent_remaining_against_broader_NX_reference_ms": [
+            -59.468132999999995,
+            -57.217268000000004
+          ],
+          "same_costs_without_static_weight_overlap_ms": 174.177184
+        },
+        {
+          "arm": "KV_connected_serial",
+          "native_or_modeled_K128_head_cycles": 11473,
+          "attention_ms": 16.52112,
+          "assumed_useful_DDR_GB_s": 6.4,
+          "assumed_application_Mbps": 750,
+          "one_pass_weight_ms": 51.17952,
+          "conditional_required_exact_removable_NX_ms": 83.77880533333332,
+          "apparent_remaining_against_broader_NX_reference_ms": [
+            -12.30815433333332,
+            -10.05728933333333
+          ],
+          "same_costs_without_static_weight_overlap_ms": 127.01720533333332
+        },
+        {
+          "arm": "KV_connected_serial",
+          "native_or_modeled_K128_head_cycles": 11473,
+          "attention_ms": 16.52112,
+          "assumed_useful_DDR_GB_s": 6.4,
+          "assumed_application_Mbps": 900,
+          "one_pass_weight_ms": 51.17952,
+          "conditional_required_exact_removable_NX_ms": 81.0991111111111,
+          "apparent_remaining_against_broader_NX_reference_ms": [
+            -9.628460111111096,
+            -7.3775951111111056
+          ],
+          "same_costs_without_static_weight_overlap_ms": 124.3375111111111
+        },
+        {
+          "arm": "KV_connected_serial",
+          "native_or_modeled_K128_head_cycles": 11473,
+          "attention_ms": 16.52112,
+          "assumed_useful_DDR_GB_s": 6.4,
+          "assumed_application_Mbps": 1000,
+          "one_pass_weight_ms": 51.17952,
+          "conditional_required_exact_removable_NX_ms": 79.75926399999999,
+          "apparent_remaining_against_broader_NX_reference_ms": [
+            -8.288612999999984,
+            -6.0377479999999935
+          ],
+          "same_costs_without_static_weight_overlap_ms": 122.99766399999999
+        },
+        {
+          "arm": "KV_connected_serial",
+          "native_or_modeled_K128_head_cycles": 11473,
+          "attention_ms": 16.52112,
+          "assumed_useful_DDR_GB_s": 8,
+          "assumed_application_Mbps": 750,
+          "one_pass_weight_ms": 40.943616,
+          "conditional_required_exact_removable_NX_ms": 75.83768533333333,
+          "apparent_remaining_against_broader_NX_reference_ms": [
+            -4.367034333333322,
+            -2.116169333333332
+          ],
+          "same_costs_without_static_weight_overlap_ms": 116.78130133333333
+        },
+        {
+          "arm": "KV_connected_serial",
+          "native_or_modeled_K128_head_cycles": 11473,
+          "attention_ms": 16.52112,
+          "assumed_useful_DDR_GB_s": 8,
+          "assumed_application_Mbps": 900,
+          "one_pass_weight_ms": 40.943616,
+          "conditional_required_exact_removable_NX_ms": 73.1579911111111,
+          "apparent_remaining_against_broader_NX_reference_ms": [
+            -1.687340111111098,
+            0.5635248888888924
+          ],
+          "same_costs_without_static_weight_overlap_ms": 114.10160711111111
+        },
+        {
+          "arm": "KV_connected_serial",
+          "native_or_modeled_K128_head_cycles": 11473,
+          "attention_ms": 16.52112,
+          "assumed_useful_DDR_GB_s": 8,
+          "assumed_application_Mbps": 1000,
+          "one_pass_weight_ms": 40.943616,
+          "conditional_required_exact_removable_NX_ms": 71.81814399999999,
+          "apparent_remaining_against_broader_NX_reference_ms": [
+            -0.34749299999998584,
+            1.9033720000000045
+          ],
+          "same_costs_without_static_weight_overlap_ms": 112.76176
+        },
+        {
+          "arm": "KV_connected_serial",
+          "native_or_modeled_K128_head_cycles": 11473,
+          "attention_ms": 16.52112,
+          "assumed_useful_DDR_GB_s": 10,
+          "assumed_application_Mbps": 750,
+          "one_pass_weight_ms": 32.7548928,
+          "conditional_required_exact_removable_NX_ms": 75.83768533333333,
+          "apparent_remaining_against_broader_NX_reference_ms": [
+            -4.367034333333322,
+            -2.116169333333332
+          ],
+          "same_costs_without_static_weight_overlap_ms": 108.59257813333333
+        },
+        {
+          "arm": "KV_connected_serial",
+          "native_or_modeled_K128_head_cycles": 11473,
+          "attention_ms": 16.52112,
+          "assumed_useful_DDR_GB_s": 10,
+          "assumed_application_Mbps": 900,
+          "one_pass_weight_ms": 32.7548928,
+          "conditional_required_exact_removable_NX_ms": 73.1579911111111,
+          "apparent_remaining_against_broader_NX_reference_ms": [
+            -1.687340111111098,
+            0.5635248888888924
+          ],
+          "same_costs_without_static_weight_overlap_ms": 105.91288391111111
+        },
+        {
+          "arm": "KV_connected_serial",
+          "native_or_modeled_K128_head_cycles": 11473,
+          "attention_ms": 16.52112,
+          "assumed_useful_DDR_GB_s": 10,
+          "assumed_application_Mbps": 1000,
+          "one_pass_weight_ms": 32.7548928,
+          "conditional_required_exact_removable_NX_ms": 71.81814399999999,
+          "apparent_remaining_against_broader_NX_reference_ms": [
+            -0.34749299999998584,
+            1.9033720000000045
+          ],
+          "same_costs_without_static_weight_overlap_ms": 104.5730368
+        },
+        {
+          "arm": "KV_connected_serial",
+          "native_or_modeled_K128_head_cycles": 11473,
+          "attention_ms": 16.52112,
+          "assumed_useful_DDR_GB_s": 12,
+          "assumed_application_Mbps": 750,
+          "one_pass_weight_ms": 27.295744,
+          "conditional_required_exact_removable_NX_ms": 75.83768533333333,
+          "apparent_remaining_against_broader_NX_reference_ms": [
+            -4.367034333333322,
+            -2.116169333333332
+          ],
+          "same_costs_without_static_weight_overlap_ms": 103.13342933333332
+        },
+        {
+          "arm": "KV_connected_serial",
+          "native_or_modeled_K128_head_cycles": 11473,
+          "attention_ms": 16.52112,
+          "assumed_useful_DDR_GB_s": 12,
+          "assumed_application_Mbps": 900,
+          "one_pass_weight_ms": 27.295744,
+          "conditional_required_exact_removable_NX_ms": 73.1579911111111,
+          "apparent_remaining_against_broader_NX_reference_ms": [
+            -1.687340111111098,
+            0.5635248888888924
+          ],
+          "same_costs_without_static_weight_overlap_ms": 100.4537351111111
+        },
+        {
+          "arm": "KV_connected_serial",
+          "native_or_modeled_K128_head_cycles": 11473,
+          "attention_ms": 16.52112,
+          "assumed_useful_DDR_GB_s": 12,
+          "assumed_application_Mbps": 1000,
+          "one_pass_weight_ms": 27.295744,
+          "conditional_required_exact_removable_NX_ms": 71.81814399999999,
+          "apparent_remaining_against_broader_NX_reference_ms": [
+            -0.34749299999998584,
+            1.9033720000000045
+          ],
+          "same_costs_without_static_weight_overlap_ms": 99.11388799999999
+        },
+        {
+          "arm": "parallel_scale_connected_serial",
+          "native_or_modeled_K128_head_cycles": 10743,
+          "attention_ms": 15.46992,
+          "assumed_useful_DDR_GB_s": 3.2,
+          "assumed_application_Mbps": 750,
+          "one_pass_weight_ms": 102.35904,
+          "conditional_required_exact_removable_NX_ms": 133.90712533333334,
+          "apparent_remaining_against_broader_NX_reference_ms": [
+            -62.43647433333334,
+            -60.185609333333346
+          ],
+          "same_costs_without_static_weight_overlap_ms": 177.14552533333335
+        },
+        {
+          "arm": "parallel_scale_connected_serial",
+          "native_or_modeled_K128_head_cycles": 10743,
+          "attention_ms": 15.46992,
+          "assumed_useful_DDR_GB_s": 3.2,
+          "assumed_application_Mbps": 900,
+          "one_pass_weight_ms": 102.35904,
+          "conditional_required_exact_removable_NX_ms": 131.22743111111112,
+          "apparent_remaining_against_broader_NX_reference_ms": [
+            -59.75678011111111,
+            -57.50591511111112
+          ],
+          "same_costs_without_static_weight_overlap_ms": 174.46583111111113
+        },
+        {
+          "arm": "parallel_scale_connected_serial",
+          "native_or_modeled_K128_head_cycles": 10743,
+          "attention_ms": 15.46992,
+          "assumed_useful_DDR_GB_s": 3.2,
+          "assumed_application_Mbps": 1000,
+          "one_pass_weight_ms": 102.35904,
+          "conditional_required_exact_removable_NX_ms": 129.887584,
+          "apparent_remaining_against_broader_NX_reference_ms": [
+            -58.416933,
+            -56.16606800000001
+          ],
+          "same_costs_without_static_weight_overlap_ms": 173.12598400000002
+        },
+        {
+          "arm": "parallel_scale_connected_serial",
+          "native_or_modeled_K128_head_cycles": 10743,
+          "attention_ms": 15.46992,
+          "assumed_useful_DDR_GB_s": 6.4,
+          "assumed_application_Mbps": 750,
+          "one_pass_weight_ms": 51.17952,
+          "conditional_required_exact_removable_NX_ms": 82.72760533333333,
+          "apparent_remaining_against_broader_NX_reference_ms": [
+            -11.256954333333326,
+            -9.006089333333335
+          ],
+          "same_costs_without_static_weight_overlap_ms": 125.96600533333333
+        },
+        {
+          "arm": "parallel_scale_connected_serial",
+          "native_or_modeled_K128_head_cycles": 10743,
+          "attention_ms": 15.46992,
+          "assumed_useful_DDR_GB_s": 6.4,
+          "assumed_application_Mbps": 900,
+          "one_pass_weight_ms": 51.17952,
+          "conditional_required_exact_removable_NX_ms": 80.0479111111111,
+          "apparent_remaining_against_broader_NX_reference_ms": [
+            -8.577260111111102,
+            -6.326395111111111
+          ],
+          "same_costs_without_static_weight_overlap_ms": 123.2863111111111
+        },
+        {
+          "arm": "parallel_scale_connected_serial",
+          "native_or_modeled_K128_head_cycles": 10743,
+          "attention_ms": 15.46992,
+          "assumed_useful_DDR_GB_s": 6.4,
+          "assumed_application_Mbps": 1000,
+          "one_pass_weight_ms": 51.17952,
+          "conditional_required_exact_removable_NX_ms": 78.708064,
+          "apparent_remaining_against_broader_NX_reference_ms": [
+            -7.237412999999989,
+            -4.986547999999999
+          ],
+          "same_costs_without_static_weight_overlap_ms": 121.94646399999999
+        },
+        {
+          "arm": "parallel_scale_connected_serial",
+          "native_or_modeled_K128_head_cycles": 10743,
+          "attention_ms": 15.46992,
+          "assumed_useful_DDR_GB_s": 8,
+          "assumed_application_Mbps": 750,
+          "one_pass_weight_ms": 40.943616,
+          "conditional_required_exact_removable_NX_ms": 74.78648533333333,
+          "apparent_remaining_against_broader_NX_reference_ms": [
+            -3.3158343333333278,
+            -1.0649693333333374
+          ],
+          "same_costs_without_static_weight_overlap_ms": 115.73010133333334
+        },
+        {
+          "arm": "parallel_scale_connected_serial",
+          "native_or_modeled_K128_head_cycles": 10743,
+          "attention_ms": 15.46992,
+          "assumed_useful_DDR_GB_s": 8,
+          "assumed_application_Mbps": 900,
+          "one_pass_weight_ms": 40.943616,
+          "conditional_required_exact_removable_NX_ms": 72.10679111111111,
+          "apparent_remaining_against_broader_NX_reference_ms": [
+            -0.6361401111111036,
+            1.6147248888888868
+          ],
+          "same_costs_without_static_weight_overlap_ms": 113.05040711111111
+        },
+        {
+          "arm": "parallel_scale_connected_serial",
+          "native_or_modeled_K128_head_cycles": 10743,
+          "attention_ms": 15.46992,
+          "assumed_useful_DDR_GB_s": 8,
+          "assumed_application_Mbps": 1000,
+          "one_pass_weight_ms": 40.943616,
+          "conditional_required_exact_removable_NX_ms": 70.766944,
+          "apparent_remaining_against_broader_NX_reference_ms": [
+            0.7037070000000085,
+            2.954571999999999
+          ],
+          "same_costs_without_static_weight_overlap_ms": 111.71056
+        },
+        {
+          "arm": "parallel_scale_connected_serial",
+          "native_or_modeled_K128_head_cycles": 10743,
+          "attention_ms": 15.46992,
+          "assumed_useful_DDR_GB_s": 10,
+          "assumed_application_Mbps": 750,
+          "one_pass_weight_ms": 32.7548928,
+          "conditional_required_exact_removable_NX_ms": 74.78648533333333,
+          "apparent_remaining_against_broader_NX_reference_ms": [
+            -3.3158343333333278,
+            -1.0649693333333374
+          ],
+          "same_costs_without_static_weight_overlap_ms": 107.54137813333334
+        },
+        {
+          "arm": "parallel_scale_connected_serial",
+          "native_or_modeled_K128_head_cycles": 10743,
+          "attention_ms": 15.46992,
+          "assumed_useful_DDR_GB_s": 10,
+          "assumed_application_Mbps": 900,
+          "one_pass_weight_ms": 32.7548928,
+          "conditional_required_exact_removable_NX_ms": 72.10679111111111,
+          "apparent_remaining_against_broader_NX_reference_ms": [
+            -0.6361401111111036,
+            1.6147248888888868
+          ],
+          "same_costs_without_static_weight_overlap_ms": 104.86168391111111
+        },
+        {
+          "arm": "parallel_scale_connected_serial",
+          "native_or_modeled_K128_head_cycles": 10743,
+          "attention_ms": 15.46992,
+          "assumed_useful_DDR_GB_s": 10,
+          "assumed_application_Mbps": 1000,
+          "one_pass_weight_ms": 32.7548928,
+          "conditional_required_exact_removable_NX_ms": 70.766944,
+          "apparent_remaining_against_broader_NX_reference_ms": [
+            0.7037070000000085,
+            2.954571999999999
+          ],
+          "same_costs_without_static_weight_overlap_ms": 103.5218368
+        },
+        {
+          "arm": "parallel_scale_connected_serial",
+          "native_or_modeled_K128_head_cycles": 10743,
+          "attention_ms": 15.46992,
+          "assumed_useful_DDR_GB_s": 12,
+          "assumed_application_Mbps": 750,
+          "one_pass_weight_ms": 27.295744,
+          "conditional_required_exact_removable_NX_ms": 74.78648533333333,
+          "apparent_remaining_against_broader_NX_reference_ms": [
+            -3.3158343333333278,
+            -1.0649693333333374
+          ],
+          "same_costs_without_static_weight_overlap_ms": 102.08222933333333
+        },
+        {
+          "arm": "parallel_scale_connected_serial",
+          "native_or_modeled_K128_head_cycles": 10743,
+          "attention_ms": 15.46992,
+          "assumed_useful_DDR_GB_s": 12,
+          "assumed_application_Mbps": 900,
+          "one_pass_weight_ms": 27.295744,
+          "conditional_required_exact_removable_NX_ms": 72.10679111111111,
+          "apparent_remaining_against_broader_NX_reference_ms": [
+            -0.6361401111111036,
+            1.6147248888888868
+          ],
+          "same_costs_without_static_weight_overlap_ms": 99.4025351111111
+        },
+        {
+          "arm": "parallel_scale_connected_serial",
+          "native_or_modeled_K128_head_cycles": 10743,
+          "attention_ms": 15.46992,
+          "assumed_useful_DDR_GB_s": 12,
+          "assumed_application_Mbps": 1000,
+          "one_pass_weight_ms": 27.295744,
+          "conditional_required_exact_removable_NX_ms": 70.766944,
+          "apparent_remaining_against_broader_NX_reference_ms": [
+            0.7037070000000085,
+            2.954571999999999
+          ],
+          "same_costs_without_static_weight_overlap_ms": 98.062688
+        },
+        {
+          "arm": "parallel_scale_with_two_export_slots_modeled",
+          "native_or_modeled_K128_head_cycles": 8391,
+          "attention_ms": 12.08304,
+          "assumed_useful_DDR_GB_s": 3.2,
+          "assumed_application_Mbps": 750,
+          "one_pass_weight_ms": 102.35904,
+          "conditional_required_exact_removable_NX_ms": 130.52024533333332,
+          "apparent_remaining_against_broader_NX_reference_ms": [
+            -59.04959433333332,
+            -56.79872933333333
+          ],
+          "same_costs_without_static_weight_overlap_ms": 173.75864533333336
+        },
+        {
+          "arm": "parallel_scale_with_two_export_slots_modeled",
+          "native_or_modeled_K128_head_cycles": 8391,
+          "attention_ms": 12.08304,
+          "assumed_useful_DDR_GB_s": 3.2,
+          "assumed_application_Mbps": 900,
+          "one_pass_weight_ms": 102.35904,
+          "conditional_required_exact_removable_NX_ms": 127.8405511111111,
+          "apparent_remaining_against_broader_NX_reference_ms": [
+            -56.36990011111109,
+            -54.1190351111111
+          ],
+          "same_costs_without_static_weight_overlap_ms": 171.07895111111114
+        },
+        {
+          "arm": "parallel_scale_with_two_export_slots_modeled",
+          "native_or_modeled_K128_head_cycles": 8391,
+          "attention_ms": 12.08304,
+          "assumed_useful_DDR_GB_s": 3.2,
+          "assumed_application_Mbps": 1000,
+          "one_pass_weight_ms": 102.35904,
+          "conditional_required_exact_removable_NX_ms": 126.50070399999998,
+          "apparent_remaining_against_broader_NX_reference_ms": [
+            -55.03005299999998,
+            -52.77918799999999
+          ],
+          "same_costs_without_static_weight_overlap_ms": 169.73910400000003
+        },
+        {
+          "arm": "parallel_scale_with_two_export_slots_modeled",
+          "native_or_modeled_K128_head_cycles": 8391,
+          "attention_ms": 12.08304,
+          "assumed_useful_DDR_GB_s": 6.4,
+          "assumed_application_Mbps": 750,
+          "one_pass_weight_ms": 51.17952,
+          "conditional_required_exact_removable_NX_ms": 79.34072533333332,
+          "apparent_remaining_against_broader_NX_reference_ms": [
+            -7.870074333333321,
+            -5.61920933333333
+          ],
+          "same_costs_without_static_weight_overlap_ms": 122.57912533333332
+        },
+        {
+          "arm": "parallel_scale_with_two_export_slots_modeled",
+          "native_or_modeled_K128_head_cycles": 8391,
+          "attention_ms": 12.08304,
+          "assumed_useful_DDR_GB_s": 6.4,
+          "assumed_application_Mbps": 900,
+          "one_pass_weight_ms": 51.17952,
+          "conditional_required_exact_removable_NX_ms": 76.6610311111111,
+          "apparent_remaining_against_broader_NX_reference_ms": [
+            -5.1903801111110965,
+            -2.939515111111106
+          ],
+          "same_costs_without_static_weight_overlap_ms": 119.8994311111111
+        },
+        {
+          "arm": "parallel_scale_with_two_export_slots_modeled",
+          "native_or_modeled_K128_head_cycles": 8391,
+          "attention_ms": 12.08304,
+          "assumed_useful_DDR_GB_s": 6.4,
+          "assumed_application_Mbps": 1000,
+          "one_pass_weight_ms": 51.17952,
+          "conditional_required_exact_removable_NX_ms": 75.32118399999999,
+          "apparent_remaining_against_broader_NX_reference_ms": [
+            -3.8505329999999844,
+            -1.599667999999994
+          ],
+          "same_costs_without_static_weight_overlap_ms": 118.55958399999999
+        },
+        {
+          "arm": "parallel_scale_with_two_export_slots_modeled",
+          "native_or_modeled_K128_head_cycles": 8391,
+          "attention_ms": 12.08304,
+          "assumed_useful_DDR_GB_s": 8,
+          "assumed_application_Mbps": 750,
+          "one_pass_weight_ms": 40.943616,
+          "conditional_required_exact_removable_NX_ms": 71.39960533333333,
+          "apparent_remaining_against_broader_NX_reference_ms": [
+            0.07104566666667722,
+            2.3219106666666676
+          ],
+          "same_costs_without_static_weight_overlap_ms": 112.34322133333333
+        },
+        {
+          "arm": "parallel_scale_with_two_export_slots_modeled",
+          "native_or_modeled_K128_head_cycles": 8391,
+          "attention_ms": 12.08304,
+          "assumed_useful_DDR_GB_s": 8,
+          "assumed_application_Mbps": 900,
+          "one_pass_weight_ms": 40.943616,
+          "conditional_required_exact_removable_NX_ms": 68.7199111111111,
+          "apparent_remaining_against_broader_NX_reference_ms": [
+            2.7507398888889014,
+            5.001604888888892
+          ],
+          "same_costs_without_static_weight_overlap_ms": 109.66352711111111
+        },
+        {
+          "arm": "parallel_scale_with_two_export_slots_modeled",
+          "native_or_modeled_K128_head_cycles": 8391,
+          "attention_ms": 12.08304,
+          "assumed_useful_DDR_GB_s": 8,
+          "assumed_application_Mbps": 1000,
+          "one_pass_weight_ms": 40.943616,
+          "conditional_required_exact_removable_NX_ms": 67.38006399999999,
+          "apparent_remaining_against_broader_NX_reference_ms": [
+            4.0905870000000135,
+            6.341452000000004
+          ],
+          "same_costs_without_static_weight_overlap_ms": 108.32368
+        },
+        {
+          "arm": "parallel_scale_with_two_export_slots_modeled",
+          "native_or_modeled_K128_head_cycles": 8391,
+          "attention_ms": 12.08304,
+          "assumed_useful_DDR_GB_s": 10,
+          "assumed_application_Mbps": 750,
+          "one_pass_weight_ms": 32.7548928,
+          "conditional_required_exact_removable_NX_ms": 71.39960533333333,
+          "apparent_remaining_against_broader_NX_reference_ms": [
+            0.07104566666667722,
+            2.3219106666666676
+          ],
+          "same_costs_without_static_weight_overlap_ms": 104.15449813333333
+        },
+        {
+          "arm": "parallel_scale_with_two_export_slots_modeled",
+          "native_or_modeled_K128_head_cycles": 8391,
+          "attention_ms": 12.08304,
+          "assumed_useful_DDR_GB_s": 10,
+          "assumed_application_Mbps": 900,
+          "one_pass_weight_ms": 32.7548928,
+          "conditional_required_exact_removable_NX_ms": 68.7199111111111,
+          "apparent_remaining_against_broader_NX_reference_ms": [
+            2.7507398888889014,
+            5.001604888888892
+          ],
+          "same_costs_without_static_weight_overlap_ms": 101.47480391111111
+        },
+        {
+          "arm": "parallel_scale_with_two_export_slots_modeled",
+          "native_or_modeled_K128_head_cycles": 8391,
+          "attention_ms": 12.08304,
+          "assumed_useful_DDR_GB_s": 10,
+          "assumed_application_Mbps": 1000,
+          "one_pass_weight_ms": 32.7548928,
+          "conditional_required_exact_removable_NX_ms": 67.38006399999999,
+          "apparent_remaining_against_broader_NX_reference_ms": [
+            4.0905870000000135,
+            6.341452000000004
+          ],
+          "same_costs_without_static_weight_overlap_ms": 100.1349568
+        },
+        {
+          "arm": "parallel_scale_with_two_export_slots_modeled",
+          "native_or_modeled_K128_head_cycles": 8391,
+          "attention_ms": 12.08304,
+          "assumed_useful_DDR_GB_s": 12,
+          "assumed_application_Mbps": 750,
+          "one_pass_weight_ms": 27.295744,
+          "conditional_required_exact_removable_NX_ms": 71.39960533333333,
+          "apparent_remaining_against_broader_NX_reference_ms": [
+            0.07104566666667722,
+            2.3219106666666676
+          ],
+          "same_costs_without_static_weight_overlap_ms": 98.69534933333333
+        },
+        {
+          "arm": "parallel_scale_with_two_export_slots_modeled",
+          "native_or_modeled_K128_head_cycles": 8391,
+          "attention_ms": 12.08304,
+          "assumed_useful_DDR_GB_s": 12,
+          "assumed_application_Mbps": 900,
+          "one_pass_weight_ms": 27.295744,
+          "conditional_required_exact_removable_NX_ms": 68.7199111111111,
+          "apparent_remaining_against_broader_NX_reference_ms": [
+            2.7507398888889014,
+            5.001604888888892
+          ],
+          "same_costs_without_static_weight_overlap_ms": 96.0156551111111
+        },
+        {
+          "arm": "parallel_scale_with_two_export_slots_modeled",
+          "native_or_modeled_K128_head_cycles": 8391,
+          "attention_ms": 12.08304,
+          "assumed_useful_DDR_GB_s": 12,
+          "assumed_application_Mbps": 1000,
+          "one_pass_weight_ms": 27.295744,
+          "conditional_required_exact_removable_NX_ms": 67.38006399999999,
+          "apparent_remaining_against_broader_NX_reference_ms": [
+            4.0905870000000135,
+            6.341452000000004
+          ],
+          "same_costs_without_static_weight_overlap_ms": 94.67580799999999
+        }
+      ],
+      "existing_separate_static_and_R18_attention_resource_screen": {
+        "LUT": 398182,
+        "DSP": 3597
+      },
+      "existing_static_and_attention_cores_can_coexist": false,
+      "static_dataflow_memory_screen": {
+        "one_96column_output_accumulator_tile_bytes": 61440,
+        "full_FP32_FFN_input_output_and_residual_if_all_simultaneously_live_bytes": 3145728,
+        "R18_unallocated_BRAM_theoretical_bytes": 2833920,
+        "counterfactual_weight_traffic_if_repeat_per_10row_block_bytes": 4258136064,
+        "note": "Counters apply to this explicitly tiled schedule. A shared implementation must measure actual bank packing and either retain or pay to move activations and partial sums. The remaining BRAM is a capacity check for this archived resource count, without routing or banking qualification."
+      },
+      "omitted": "Live end-to-end data path, nonmatrix work, DDR rereads and host/PS staging. The NX vision reference includes work left on NX in this candidate and cannot serve as a paired rate."
+    },
+    "post_K32_early_return_screen": {
+      "assumed_clock_MHz": 200,
+      "assumed_useful_DDR_GB_s": 8,
+      "assumed_payload_Mbps": 900,
+      "output_turnaround_assumption_per_chunk_ms": 0,
+      "deferred_return_ms": 72.10679111111111,
+      "early_return": {
+        "total_known_cost_ms": 66.28136888888889,
+        "ingress_ms": 4.6603377777777775,
+        "output_chunk_wire_ms": 2.9127111111111113,
+        "one_pass_static_weights_ms_per_stage": 13.647872,
+        "static_issue_ms_per_stage": 14.4128,
+        "attention_ms_per_stage": 5.15664,
+        "phases": [
+          {
+            "stage": "layer_12_DeepStack",
+            "output_bytes": 327680,
+            "device_ready_ms": 24.229777777777777,
+            "transport_start_ms": 24.229777777777777,
+            "transport_finished_ms": 27.142488888888888
+          },
+          {
+            "stage": "layer_18_DeepStack",
+            "output_bytes": 327680,
+            "device_ready_ms": 43.79921777777778,
+            "transport_start_ms": 43.79921777777778,
+            "transport_finished_ms": 46.71192888888889
+          },
+          {
+            "stage": "main_vision_projection",
+            "output_bytes": 327680,
+            "device_ready_ms": 63.36865777777778,
+            "transport_start_ms": 63.36865777777778,
+            "transport_finished_ms": 66.28136888888889
+          }
+        ]
+      },
+      "screen_margin_against_broader_vision_ms": [
+        5.189282111111112,
+        7.440147111111102
+      ]
+    },
+    "paired_full_model_latency": null,
+    "paired_energy": null
+  },
+  "files_changed": {
+    "KV_RTL_manifest": "ports/vivado2018_3_resident_kv_connected_r1/PORT_MANIFEST.json",
+    "scale_RTL_manifest": "ports/vivado2018_3_parallel_pscale_r1/PORT_MANIFEST.json"
+  },
+  "tests_run": [
+    "runs/resident_v_array18_r1/RESULT.json",
+    "runs/resident_kv_post_k3218_r1/RESULT.json",
+    "runs/parallel_pscale18_r1/RESULT.json",
+    "runs/parallel_pscale_connected18_r1/RESULT.json",
+    "runs/parallel_pscale_post_k3218_r1/RESULT.json",
+    "runs/resident_kv_smoke18_r1/RESULT.json",
+    "runs/resident_kv_recovery18_r1/RESULT.json",
+    "runs/resident_kv_head18_r1/RESULT.json"
+  ],
+  "pending_user_approvals": [
+    "Confirm an alternate system partition before deployment.",
+    "Board access for measured link, DDR, timing and paired model acceptance."
+  ],
+  "next_commands": [
+    "python -B tools/check_post_k32_nx_pairs_r1.py --records <paired_NX_capture.json> --attempt 1"
+  ],
+  "integration_report": "reports/RESIDENT_KV_SYSTEM_PROGRESS_R1_CN.md",
+  "evidence_sha256": {
+    "mirror/project/CURRENT_STATUS.md": "7cbe5d9ec9bc9e2112c65a36dda91738a87ac67b8fb4356ffbbddb6e7196ba0a",
+    "ports/vivado2018_3_parallel_pscale_r1/PORT_MANIFEST.json": "b35859e63c58ba706a9a99b10148c149674ea258c91835e36fc29e286519e55e",
+    "ports/vivado2018_3_resident_k_connected_r1/PORT_MANIFEST.json": "3bca5635a0fa242f9460bbcf44bc39d0207e6867e935d658dbbc65c56970033d",
+    "ports/vivado2018_3_resident_kv_connected_r1/PORT_MANIFEST.json": "e2597533e97850bf8a766e05cba8daaa50c90b2d6e5c8c9b87e5f27c664b1c36",
+    "ports/vivado2018_3_resident_v_array_r1/PORT_MANIFEST.json": "f3d880c4d6c7419f2719e6a43bfe33bc2540075d0deeeb8e748d4e5130d83710",
+    "ports/vivado2018_3_resident_v_group_guard_r1/PORT_MANIFEST.json": "1c9183975fe67ccc7a7e71b456c5701cc167e159f3707f9760aca341614d450c",
+    "ports/vivado2018_3_resident_v_group_guard_r1/vbank_resident_group_provider_r1.sv": "0390f44800ba1dc2241d59340cc3436c6057ede61916ebc3502967bf4eb66093",
+    "reports/operand_banking_physical_review_r1/RESULT.json": "f43e9177d0c85d1b24d581e761430bd343f974d2a0fdf11279d07ebcc2f8db7c",
+    "reports/post_k32_early_egress_r1/RESULT.json": "44940c9b036f4ce6e12e67878c1d3025accbf6ac57855b17ee56049c31c2983e",
+    "reports/resident_k_connected_handoff_r1/FPGA_HANDOFF_RESULT.json": "4262d18e17f7aedf7663dea587fc6f5d95e253ed39a7e47ec5a9024ca7fffb62",
+    "reports/resident_k_cut_budget_r1/RESULT.json": "2edc469a9b5a153a1f244b761ed10f6aece16fb97a7374fc50f83f1d83a6c3f9",
+    "reports/RESIDENT_KV_HEAD_FORECAST_R1.json": "c4cf6f18bb910369b1a31d17627d09b10898bb3e61a682f94a7e63f6234ab7fd",
+    "reports/RESIDENT_KV_SYSTEM_PROGRESS_R1_CN.md": "b9ff9f78d2a0fe0d62d1f5ddea6ec3c35645a3302e2d1d717464c2329d230a1e",
+    "reports/resident_kv_system_r1/RESULT.json": "d12415952543eb5d106d53350f0339582d3122850408ea01021468ca62d2a85e",
+    "reports/vision_partition_after_export_r1/RESULT.json": "58b71a92af93970e5faa18bd4ee07e45d63a96122b77512dc37921ea1fc7cefd",
+    "reports/whole_visual_reconciled_r1/RESULT.json": "3ce032221fa7c239c8314ced8971b69db50037534517725ce3b19535e4fe7676",
+    "runs/parallel_pscale18_r1/a/latency.tsv": "33b7b25daf826d10fb30b785c3e53b6eeadbf1fb9e4741379c1821219eb4a140",
+    "runs/parallel_pscale18_r1/a/RESULT.json": "3f89c37872a553278e8654ff9517378042bc6032893ae8588ea6091be0aa0c97",
+    "runs/parallel_pscale18_r1/a/START.json": "86d9777e122d71facd47a4d9297c4247609a2b4fbb0f46074756461779e26f05",
+    "runs/parallel_pscale18_r1/a/xelab_console.log": "8ab141a28868ff22471a9e6738ed666cc88bf95daa6c176df8550f7dd0e16f05",
+    "runs/parallel_pscale18_r1/a/xsim_console.log": "e17b41f2d7db1a8446097c069a6b25618aeb09c0a2ae1206da46718d09f347f0",
+    "runs/parallel_pscale18_r1/b/latency.tsv": "69a0f23fbb269d32c0aff7327f5eeba9cd95d7db8f2c2930288c88bfc625f4b6",
+    "runs/parallel_pscale18_r1/b/RESULT.json": "c22dddc072f2300ef7bc9b5be2cae6f6d82c5c54a3c1b22991440b2997d30249",
+    "runs/parallel_pscale18_r1/b/START.json": "57a212e71193163dc90f527d6c393f47d2b5cce125ce1e2f0c317adf487fbdda",
+    "runs/parallel_pscale18_r1/b/xelab_console.log": "759ca6b0e052dc56586a600535c049ad5c43f00bdec95735601c8a21320f31e1",
+    "runs/parallel_pscale18_r1/b/xsim_console.log": "c0817838d3d6de3f57a9f4bd59f50ebe26be4dd7a14f586505aafe523243c2fc",
+    "runs/parallel_pscale18_r1/RESULT.json": "54fdc5f3b3f415c8098b66de925d4ea59fd1a8f2ea8bbbf45b278e2b8081bd5c",
+    "runs/parallel_pscale_connected18_r1/head_lifetimes.tsv": "c62003db2263efcfd90f288e28c7fd138f1f20b07cd56c73e6d937750fb562df",
+    "runs/parallel_pscale_connected18_r1/RESULT.json": "50c01d560579b5751ad07a7731f2ada68648dad917708756e0f7878bf5f763ba",
+    "runs/parallel_pscale_connected18_r1/START.json": "bf3464d3eca4cf320fb9512df32fa44cf35a02a7740a80b35c9c98e8436fc866",
+    "runs/parallel_pscale_connected18_r1/transactions.tsv": "f1af5f8f760164f0dff7e6715407a78fca990f68bf82d5823ee13a42cd39670b",
+    "runs/parallel_pscale_connected18_r1/typed_math.tsv": "0b842e54102374537a7b28e2c3fc504a20ae08b62f9befd0c9c2afb231c954c0",
+    "runs/parallel_pscale_connected18_r1/xelab_console.log": "803eabe761aa9dce2cb70cecb9cbfdcdc7fb2f59716e70946252ba07b14658f8",
+    "runs/parallel_pscale_connected18_r1/xsim_console.log": "194bbbe612bfb063b059ecea6314c064e041626ce21035bb83922ffe84bcd5d9",
+    "runs/parallel_pscale_post_k3218_r1/head_lifetimes.tsv": "3cab39438be28f11b64acf5c91d232a5ffb42d354370fdafcd9ea17b2b9c4cf0",
+    "runs/parallel_pscale_post_k3218_r1/RESULT.json": "a7acb682e25180099bf5eba2ab86ee0035f9de3be2639456f554f5a308028bbf",
+    "runs/parallel_pscale_post_k3218_r1/START.json": "fc97b1f55347ff5672ac0cb495e1124c7b066d5ce23370456c4ba1bd448ef376",
+    "runs/parallel_pscale_post_k3218_r1/transactions.tsv": "257a09cc078e324e19b79971cf6318e918298f9da132e61f2ecf6ccd76cf4eb0",
+    "runs/parallel_pscale_post_k3218_r1/typed_math.tsv": "cf0045103506f6a61ddc2af1e4fcf6c427c9cb589b1b90354bfd0deb8b67a483",
+    "runs/parallel_pscale_post_k3218_r1/xelab_console.log": "851f17898ea2fc6851d29d74815460f3e61e51000c8f355b11c282d4aa962797",
+    "runs/parallel_pscale_post_k3218_r1/xsim_console.log": "8e31bfd6accc802c80c8af34961b83e5c1bafd57e052c0b1027940a2b819e733",
+    "runs/resident_k_head18_r1/head_lifetimes.tsv": "bc03e9fab528828ab0a9a179307f02fdaf64ab2ae524a6287a2043168c604456",
+    "runs/resident_k_head18_r1/RESULT.json": "e60feac936f1f3864c653f0c218defad0a45aed285e87270d8fba9304fc3addf",
+    "runs/resident_k_head18_r1/START.json": "33f8520bb3f8496698c30faaf2ce08543c04076f121740c21946dd879b0a0ca2",
+    "runs/resident_k_head18_r1/transactions.tsv": "3e85bf9f188058cfa035d3fd0ac611a49311379dc1342e00550b1e8e9fc4a51a",
+    "runs/resident_k_head18_r1/typed_math.tsv": "eb34b70c8ef7f15152b8b4875a8a49a21c3dd7dc81ae6bb1993da5dff25671b2",
+    "runs/resident_k_recovery18_r1/head_lifetimes.tsv": "7555c446e2c7c243f072097aed832ec85edce0ad755827ab6ea9270f75b07527",
+    "runs/resident_k_recovery18_r1/RESULT.json": "44b93643c837f8e68acb23bffa209518f173d4423b776cf162d88f1e501b42f1",
+    "runs/resident_k_recovery18_r1/START.json": "6f28af5793379ff6c5a4fb213ee0f785cd95f4b257947805efc841c359c2e746",
+    "runs/resident_k_recovery18_r1/transactions.tsv": "7fb03e1a9841800fae442274564fd4cb7eab4043ede6ff85f3f7d52f25e34eb0",
+    "runs/resident_k_recovery18_r1/typed_math.tsv": "0890aa76788cc82182f652276b559ac40e080ccabd4ba7b652c0f7b4d9b0f950",
+    "runs/resident_k_smoke18_r1/head_lifetimes.tsv": "db7fbddc0d422a19ea6e7bc8f2f8f406ba898a4c910b6358273e45fae37a7b51",
+    "runs/resident_k_smoke18_r1/RESULT.json": "fde9d123ba33fcd942ae258a0ddb175462285ed2e9127bb9c77ecdc32a7ed5c0",
+    "runs/resident_k_smoke18_r1/START.json": "1bc1ed7fb508079a884484303cc9114335b92261eea367a12a186554ad37b21b",
+    "runs/resident_k_smoke18_r1/transactions.tsv": "ab8911af48d781d2009e68c2a3afa9c0ac8a8c48265c52799988b2652b2718f2",
+    "runs/resident_k_smoke18_r1/typed_math.tsv": "f351a897118728e2ead6c568076e748ebe2e857c84c50030e0e9b8cc3efbc6eb",
+    "runs/resident_kv_head18_r1/head_lifetimes.tsv": "8b2a55332acafea76a516ff10f87db28bbfefad87355bcdcd965b45649097ccf",
+    "runs/resident_kv_head18_r1/RESULT.json": "d2bcf273dfb5cff64a9689331ef077092a1775d1a318a600b84e67bbec2ffaa4",
+    "runs/resident_kv_head18_r1/START.json": "1b061dbce65d21e80d0e83b9bba5aa7cf328f3a406cf6fc59bd8d48cc998a37f",
+    "runs/resident_kv_head18_r1/tb_live_shared_attention_r1.sv": "1885716f40744fe6e621da2db9f0f4d0fa4b043261957eca806358f46caa49b1",
+    "runs/resident_kv_head18_r1/transactions.tsv": "735f9a89b0b2f5f2a9fca006509cf3eaebbee96856659a8932f547dfd7db05dd",
+    "runs/resident_kv_head18_r1/typed_math.tsv": "cc5d1d510d985aab862c93438684f4ae59b449842712c3f772ecb38baf4194c6",
+    "runs/resident_kv_head18_r1/unit.prj": "2946a3f3315ec68618d7919b7906e1d5ca98fde9b07d6264f4250cbb0905400b",
+    "runs/resident_kv_head18_r1/xelab_console.log": "c7e052a0b8bca38140c6480dd1cae60c7a44a16b8f0c1add86e1a87465cebaa0",
+    "runs/resident_kv_head18_r1/xsim_console.log": "ed58deb85e51df6cd572ce20eda262f73861a5c4ccffa0a269fe220fd84f43ef",
+    "runs/resident_kv_post_k3218_r1/resident_k/head_lifetimes.tsv": "e14077fa1bbaf728f5979642be23906bb6a2127f6ba44d9aac44a797f926241f",
+    "runs/resident_kv_post_k3218_r1/resident_k/RESULT.json": "d243efdb25c9eb5437ffd600b628edbab4021a3983991673928774e67d494719",
+    "runs/resident_kv_post_k3218_r1/resident_k/START.json": "00a4264d21a36f8440821852c41823d8891918bfbb5edd2fb32897e4e6d01970",
+    "runs/resident_kv_post_k3218_r1/resident_k/tb_live_shared_attention_r1.sv": "2c5683d90be15699964ae68700cc8f1b8b1cf36652943b1e54bd626ffdcc231a",
+    "runs/resident_kv_post_k3218_r1/resident_k/transactions.tsv": "821922e1700dd7b7be554ab36380016d46d803816cd07c9a472a397789ae9a09",
+    "runs/resident_kv_post_k3218_r1/resident_k/typed_math.tsv": "8665c7582d4d280f98cf5d8bfa7e3779d1ac5e41b1c4d28fcd2a8dcae7058e98",
+    "runs/resident_kv_post_k3218_r1/resident_k/unit.prj": "ffbc627490a7b5c9fd3d1697c6da511a37895aa8d6a289d15f810106b914c49b",
+    "runs/resident_kv_post_k3218_r1/resident_k/xelab_console.log": "1d43ec37e836d2dd8583fa1b119bd9f5a00dc5ea61e038502f0f31956aa53560",
+    "runs/resident_kv_post_k3218_r1/resident_k/xsim_console.log": "19e51320727aac3a471457aff9d7550c6c2fdcd8648d964b2677787acd802a06",
+    "runs/resident_kv_post_k3218_r1/resident_kv/head_lifetimes.tsv": "e126bf9bc63e0ac18baadbe32e44d3b9041c3d74af9f97e01b20d05b24b4c7e4",
+    "runs/resident_kv_post_k3218_r1/resident_kv/RESULT.json": "5304ed8450a2f5e8d2b34dee7f813c8b66abcae673f7f42d274ed12323f32470",
+    "runs/resident_kv_post_k3218_r1/resident_kv/START.json": "fb1336a1c9d91eb09f87eb9a597e3ce87a5cb2690895d3cd5f2a0ddbfac79613",
+    "runs/resident_kv_post_k3218_r1/resident_kv/tb_live_shared_attention_r1.sv": "4be53dd30dacca12ce8e713dd8e942505ceac416401a3758303ce09fa538a51a",
+    "runs/resident_kv_post_k3218_r1/resident_kv/transactions.tsv": "1cbc4804b981a699f458571074a7ae0aee07d39b9355312d81051ee98ac96342",
+    "runs/resident_kv_post_k3218_r1/resident_kv/typed_math.tsv": "b6798340dcd3ec7ba34e6b9c3512c51791a6ab36694b13718b954d0abfdccb43",
+    "runs/resident_kv_post_k3218_r1/resident_kv/unit.prj": "2946a3f3315ec68618d7919b7906e1d5ca98fde9b07d6264f4250cbb0905400b",
+    "runs/resident_kv_post_k3218_r1/resident_kv/xelab_console.log": "9e78139b558d06d0824648c4b3d79002c2995adb813b387487ea2921fa63fefb",
+    "runs/resident_kv_post_k3218_r1/resident_kv/xsim_console.log": "bd6d5ba40e5f0a27b314f01a7f0d51cb2d6e12438eeed4aa7108bd80214b2964",
+    "runs/resident_kv_post_k3218_r1/RESULT.json": "318721c16a4044bc51c4460a8bf98b396d72354ce3eeef98421e153e04154160",
+    "runs/resident_kv_post_k3218_r1/START.json": "5d8cf59ec72b15ee89859733d7281bc5d2f2595d407ce343086092c96a19fac5",
+    "runs/resident_kv_recovery18_r1/head_lifetimes.tsv": "194a7d9e255b3ef46c24e30082ba464ad07e37c2f6abbb97e54e6ac62e52c531",
+    "runs/resident_kv_recovery18_r1/RESULT.json": "08e6e1dbae06561a73324d05b37c3c0b4fd8c8b083c3c92e10d8d881487733f1",
+    "runs/resident_kv_recovery18_r1/START.json": "7d704992694fb049cfb8a55812cea3e892fb3a3d1032cfe909e43f3502152dfa",
+    "runs/resident_kv_recovery18_r1/tb_live_shared_attention_r1.sv": "5101eabd432c4c17ddf260b819c2f51bdee17510337a91c5c5ce0d3c81fc8511",
+    "runs/resident_kv_recovery18_r1/transactions.tsv": "b8e69b75033ddf8f075f25a1c086dcae8b2dac8c79c53ab20d1323d2db3fe188",
+    "runs/resident_kv_recovery18_r1/typed_math.tsv": "2819044aa54f20c6bea33d3c3a44d9190a0bdab79a6f02dc194e760803cac610",
+    "runs/resident_kv_recovery18_r1/unit.prj": "2946a3f3315ec68618d7919b7906e1d5ca98fde9b07d6264f4250cbb0905400b",
+    "runs/resident_kv_recovery18_r1/xelab_console.log": "94729c14578455730e6d6fd653bd5395a3030a0c4aea9c5b6e4156deeba94c24",
+    "runs/resident_kv_recovery18_r1/xsim_console.log": "34df39e394220cd774f032b34ff84d80b14e073d7550102dbd3c06faf202a572",
+    "runs/resident_kv_smoke18_r1/controller_smoke.py": "03dfb7c73d3a0e2b11dd2dabc22027744fc98178d755d02948f0a865f3b4c041",
+    "runs/resident_kv_smoke18_r1/head_lifetimes.tsv": "632ec6acaecb70b9c574625e669d3b96b1b7b0ba5cff0d9ca816383414e2aa0f",
+    "runs/resident_kv_smoke18_r1/RESULT.json": "aca197ec6814c226f7284a264bd4d0776610bbb9ec92c466000a28d3fe7be7e1",
+    "runs/resident_kv_smoke18_r1/START.json": "a52364b90a462dfc5aa78e6ad5aab86396c1b6d4d13c61c497cfd43fd06b5e6d",
+    "runs/resident_kv_smoke18_r1/tb_live_shared_attention_r1.sv": "15b2c5025e2e979982540ee248709b11c95cfa46b54d715a26e7f62c6707f82a",
+    "runs/resident_kv_smoke18_r1/transactions.tsv": "8badc714cafdce49e52662cb9ef33e5862c93ae6ca304599d1968278e2c2e6c4",
+    "runs/resident_kv_smoke18_r1/typed_math.tsv": "2b4563e13af580ac7bd8970183ed6c7218f2dc5ed2fb4e3ea23e0354c1f35410",
+    "runs/resident_kv_smoke18_r1/unit.prj": "2946a3f3315ec68618d7919b7906e1d5ca98fde9b07d6264f4250cbb0905400b",
+    "runs/resident_kv_smoke18_r1/xelab_console.log": "b4a8d31405ce0623fb8d4d3b2e64f1eece48d15daea17087369d64882169fc21",
+    "runs/resident_kv_smoke18_r1/xsim_console.log": "d8a1eaf5a8822b4ae0cb71c07df056463f171a9ab8e4e7e73ae31e001094f925",
+    "runs/resident_v_array18_r1/RESULT.json": "090972d12d17034b86d7017ee0afdd251f9973e3452c6ac19bdaeabe8fb65aeb",
+    "runs/xp18_1/a/mapped_internal_max.rpt": "190066eee8f976e69c22b49407bd3faae8e7e1c5fc823a9987590834e98e017b",
+    "runs/xp18_1/a/mapped_internal_min.rpt": "c012eb1a35b8749e3e241bb44002029d973961e3b6aef49a0a928c5f7da91150",
+    "runs/xp18_1/a/MAPPED_PRIMITIVES.tsv": "a2628a6229fcccb252ed054179d13303c1343eb004240bb7659c970300c41d09",
+    "runs/xp18_1/a/REPORTS_CLOSED.txt": "a8bfe1a822bc5edbc26a1130c5eaa0283410011911863e2ee6fb64761262ab4a",
+    "runs/xp18_1/a/serial_console.log": "895d40ba2d53c90f8a8dfba975f70de72bf9bfeb813b0987d8baa4ae79fbceb0",
+    "runs/xp18_1/a/utilization.rpt": "52fba54143b4efd063b89fbda5158b3af4bb353e434f5089136c854eedc2e119",
+    "runs/xp18_1/b/coefficient_scale_repeat_r1.sv": "7a3912c74582bc074c78c82d39130f83ea884534ddbde49a3ac4760d04ebad2f",
+    "runs/xp18_1/b/core_5ns.xdc": "a4c17455266a5d45c9d2c5cc7838aec86dd1eb1be8d1a0376c35102bfeca1159",
+    "runs/xp18_1/b/p_scale_u16_repeat_r1.sv": "183e1dbe0af934c2a4e7fc6c60025f3f655520f573321abd2917f9ab6f1815e0",
+    "runs/xp18_1/b/parallel_console.log": "7f2eee6b72d275a21c351dd0f433453fc764f07b6ad7854f770a1b9cc9dd6585",
+    "runs/xp18_1/b/run.tcl": "d2af9e1d3d30841b75936c5a040cbed24b3f0a9b888e597d18dfd90a5b4dc815",
+    "runs/xp18_1/b/u16_fold_product_pipe_r1.sv": "18f0bd7b4d589bb79d8a0fc05a37ef4efc637e438b3bfc81ef286921bb4246ad",
+    "runs/xp18_1/FAILURE.json": "8586179968b6bcaf3979b5bb9dd0245dcb471be429cd8eb6bb0020102539a307",
+    "runs/xp18_1/START.json": "7536425fd213c6981b4e07b7fd9a3ed5d9284e4237a1ad830e8e72cc6495696c",
+    "runs/xp18_2/a/coefficient_scale_repeat_r1.sv": "6291f97cf0d09fe34505409d3a3f3cc599585ea0ad05d581f2605479849de6c3",
+    "runs/xp18_2/a/mapped_internal_max.rpt": "190066eee8f976e69c22b49407bd3faae8e7e1c5fc823a9987590834e98e017b",
+    "runs/xp18_2/a/mapped_internal_min.rpt": "c012eb1a35b8749e3e241bb44002029d973961e3b6aef49a0a928c5f7da91150",
+    "runs/xp18_2/a/MAPPED_PRIMITIVES.tsv": "a2628a6229fcccb252ed054179d13303c1343eb004240bb7659c970300c41d09",
+    "runs/xp18_2/a/p_scale_u16_repeat_r1.sv": "183e1dbe0af934c2a4e7fc6c60025f3f655520f573321abd2917f9ab6f1815e0",
+    "runs/xp18_2/a/run.tcl": "d2af9e1d3d30841b75936c5a040cbed24b3f0a9b888e597d18dfd90a5b4dc815",
+    "runs/xp18_2/a/serial_console.log": "895d40ba2d53c90f8a8dfba975f70de72bf9bfeb813b0987d8baa4ae79fbceb0",
+    "runs/xp18_2/a/u16_fold_product_pipe_r1.sv": "18f0bd7b4d589bb79d8a0fc05a37ef4efc637e438b3bfc81ef286921bb4246ad",
+    "runs/xp18_2/a/utilization.rpt": "52fba54143b4efd063b89fbda5158b3af4bb353e434f5089136c854eedc2e119",
+    "runs/xp18_2/b/coefficient_scale_repeat_r1.sv": "7a3912c74582bc074c78c82d39130f83ea884534ddbde49a3ac4760d04ebad2f",
+    "runs/xp18_2/b/mapped_internal_max.rpt": "e1d64716c01c3aaca9d3ae92e9e9e2e5c7824fab0f4515434abed6009820e128",
+    "runs/xp18_2/b/mapped_internal_min.rpt": "916c51d96cdabf2c2724e11d3594953415ffe9f59ca9b6c89672c0b5c17d50dc",
+    "runs/xp18_2/b/MAPPED_PRIMITIVES.tsv": "21686abd75e3424e7314f76bddd630c9bdf3ed7274732068532b11e81ad44365",
+    "runs/xp18_2/b/p_scale_u16_repeat_r1.sv": "183e1dbe0af934c2a4e7fc6c60025f3f655520f573321abd2917f9ab6f1815e0",
+    "runs/xp18_2/b/parallel_console.log": "d4080f38b8b55f2a6b4dac380813dc45fe749856cc971a66364cfeea8086d00e",
+    "runs/xp18_2/b/run.tcl": "ffecfb082f92ab45890924a3a7e7a23896905ed9b70b8108e42459d32779c95b",
+    "runs/xp18_2/b/u16_fold_product_pipe_r1.sv": "18f0bd7b4d589bb79d8a0fc05a37ef4efc637e438b3bfc81ef286921bb4246ad",
+    "runs/xp18_2/b/utilization.rpt": "278fc81c9c140ee72e41c807af2a2bcd1eb12f67fd9577eb6533dcf4ece7f347",
+    "runs/xp18_2/b/vivado.log": "5ca9f04408c36252e6c50e484ec4ab0c2cc75d4d0fa2a9ee547814392a048e6f",
+    "runs/xp18_2/RESULT.json": "877a4392cb8aaa6a93ce0b94cb7d6d2b64e65f178183c327365229ad75597d6b",
+    "runs/xp18_2/START.json": "2d9c0a84077e66ff87325b08cc85d4afe737c1151e34d64fae81185cd607e137",
+    "tools/audit_post_k32_early_egress_r1.py": "60d5a34e0d148bbba46fc73a3d53306cde8722d6d90cf586a8321ef02b95ec5c",
+    "tools/audit_resident_kv_system_r1.py": "cd084859dbca9ead779ca1a1080835e08e34690d8a5663d78984a7b98263ba1d",
+    "tools/check_post_k32_nx_pairs_r1.py": "525926018786f4db4520bc308bc2827142f02f93b2f669c9e0c827b376cbb10f",
+    "tools/prepare_parallel_pscale_r1.py": "3a791c10690d31aa58ab1ad4534a1e578455cc925d9543d303ddce3ac040b4db",
+    "tools/prepare_resident_kv_connected_r1.py": "517ac37233f4c57296c3c98d5326e3e4c6cb370501c3c45bab3cd7a111faa403",
+    "tools/reconcile_visual_budget_r1.py": "0c69e6d1b9a0f9c3a59ba9644c4c3f352f75acf1ce40b319ef894dd1a5e63c6e",
+    "tools/retry_parallel_pscale_cost_r2.py": "4f19b66a3bbd0ead87313f5a957ce097b59d6df1bdfef434ea9f05ec2e5c3202",
+    "tools/run_parallel_pscale_connected_r1.py": "9eb336345d44d9348861a1820e75a15180892143ff126ad12f66a7d3e207826b",
+    "tools/run_parallel_pscale_r1.py": "e316127a625f7c735f06b4653f24510b7f85d4114efd68cfd88e617c4a16f53e",
+    "tools/run_resident_kv_connected_r1.py": "864974aa05348ff7333f097086a05735c57aca69da6f651f1c06cd8ac4b81851",
+    "tools/run_resident_kv_post_k32_r1.py": "f5eba5b0d9b7ab4c638d2fd650f49877212349654906950fdbb73eb5b4ff8050",
+    "tools/seal_resident_kv_system_r1.py": "5921a96de1c01a77ec44a6af8b27e08b5dd99f836864b891a78466c319a3fc41"
+  }
+}

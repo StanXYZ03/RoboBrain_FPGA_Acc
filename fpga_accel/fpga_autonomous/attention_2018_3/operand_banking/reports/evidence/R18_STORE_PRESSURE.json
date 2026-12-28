@@ -1,0 +1,37 @@
+{
+  "status": "NATIVE_R18_QUEUED_STORE_STRESS_PASS",
+  "native": [
+    {
+      "returncode": 0,
+      "elapsed_s": 13.047,
+      "minimum": {
+        "available_physical": 7340130304,
+        "available_commit": 37645959168,
+        "memory_load_pct": 55
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    },
+    {
+      "returncode": 0,
+      "elapsed_s": 9.047,
+      "minimum": {
+        "available_physical": 7266328576,
+        "available_commit": 37568589824,
+        "memory_load_pct": 55
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    }
+  ],
+  "accepted_words": 6361,
+  "arbitrary_stall_cycles": 1746,
+  "dense_legal_K_streams": 11,
+  "dense_K_ingress_stalls": 0,
+  "checked_68bit_beats": 9600,
+  "cycles": 8532
+}

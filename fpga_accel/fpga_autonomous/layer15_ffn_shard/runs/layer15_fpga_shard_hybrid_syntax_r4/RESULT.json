@@ -1,0 +1,8 @@
+{
+  "lint_mode": "AArch64 syntax with five hash-matched ggml headers and CUDA and MMQ declarations",
+  "exit_code": 0,
+  "batch_d4_order_checked_before_benchmark": true,
+  "source_sha256": "707f8e7321905b1748bd0cc1af359c157f8512664fb001aaab91787aba5f1068",
+  "target_link_test": false,
+  "target_gpu_execution": false
+}

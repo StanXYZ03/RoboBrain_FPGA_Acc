@@ -1,0 +1,65 @@
+{
+  "status": "FOUR_LANE_TIMING_CONE_AB_COMPLETE",
+  "period_ns": 5,
+  "arms": {
+    "baseline": {
+      "phase": {
+        "returncode": 0,
+        "elapsed_s": 126.187,
+        "minimum": {
+          "available_physical": 2770423808,
+          "available_commit": 33298997248,
+          "memory_load_pct": 65
+        },
+        "stop_reason": null,
+        "max_threads": 4,
+        "affinity_mask": "0xF",
+        "vivado_version": "2018.3"
+      },
+      "resources": {
+        "LUT": 2928.0,
+        "logic_LUT": 2788.0,
+        "LUTRAM": 140.0,
+        "FF": 4169.0,
+        "BRAM36eq": 32.0,
+        "DSP": 14.0
+      },
+      "estimated_setup_ns": 2.112,
+      "cone": {
+        "saved_dot_enable_pins": 42,
+        "projection_retire_phase_cells": 1,
+        "retire_phase_startpoints_to_saved_dot_enable": 1
+      }
+    },
+    "delta_slot": {
+      "phase": {
+        "returncode": 0,
+        "elapsed_s": 121.172,
+        "minimum": {
+          "available_physical": 2796773376,
+          "available_commit": 33408888832,
+          "memory_load_pct": 63
+        },
+        "stop_reason": null,
+        "max_threads": 4,
+        "affinity_mask": "0xF",
+        "vivado_version": "2018.3"
+      },
+      "resources": {
+        "LUT": 2947.0,
+        "logic_LUT": 2807.0,
+        "LUTRAM": 140.0,
+        "FF": 4300.0,
+        "BRAM36eq": 32.0,
+        "DSP": 14.0
+      },
+      "estimated_setup_ns": 2.254,
+      "cone": {
+        "saved_dot_enable_pins": 42,
+        "projection_retire_phase_cells": 1,
+        "retire_phase_startpoints_to_saved_dot_enable": 0
+      }
+    }
+  },
+  "scope": "isolated synthesized four-lane variant, no physical timing claim"
+}

@@ -1,0 +1,34 @@
+{
+  "status": "ZCU102_LOCAL_TIMING_QUALIFIED_IMAGE",
+  "bitstream_sha256": "cf2cf7b7e9bbf038d1fbd79958cff5ae8478f77044de1321ca9a4fecdd5538be",
+  "bitstream_bytes": 26510903,
+  "routed_checkpoint_sha256": "c623fb32798cd021cc48e0f7167dc5b02fa0f49a14cd154ee54558ff9cd5d585",
+  "compute_hz": 177777777.7777778,
+  "timing": {
+    "registers_without_clock": 0,
+    "unconstrained_maximum_delay_pins": 0,
+    "unbound_generated_clocks": 0,
+    "combinational_loops": 0,
+    "unconstrained_due_to_constant_clock": 0,
+    "wns_ns": 0.12,
+    "setup_endpoints": 364812,
+    "whs_ns": 0.0,
+    "hold_endpoints": 364812,
+    "wpws_ns": 1.31,
+    "pulse_width_endpoints": 145557
+  },
+  "board_programmed": false,
+  "phase": {
+    "returncode": 0,
+    "elapsed_s": 302.407,
+    "minimum": {
+      "available_physical": 3249680384,
+      "available_commit": 33027899392,
+      "memory_load_pct": 56
+    },
+    "stop_reason": null,
+    "max_threads": 4,
+    "affinity_mask": "0xF",
+    "vivado_version": "2018.3"
+  }
+}

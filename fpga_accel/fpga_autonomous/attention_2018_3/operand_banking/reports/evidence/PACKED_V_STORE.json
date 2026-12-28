@@ -1,0 +1,110 @@
+{
+  "status": "NATIVE_ISOLATED_ROTATED_REGION_STORE_QUALIFIED",
+  "V_source_words": 704,
+  "issue_stripes": 604,
+  "mixed_group_stripes": 272,
+  "V_checked_68bit_beats": 115968,
+  "K_checked_68bit_beats_after_V_readback": 3072,
+  "ingress_stall_count": 0,
+  "elapsed_fixture_cycles": 4265,
+  "native_phases": {
+    "xelab": {
+      "returncode": 0,
+      "elapsed_s": 9.047,
+      "minimum": {
+        "available_physical": 6493179904,
+        "available_commit": 35580350464,
+        "memory_load_pct": 60
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    },
+    "xsim": {
+      "returncode": 0,
+      "elapsed_s": 8.062,
+      "minimum": {
+        "available_physical": 6417104896,
+        "available_commit": 35407724544,
+        "memory_load_pct": 60
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    },
+    "synthesis": {
+      "returncode": 0,
+      "elapsed_s": 108.171,
+      "minimum": {
+        "available_physical": 3115716608,
+        "available_commit": 31989166080,
+        "memory_load_pct": 60
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    }
+  },
+  "resources": {
+    "LUT": 9415.0,
+    "logic_LUT": 9415.0,
+    "LUTRAM": 0.0,
+    "FF": 1019.0,
+    "BRAM36eq": 88.0,
+    "DSP": 0.0
+  },
+  "primitives": {
+    "RAMB36E2": 88,
+    "RAMB18E2": 0,
+    "URAM288": 0,
+    "DSP48E2": 0,
+    "blackboxes": 0,
+    "latches": 0
+  },
+  "baseline_resources": {
+    "LUT": 9403.0,
+    "logic_LUT": 9403.0,
+    "LUTRAM": 0.0,
+    "FF": 1019.0,
+    "BRAM36eq": 88.0,
+    "DSP": 0.0
+  },
+  "matched_synthesis_Tcl_and_part": true,
+  "resource_delta": {
+    "LUT": 12.0,
+    "logic_LUT": 12.0,
+    "LUTRAM": 0.0,
+    "FF": 0.0,
+    "BRAM36eq": 0.0,
+    "DSP": 0.0
+  },
+  "qualifier": "Rotated isolated store with actual V words, tested 1/2/3-group tails and legacy K guard. Does not include paired P delivery or ordered hardware writeback.",
+  "evidence_sha256": {
+    "banked_operand_store_r1.sv": "e25da59208a47ce7bfdf269624f42dc3b02be65b773021ad65867357cba4f346",
+    "mapped_internal_max.rpt": "595e2c9bfec59dc3cbc37091c2b5a82e3ea87677d99f3ed590cb63e83aaef646",
+    "mapped_internal_min.rpt": "e876d67c3b9ba319c64b9379757fbf38d6299d0afc4da08e86f85512c5fbe009",
+    "MAPPED_PRIMITIVES.tsv": "2f6877ee7cb58fac990f4f3a9fbbcf9e9c236e8421c81ba158189e89c3673906",
+    "operand_store_cost_top.sv": "4b95522ff1f2a59ad0603a4abffc643d4152b1735febf7e7bbc752e66470b102",
+    "run.tcl": "2c88076a5e3805916de9195c8185ac5260eee798c0e925e20695500eae9d3d62",
+    "START.json": "2835c599bdb690f8dd12fa080becc8130faebb760bdfda1ed71f4a78109aa71f",
+    "synthesis.json": "68ff3709b75e2433c2a05843117c14edb56eecf4124575e6b0686091e5776a8c",
+    "synthesis_console.log": "737e7ffcca1309188d3c2b32348e94c003dd560f10be801322ebdd2316e11605",
+    "synthesis_OWNED_PROCESS.json": "1134425ddf9faa163ba9daa551435d5de6cf5cc762c4656000235ebae8e49bbc",
+    "tb_pv_packed_store_r1.sv": "8b5e7c887abe520d156715320f978390fa383628899dd5ecb2126d23131ba353",
+    "utilization.rpt": "967db60dd8beb30643a325c3c56ea455ed98aa185c1eebfc7965f604bd9c0102",
+    "vivado.log": "f0c68b665e7779d4b95acd1bf106b1ef624446da2991767b663a14ac00658a32",
+    "webtalk.log": "0bca893d8ce7cf572d3e08a7dff718f62cdd994c771e10504a9d4a896cb8b384",
+    "webtalk_39096.backup.log": "20679c42410560fa98099a5b3d3b19ae9dd0d2d3f9b6e58e86c2b0412572ff16",
+    "xelab.json": "5898bb147302cf12529aafc006a7b9d3f02a9e639067e5cb31fefbc048cce9a5",
+    "xelab.log": "71edfdddf154790ac744114f7538c9425a973a2ab147f0046a3ea508e0a55ae8",
+    "xelab_console.log": "f10dd856d2d61df5e109ebd1a11d6e947cebb63ba62309a78d816b3972e8e4fd",
+    "xelab_OWNED_PROCESS.json": "e43a94b52878a474f3338b5848c1fdd7e911675381723ffbea704d73b957ca72",
+    "xsim.json": "ba6030d7c73490c0149057c96691d882b414cad70f47bfb3eca175ee9065a864",
+    "xsim.log": "de09e91a8034198c4ba2cb6d25d7413441411ada94773b560edab59d21a05938",
+    "xsim_console.log": "e9c646e2381e550fcf16fcabfb9c2e67d30db33a9f8269db0bdab5700ae69dac",
+    "xsim_OWNED_PROCESS.json": "f57e3b44a856de828def04a6a31e17787b48c8a3f19a67c58c1260a699e3d458"
+  }
+}

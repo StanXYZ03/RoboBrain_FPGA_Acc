@@ -1,0 +1,313 @@
+{
+  "status": "TWO_STATE_EXPORT_OVERLAP_MODEL_WITH_EXACT_SERIAL_REPLAY",
+  "actual_head_cycles": 109022,
+  "model_terminal_lifetime_extra": 15,
+  "keeps_observed_query_front_and_export_service_time": true,
+  "model_serial_cycles": 109022,
+  "model_two_buffer_cycles": 102162,
+  "modeled_cycle_saving": 6860,
+  "model_two_buffer_queries": [
+    {
+      "query": 0,
+      "buffer": 0,
+      "front_start": 0,
+      "front_end": 3516,
+      "export_start": 3516,
+      "export_end": 3712
+    },
+    {
+      "query": 1,
+      "buffer": 1,
+      "front_start": 3516,
+      "front_end": 6341,
+      "export_start": 6341,
+      "export_end": 6537
+    },
+    {
+      "query": 2,
+      "buffer": 0,
+      "front_start": 6341,
+      "front_end": 9166,
+      "export_start": 9166,
+      "export_end": 9362
+    },
+    {
+      "query": 3,
+      "buffer": 1,
+      "front_start": 9166,
+      "front_end": 11991,
+      "export_start": 11991,
+      "export_end": 12187
+    },
+    {
+      "query": 4,
+      "buffer": 0,
+      "front_start": 11991,
+      "front_end": 14816,
+      "export_start": 14816,
+      "export_end": 15012
+    },
+    {
+      "query": 5,
+      "buffer": 1,
+      "front_start": 14816,
+      "front_end": 17641,
+      "export_start": 17641,
+      "export_end": 17837
+    },
+    {
+      "query": 6,
+      "buffer": 0,
+      "front_start": 17641,
+      "front_end": 20466,
+      "export_start": 20466,
+      "export_end": 20662
+    },
+    {
+      "query": 7,
+      "buffer": 1,
+      "front_start": 20466,
+      "front_end": 23291,
+      "export_start": 23291,
+      "export_end": 23487
+    },
+    {
+      "query": 8,
+      "buffer": 0,
+      "front_start": 23291,
+      "front_end": 26116,
+      "export_start": 26116,
+      "export_end": 26312
+    },
+    {
+      "query": 9,
+      "buffer": 1,
+      "front_start": 26116,
+      "front_end": 28941,
+      "export_start": 28941,
+      "export_end": 29137
+    },
+    {
+      "query": 10,
+      "buffer": 0,
+      "front_start": 28941,
+      "front_end": 31766,
+      "export_start": 31766,
+      "export_end": 31962
+    },
+    {
+      "query": 11,
+      "buffer": 1,
+      "front_start": 31766,
+      "front_end": 34591,
+      "export_start": 34591,
+      "export_end": 34787
+    },
+    {
+      "query": 12,
+      "buffer": 0,
+      "front_start": 34591,
+      "front_end": 37416,
+      "export_start": 37416,
+      "export_end": 37612
+    },
+    {
+      "query": 13,
+      "buffer": 1,
+      "front_start": 37416,
+      "front_end": 40241,
+      "export_start": 40241,
+      "export_end": 40437
+    },
+    {
+      "query": 14,
+      "buffer": 0,
+      "front_start": 40241,
+      "front_end": 43066,
+      "export_start": 43066,
+      "export_end": 43262
+    },
+    {
+      "query": 15,
+      "buffer": 1,
+      "front_start": 43066,
+      "front_end": 45891,
+      "export_start": 45891,
+      "export_end": 46087
+    },
+    {
+      "query": 16,
+      "buffer": 0,
+      "front_start": 45891,
+      "front_end": 48716,
+      "export_start": 48716,
+      "export_end": 48912
+    },
+    {
+      "query": 17,
+      "buffer": 1,
+      "front_start": 48716,
+      "front_end": 51541,
+      "export_start": 51541,
+      "export_end": 51737
+    },
+    {
+      "query": 18,
+      "buffer": 0,
+      "front_start": 51541,
+      "front_end": 54366,
+      "export_start": 54366,
+      "export_end": 54562
+    },
+    {
+      "query": 19,
+      "buffer": 1,
+      "front_start": 54366,
+      "front_end": 57191,
+      "export_start": 57191,
+      "export_end": 57387
+    },
+    {
+      "query": 20,
+      "buffer": 0,
+      "front_start": 57191,
+      "front_end": 60016,
+      "export_start": 60016,
+      "export_end": 60212
+    },
+    {
+      "query": 21,
+      "buffer": 1,
+      "front_start": 60016,
+      "front_end": 62841,
+      "export_start": 62841,
+      "export_end": 63037
+    },
+    {
+      "query": 22,
+      "buffer": 0,
+      "front_start": 62841,
+      "front_end": 65666,
+      "export_start": 65666,
+      "export_end": 65862
+    },
+    {
+      "query": 23,
+      "buffer": 1,
+      "front_start": 65666,
+      "front_end": 68491,
+      "export_start": 68491,
+      "export_end": 68687
+    },
+    {
+      "query": 24,
+      "buffer": 0,
+      "front_start": 68491,
+      "front_end": 71316,
+      "export_start": 71316,
+      "export_end": 71512
+    },
+    {
+      "query": 25,
+      "buffer": 1,
+      "front_start": 71316,
+      "front_end": 74141,
+      "export_start": 74141,
+      "export_end": 74337
+    },
+    {
+      "query": 26,
+      "buffer": 0,
+      "front_start": 74141,
+      "front_end": 76966,
+      "export_start": 76966,
+      "export_end": 77162
+    },
+    {
+      "query": 27,
+      "buffer": 1,
+      "front_start": 76966,
+      "front_end": 79791,
+      "export_start": 79791,
+      "export_end": 79987
+    },
+    {
+      "query": 28,
+      "buffer": 0,
+      "front_start": 79791,
+      "front_end": 82616,
+      "export_start": 82616,
+      "export_end": 82812
+    },
+    {
+      "query": 29,
+      "buffer": 1,
+      "front_start": 82616,
+      "front_end": 85441,
+      "export_start": 85441,
+      "export_end": 85637
+    },
+    {
+      "query": 30,
+      "buffer": 0,
+      "front_start": 85441,
+      "front_end": 88266,
+      "export_start": 88266,
+      "export_end": 88462
+    },
+    {
+      "query": 31,
+      "buffer": 1,
+      "front_start": 88266,
+      "front_end": 91091,
+      "export_start": 91091,
+      "export_end": 91287
+    },
+    {
+      "query": 32,
+      "buffer": 0,
+      "front_start": 91091,
+      "front_end": 93916,
+      "export_start": 93916,
+      "export_end": 94112
+    },
+    {
+      "query": 33,
+      "buffer": 1,
+      "front_start": 93916,
+      "front_end": 96741,
+      "export_start": 96741,
+      "export_end": 96937
+    },
+    {
+      "query": 34,
+      "buffer": 0,
+      "front_start": 96741,
+      "front_end": 99566,
+      "export_start": 99566,
+      "export_end": 99762
+    },
+    {
+      "query": 35,
+      "buffer": 1,
+      "front_start": 99566,
+      "front_end": 102079,
+      "export_start": 102079,
+      "export_end": 102147
+    }
+  ],
+  "ideal_packed_issue_only_plus_128bit_export_cycles": {
+    "serial": 14560,
+    "two_buffers": 8960
+  },
+  "assumptions": [
+    "The next complete query is available without waiting for the preceding public done.",
+    "Front engine and final exporter use independent storage and can run concurrently.",
+    "Full P/scale/denominator and ordering checks, host transfer, cancellation and snapshot costs need a new implemented schedule and are not paid in this model."
+  ],
+  "source_sha256": {
+    "tools\\audit_attention_export_overlap_r1.py": "9a7b26f742439c049fcab366720587cb0cdd3f74413721ed2f05bbc548519e9c",
+    "runs\\operand_beats_region_head35218_r1\\RESULT.json": "6d22049f0518fa0dfba50578c76ff64db090628a6bb16034847db3804077ba07",
+    "runs\\operand_beats_region_head35218_r1\\transactions.tsv": "5fde03dc3306c7ae1cfb795df85e29112fd8629cb33387097fb2ba453774624b"
+  }
+}

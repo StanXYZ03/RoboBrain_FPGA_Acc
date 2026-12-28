@@ -1,0 +1,113 @@
+{
+  "kind": "operator",
+  "layer": 15,
+  "cases": [
+    {
+      "case_id": "vsr-zs-train-2930",
+      "split": "calibration",
+      "grid_h": 7,
+      "grid_w": 13,
+      "text_tokens": 40,
+      "files": {
+        "input.f32": {
+          "path": "$USER_HOME/Documents/Codex/2026-07-20-home-[local-host]-robobrain2-5-xilinx-zcu102/fpga_accel/system_redesign/artifacts/nx_rows_full64_r1/model_source/nx_rows_full64_r1/vsr-zs-train-2930_request_scoped_1_input.f32",
+          "sha256": "f3c695dbb147e57518c328b42dfb781d36922a26ac9dff77ccf65fe773d14dec"
+        },
+        "pos.i32": {
+          "path": "$USER_HOME/Documents/Codex/2026-07-20-home-[local-host]-robobrain2-5-xilinx-zcu102/fpga_accel/system_redesign/artifacts/nx_rows_full64_r1/model_source/nx_rows_full64_r1/vsr-zs-train-2930_request_scoped_1_pos.i32",
+          "sha256": "61a529f8846c72fe2f610ff352b6ae73dc1569697fb6904dca5b7cf70895761a"
+        }
+      }
+    },
+    {
+      "case_id": "vsr-zs-train-2610",
+      "split": "calibration",
+      "grid_h": 8,
+      "grid_w": 11,
+      "text_tokens": 41,
+      "files": {
+        "input.f32": {
+          "path": "$USER_HOME/Documents/Codex/2026-07-20-home-[local-host]-robobrain2-5-xilinx-zcu102/fpga_accel/system_redesign/artifacts/nx_rows_full64_r1/model_source/nx_rows_full64_r1/vsr-zs-train-2610_request_scoped_1_input.f32",
+          "sha256": "8743f1524d7e79d3537d8b767e5fcccfae8739abe474eb3021b5e05a4cdbbae6"
+        },
+        "pos.i32": {
+          "path": "$USER_HOME/Documents/Codex/2026-07-20-home-[local-host]-robobrain2-5-xilinx-zcu102/fpga_accel/system_redesign/artifacts/nx_rows_full64_r1/model_source/nx_rows_full64_r1/vsr-zs-train-2610_request_scoped_1_pos.i32",
+          "sha256": "fdc4bfe8e3e80410cc87e86f710bc56817a20f0605943ffb16a666c992ef0860"
+        }
+      }
+    },
+    {
+      "case_id": "vsr-zs-train-1561",
+      "split": "calibration",
+      "grid_h": 7,
+      "grid_w": 13,
+      "text_tokens": 42,
+      "files": {
+        "input.f32": {
+          "path": "$USER_HOME/Documents/Codex/2026-07-20-home-[local-host]-robobrain2-5-xilinx-zcu102/fpga_accel/system_redesign/artifacts/nx_rows_full64_r1/model_source/nx_rows_full64_r1/vsr-zs-train-1561_request_scoped_1_input.f32",
+          "sha256": "e51f24d03052fa4bcff1c50b826901721bdd2cf6bf8896d030a0a60debca2434"
+        },
+        "pos.i32": {
+          "path": "$USER_HOME/Documents/Codex/2026-07-20-home-[local-host]-robobrain2-5-xilinx-zcu102/fpga_accel/system_redesign/artifacts/nx_rows_full64_r1/model_source/nx_rows_full64_r1/vsr-zs-train-1561_request_scoped_1_pos.i32",
+          "sha256": "fb5a1d8a64cf5214a0d7b5bcddcfb662bcdb703f35d05695af7648c634f7fc77"
+        }
+      }
+    },
+    {
+      "case_id": "vsr-zs-train-2017",
+      "split": "additional_exposed_TRAIN_calibration",
+      "rgb_identity_from_frozen_manifest": "36543ddce0621c42850fa2e55889623728f3bd6ababa198174b8a791530d2ffe",
+      "text_tokens": 43,
+      "grid_h": 8,
+      "grid_w": 11,
+      "files": {
+        "input.f32": {
+          "path": "$USER_HOME/Documents/Codex/2026-07-20-home-[local-host]-robobrain2-5-xilinx-zcu102/fpga_accel/system_redesign/artifacts/nx_rows_full64_r1/model_source/nx_rows_full64_r1/vsr-zs-train-2017_request_scoped_1_input.f32",
+          "sha256": "8ac12e0bf86eb658d35f0dd60312f8c29b61751048e8e8ccb8918fc8a8922ed0"
+        },
+        "pos.i32": {
+          "path": "$USER_HOME/Documents/Codex/2026-07-20-home-[local-host]-robobrain2-5-xilinx-zcu102/fpga_accel/system_redesign/artifacts/nx_rows_full64_r1/model_source/nx_rows_full64_r1/vsr-zs-train-2017_request_scoped_1_pos.i32",
+          "sha256": "3b4cbfdfa91e152e02f34a3cb1aaec12ebd5c4a47879be3a470e078cdeda1246"
+        }
+      }
+    },
+    {
+      "case_id": "vsr-zs-train-3344",
+      "split": "calibration",
+      "grid_h": 11,
+      "grid_w": 8,
+      "text_tokens": 44,
+      "files": {
+        "input.f32": {
+          "path": "$USER_HOME/Documents/Codex/2026-07-20-home-[local-host]-robobrain2-5-xilinx-zcu102/fpga_accel/system_redesign/artifacts/nx_rows_full64_r1/model_source/nx_rows_full64_r1/vsr-zs-train-3344_request_scoped_1_input.f32",
+          "sha256": "6304985209ba31a32112c3dccb8efc9371f855e2d064779de87c5dace374c585"
+        },
+        "pos.i32": {
+          "path": "$USER_HOME/Documents/Codex/2026-07-20-home-[local-host]-robobrain2-5-xilinx-zcu102/fpga_accel/system_redesign/artifacts/nx_rows_full64_r1/model_source/nx_rows_full64_r1/vsr-zs-train-3344_request_scoped_1_pos.i32",
+          "sha256": "d37ee9742866af8325ddbaa4a9aae71103c5d7800db61c65de8d0eaf0f5f1d99"
+        }
+      }
+    }
+  ],
+  "arms": [
+    "full32",
+    "base4",
+    "refill"
+  ],
+  "operator_graph_cap": 180,
+  "full_model_calls": 0,
+  "warmup": 2,
+  "formal_repeats": 9,
+  "gate_trace_repeats": 1,
+  "training_updates": 0,
+  "FPGA_operations": 0,
+  "gate": {
+    "full_native_norm_relative_l2_max": 2e-05,
+    "full_native_FFN_relative_l2_max": 2e-05,
+    "selected_vs_full_relative_l2_max": 2e-05,
+    "affine_branch_relative_l2_max": 2e-05
+  },
+  "input": "Captured from actual native NX Q8 Prefill,not FP32 proxy or synthetic.",
+  "timing": "GPU-resident raw post-Attention input through RMSNorm,FFN or affine+gather+FFN+concat+scatter;dynamic index upload included;score generation and whole-model scheduling excluded.",
+  "no_accuracy_or_whole_model_speed_claim": true
+}

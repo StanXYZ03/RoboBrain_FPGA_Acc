@@ -1,0 +1,576 @@
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+-----------------------------------------------------------------------------------------
+| Tool Version      : Vivado v.2018.3 (win64) Build 2405991 Thu Dec  6 23:38:27 MST 2018
+| Date              : Thu Dec 10 23:37:28 2026
+| Design            : scale_pair_compare_r1
+| Device            : xczu9eg-ffvb1156
+| Speed File        : -2  PRODUCTION 1.23 10-29-2018
+| Temperature Grade : E
+-----------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (MET) :             0.011ns  (arrival time - required time)
+  Source:                 DUAL.LANE[0].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/A_IP_DELAY/i_pipe/opt_has_pipe.first_q_reg[2]/C
+                            (rising edge-triggered cell FDRE clocked by core_clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            DUAL.LANE[0].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/ALIGN_BLK/FRAC_ADDSUB/LOGIC_ADD.FRAC_ADDSUB/LRG_RND2_DEL/i_pipe/opt_has_pipe.first_q_reg[2]/D
+                            (rising edge-triggered cell FDRE clocked by core_clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             core_clk
+  Path Type:              Hold (Min at Slow Process Corner)
+  Requirement:            0.000ns  (core_clk rise@0.000ns - core_clk rise@0.000ns)
+  Data Path Delay:        0.180ns  (logic 0.080ns (44.444%)  route 0.100ns (55.556%))
+  Logic Levels:           1  (LUT5=1)
+  Clock Path Skew:        0.109ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.685ns
+    Source Clock Delay      (SCD):    2.363ns
+    Clock Pessimism Removal (CPR):    0.213ns
+  Clock Net Delay (Source):      2.363ns (routing 1.635ns, distribution 0.728ns)
+  Clock Net Delay (Destination): 2.685ns (routing 1.797ns, distribution 0.888ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock core_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+    X1Y4 (CLOCK_ROOT)    net (fo=2382, unset)         2.363     2.363    DUAL.LANE[0].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/A_IP_DELAY/i_pipe/aclk
+    SLICE_X57Y299        FDRE                                         r  DUAL.LANE[0].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/A_IP_DELAY/i_pipe/opt_has_pipe.first_q_reg[2]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X57Y299        FDRE (Prop_AFF_SLICEL_C_Q)
+                                                      0.058     2.421 r  DUAL.LANE[0].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/A_IP_DELAY/i_pipe/opt_has_pipe.first_q_reg[2]/Q
+                         net (fo=3, routed)           0.065     2.486    DUAL.LANE[0].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/EXP/COND_DET_B/EXP_DET_LUT.EXP_ALL_ZERO_DEL/i_pipe/opt_has_pipe.first_q_reg[11]_0[2]
+    SLICE_X58Y299        LUT5 (Prop_F6LUT_SLICEM_I4_O)
+                                                      0.022     2.508 r  DUAL.LANE[0].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/EXP/COND_DET_B/EXP_DET_LUT.EXP_ALL_ZERO_DEL/i_pipe/opt_has_pipe.first_q[2]_i_1__6/O
+                         net (fo=1, routed)           0.035     2.543    DUAL.LANE[0].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/ALIGN_BLK/FRAC_ADDSUB/LOGIC_ADD.FRAC_ADDSUB/LRG_RND2_DEL/i_pipe/opt_has_pipe.first_q_reg[2]_0
+    SLICE_X58Y299        FDRE                                         r  DUAL.LANE[0].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/ALIGN_BLK/FRAC_ADDSUB/LOGIC_ADD.FRAC_ADDSUB/LRG_RND2_DEL/i_pipe/opt_has_pipe.first_q_reg[2]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock core_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+    X1Y4 (CLOCK_ROOT)    net (fo=2382, unset)         2.685     2.685    DUAL.LANE[0].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/ALIGN_BLK/FRAC_ADDSUB/LOGIC_ADD.FRAC_ADDSUB/LRG_RND2_DEL/i_pipe/aclk
+    SLICE_X58Y299        FDRE                                         r  DUAL.LANE[0].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/ALIGN_BLK/FRAC_ADDSUB/LOGIC_ADD.FRAC_ADDSUB/LRG_RND2_DEL/i_pipe/opt_has_pipe.first_q_reg[2]/C
+                         clock pessimism             -0.213     2.472    
+    SLICE_X58Y299        FDRE (Hold_FFF_SLICEM_C_D)
+                                                      0.060     2.532    DUAL.LANE[0].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/ALIGN_BLK/FRAC_ADDSUB/LOGIC_ADD.FRAC_ADDSUB/LRG_RND2_DEL/i_pipe/opt_has_pipe.first_q_reg[2]
+  -------------------------------------------------------------------
+                         required time                         -2.532    
+                         arrival time                           2.543    
+  -------------------------------------------------------------------
+                         slack                                  0.011    
+
+Slack (MET) :             0.011ns  (arrival time - required time)
+  Source:                 DUAL.LANE[0].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/NORM/NORM_SHIFT/MUX_LOOP[1].DEL_SHIFT/i_pipe/opt_has_pipe.first_q_reg[18]/C
+                            (rising edge-triggered cell FDRE clocked by core_clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            DUAL.LANE[0].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/NORM/ROUND/LOGIC.RND1/Q_DEL/i_pipe/opt_has_pipe.first_q_reg[6]/D
+                            (rising edge-triggered cell FDRE clocked by core_clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             core_clk
+  Path Type:              Hold (Min at Slow Process Corner)
+  Requirement:            0.000ns  (core_clk rise@0.000ns - core_clk rise@0.000ns)
+  Data Path Delay:        0.263ns  (logic 0.150ns (57.034%)  route 0.113ns (42.966%))
+  Logic Levels:           2  (CARRY8=1 LUT3=1)
+  Clock Path Skew:        0.192ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.664ns
+    Source Clock Delay      (SCD):    2.310ns
+    Clock Pessimism Removal (CPR):    0.162ns
+  Clock Net Delay (Source):      2.310ns (routing 1.635ns, distribution 0.675ns)
+  Clock Net Delay (Destination): 2.664ns (routing 1.797ns, distribution 0.867ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock core_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+    X1Y4 (CLOCK_ROOT)    net (fo=2382, unset)         2.310     2.310    DUAL.LANE[0].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/NORM/NORM_SHIFT/MUX_LOOP[1].DEL_SHIFT/i_pipe/aclk
+    SLICE_X51Y297        FDRE                                         r  DUAL.LANE[0].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/NORM/NORM_SHIFT/MUX_LOOP[1].DEL_SHIFT/i_pipe/opt_has_pipe.first_q_reg[18]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X51Y297        FDRE (Prop_HFF_SLICEL_C_Q)
+                                                      0.058     2.368 r  DUAL.LANE[0].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/NORM/NORM_SHIFT/MUX_LOOP[1].DEL_SHIFT/i_pipe/opt_has_pipe.first_q_reg[18]/Q
+                         net (fo=2, routed)           0.094     2.462    DUAL.LANE[0].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/NORM/NORM_SHIFT/MUX_LOOP[1].DEL_SHIFT/i_pipe/mant_rnd1[7]
+    SLICE_X51Y300        LUT3 (Prop_B6LUT_SLICEL_I2_O)
+                                                      0.066     2.528 r  DUAL.LANE[0].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/NORM/NORM_SHIFT/MUX_LOOP[1].DEL_SHIFT/i_pipe/CHAIN_GEN[6].C_MUX.CARRY_MUX_i_1__0/O
+                         net (fo=1, routed)           0.009     2.537    DUAL.LANE[0].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/NORM/ROUND/LOGIC.RND1/mant_shifted_rnd1[6]
+    SLICE_X51Y300        CARRY8 (Prop_CARRY8_SLICEL_S[1]_O[1])
+                                                      0.026     2.563 r  DUAL.LANE[0].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/NORM/ROUND/LOGIC.RND1/CHAIN_GEN[5].C_MUX.CARRY_MUX_CARRY4_CARRY8/O[1]
+                         net (fo=1, routed)           0.010     2.573    DUAL.LANE[0].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/NORM/ROUND/LOGIC.RND1/Q_DEL/i_pipe/D[6]
+    SLICE_X51Y300        FDRE                                         r  DUAL.LANE[0].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/NORM/ROUND/LOGIC.RND1/Q_DEL/i_pipe/opt_has_pipe.first_q_reg[6]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock core_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+    X1Y4 (CLOCK_ROOT)    net (fo=2382, unset)         2.664     2.664    DUAL.LANE[0].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/NORM/ROUND/LOGIC.RND1/Q_DEL/i_pipe/aclk
+    SLICE_X51Y300        FDRE                                         r  DUAL.LANE[0].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/NORM/ROUND/LOGIC.RND1/Q_DEL/i_pipe/opt_has_pipe.first_q_reg[6]/C
+                         clock pessimism             -0.162     2.502    
+    SLICE_X51Y300        FDRE (Hold_BFF_SLICEL_C_D)
+                                                      0.060     2.562    DUAL.LANE[0].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/NORM/ROUND/LOGIC.RND1/Q_DEL/i_pipe/opt_has_pipe.first_q_reg[6]
+  -------------------------------------------------------------------
+                         required time                         -2.562    
+                         arrival time                           2.573    
+  -------------------------------------------------------------------
+                         slack                                  0.011    
+
+Slack (MET) :             0.013ns  (arrival time - required time)
+  Source:                 DUAL.LANE[0].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/NORM/NORM_SHIFT/MUX_LOOP[1].DEL_SHIFT/i_pipe/opt_has_pipe.first_q_reg[18]/C
+                            (rising edge-triggered cell FDRE clocked by core_clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            DUAL.LANE[0].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/NORM/ROUND/LOGIC.RND1/Q_DEL/i_pipe/opt_has_pipe.first_q_reg[5]/D
+                            (rising edge-triggered cell FDRE clocked by core_clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             core_clk
+  Path Type:              Hold (Min at Slow Process Corner)
+  Requirement:            0.000ns  (core_clk rise@0.000ns - core_clk rise@0.000ns)
+  Data Path Delay:        0.265ns  (logic 0.152ns (57.358%)  route 0.113ns (42.642%))
+  Logic Levels:           2  (CARRY8=1 LUT3=1)
+  Clock Path Skew:        0.192ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.664ns
+    Source Clock Delay      (SCD):    2.310ns
+    Clock Pessimism Removal (CPR):    0.162ns
+  Clock Net Delay (Source):      2.310ns (routing 1.635ns, distribution 0.675ns)
+  Clock Net Delay (Destination): 2.664ns (routing 1.797ns, distribution 0.867ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock core_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+    X1Y4 (CLOCK_ROOT)    net (fo=2382, unset)         2.310     2.310    DUAL.LANE[0].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/NORM/NORM_SHIFT/MUX_LOOP[1].DEL_SHIFT/i_pipe/aclk
+    SLICE_X51Y297        FDRE                                         r  DUAL.LANE[0].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/NORM/NORM_SHIFT/MUX_LOOP[1].DEL_SHIFT/i_pipe/opt_has_pipe.first_q_reg[18]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X51Y297        FDRE (Prop_HFF_SLICEL_C_Q)
+                                                      0.058     2.368 r  DUAL.LANE[0].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/NORM/NORM_SHIFT/MUX_LOOP[1].DEL_SHIFT/i_pipe/opt_has_pipe.first_q_reg[18]/Q
+                         net (fo=2, routed)           0.094     2.462    DUAL.LANE[0].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/NORM/NORM_SHIFT/MUX_LOOP[1].DEL_SHIFT/i_pipe/mant_rnd1[7]
+    SLICE_X51Y300        LUT3 (Prop_A6LUT_SLICEL_I0_O)
+                                                      0.066     2.528 r  DUAL.LANE[0].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/NORM/NORM_SHIFT/MUX_LOOP[1].DEL_SHIFT/i_pipe/CHAIN_GEN[5].C_MUX.CARRY_MUX_i_1__1/O
+                         net (fo=1, routed)           0.010     2.538    DUAL.LANE[0].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/NORM/ROUND/LOGIC.RND1/mant_shifted_rnd1[5]
+    SLICE_X51Y300        CARRY8 (Prop_CARRY8_SLICEL_S[0]_O[0])
+                                                      0.028     2.566 r  DUAL.LANE[0].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/NORM/ROUND/LOGIC.RND1/CHAIN_GEN[5].C_MUX.CARRY_MUX_CARRY4_CARRY8/O[0]
+                         net (fo=1, routed)           0.009     2.575    DUAL.LANE[0].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/NORM/ROUND/LOGIC.RND1/Q_DEL/i_pipe/D[5]
+    SLICE_X51Y300        FDRE                                         r  DUAL.LANE[0].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/NORM/ROUND/LOGIC.RND1/Q_DEL/i_pipe/opt_has_pipe.first_q_reg[5]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock core_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+    X1Y4 (CLOCK_ROOT)    net (fo=2382, unset)         2.664     2.664    DUAL.LANE[0].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/NORM/ROUND/LOGIC.RND1/Q_DEL/i_pipe/aclk
+    SLICE_X51Y300        FDRE                                         r  DUAL.LANE[0].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/NORM/ROUND/LOGIC.RND1/Q_DEL/i_pipe/opt_has_pipe.first_q_reg[5]/C
+                         clock pessimism             -0.162     2.502    
+    SLICE_X51Y300        FDRE (Hold_AFF_SLICEL_C_D)
+                                                      0.060     2.562    DUAL.LANE[0].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/NORM/ROUND/LOGIC.RND1/Q_DEL/i_pipe/opt_has_pipe.first_q_reg[5]
+  -------------------------------------------------------------------
+                         required time                         -2.562    
+                         arrival time                           2.575    
+  -------------------------------------------------------------------
+                         slack                                  0.013    
+
+Slack (MET) :             0.015ns  (arrival time - required time)
+  Source:                 DUAL.LANE[1].scale/jam9_reg[54]/C
+                            (rising edge-triggered cell FDRE clocked by core_clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            DUAL.LANE[1].scale/jam10_reg[54]/D
+                            (rising edge-triggered cell FDRE clocked by core_clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             core_clk
+  Path Type:              Hold (Min at Slow Process Corner)
+  Requirement:            0.000ns  (core_clk rise@0.000ns - core_clk rise@0.000ns)
+  Data Path Delay:        0.139ns  (logic 0.057ns (41.007%)  route 0.082ns (58.993%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.062ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.651ns
+    Source Clock Delay      (SCD):    2.338ns
+    Clock Pessimism Removal (CPR):    0.251ns
+  Clock Net Delay (Source):      2.338ns (routing 1.635ns, distribution 0.703ns)
+  Clock Net Delay (Destination): 2.651ns (routing 1.797ns, distribution 0.854ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock core_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+    X1Y4 (CLOCK_ROOT)    net (fo=2382, unset)         2.338     2.338    DUAL.LANE[1].scale/clk
+    SLICE_X46Y326        FDRE                                         r  DUAL.LANE[1].scale/jam9_reg[54]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X46Y326        FDRE (Prop_FFF_SLICEM_C_Q)
+                                                      0.057     2.395 r  DUAL.LANE[1].scale/jam9_reg[54]/Q
+                         net (fo=4, routed)           0.082     2.477    DUAL.LANE[1].scale/jam9[54]
+    SLICE_X46Y324        FDRE                                         r  DUAL.LANE[1].scale/jam10_reg[54]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock core_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+    X1Y4 (CLOCK_ROOT)    net (fo=2382, unset)         2.651     2.651    DUAL.LANE[1].scale/clk
+    SLICE_X46Y324        FDRE                                         r  DUAL.LANE[1].scale/jam10_reg[54]/C
+                         clock pessimism             -0.251     2.400    
+    SLICE_X46Y324        FDRE (Hold_HFF2_SLICEM_C_D)
+                                                      0.062     2.462    DUAL.LANE[1].scale/jam10_reg[54]
+  -------------------------------------------------------------------
+                         required time                         -2.462    
+                         arrival time                           2.477    
+  -------------------------------------------------------------------
+                         slack                                  0.015    
+
+Slack (MET) :             0.015ns  (arrival time - required time)
+  Source:                 DUAL.LANE[0].scale/mode_reg[3]__0/C
+                            (rising edge-triggered cell FDRE clocked by core_clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            DUAL.LANE[0].scale/mode_reg[5]_srl2/D
+                            (rising edge-triggered cell SRL16E clocked by core_clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             core_clk
+  Path Type:              Hold (Min at Slow Process Corner)
+  Requirement:            0.000ns  (core_clk rise@0.000ns - core_clk rise@0.000ns)
+  Data Path Delay:        0.115ns  (logic 0.058ns (50.435%)  route 0.057ns (49.565%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.072ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.686ns
+    Source Clock Delay      (SCD):    2.344ns
+    Clock Pessimism Removal (CPR):    0.270ns
+  Clock Net Delay (Source):      2.344ns (routing 1.635ns, distribution 0.709ns)
+  Clock Net Delay (Destination): 2.686ns (routing 1.797ns, distribution 0.889ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock core_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+    X1Y4 (CLOCK_ROOT)    net (fo=2382, unset)         2.344     2.344    DUAL.LANE[0].scale/clk
+    SLICE_X53Y328        FDRE                                         r  DUAL.LANE[0].scale/mode_reg[3]__0/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X53Y328        FDRE (Prop_BFF_SLICEM_C_Q)
+                                                      0.058     2.402 r  DUAL.LANE[0].scale/mode_reg[3]__0/Q
+                         net (fo=38, routed)          0.057     2.459    DUAL.LANE[0].scale/mode_reg[3]__0_n_0
+    SLICE_X53Y328        SRL16E                                       r  DUAL.LANE[0].scale/mode_reg[5]_srl2/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock core_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+    X1Y4 (CLOCK_ROOT)    net (fo=2382, unset)         2.686     2.686    DUAL.LANE[0].scale/clk
+    SLICE_X53Y328        SRL16E                                       r  DUAL.LANE[0].scale/mode_reg[5]_srl2/CLK
+                         clock pessimism             -0.270     2.416    
+    SLICE_X53Y328        SRL16E (Hold_C6LUT_SLICEM_CLK_D)
+                                                      0.028     2.444    DUAL.LANE[0].scale/mode_reg[5]_srl2
+  -------------------------------------------------------------------
+                         required time                         -2.444    
+                         arrival time                           2.459    
+  -------------------------------------------------------------------
+                         slack                                  0.015    
+
+Slack (MET) :             0.015ns  (arrival time - required time)
+  Source:                 DUAL.LANE[1].scale/mode_reg[3]__0/C
+                            (rising edge-triggered cell FDRE clocked by core_clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            DUAL.LANE[1].scale/mode_reg[5]_srl2/D
+                            (rising edge-triggered cell SRL16E clocked by core_clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             core_clk
+  Path Type:              Hold (Min at Slow Process Corner)
+  Requirement:            0.000ns  (core_clk rise@0.000ns - core_clk rise@0.000ns)
+  Data Path Delay:        0.115ns  (logic 0.058ns (50.435%)  route 0.057ns (49.565%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.072ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.680ns
+    Source Clock Delay      (SCD):    2.338ns
+    Clock Pessimism Removal (CPR):    0.270ns
+  Clock Net Delay (Source):      2.338ns (routing 1.635ns, distribution 0.703ns)
+  Clock Net Delay (Destination): 2.680ns (routing 1.797ns, distribution 0.883ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock core_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+    X1Y4 (CLOCK_ROOT)    net (fo=2382, unset)         2.338     2.338    DUAL.LANE[1].scale/clk
+    SLICE_X49Y332        FDRE                                         r  DUAL.LANE[1].scale/mode_reg[3]__0/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X49Y332        FDRE (Prop_BFF_SLICEM_C_Q)
+                                                      0.058     2.396 r  DUAL.LANE[1].scale/mode_reg[3]__0/Q
+                         net (fo=38, routed)          0.057     2.453    DUAL.LANE[1].scale/mode_reg[3]__0_n_0
+    SLICE_X49Y332        SRL16E                                       r  DUAL.LANE[1].scale/mode_reg[5]_srl2/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock core_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+    X1Y4 (CLOCK_ROOT)    net (fo=2382, unset)         2.680     2.680    DUAL.LANE[1].scale/clk
+    SLICE_X49Y332        SRL16E                                       r  DUAL.LANE[1].scale/mode_reg[5]_srl2/CLK
+                         clock pessimism             -0.270     2.410    
+    SLICE_X49Y332        SRL16E (Hold_C6LUT_SLICEM_CLK_D)
+                                                      0.028     2.438    DUAL.LANE[1].scale/mode_reg[5]_srl2
+  -------------------------------------------------------------------
+                         required time                         -2.438    
+                         arrival time                           2.453    
+  -------------------------------------------------------------------
+                         slack                                  0.015    
+
+Slack (MET) :             0.015ns  (arrival time - required time)
+  Source:                 DUAL.LANE[1].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/A_IP_DELAY/i_pipe/opt_has_pipe.first_q_reg[19]/C
+                            (rising edge-triggered cell FDRE clocked by core_clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            DUAL.LANE[1].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/ALIGN_BLK/FRAC_ADDSUB/LOGIC_ADD.FRAC_ADDSUB/LRG_RND1_DEL/i_pipe/opt_has_pipe.first_q_reg[8]/D
+                            (rising edge-triggered cell FDRE clocked by core_clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             core_clk
+  Path Type:              Hold (Min at Slow Process Corner)
+  Requirement:            0.000ns  (core_clk rise@0.000ns - core_clk rise@0.000ns)
+  Data Path Delay:        0.185ns  (logic 0.082ns (44.324%)  route 0.103ns (55.676%))
+  Logic Levels:           1  (LUT5=1)
+  Clock Path Skew:        0.110ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.670ns
+    Source Clock Delay      (SCD):    2.351ns
+    Clock Pessimism Removal (CPR):    0.209ns
+  Clock Net Delay (Source):      2.351ns (routing 1.635ns, distribution 0.716ns)
+  Clock Net Delay (Destination): 2.670ns (routing 1.797ns, distribution 0.873ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock core_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+    X1Y4 (CLOCK_ROOT)    net (fo=2382, unset)         2.351     2.351    DUAL.LANE[1].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/A_IP_DELAY/i_pipe/aclk
+    SLICE_X48Y313        FDRE                                         r  DUAL.LANE[1].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/A_IP_DELAY/i_pipe/opt_has_pipe.first_q_reg[19]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X48Y313        FDRE (Prop_EFF2_SLICEL_C_Q)
+                                                      0.060     2.411 r  DUAL.LANE[1].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/A_IP_DELAY/i_pipe/opt_has_pipe.first_q_reg[19]/Q
+                         net (fo=3, routed)           0.068     2.479    DUAL.LANE[1].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/EXP/COND_DET_B/EXP_DET_LUT.EXP_ALL_ZERO_DEL/i_pipe/opt_has_pipe.first_q_reg[11]_0[19]
+    SLICE_X49Y313        LUT5 (Prop_C6LUT_SLICEM_I4_O)
+                                                      0.022     2.501 r  DUAL.LANE[1].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/EXP/COND_DET_B/EXP_DET_LUT.EXP_ALL_ZERO_DEL/i_pipe/opt_has_pipe.first_q[8]_i_1__3/O
+                         net (fo=1, routed)           0.035     2.536    DUAL.LANE[1].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/ALIGN_BLK/FRAC_ADDSUB/LOGIC_ADD.FRAC_ADDSUB/LRG_RND1_DEL/i_pipe/opt_has_pipe.first_q_reg[8]_0
+    SLICE_X49Y313        FDRE                                         r  DUAL.LANE[1].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/ALIGN_BLK/FRAC_ADDSUB/LOGIC_ADD.FRAC_ADDSUB/LRG_RND1_DEL/i_pipe/opt_has_pipe.first_q_reg[8]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock core_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+    X1Y4 (CLOCK_ROOT)    net (fo=2382, unset)         2.670     2.670    DUAL.LANE[1].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/ALIGN_BLK/FRAC_ADDSUB/LOGIC_ADD.FRAC_ADDSUB/LRG_RND1_DEL/i_pipe/aclk
+    SLICE_X49Y313        FDRE                                         r  DUAL.LANE[1].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/ALIGN_BLK/FRAC_ADDSUB/LOGIC_ADD.FRAC_ADDSUB/LRG_RND1_DEL/i_pipe/opt_has_pipe.first_q_reg[8]/C
+                         clock pessimism             -0.209     2.461    
+    SLICE_X49Y313        FDRE (Hold_CFF_SLICEM_C_D)
+                                                      0.060     2.521    DUAL.LANE[1].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/ALIGN_BLK/FRAC_ADDSUB/LOGIC_ADD.FRAC_ADDSUB/LRG_RND1_DEL/i_pipe/opt_has_pipe.first_q_reg[8]
+  -------------------------------------------------------------------
+                         required time                         -2.521    
+                         arrival time                           2.536    
+  -------------------------------------------------------------------
+                         slack                                  0.015    
+
+Slack (MET) :             0.016ns  (arrival time - required time)
+  Source:                 DUAL.LANE[1].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/ALIGN_BLK/FRAC_ADDSUB/LOGIC_ADD.FRAC_ADDSUB/SUM_RND2_DELAY/i_pipe/opt_has_pipe.first_q_reg[11]/C
+                            (rising edge-triggered cell FDRE clocked by core_clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            DUAL.LANE[1].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/NORM/ADD_MANT_DELAY_2/i_pipe/opt_has_pipe.first_q_reg[24]/D
+                            (rising edge-triggered cell FDRE clocked by core_clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             core_clk
+  Path Type:              Hold (Min at Slow Process Corner)
+  Requirement:            0.000ns  (core_clk rise@0.000ns - core_clk rise@0.000ns)
+  Data Path Delay:        0.186ns  (logic 0.058ns (31.183%)  route 0.128ns (68.817%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.110ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.672ns
+    Source Clock Delay      (SCD):    2.353ns
+    Clock Pessimism Removal (CPR):    0.209ns
+  Clock Net Delay (Source):      2.353ns (routing 1.635ns, distribution 0.718ns)
+  Clock Net Delay (Destination): 2.672ns (routing 1.797ns, distribution 0.875ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock core_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+    X1Y4 (CLOCK_ROOT)    net (fo=2382, unset)         2.353     2.353    DUAL.LANE[1].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/ALIGN_BLK/FRAC_ADDSUB/LOGIC_ADD.FRAC_ADDSUB/SUM_RND2_DELAY/i_pipe/aclk
+    SLICE_X51Y310        FDRE                                         r  DUAL.LANE[1].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/ALIGN_BLK/FRAC_ADDSUB/LOGIC_ADD.FRAC_ADDSUB/SUM_RND2_DELAY/i_pipe/opt_has_pipe.first_q_reg[11]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X51Y310        FDRE (Prop_CFF_SLICEL_C_Q)
+                                                      0.058     2.411 r  DUAL.LANE[1].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/ALIGN_BLK/FRAC_ADDSUB/LOGIC_ADD.FRAC_ADDSUB/SUM_RND2_DELAY/i_pipe/opt_has_pipe.first_q_reg[11]/Q
+                         net (fo=2, routed)           0.128     2.539    DUAL.LANE[1].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/NORM/ADD_MANT_DELAY_2/i_pipe/add_mant[24]
+    SLICE_X52Y310        FDRE                                         r  DUAL.LANE[1].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/NORM/ADD_MANT_DELAY_2/i_pipe/opt_has_pipe.first_q_reg[24]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock core_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+    X1Y4 (CLOCK_ROOT)    net (fo=2382, unset)         2.672     2.672    DUAL.LANE[1].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/NORM/ADD_MANT_DELAY_2/i_pipe/aclk
+    SLICE_X52Y310        FDRE                                         r  DUAL.LANE[1].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/NORM/ADD_MANT_DELAY_2/i_pipe/opt_has_pipe.first_q_reg[24]/C
+                         clock pessimism             -0.209     2.463    
+    SLICE_X52Y310        FDRE (Hold_FFF_SLICEM_C_D)
+                                                      0.060     2.523    DUAL.LANE[1].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/NORM/ADD_MANT_DELAY_2/i_pipe/opt_has_pipe.first_q_reg[24]
+  -------------------------------------------------------------------
+                         required time                         -2.523    
+                         arrival time                           2.539    
+  -------------------------------------------------------------------
+                         slack                                  0.016    
+
+Slack (MET) :             0.016ns  (arrival time - required time)
+  Source:                 DUAL.LANE[1].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/EXP/COND_DET_A/EXP_DET_LUT.EXP_ALL_ZERO_DEL/i_pipe/opt_has_pipe.first_q_reg[0]/C
+                            (rising edge-triggered cell FDRE clocked by core_clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            DUAL.LANE[1].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/ALIGN_BLK/FRAC_ADDSUB/LOGIC_ADD.FRAC_ADDSUB/LRG_RND1_DEL/i_pipe/opt_has_pipe.first_q_reg[7]/D
+                            (rising edge-triggered cell FDRE clocked by core_clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             core_clk
+  Path Type:              Hold (Min at Slow Process Corner)
+  Requirement:            0.000ns  (core_clk rise@0.000ns - core_clk rise@0.000ns)
+  Data Path Delay:        0.188ns  (logic 0.080ns (42.553%)  route 0.108ns (57.447%))
+  Logic Levels:           1  (LUT5=1)
+  Clock Path Skew:        0.112ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.670ns
+    Source Clock Delay      (SCD):    2.349ns
+    Clock Pessimism Removal (CPR):    0.209ns
+  Clock Net Delay (Source):      2.349ns (routing 1.635ns, distribution 0.714ns)
+  Clock Net Delay (Destination): 2.670ns (routing 1.797ns, distribution 0.873ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock core_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+    X1Y4 (CLOCK_ROOT)    net (fo=2382, unset)         2.349     2.349    DUAL.LANE[1].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/EXP/COND_DET_A/EXP_DET_LUT.EXP_ALL_ZERO_DEL/i_pipe/aclk
+    SLICE_X48Y313        FDRE                                         r  DUAL.LANE[1].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/EXP/COND_DET_A/EXP_DET_LUT.EXP_ALL_ZERO_DEL/i_pipe/opt_has_pipe.first_q_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X48Y313        FDRE (Prop_CFF_SLICEL_C_Q)
+                                                      0.058     2.407 f  DUAL.LANE[1].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/EXP/COND_DET_A/EXP_DET_LUT.EXP_ALL_ZERO_DEL/i_pipe/opt_has_pipe.first_q_reg[0]/Q
+                         net (fo=29, routed)          0.072     2.479    DUAL.LANE[1].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/EXP/COND_DET_B/EXP_DET_LUT.EXP_ALL_ZERO_DEL/i_pipe/opt_has_pipe.first_q_reg[0]_26
+    SLICE_X49Y313        LUT5 (Prop_D6LUT_SLICEM_I1_O)
+                                                      0.022     2.501 r  DUAL.LANE[1].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/EXP/COND_DET_B/EXP_DET_LUT.EXP_ALL_ZERO_DEL/i_pipe/opt_has_pipe.first_q[7]_i_1__4/O
+                         net (fo=1, routed)           0.036     2.537    DUAL.LANE[1].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/ALIGN_BLK/FRAC_ADDSUB/LOGIC_ADD.FRAC_ADDSUB/LRG_RND1_DEL/i_pipe/opt_has_pipe.first_q_reg[7]_0
+    SLICE_X49Y313        FDRE                                         r  DUAL.LANE[1].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/ALIGN_BLK/FRAC_ADDSUB/LOGIC_ADD.FRAC_ADDSUB/LRG_RND1_DEL/i_pipe/opt_has_pipe.first_q_reg[7]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock core_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+    X1Y4 (CLOCK_ROOT)    net (fo=2382, unset)         2.670     2.670    DUAL.LANE[1].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/ALIGN_BLK/FRAC_ADDSUB/LOGIC_ADD.FRAC_ADDSUB/LRG_RND1_DEL/i_pipe/aclk
+    SLICE_X49Y313        FDRE                                         r  DUAL.LANE[1].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/ALIGN_BLK/FRAC_ADDSUB/LOGIC_ADD.FRAC_ADDSUB/LRG_RND1_DEL/i_pipe/opt_has_pipe.first_q_reg[7]/C
+                         clock pessimism             -0.209     2.461    
+    SLICE_X49Y313        FDRE (Hold_DFF_SLICEM_C_D)
+                                                      0.060     2.521    DUAL.LANE[1].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/ALIGN_BLK/FRAC_ADDSUB/LOGIC_ADD.FRAC_ADDSUB/LRG_RND1_DEL/i_pipe/opt_has_pipe.first_q_reg[7]
+  -------------------------------------------------------------------
+                         required time                         -2.521    
+                         arrival time                           2.537    
+  -------------------------------------------------------------------
+                         slack                                  0.016    
+
+Slack (MET) :             0.017ns  (arrival time - required time)
+  Source:                 DUAL.LANE[0].scale/mag_reg[2][9]__0/C
+                            (rising edge-triggered cell FDRE clocked by core_clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            DUAL.LANE[0].scale/mag_reg[3][9]/D
+                            (rising edge-triggered cell FDRE clocked by core_clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             core_clk
+  Path Type:              Hold (Min at Slow Process Corner)
+  Requirement:            0.000ns  (core_clk rise@0.000ns - core_clk rise@0.000ns)
+  Data Path Delay:        0.239ns  (logic 0.060ns (25.105%)  route 0.179ns (74.895%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.160ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.712ns
+    Source Clock Delay      (SCD):    2.340ns
+    Clock Pessimism Removal (CPR):    0.212ns
+  Clock Net Delay (Source):      2.340ns (routing 1.635ns, distribution 0.705ns)
+  Clock Net Delay (Destination): 2.712ns (routing 1.797ns, distribution 0.915ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock core_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+    X1Y4 (CLOCK_ROOT)    net (fo=2382, unset)         2.340     2.340    DUAL.LANE[0].scale/clk
+    SLICE_X53Y331        FDRE                                         r  DUAL.LANE[0].scale/mag_reg[2][9]__0/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X53Y331        FDRE (Prop_BFF2_SLICEM_C_Q)
+                                                      0.060     2.400 r  DUAL.LANE[0].scale/mag_reg[2][9]__0/Q
+                         net (fo=2, routed)           0.179     2.579    DUAL.LANE[0].scale/mag_reg[2]_0[9]
+    SLICE_X56Y333        FDRE                                         r  DUAL.LANE[0].scale/mag_reg[3][9]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock core_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+    X1Y4 (CLOCK_ROOT)    net (fo=2382, unset)         2.712     2.712    DUAL.LANE[0].scale/clk
+    SLICE_X56Y333        FDRE                                         r  DUAL.LANE[0].scale/mag_reg[3][9]/C
+                         clock pessimism             -0.212     2.500    
+    SLICE_X56Y333        FDRE (Hold_AFF2_SLICEM_C_D)
+                                                      0.062     2.562    DUAL.LANE[0].scale/mag_reg[3][9]
+  -------------------------------------------------------------------
+                         required time                         -2.562    
+                         arrival time                           2.579    
+  -------------------------------------------------------------------
+                         slack                                  0.017    
+
+Slack (MET) :             0.017ns  (arrival time - required time)
+  Source:                 DUAL.LANE[0].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/NORM/ROUND/LOGIC.RND1/Q_DEL/i_pipe/opt_has_pipe.first_q_reg[1]/C
+                            (rising edge-triggered cell FDRE clocked by core_clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            DUAL.LANE[0].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/OP/RESULT_REG.NORMAL.mant_op_reg[1]/D
+                            (rising edge-triggered cell FDRE clocked by core_clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             core_clk
+  Path Type:              Hold (Min at Slow Process Corner)
+  Requirement:            0.000ns  (core_clk rise@0.000ns - core_clk rise@0.000ns)
+  Data Path Delay:        0.276ns  (logic 0.059ns (21.377%)  route 0.217ns (78.623%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.197ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.669ns
+    Source Clock Delay      (SCD):    2.310ns
+    Clock Pessimism Removal (CPR):    0.162ns
+  Clock Net Delay (Source):      2.310ns (routing 1.635ns, distribution 0.675ns)
+  Clock Net Delay (Destination): 2.669ns (routing 1.797ns, distribution 0.872ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock core_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+    X1Y4 (CLOCK_ROOT)    net (fo=2382, unset)         2.310     2.310    DUAL.LANE[0].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/NORM/ROUND/LOGIC.RND1/Q_DEL/i_pipe/aclk
+    SLICE_X51Y299        FDRE                                         r  DUAL.LANE[0].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/NORM/ROUND/LOGIC.RND1/Q_DEL/i_pipe/opt_has_pipe.first_q_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X51Y299        FDRE (Prop_EFF_SLICEL_C_Q)
+                                                      0.059     2.369 r  DUAL.LANE[0].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/NORM/ROUND/LOGIC.RND1/Q_DEL/i_pipe/opt_has_pipe.first_q_reg[1]/Q
+                         net (fo=1, routed)           0.217     2.586    DUAL.LANE[0].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/OP/MANT[1]
+    SLICE_X51Y302        FDRE                                         r  DUAL.LANE[0].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/OP/RESULT_REG.NORMAL.mant_op_reg[1]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock core_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+    X1Y4 (CLOCK_ROOT)    net (fo=2382, unset)         2.669     2.669    DUAL.LANE[0].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/OP/aclk
+    SLICE_X51Y302        FDRE                                         r  DUAL.LANE[0].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/OP/RESULT_REG.NORMAL.mant_op_reg[1]/C
+                         clock pessimism             -0.162     2.507    
+    SLICE_X51Y302        FDRE (Hold_GFF2_SLICEL_C_D)
+                                                      0.062     2.569    DUAL.LANE[0].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/OP/RESULT_REG.NORMAL.mant_op_reg[1]
+  -------------------------------------------------------------------
+                         required time                         -2.569    
+                         arrival time                           2.586    
+  -------------------------------------------------------------------
+                         slack                                  0.017    
+
+Slack (MET) :             0.017ns  (arrival time - required time)
+  Source:                 DUAL.LANE[1].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/ALIGN_BLK/ALIGN_SHIFT/ALIGN_Z_D/MUX_LOOP[2].DEL_Z_D/i_pipe/opt_has_pipe.first_q_reg[0]/C
+                            (rising edge-triggered cell FDRE clocked by core_clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            DUAL.LANE[1].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/ALIGN_BLK/ZERO_DEL/i_pipe/opt_has_pipe.first_q_reg[0]/D
+                            (rising edge-triggered cell FDRE clocked by core_clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             core_clk
+  Path Type:              Hold (Min at Slow Process Corner)
+  Requirement:            0.000ns  (core_clk rise@0.000ns - core_clk rise@0.000ns)
+  Data Path Delay:        0.188ns  (logic 0.058ns (30.851%)  route 0.130ns (69.149%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.111ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.671ns
+    Source Clock Delay      (SCD):    2.351ns
+    Clock Pessimism Removal (CPR):    0.209ns
+  Clock Net Delay (Source):      2.351ns (routing 1.635ns, distribution 0.716ns)
+  Clock Net Delay (Destination): 2.671ns (routing 1.797ns, distribution 0.874ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock core_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+    X1Y4 (CLOCK_ROOT)    net (fo=2382, unset)         2.351     2.351    DUAL.LANE[1].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/ALIGN_BLK/ALIGN_SHIFT/ALIGN_Z_D/MUX_LOOP[2].DEL_Z_D/i_pipe/aclk
+    SLICE_X48Y308        FDRE                                         r  DUAL.LANE[1].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/ALIGN_BLK/ALIGN_SHIFT/ALIGN_Z_D/MUX_LOOP[2].DEL_Z_D/i_pipe/opt_has_pipe.first_q_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X48Y308        FDRE (Prop_CFF_SLICEL_C_Q)
+                                                      0.058     2.409 r  DUAL.LANE[1].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/ALIGN_BLK/ALIGN_SHIFT/ALIGN_Z_D/MUX_LOOP[2].DEL_Z_D/i_pipe/opt_has_pipe.first_q_reg[0]/Q
+                         net (fo=2, routed)           0.130     2.539    DUAL.LANE[1].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/ALIGN_BLK/ZERO_DEL/i_pipe/zeros_add
+    SLICE_X49Y308        FDRE                                         r  DUAL.LANE[1].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/ALIGN_BLK/ZERO_DEL/i_pipe/opt_has_pipe.first_q_reg[0]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock core_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+    X1Y4 (CLOCK_ROOT)    net (fo=2382, unset)         2.671     2.671    DUAL.LANE[1].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/ALIGN_BLK/ZERO_DEL/i_pipe/aclk
+    SLICE_X49Y308        FDRE                                         r  DUAL.LANE[1].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/ALIGN_BLK/ZERO_DEL/i_pipe/opt_has_pipe.first_q_reg[0]/C
+                         clock pessimism             -0.209     2.462    
+    SLICE_X49Y308        FDRE (Hold_FFF_SLICEM_C_D)
+                                                      0.060     2.522    DUAL.LANE[1].scale/fp_add/U0/i_synth/ADDSUB_OP.ADDSUB/SPEED_OP.LOGIC.OP/ALIGN_BLK/ZERO_DEL/i_pipe/opt_has_pipe.first_q_reg[0]
+  -------------------------------------------------------------------
+                         required time                         -2.522    
+                         arrival time                           2.539    
+  -------------------------------------------------------------------
+                         slack                                  0.017    
+
+
+
+

@@ -1,0 +1,39 @@
+{
+  "status": "LOCAL_TRANSPORT_REGRESSION_AND_AARCH64_BUILD_PASS",
+  "local_test_repeats": 3,
+  "cases_per_repeat": 12,
+  "error_paths_per_repeat": 4,
+  "rows_checked": [
+    40,
+    48,
+    96
+  ],
+  "example_48_one_row_chunk_thread_starts": {
+    "baseline": 95,
+    "candidate": 2
+  },
+  "board_executions": 0,
+  "verified_physical_speedup_ms": null,
+  "sources": {
+    "ports/layer15_fpga_shard_transport_r2/shard_board_pipeline.hpp": "2946842211cdfeb7ee7e68e55f653a490505304527215c3e88f521ae118a968b",
+    "ports/layer15_fpga_shard_transport_r2/test_board_pipeline.cpp": "7a5aaad2e1af262d91a7a1fece6a734ae2d29fbc7d99e8d4c75a76bb4dda1216",
+    "ports/layer15_fpga_shard_transport_r2/zcu102_shard_exchange.cpp": "f0611ee0f3aa162213dadc631e8fda041e7c313ed0203ea1e46213c224d8ecad",
+    "ports/layer15_fpga_shard_full_r1/review_transport_window.py": "27a5d1b335c5d1e7e89106a7c5a22084b590caa5ee52df0b64dae48f415323cd",
+    "ports/layer15_fpga_shard_full_r1/shard_link_pipeline.hpp": "e45b51f136b76adc2e04d71e22bb9dfcb3ed8bcc99a4d889a361c3594c82b14c",
+    "ports/layer15_fpga_shard_full_r1/linux_shard_link.hpp": "a78613551d9cb48dbae9638a9155faaa41c1288c727797935271b87897526cca",
+    "ports/layer15_fpga_shard_full_r1/shard_wire.hpp": "ec49c9dcc71da65b5735edea4b6b61528b75da1c381c53547a1eed15c6d92060",
+    "ports/layer15_fpga_shard_full_r1/shard_dma.hpp": "01601d4f2bb842b943e474e2170a3b0e0507e239ddf692e7a0b4d3ceaa32e3c8"
+  },
+  "test_log": {
+    "path": "runs/layer15_shard_transport_workers_r3/test.log",
+    "sha256": "baa7894dc7ab04a3e72299adc3c3344addb73dfaf316c7b3c98b86bd7c3a8bca"
+  },
+  "aarch64_static_elf": {
+    "path": "runs/layer15_shard_transport_workers_r2/zcu102_shard_exchange.elf",
+    "sha256": "6cb9c6fe5064c00e263cb42e10a288b4f74d0eb319db8c14b8834c8af8bd92d1"
+  },
+  "compile_setup_failure": {
+    "path": "runs/layer15_shard_transport_workers_r1/compile.log",
+    "sha256": "9af427a50471ed0ae7f67e1d3dccf5138d6c48d6f5cac8c31d157f51130be297"
+  }
+}

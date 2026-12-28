@@ -1,0 +1,41 @@
+{
+  "status": "OPERAND_BEATS_ARRAY_NATIVE_PASS",
+  "variant": "queued",
+  "revision": 18,
+  "phases": [
+    {
+      "returncode": 0,
+      "elapsed_s": 29.063,
+      "minimum": {
+        "available_physical": 6029791232,
+        "available_commit": 36360941568,
+        "memory_load_pct": 55
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    },
+    {
+      "returncode": 0,
+      "elapsed_s": 32.078,
+      "minimum": {
+        "available_physical": 7122108416,
+        "available_commit": 37432455168,
+        "memory_load_pct": 55
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    }
+  ],
+  "accepted_contexts": 40,
+  "completed_contexts": 37,
+  "reset_cancelled_contexts": 3,
+  "packets": 296,
+  "checked_dots": 35520,
+  "unit_fixture_cycles": 2481,
+  "same_R15_unit_cycles": false,
+  "trace_sha256": "b62ca6fc39d4b5c7d48f89e7e1f57e69d9baf557039b7eef107a670ead6f26c7"
+}

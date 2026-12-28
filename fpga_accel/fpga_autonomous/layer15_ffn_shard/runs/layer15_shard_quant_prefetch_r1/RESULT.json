@@ -1,0 +1,38 @@
+{
+  "status": "SHARD_QUANT_PREFETCH_FP32_SCALE_Q8_PASS",
+  "groups": 704,
+  "q8_codes": 22528,
+  "bitwise_fp32_scales": 704,
+  "cycles": [
+    59,
+    59
+  ],
+  "phases": [
+    {
+      "returncode": 0,
+      "elapsed_s": 17.047,
+      "minimum": {
+        "available_physical": 4911927296,
+        "available_commit": 36241301504,
+        "memory_load_pct": 67
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    },
+    {
+      "returncode": 0,
+      "elapsed_s": 12.047,
+      "minimum": {
+        "available_physical": 4803563520,
+        "available_commit": 36007477248,
+        "memory_load_pct": 69
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "status": "STATIC_FP32_2018_HLS_NATIVE_RTL_GENERATED",
+  "phases": {
+    "ipgen": {
+      "returncode": 0,
+      "elapsed_s": 13.047,
+      "minimum": {
+        "available_physical": 5907632128,
+        "available_commit": 34825846784,
+        "memory_load_pct": 63
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    },
+    "C_simulation_reference": {
+      "passed_records": 4096,
+      "scalar_values": 8192
+    }
+  },
+  "HLS_timing_estimated_ns": 3.333,
+  "HLS_initiation_interval": 1,
+  "HLS_estimated_pair_resources": {
+    "BRAM18": 0,
+    "DSP": 4,
+    "FF": 4437,
+    "LUT": 4656
+  },
+  "RTL_initialization": "Archived source C simulation passed. HLS wrapper instrumentation failed after successful RTL generation. Regenerated arithmetic IP directly for the independent connected Vivado simulation.",
+  "rtl": {
+    "fp_pair_unit.v": "a863b3b752e20597afb1a1bb313035fd19d98d403f2167b10f51cb01a6f5cb38",
+    "fp_pair_unit_ap_fadd_8_no_dsp_32.vhd": "907ba634d65933725ed8d03b861e76d25dd47abfe81c5cf12d58e37fcb912a5c",
+    "fp_pair_unit_ap_fadd_8_no_dsp_32_ip.tcl": "66f9f917868d4487fa2aab992d3a7a0c84454dabce334fd53dbf6a3d23e6a602",
+    "fp_pair_unit_ap_fmul_4_med_dsp_32.vhd": "494362daaf0a08e25e1a62b73226fd99dbfd3984dd1ca81ea7a23f3eb63d70e6",
+    "fp_pair_unit_ap_fmul_4_med_dsp_32_ip.tcl": "2a48cbf875bb1de37316f438af38eb0d6378c0188e41deddf8707190fc8c54a4",
+    "fp_pair_unit_ap_sitofp_4_no_dsp_32.vhd": "05c0679823cec4d68f6bc66cdbca8bbe21ada5d414348f8687e3c41613939a5c",
+    "fp_pair_unit_ap_sitofp_4_no_dsp_32_ip.tcl": "c7cea2b555a999014a88d77832429d25085b36b1b282414ea6c20b43b0f064b5",
+    "fp_pair_unit_faddbkb.v": "25b4fd26abad908db6e42691d54e594e862b4fcfbd0059d133370c8fcadaf460",
+    "fp_pair_unit_fmulcud.v": "66469368c9795f9aa5a77509cb84764b5126605a07441f52263d6fad5c2a79bd",
+    "fp_pair_unit_sitodEe.v": "c9087ab716973ed9de7a63d982f9e6a569fe77926ac4827bf8dbe2a9a3d047a3"
+  }
+}

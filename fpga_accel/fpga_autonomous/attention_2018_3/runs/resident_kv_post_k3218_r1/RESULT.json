@@ -1,0 +1,142 @@
+{
+  "status": "RESIDENT_KV_POST_K32_NATIVE_HEAD_PASS",
+  "arms": {
+    "resident_k": {
+      "cycles": 14798,
+      "result_sha256": "d243efdb25c9eb5437ffd600b628edbab4021a3983991673928774e67d494719"
+    },
+    "resident_kv": {
+      "cycles": 11473,
+      "result_sha256": "5304ed8450a2f5e8d2b34dee7f813c8b66abcae673f7f42d274ed12323f32470"
+    }
+  },
+  "measures": {
+    "queries": [
+      {
+        "owner": "02ff441a907fff3880000000020000000000400040560e6",
+        "tag": 65520,
+        "groups": 4,
+        "final_packets": 160,
+        "QK_header": 295,
+        "begin": 582,
+        "done": 1390
+      },
+      {
+        "owner": "02ff441a907fff3880000200020005000000400040560e6",
+        "tag": 65521,
+        "groups": 4,
+        "final_packets": 160,
+        "QK_header": 1407,
+        "begin": 1430,
+        "done": 2238
+      },
+      {
+        "owner": "02ff441a907fff388000040002000a000000400040560e6",
+        "tag": 65522,
+        "groups": 4,
+        "final_packets": 160,
+        "QK_header": 2255,
+        "begin": 2278,
+        "done": 3086
+      },
+      {
+        "owner": "02ff441a907fff388000060002000f000000400040560e6",
+        "tag": 65523,
+        "groups": 4,
+        "final_packets": 160,
+        "QK_header": 3103,
+        "begin": 3126,
+        "done": 3934
+      },
+      {
+        "owner": "02ff441a907fff3880000800020014000000400040560e6",
+        "tag": 65524,
+        "groups": 4,
+        "final_packets": 160,
+        "QK_header": 3951,
+        "begin": 3974,
+        "done": 4782
+      },
+      {
+        "owner": "02ff441a907fff3880000a00020019000000400040560e6",
+        "tag": 65525,
+        "groups": 4,
+        "final_packets": 160,
+        "QK_header": 4799,
+        "begin": 4822,
+        "done": 5630
+      },
+      {
+        "owner": "02ff441a907fff3880000c0002001e000000400040560e6",
+        "tag": 65526,
+        "groups": 4,
+        "final_packets": 160,
+        "QK_header": 5647,
+        "begin": 5670,
+        "done": 6478
+      },
+      {
+        "owner": "02ff441a907fff3880000e00020023000000400040560e6",
+        "tag": 65527,
+        "groups": 4,
+        "final_packets": 160,
+        "QK_header": 6495,
+        "begin": 6518,
+        "done": 7326
+      },
+      {
+        "owner": "02ff441a907fff3880001000020028000000400040560e6",
+        "tag": 65528,
+        "groups": 4,
+        "final_packets": 160,
+        "QK_header": 7343,
+        "begin": 7366,
+        "done": 8174
+      },
+      {
+        "owner": "02ff441a907fff388000120002002d000000400040560e6",
+        "tag": 65529,
+        "groups": 4,
+        "final_packets": 160,
+        "QK_header": 8191,
+        "begin": 8214,
+        "done": 9022
+      },
+      {
+        "owner": "02ff441a907fff3880001400020032000000400040560e6",
+        "tag": 65530,
+        "groups": 4,
+        "final_packets": 160,
+        "QK_header": 9039,
+        "begin": 9062,
+        "done": 9870
+      },
+      {
+        "owner": "02ff441a907fff3880001600020037000000400040560e6",
+        "tag": 65531,
+        "groups": 4,
+        "final_packets": 160,
+        "QK_header": 9887,
+        "begin": 9910,
+        "done": 10718
+      },
+      {
+        "owner": "02ff441a907fff388000180002003c000000400040460e6",
+        "tag": 65532,
+        "groups": 4,
+        "final_packets": 128,
+        "QK_header": 10735,
+        "begin": 10754,
+        "done": 11490
+      }
+    ],
+    "cycles": 11473,
+    "V_writes": 256,
+    "group_grants": 52,
+    "physical_read_cycles": 416,
+    "physical_68bit_words_checked": 19968,
+    "final_packets": 2048,
+    "original_numeric_and_identity_channels_exact": true,
+    "original_V_staging_words_removed": 3328
+  }
+}

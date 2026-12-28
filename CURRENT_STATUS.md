@@ -1,5 +1,7 @@
 # 当前工作状态与接续入口
 
+- [x] **NX 与 ZCU102 工程归档补齐**。第 15 层分片收录本机 Vivado 2018.3 源码、物理报告、原始 NX 计时与重算程序。视觉注意力收录共享算术、操作数银行与常驻 K/V 对照。继续核查请见[工程指南](docs/ENGINEERING_GUIDE_CN.md#33-本机硬件研究归档)，先运行 `python3 -B fpga_accel/fpga_autonomous/layer15_ffn_shard/verify_host.py`。真实夹具、双板端到端延迟和总能耗仍需原授权环境。
+
 - [x] 2026-10-10 **有序三槽位关系保持学生完成，Prompt 敏感性门失败，状态 `VSR_ORDERED_PAIR_STUDENT_NOT_ESTABLISHED`**：
   在 VSR zero-shot train 的按图内部划分上，冻结三种子、15 epoch、原损失/优化器/教师/门槛，
   唯一改动是把上次失败的均值查询替换为词序敏感的三槽位有界配对打分器

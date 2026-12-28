@@ -1,0 +1,541 @@
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+-----------------------------------------------------------------------------------------
+| Tool Version      : Vivado v.2018.3 (win64) Build 2405991 Thu Dec  6 23:38:27 MST 2018
+| Date              : Thu Dec 10 22:53:14 2026
+| Design            : fp_pair_unit
+| Device            : xczu9eg-ffvb1156
+| Speed File        : -2  PRODUCTION 1.23 10-29-2018
+| Temperature Grade : E
+-----------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (MET) :             3.020ns  (required time - arrival time)
+  Source:                 fp_pair_unit_fmulcud_U3/din1_buf1_reg[0]/C
+                            (rising edge-triggered cell FDRE clocked by core_clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][30]/D
+                            (rising edge-triggered cell FDRE clocked by core_clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             core_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            5.000ns  (core_clk rise@5.000ns - core_clk rise@0.000ns)
+  Data Path Delay:        1.970ns  (logic 0.983ns (49.898%)  route 0.987ns (50.102%))
+  Logic Levels:           9  (CARRY8=6 LUT2=2 LUT3=1)
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock core_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=3976, unset)         0.000     0.000    fp_pair_unit_fmulcud_U3/ap_clk
+                         FDRE                                         r  fp_pair_unit_fmulcud_U3/din1_buf1_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.079     0.079 r  fp_pair_unit_fmulcud_U3/din1_buf1_reg[0]/Q
+                         net (fo=15, unplaced)        0.222     0.301    fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/B[0]
+                         LUT2 (Prop_LUT2_I1_O)        0.069     0.370 r  fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.ppgen[1].carrychain[0].ppadd.b_is_even.stageLSB.ma0/O
+                         net (fo=1, unplaced)         0.272     0.642    fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/ma_sig
+                         CARRY8 (Prop_CARRY8_DI[0]_CO[7])
+                                                      0.138     0.780 r  fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.ppgen[1].carrychain[0].ppadd.b_is_even.stageLSB.muxcy00_CARRY4_CARRY8/CO[7]
+                         net (fo=1, unplaced)         0.005     0.785    fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/pp_cout[1]_7
+                         CARRY8 (Prop_CARRY8_CI_O[0])
+                                                      0.056     0.841 r  fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.ppgen[1].carrychain[8].ppadd.b_is_even.stageN.muxcy0_CARRY4_CARRY8/O[0]
+                         net (fo=2, unplaced)         0.225     1.066    fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.ppgen[1].carrychain[8].ppadd.b_is_even.stageN.xorcy0__0
+                         LUT3 (Prop_LUT3_I2_O)        0.035     1.101 r  fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out[0][18]_i_18/O
+                         net (fo=1, unplaced)         0.016     1.117    fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out[0][18]_i_18_n_0
+                         CARRY8 (Prop_CARRY8_S[0]_CO[7])
+                                                      0.197     1.314 r  fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][18]_i_2/CO[7]
+                         net (fo=1, unplaced)         0.005     1.319    fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][18]_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[5])
+                                                      0.116     1.435 r  fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][26]_i_2/O[5]
+                         net (fo=2, unplaced)         0.195     1.630    fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/plusOp0[19]
+                         LUT2 (Prop_LUT2_I0_O)        0.050     1.680 r  fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out[0][26]_i_7/O
+                         net (fo=1, unplaced)         0.016     1.696    fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out[0][26]_i_7_n_0
+                         CARRY8 (Prop_CARRY8_S[3]_CO[7])
+                                                      0.161     1.857 r  fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][26]_i_1/CO[7]
+                         net (fo=1, unplaced)         0.005     1.862    fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][26]_i_1_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[3])
+                                                      0.082     1.944 r  fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][30]_i_1/O[3]
+                         net (fo=1, unplaced)         0.026     1.970    fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/plusOp[27]
+                         FDRE                                         r  fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][30]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock core_clk rise edge)
+                                                      5.000     5.000 r  
+                                                      0.000     5.000 r  ap_clk (IN)
+                         net (fo=3976, unset)         0.000     5.000    fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/CLK
+                         FDRE                                         r  fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][30]/C
+                         clock pessimism              0.000     5.000    
+                         clock uncertainty           -0.035     4.965    
+                         FDRE (Setup_FDRE_C_D)        0.025     4.990    fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][30]
+  -------------------------------------------------------------------
+                         required time                          4.990    
+                         arrival time                          -1.970    
+  -------------------------------------------------------------------
+                         slack                                  3.020    
+
+Slack (MET) :             3.020ns  (required time - arrival time)
+  Source:                 fp_pair_unit_fmulcud_U4/din1_buf1_reg[0]/C
+                            (rising edge-triggered cell FDRE clocked by core_clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][30]/D
+                            (rising edge-triggered cell FDRE clocked by core_clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             core_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            5.000ns  (core_clk rise@5.000ns - core_clk rise@0.000ns)
+  Data Path Delay:        1.970ns  (logic 0.983ns (49.898%)  route 0.987ns (50.102%))
+  Logic Levels:           9  (CARRY8=6 LUT2=2 LUT3=1)
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock core_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=3976, unset)         0.000     0.000    fp_pair_unit_fmulcud_U4/ap_clk
+                         FDRE                                         r  fp_pair_unit_fmulcud_U4/din1_buf1_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.079     0.079 r  fp_pair_unit_fmulcud_U4/din1_buf1_reg[0]/Q
+                         net (fo=15, unplaced)        0.222     0.301    fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/B[0]
+                         LUT2 (Prop_LUT2_I1_O)        0.069     0.370 r  fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.ppgen[1].carrychain[0].ppadd.b_is_even.stageLSB.ma0/O
+                         net (fo=1, unplaced)         0.272     0.642    fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/ma_sig
+                         CARRY8 (Prop_CARRY8_DI[0]_CO[7])
+                                                      0.138     0.780 r  fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.ppgen[1].carrychain[0].ppadd.b_is_even.stageLSB.muxcy00_CARRY4_CARRY8/CO[7]
+                         net (fo=1, unplaced)         0.005     0.785    fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/pp_cout[1]_7
+                         CARRY8 (Prop_CARRY8_CI_O[0])
+                                                      0.056     0.841 r  fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.ppgen[1].carrychain[8].ppadd.b_is_even.stageN.muxcy0_CARRY4_CARRY8/O[0]
+                         net (fo=2, unplaced)         0.225     1.066    fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.ppgen[1].carrychain[8].ppadd.b_is_even.stageN.xorcy0__0
+                         LUT3 (Prop_LUT3_I2_O)        0.035     1.101 r  fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out[0][18]_i_18/O
+                         net (fo=1, unplaced)         0.016     1.117    fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out[0][18]_i_18_n_0
+                         CARRY8 (Prop_CARRY8_S[0]_CO[7])
+                                                      0.197     1.314 r  fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][18]_i_2/CO[7]
+                         net (fo=1, unplaced)         0.005     1.319    fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][18]_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[5])
+                                                      0.116     1.435 r  fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][26]_i_2/O[5]
+                         net (fo=2, unplaced)         0.195     1.630    fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/plusOp0[19]
+                         LUT2 (Prop_LUT2_I0_O)        0.050     1.680 r  fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out[0][26]_i_7/O
+                         net (fo=1, unplaced)         0.016     1.696    fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out[0][26]_i_7_n_0
+                         CARRY8 (Prop_CARRY8_S[3]_CO[7])
+                                                      0.161     1.857 r  fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][26]_i_1/CO[7]
+                         net (fo=1, unplaced)         0.005     1.862    fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][26]_i_1_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[3])
+                                                      0.082     1.944 r  fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][30]_i_1/O[3]
+                         net (fo=1, unplaced)         0.026     1.970    fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/plusOp[27]
+                         FDRE                                         r  fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][30]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock core_clk rise edge)
+                                                      5.000     5.000 r  
+                                                      0.000     5.000 r  ap_clk (IN)
+                         net (fo=3976, unset)         0.000     5.000    fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/CLK
+                         FDRE                                         r  fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][30]/C
+                         clock pessimism              0.000     5.000    
+                         clock uncertainty           -0.035     4.965    
+                         FDRE (Setup_FDRE_C_D)        0.025     4.990    fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][30]
+  -------------------------------------------------------------------
+                         required time                          4.990    
+                         arrival time                          -1.970    
+  -------------------------------------------------------------------
+                         slack                                  3.020    
+
+Slack (MET) :             3.027ns  (required time - arrival time)
+  Source:                 fp_pair_unit_fmulcud_U3/din1_buf1_reg[0]/C
+                            (rising edge-triggered cell FDRE clocked by core_clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][28]/D
+                            (rising edge-triggered cell FDRE clocked by core_clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             core_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            5.000ns  (core_clk rise@5.000ns - core_clk rise@0.000ns)
+  Data Path Delay:        1.963ns  (logic 0.977ns (49.771%)  route 0.986ns (50.229%))
+  Logic Levels:           9  (CARRY8=6 LUT2=2 LUT3=1)
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock core_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=3976, unset)         0.000     0.000    fp_pair_unit_fmulcud_U3/ap_clk
+                         FDRE                                         r  fp_pair_unit_fmulcud_U3/din1_buf1_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.079     0.079 r  fp_pair_unit_fmulcud_U3/din1_buf1_reg[0]/Q
+                         net (fo=15, unplaced)        0.222     0.301    fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/B[0]
+                         LUT2 (Prop_LUT2_I1_O)        0.069     0.370 r  fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.ppgen[1].carrychain[0].ppadd.b_is_even.stageLSB.ma0/O
+                         net (fo=1, unplaced)         0.272     0.642    fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/ma_sig
+                         CARRY8 (Prop_CARRY8_DI[0]_CO[7])
+                                                      0.138     0.780 r  fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.ppgen[1].carrychain[0].ppadd.b_is_even.stageLSB.muxcy00_CARRY4_CARRY8/CO[7]
+                         net (fo=1, unplaced)         0.005     0.785    fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/pp_cout[1]_7
+                         CARRY8 (Prop_CARRY8_CI_O[0])
+                                                      0.056     0.841 r  fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.ppgen[1].carrychain[8].ppadd.b_is_even.stageN.muxcy0_CARRY4_CARRY8/O[0]
+                         net (fo=2, unplaced)         0.225     1.066    fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.ppgen[1].carrychain[8].ppadd.b_is_even.stageN.xorcy0__0
+                         LUT3 (Prop_LUT3_I2_O)        0.035     1.101 r  fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out[0][18]_i_18/O
+                         net (fo=1, unplaced)         0.016     1.117    fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out[0][18]_i_18_n_0
+                         CARRY8 (Prop_CARRY8_S[0]_CO[7])
+                                                      0.197     1.314 r  fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][18]_i_2/CO[7]
+                         net (fo=1, unplaced)         0.005     1.319    fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][18]_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[5])
+                                                      0.116     1.435 r  fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][26]_i_2/O[5]
+                         net (fo=2, unplaced)         0.195     1.630    fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/plusOp0[19]
+                         LUT2 (Prop_LUT2_I0_O)        0.050     1.680 r  fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out[0][26]_i_7/O
+                         net (fo=1, unplaced)         0.016     1.696    fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out[0][26]_i_7_n_0
+                         CARRY8 (Prop_CARRY8_S[3]_CO[7])
+                                                      0.161     1.857 r  fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][26]_i_1/CO[7]
+                         net (fo=1, unplaced)         0.005     1.862    fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][26]_i_1_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[1])
+                                                      0.076     1.938 r  fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][30]_i_1/O[1]
+                         net (fo=1, unplaced)         0.025     1.963    fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/plusOp[25]
+                         FDRE                                         r  fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][28]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock core_clk rise edge)
+                                                      5.000     5.000 r  
+                                                      0.000     5.000 r  ap_clk (IN)
+                         net (fo=3976, unset)         0.000     5.000    fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/CLK
+                         FDRE                                         r  fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][28]/C
+                         clock pessimism              0.000     5.000    
+                         clock uncertainty           -0.035     4.965    
+                         FDRE (Setup_FDRE_C_D)        0.025     4.990    fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][28]
+  -------------------------------------------------------------------
+                         required time                          4.990    
+                         arrival time                          -1.963    
+  -------------------------------------------------------------------
+                         slack                                  3.027    
+
+Slack (MET) :             3.027ns  (required time - arrival time)
+  Source:                 fp_pair_unit_fmulcud_U4/din1_buf1_reg[0]/C
+                            (rising edge-triggered cell FDRE clocked by core_clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][28]/D
+                            (rising edge-triggered cell FDRE clocked by core_clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             core_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            5.000ns  (core_clk rise@5.000ns - core_clk rise@0.000ns)
+  Data Path Delay:        1.963ns  (logic 0.977ns (49.771%)  route 0.986ns (50.229%))
+  Logic Levels:           9  (CARRY8=6 LUT2=2 LUT3=1)
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock core_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=3976, unset)         0.000     0.000    fp_pair_unit_fmulcud_U4/ap_clk
+                         FDRE                                         r  fp_pair_unit_fmulcud_U4/din1_buf1_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.079     0.079 r  fp_pair_unit_fmulcud_U4/din1_buf1_reg[0]/Q
+                         net (fo=15, unplaced)        0.222     0.301    fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/B[0]
+                         LUT2 (Prop_LUT2_I1_O)        0.069     0.370 r  fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.ppgen[1].carrychain[0].ppadd.b_is_even.stageLSB.ma0/O
+                         net (fo=1, unplaced)         0.272     0.642    fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/ma_sig
+                         CARRY8 (Prop_CARRY8_DI[0]_CO[7])
+                                                      0.138     0.780 r  fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.ppgen[1].carrychain[0].ppadd.b_is_even.stageLSB.muxcy00_CARRY4_CARRY8/CO[7]
+                         net (fo=1, unplaced)         0.005     0.785    fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/pp_cout[1]_7
+                         CARRY8 (Prop_CARRY8_CI_O[0])
+                                                      0.056     0.841 r  fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.ppgen[1].carrychain[8].ppadd.b_is_even.stageN.muxcy0_CARRY4_CARRY8/O[0]
+                         net (fo=2, unplaced)         0.225     1.066    fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.ppgen[1].carrychain[8].ppadd.b_is_even.stageN.xorcy0__0
+                         LUT3 (Prop_LUT3_I2_O)        0.035     1.101 r  fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out[0][18]_i_18/O
+                         net (fo=1, unplaced)         0.016     1.117    fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out[0][18]_i_18_n_0
+                         CARRY8 (Prop_CARRY8_S[0]_CO[7])
+                                                      0.197     1.314 r  fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][18]_i_2/CO[7]
+                         net (fo=1, unplaced)         0.005     1.319    fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][18]_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[5])
+                                                      0.116     1.435 r  fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][26]_i_2/O[5]
+                         net (fo=2, unplaced)         0.195     1.630    fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/plusOp0[19]
+                         LUT2 (Prop_LUT2_I0_O)        0.050     1.680 r  fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out[0][26]_i_7/O
+                         net (fo=1, unplaced)         0.016     1.696    fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out[0][26]_i_7_n_0
+                         CARRY8 (Prop_CARRY8_S[3]_CO[7])
+                                                      0.161     1.857 r  fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][26]_i_1/CO[7]
+                         net (fo=1, unplaced)         0.005     1.862    fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][26]_i_1_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[1])
+                                                      0.076     1.938 r  fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][30]_i_1/O[1]
+                         net (fo=1, unplaced)         0.025     1.963    fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/plusOp[25]
+                         FDRE                                         r  fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][28]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock core_clk rise edge)
+                                                      5.000     5.000 r  
+                                                      0.000     5.000 r  ap_clk (IN)
+                         net (fo=3976, unset)         0.000     5.000    fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/CLK
+                         FDRE                                         r  fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][28]/C
+                         clock pessimism              0.000     5.000    
+                         clock uncertainty           -0.035     4.965    
+                         FDRE (Setup_FDRE_C_D)        0.025     4.990    fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][28]
+  -------------------------------------------------------------------
+                         required time                          4.990    
+                         arrival time                          -1.963    
+  -------------------------------------------------------------------
+                         slack                                  3.027    
+
+Slack (MET) :             3.035ns  (required time - arrival time)
+  Source:                 fp_pair_unit_fmulcud_U3/din1_buf1_reg[0]/C
+                            (rising edge-triggered cell FDRE clocked by core_clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][29]/D
+                            (rising edge-triggered cell FDRE clocked by core_clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             core_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            5.000ns  (core_clk rise@5.000ns - core_clk rise@0.000ns)
+  Data Path Delay:        1.955ns  (logic 0.968ns (49.514%)  route 0.987ns (50.486%))
+  Logic Levels:           9  (CARRY8=6 LUT2=2 LUT3=1)
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock core_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=3976, unset)         0.000     0.000    fp_pair_unit_fmulcud_U3/ap_clk
+                         FDRE                                         r  fp_pair_unit_fmulcud_U3/din1_buf1_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.079     0.079 r  fp_pair_unit_fmulcud_U3/din1_buf1_reg[0]/Q
+                         net (fo=15, unplaced)        0.222     0.301    fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/B[0]
+                         LUT2 (Prop_LUT2_I1_O)        0.069     0.370 r  fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.ppgen[1].carrychain[0].ppadd.b_is_even.stageLSB.ma0/O
+                         net (fo=1, unplaced)         0.272     0.642    fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/ma_sig
+                         CARRY8 (Prop_CARRY8_DI[0]_CO[7])
+                                                      0.138     0.780 r  fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.ppgen[1].carrychain[0].ppadd.b_is_even.stageLSB.muxcy00_CARRY4_CARRY8/CO[7]
+                         net (fo=1, unplaced)         0.005     0.785    fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/pp_cout[1]_7
+                         CARRY8 (Prop_CARRY8_CI_O[0])
+                                                      0.056     0.841 r  fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.ppgen[1].carrychain[8].ppadd.b_is_even.stageN.muxcy0_CARRY4_CARRY8/O[0]
+                         net (fo=2, unplaced)         0.225     1.066    fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.ppgen[1].carrychain[8].ppadd.b_is_even.stageN.xorcy0__0
+                         LUT3 (Prop_LUT3_I2_O)        0.035     1.101 r  fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out[0][18]_i_18/O
+                         net (fo=1, unplaced)         0.016     1.117    fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out[0][18]_i_18_n_0
+                         CARRY8 (Prop_CARRY8_S[0]_CO[7])
+                                                      0.197     1.314 r  fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][18]_i_2/CO[7]
+                         net (fo=1, unplaced)         0.005     1.319    fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][18]_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[5])
+                                                      0.116     1.435 r  fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][26]_i_2/O[5]
+                         net (fo=2, unplaced)         0.195     1.630    fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/plusOp0[19]
+                         LUT2 (Prop_LUT2_I0_O)        0.050     1.680 r  fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out[0][26]_i_7/O
+                         net (fo=1, unplaced)         0.016     1.696    fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out[0][26]_i_7_n_0
+                         CARRY8 (Prop_CARRY8_S[3]_CO[7])
+                                                      0.161     1.857 r  fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][26]_i_1/CO[7]
+                         net (fo=1, unplaced)         0.005     1.862    fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][26]_i_1_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[2])
+                                                      0.067     1.929 r  fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][30]_i_1/O[2]
+                         net (fo=1, unplaced)         0.026     1.955    fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/plusOp[26]
+                         FDRE                                         r  fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][29]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock core_clk rise edge)
+                                                      5.000     5.000 r  
+                                                      0.000     5.000 r  ap_clk (IN)
+                         net (fo=3976, unset)         0.000     5.000    fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/CLK
+                         FDRE                                         r  fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][29]/C
+                         clock pessimism              0.000     5.000    
+                         clock uncertainty           -0.035     4.965    
+                         FDRE (Setup_FDRE_C_D)        0.025     4.990    fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][29]
+  -------------------------------------------------------------------
+                         required time                          4.990    
+                         arrival time                          -1.955    
+  -------------------------------------------------------------------
+                         slack                                  3.035    
+
+Slack (MET) :             3.035ns  (required time - arrival time)
+  Source:                 fp_pair_unit_fmulcud_U4/din1_buf1_reg[0]/C
+                            (rising edge-triggered cell FDRE clocked by core_clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][29]/D
+                            (rising edge-triggered cell FDRE clocked by core_clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             core_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            5.000ns  (core_clk rise@5.000ns - core_clk rise@0.000ns)
+  Data Path Delay:        1.955ns  (logic 0.968ns (49.514%)  route 0.987ns (50.486%))
+  Logic Levels:           9  (CARRY8=6 LUT2=2 LUT3=1)
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock core_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=3976, unset)         0.000     0.000    fp_pair_unit_fmulcud_U4/ap_clk
+                         FDRE                                         r  fp_pair_unit_fmulcud_U4/din1_buf1_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.079     0.079 r  fp_pair_unit_fmulcud_U4/din1_buf1_reg[0]/Q
+                         net (fo=15, unplaced)        0.222     0.301    fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/B[0]
+                         LUT2 (Prop_LUT2_I1_O)        0.069     0.370 r  fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.ppgen[1].carrychain[0].ppadd.b_is_even.stageLSB.ma0/O
+                         net (fo=1, unplaced)         0.272     0.642    fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/ma_sig
+                         CARRY8 (Prop_CARRY8_DI[0]_CO[7])
+                                                      0.138     0.780 r  fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.ppgen[1].carrychain[0].ppadd.b_is_even.stageLSB.muxcy00_CARRY4_CARRY8/CO[7]
+                         net (fo=1, unplaced)         0.005     0.785    fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/pp_cout[1]_7
+                         CARRY8 (Prop_CARRY8_CI_O[0])
+                                                      0.056     0.841 r  fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.ppgen[1].carrychain[8].ppadd.b_is_even.stageN.muxcy0_CARRY4_CARRY8/O[0]
+                         net (fo=2, unplaced)         0.225     1.066    fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.ppgen[1].carrychain[8].ppadd.b_is_even.stageN.xorcy0__0
+                         LUT3 (Prop_LUT3_I2_O)        0.035     1.101 r  fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out[0][18]_i_18/O
+                         net (fo=1, unplaced)         0.016     1.117    fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out[0][18]_i_18_n_0
+                         CARRY8 (Prop_CARRY8_S[0]_CO[7])
+                                                      0.197     1.314 r  fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][18]_i_2/CO[7]
+                         net (fo=1, unplaced)         0.005     1.319    fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][18]_i_2_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[5])
+                                                      0.116     1.435 r  fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][26]_i_2/O[5]
+                         net (fo=2, unplaced)         0.195     1.630    fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/plusOp0[19]
+                         LUT2 (Prop_LUT2_I0_O)        0.050     1.680 r  fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out[0][26]_i_7/O
+                         net (fo=1, unplaced)         0.016     1.696    fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out[0][26]_i_7_n_0
+                         CARRY8 (Prop_CARRY8_S[3]_CO[7])
+                                                      0.161     1.857 r  fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][26]_i_1/CO[7]
+                         net (fo=1, unplaced)         0.005     1.862    fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][26]_i_1_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[2])
+                                                      0.067     1.929 r  fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][30]_i_1/O[2]
+                         net (fo=1, unplaced)         0.026     1.955    fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/plusOp[26]
+                         FDRE                                         r  fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][29]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock core_clk rise edge)
+                                                      5.000     5.000 r  
+                                                      0.000     5.000 r  ap_clk (IN)
+                         net (fo=3976, unset)         0.000     5.000    fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/CLK
+                         FDRE                                         r  fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][29]/C
+                         clock pessimism              0.000     5.000    
+                         clock uncertainty           -0.035     4.965    
+                         FDRE (Setup_FDRE_C_D)        0.025     4.990    fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][29]
+  -------------------------------------------------------------------
+                         required time                          4.990    
+                         arrival time                          -1.955    
+  -------------------------------------------------------------------
+                         slack                                  3.035    
+
+Slack (MET) :             3.039ns  (required time - arrival time)
+  Source:                 fp_pair_unit_fmulcud_U3/din1_buf1_reg[0]/C
+                            (rising edge-triggered cell FDRE clocked by core_clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][26]/D
+                            (rising edge-triggered cell FDRE clocked by core_clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             core_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            5.000ns  (core_clk rise@5.000ns - core_clk rise@0.000ns)
+  Data Path Delay:        1.951ns  (logic 0.890ns (45.618%)  route 1.061ns (54.382%))
+  Logic Levels:           7  (CARRY8=5 LUT2=2)
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock core_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=3976, unset)         0.000     0.000    fp_pair_unit_fmulcud_U3/ap_clk
+                         FDRE                                         r  fp_pair_unit_fmulcud_U3/din1_buf1_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.079     0.079 r  fp_pair_unit_fmulcud_U3/din1_buf1_reg[0]/Q
+                         net (fo=15, unplaced)        0.222     0.301    fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/B[0]
+                         LUT2 (Prop_LUT2_I1_O)        0.069     0.370 r  fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.ppgen[1].carrychain[0].ppadd.b_is_even.stageLSB.ma0/O
+                         net (fo=1, unplaced)         0.272     0.642    fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/ma_sig
+                         CARRY8 (Prop_CARRY8_DI[0]_O[5])
+                                                      0.207     0.849 r  fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.ppgen[1].carrychain[0].ppadd.b_is_even.stageLSB.muxcy00_CARRY4_CARRY8/O[5]
+                         net (fo=2, unplaced)         0.320     1.169    fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.ppgen[1].carrychain[5].ppadd.b_is_even.stageN.xorcy0__0
+                         CARRY8 (Prop_CARRY8_DI[5]_CO[7])
+                                                      0.092     1.261 r  fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][2]_i_1/CO[7]
+                         net (fo=1, unplaced)         0.005     1.266    fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][2]_i_1_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[5])
+                                                      0.116     1.382 r  fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][18]_i_2/O[5]
+                         net (fo=2, unplaced)         0.195     1.577    fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/plusOp0[11]
+                         LUT2 (Prop_LUT2_I0_O)        0.050     1.627 r  fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out[0][18]_i_7/O
+                         net (fo=1, unplaced)         0.016     1.643    fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out[0][18]_i_7_n_0
+                         CARRY8 (Prop_CARRY8_S[3]_CO[7])
+                                                      0.161     1.804 r  fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][18]_i_1/CO[7]
+                         net (fo=1, unplaced)         0.005     1.809    fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][18]_i_1_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[7])
+                                                      0.116     1.925 r  fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][26]_i_1/O[7]
+                         net (fo=1, unplaced)         0.026     1.951    fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/plusOp[23]
+                         FDRE                                         r  fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][26]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock core_clk rise edge)
+                                                      5.000     5.000 r  
+                                                      0.000     5.000 r  ap_clk (IN)
+                         net (fo=3976, unset)         0.000     5.000    fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/CLK
+                         FDRE                                         r  fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][26]/C
+                         clock pessimism              0.000     5.000    
+                         clock uncertainty           -0.035     4.965    
+                         FDRE (Setup_FDRE_C_D)        0.025     4.990    fp_pair_unit_fmulcud_U3/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][26]
+  -------------------------------------------------------------------
+                         required time                          4.990    
+                         arrival time                          -1.951    
+  -------------------------------------------------------------------
+                         slack                                  3.039    
+
+Slack (MET) :             3.039ns  (required time - arrival time)
+  Source:                 fp_pair_unit_fmulcud_U4/din1_buf1_reg[0]/C
+                            (rising edge-triggered cell FDRE clocked by core_clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Destination:            fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][26]/D
+                            (rising edge-triggered cell FDRE clocked by core_clk  {rise@0.000ns fall@2.500ns period=5.000ns})
+  Path Group:             core_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            5.000ns  (core_clk rise@5.000ns - core_clk rise@0.000ns)
+  Data Path Delay:        1.951ns  (logic 0.890ns (45.618%)  route 1.061ns (54.382%))
+  Logic Levels:           7  (CARRY8=5 LUT2=2)
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock core_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=3976, unset)         0.000     0.000    fp_pair_unit_fmulcud_U4/ap_clk
+                         FDRE                                         r  fp_pair_unit_fmulcud_U4/din1_buf1_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+                         FDRE (Prop_FDRE_C_Q)         0.079     0.079 r  fp_pair_unit_fmulcud_U4/din1_buf1_reg[0]/Q
+                         net (fo=15, unplaced)        0.222     0.301    fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/B[0]
+                         LUT2 (Prop_LUT2_I1_O)        0.069     0.370 r  fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.ppgen[1].carrychain[0].ppadd.b_is_even.stageLSB.ma0/O
+                         net (fo=1, unplaced)         0.272     0.642    fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/ma_sig
+                         CARRY8 (Prop_CARRY8_DI[0]_O[5])
+                                                      0.207     0.849 r  fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.ppgen[1].carrychain[0].ppadd.b_is_even.stageLSB.muxcy00_CARRY4_CARRY8/O[5]
+                         net (fo=2, unplaced)         0.320     1.169    fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.ppgen[1].carrychain[5].ppadd.b_is_even.stageN.xorcy0__0
+                         CARRY8 (Prop_CARRY8_DI[5]_CO[7])
+                                                      0.092     1.261 r  fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][2]_i_1/CO[7]
+                         net (fo=1, unplaced)         0.005     1.266    fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][2]_i_1_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[5])
+                                                      0.116     1.382 r  fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][18]_i_2/O[5]
+                         net (fo=2, unplaced)         0.195     1.577    fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/plusOp0[11]
+                         LUT2 (Prop_LUT2_I0_O)        0.050     1.627 r  fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out[0][18]_i_7/O
+                         net (fo=1, unplaced)         0.016     1.643    fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out[0][18]_i_7_n_0
+                         CARRY8 (Prop_CARRY8_S[3]_CO[7])
+                                                      0.161     1.804 r  fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][18]_i_1/CO[7]
+                         net (fo=1, unplaced)         0.005     1.809    fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][18]_i_1_n_0
+                         CARRY8 (Prop_CARRY8_CI_O[7])
+                                                      0.116     1.925 r  fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][26]_i_1/O[7]
+                         net (fo=1, unplaced)         0.026     1.951    fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/plusOp[23]
+                         FDRE                                         r  fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][26]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock core_clk rise edge)
+                                                      5.000     5.000 r  
+                                                      0.000     5.000 r  ap_clk (IN)
+                         net (fo=3976, unset)         0.000     5.000    fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/CLK
+                         FDRE                                         r  fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][26]/C
+                         clock pessimism              0.000     5.000    
+                         clock uncertainty           -0.035     4.965    
+                         FDRE (Setup_FDRE_C_D)        0.025     4.990    fp_pair_unit_fmulcud_U4/fp_pair_unit_ap_fmul_4_med_dsp_32_u/U0/i_synth/MULT.OP/MULT/MULT_GEN_VARIANT.FIX_MULT/MULT/gDSP.gHYBRID.iHYBRID/one_fabric_mult.iLUT/NxM_mult.stage_2_add.stage_2_pipeline.s2_add_out_reg[0][26]
+  -------------------------------------------------------------------
+                         required time                          4.990    
+                         arrival time                          -1.951    
+  -------------------------------------------------------------------
+                         slack                                  3.039    
+
+
+
+

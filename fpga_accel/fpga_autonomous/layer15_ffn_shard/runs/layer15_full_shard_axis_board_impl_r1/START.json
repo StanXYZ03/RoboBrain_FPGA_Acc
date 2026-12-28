@@ -1,0 +1,25 @@
+{
+  "block_design": "$ARCHIVE/runs\\layer15_full_shard_axis_bd_r1",
+  "functional_proof_sha256": "89689cf89a94089c5db6c89c49460bd28ad23c54c4e6db449aa35544e9bb2618",
+  "source_sha256": {
+    "$ARCHIVE/runs\\layer15_full_shard_l64_ram_r1\\packed_mac8.sv": "7810f012e19b2bab48c75cd5829147f9eccd7383c07a08e11023cb2bacd9c2d0",
+    "$ARCHIVE/runs\\layer15_full_shard_l64_ram_r1\\resident_q8_g32_compact.sv": "4ca9dad1f05d732db7759b1e8eb34fe1815a4cf9f37e5b1575ba2d5a68d698cd",
+    "$ARCHIVE/runs\\layer15_full_shard_l64_ram_r1\\shard_swiglu.sv": "f55f1ace95938dd87b68da336993e429cae2ff0bf6411deb552664ef87ccee11",
+    "$ARCHIVE/runs\\layer15_full_shard_l64_ram_r1\\shard_quantize_g32.sv": "bac764a6f855b9cbcc42c06d473c72877521200df58c8e168a7eacc0bd3a8d13",
+    "$ARCHIVE/runs\\layer15_full_shard_l64_ram_r1\\shard_swiglu_quantized_group.sv": "008cb53c4a2fb157317fef744b134f35ad8d5b8cc49469cc25a48e566419aed1",
+    "$ARCHIVE/runs\\layer15_full_shard_l64_ram_r1\\tiled_q8_projection.sv": "56242588b2cb549212d76e5edf5b7c624943b0a2335f83d5a285b14d5911bb30",
+    "$ARCHIVE/runs\\layer15_full_shard_l64_ram_r1\\full_ffn_shard.sv": "f22710114fbccd56adb811b91fc6270bfea242a707514321f3138d49faa67a26",
+    "$ARCHIVE/runs\\layer15_full_shard_l64_ram_r1\\dual_mode_scaled_mac_r1.sv": "1ef0015bacd9a3a2d2b355e52b403316e6d1f7fd8c930de446c06c3d7e8a29c3",
+    "$ARCHIVE/runs\\layer15_full_shard_l64_ram_r1\\paired_mode_scaled_mac_r3.sv": "5f42c8cf96ac84189d3dc650219d6a0f1fa76da60962b43c135d424a1972445c",
+    "$ARCHIVE/runs\\layer15_full_shard_l64_ram_r1\\sigmoid_q24.hex": "328f57fc92cdb7bfd5642e701ea6d06364e9a2552af8af49a2c4a439cf1994e0",
+    "$ARCHIVE/runs\\layer15_full_shard_batch_axis_abi_ram_r1\\shard_axis_adapter.sv": "413f2759cd40944fe1b7c5780e02dda612b180b116052ac2aac7293e58da7f03",
+    "$ARCHIVE/runs\\layer15_full_shard_batch_axis_abi_ram_r1\\shard_dma_batch_axis.sv": "95f477ad8af1a60781f9980c7b96d219c0eb6ab2a7eac4c12ab0be3e90d4b5cf",
+    "$ARCHIVE/deliveries\\local2018_3_serialized_arithmetic_r1\\physical\\fp_pair_unit_ap_fadd_8_no_dsp_32_ip.tcl": "66f9f917868d4487fa2aab992d3a7a0c84454dabce334fd53dbf6a3d23e6a602",
+    "$ARCHIVE/deliveries\\local2018_3_serialized_arithmetic_r1\\physical\\fp_pair_unit_ap_fmul_4_med_dsp_32_ip.tcl": "2a48cbf875bb1de37316f438af38eb0d6378c0188e41deddf8707190fc8c54a4",
+    "$ARCHIVE/deliveries\\local2018_3_shared_arithmetic_proof_r1\\connected\\attention\\pv_final_reciprocal_fdiv_32ns_32ns_32_16_no_dsp_1_ip.tcl": "8834a4fb375929ac9340b87dd4cd837e7b13bb1e0e8f06ec5c3c086be37b2e5e",
+    "$ARCHIVE/ports\\layer15_fpga_shard_full_r1\\shard_stream_bd.v": "e5e26d4d6c079275b9139a62119a4095d68c9c9218947aa8faf6602f3c54b87a",
+    "$ARCHIVE/ports\\layer15_fpga_shard_full_r1\\create_zcu102_bd.tcl": "5e1893ff5086df22b54ae0266bd5a1a302bfab82c591245a4368e9f0e9b034ff"
+  },
+  "physical_tcl_sha256": "4fe46e56bdf270614e96737385ea21043bf148b50da68c00e282e9ba66dd3449",
+  "generated_tcl_sha256": "d4652b01bcedbcfb7cc750c7d284957ba163e5a2c83f8b038187f7dfecdd3bac"
+}

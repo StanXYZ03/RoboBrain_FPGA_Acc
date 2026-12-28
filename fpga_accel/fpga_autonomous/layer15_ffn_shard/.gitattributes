@@ -1,0 +1,2 @@
+# Preserve byte-level provenance across Windows and Linux checkouts.
+* -text

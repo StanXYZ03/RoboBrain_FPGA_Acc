@@ -1,0 +1,110 @@
+{
+  "status": "R18_ACTUAL_COMPLETE_CORE_SYNTHESIS_CLOSED",
+  "phases": {
+    "synthesis": {
+      "returncode": 0,
+      "elapsed_s": 3950.984,
+      "minimum": {
+        "available_physical": 298459136,
+        "available_commit": 27252957184,
+        "memory_load_pct": 58
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3",
+      "working_set_reclaim_record_sha256": "f0c48e494ca967dc5450ab721b784cf32fe3394af32436e2130043aef6439807",
+      "working_set_reclaim_attempts": 3
+    },
+    "diagnostics": {
+      "returncode": 0,
+      "elapsed_s": 294.0,
+      "minimum": {
+        "available_physical": 1718734848,
+        "available_commit": 29429133312,
+        "memory_load_pct": 58
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3",
+      "working_set_reclaim_record_sha256": "cc00170c83c289302fe61d2c3bee9e397ee04a27320fb2bb53cf595d67bec7c9",
+      "working_set_reclaim_attempts": 1
+    }
+  },
+  "mapped_checkpoint_sha256": "f757b1b2188e35391e80ef356ae7ebd868c66d4a8dcb5e9249d9a918a91fca10",
+  "native_flat_resources": {
+    "LUT": 175862.0,
+    "logic_LUT": 155272.0,
+    "LUTRAM": 20590.0,
+    "FF": 132813.0,
+    "BRAM36eq": 297.0,
+    "DSP": 1190.0
+  },
+  "R15_same_tool_baseline": {
+    "LUT": 170784,
+    "FF": 131881,
+    "BRAM36_equivalent": 633,
+    "DSP": 1190
+  },
+  "resource_delta": {
+    "LUT": 5078.0,
+    "FF": 932.0,
+    "BRAM36eq": -336.0,
+    "DSP": 0.0
+  },
+  "mapped_register_timing_ns": {
+    "max": -2.391,
+    "min": 0.033
+  },
+  "warnings": {
+    "synthesis": [
+      "CRITICAL WARNING: [Common 17-741] No write access right to the local Tcl store at 'C'. XilinxTclStore is reverted to the installation area. If you want to use local Tcl Store, please change the access right and relaunch Vivado."
+    ],
+    "diagnostics": [
+      "CRITICAL WARNING: [Common 17-741] No write access right to the local Tcl store at 'C'. XilinxTclStore is reverted to the installation area. If you want to use local Tcl Store, please change the access right and relaunch Vivado."
+    ]
+  },
+  "structure": {
+    "black_boxes": 0,
+    "latches": 0
+  },
+  "LUT_loop_violations": 0,
+  "source_sha256": {
+    "$ARCHIVE/tools\\run_operand_banking_composite_r1.py": "be3b0c3dd5195989213f4413e825b11cf2f30d0a570e890631e104b9fc3c1aa3",
+    "$ARCHIVE/ports\\vivado2018_3_r18_operand_queued_r3\\PORT_MANIFEST.json": "d9195a262d06f7d48bad56d3db402a35d29d3597bc4061325734447f6fc36186",
+    "$ARCHIVE/runs\\operand_beats_store_cost18_r3\\RESULT.json": "7b4530dd8cc26e70504bc38a77e8e7c79c0dbd258a1acaf7ffb9703d3ad72894",
+    "$ARCHIVE/reports\\r15_column_fold_composite_review_r1\\RESULT.json": "8eb8310ee0b2a280449f8caffc085576d92e3e32c96be675c4d42cdff6a3e580",
+    "$ARCHIVE/runs\\r15_column_fold_ckpt18_r1\\START.json": "112c250d5558a0bead3113b7f93b66ce92a120befee354c352105a3fb04d9e5d",
+    "$ARCHIVE/runs\\r15_column_fold_ckpt18_r1\\RESULT.json": "18aba73957867085c57909883c8fe1eb6eb1b75ac815bb55ffc90dba25211d81",
+    "$ARCHIVE/tools\\local_guard.py": "7d652bcdf62f3489a888a16ebcb216055d8c6791320e77824f2c5b216fa7d543",
+    "$ARCHIVE/tools\\local_guard_ws_r2.py": "0ca2b1b249c9a992d9e1350ea59068a554583a34456ae2ca62b15fb8de91bf01",
+    "$ARCHIVE/tools\\win_owned_job.py": "e691bd219351a4d0321e1484b0fdd9d93a60fd0820f912314df4f87e28f21b48",
+    "$ARCHIVE/runs\\operand_beats_queued_normal18_r2\\RESULT.json": "2ec5ed768d0172d2e55d328483734e9b93bd2fc8dba63e87a53433ee1f55f049",
+    "$ARCHIVE/runs\\operand_beats_queued_normal18_r2\\START.json": "a8adc67554a2b3a3958289dfa0e17e4df4272631f4c58376f86c30bda6b357fd",
+    "$ARCHIVE/runs\\operand_beats_queued_head35218_r1\\RESULT.json": "c1ee163a24d5aba8f3d9d29e79a620d141c833ca4c96472e815d8f46bc796267",
+    "$ARCHIVE/runs\\operand_beats_queued_head35218_r1\\START.json": "13039edbc0388a441ed313221b8815933963e67b16ab08857cacefe117e3c1e9",
+    "$ARCHIVE/runs\\operand_beats_queued_early_identity18_r1\\RESULT.json": "2ae84a949cf9309d8d30a9f5b421fe16c090d373bc5a4b93fd11f077371c249f",
+    "$ARCHIVE/runs\\operand_beats_queued_early_identity18_r1\\START.json": "e3fe9466837f7c6a33520c166dcd14edd802ec3519775b4c6ce50c5385380a1d",
+    "$ARCHIVE/runs\\operand_beats_queued_faults18_r1\\RESULT.json": "0d6bc85e9bf4ab76dfd6df7d664e286b5eddb4d6822fef219a0b240dec3200e1",
+    "$ARCHIVE/runs\\operand_beats_queued_faults18_r1\\START.json": "db7979d6a8f383905ba1b7b5aa75aaeb4069591b9b15cd2c081faf020ccaeaf8",
+    "$ARCHIVE/runs\\operand_beats_queued_shapes18_r1\\RESULT.json": "b9478abe3734ee2773e880fab3641f72c44ce9a124f91b381a0e1e5ca6997850",
+    "$ARCHIVE/runs\\operand_beats_queued_shapes18_r1\\START.json": "1823d0b5b76005c305fef1234ac377dd0a16c087dd00b6575e46bbafe1f576d0",
+    "$ARCHIVE/runs\\r15_column_fold_ckpt18_r1\\core_5ns.xdc": "a4c17455266a5d45c9d2c5cc7838aec86dd1eb1be8d1a0376c35102bfeca1159",
+    "$ARCHIVE/runs\\r15_column_fold_ckpt18_r1\\run_synthesis.tcl": "bac2734461672905614916fcce76784dddf7fa9a904fcd0f625af8a8320fded1",
+    "$ARCHIVE/runs\\r15_column_fold_ckpt18_r1\\run_diagnostics.tcl": "dfa81a9ad2342b90a1eb3ac4e61c2165b511f596323b03348d80e7343e51784c",
+    "$ARCHIVE/runs\\r15_column_fold_ckpt18_r1\\exp_rom.mem": "c511b1de3ddd22101c9539bb451fd6f46e864ddb7d43eab2e90980fa342f3a82"
+  },
+  "route_IO_board_model_qualified": false,
+  "reports_sha256": {
+    "control_sets.rpt": "d7ef932c2342bd4c3f1aeddfa553f613e142fcec62231bba9d1e7297852fd5fd",
+    "high_fanout.rpt": "c39300b3cf1265491b01d80c6c5df890723af385b45948c94dbf7cf0fa3e00b6",
+    "mapped_max.rpt": "7280de08204293f02b73157d27d891e41b593d0182d7a515a554e10fdfab3747",
+    "mapped_min.rpt": "41ce83716331492998ac3771e4c8cad856d0335db5f1cba81decfab253507312",
+    "synth_loops.rpt": "ebaa78035bccfd73faf1af4e521fd401d287a0d0cc62152bad2a6a50ff8e56fe",
+    "synthesis_clocks.rpt": "6c69c37bf1259f037a7496bcbaea8ebce882dbf236b6b85e7a9310222e5abe24",
+    "utilization_flat.rpt": "096514f025140dd15455b04bb935c2fdf6f62d9d58c2e10665ab135f2dbc4d59",
+    "utilization_hier.rpt": "a45653a5d03cd0ec51aaa972db2fda6da785348ae3d6db62984cefdaee5411c6"
+  },
+  "start_sha256": "5d2a96686c4b6aa0fc3140c018afdc2df6eb0255a2a3f17d8f152323ac607cfe"
+}

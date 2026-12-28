@@ -1,0 +1,12 @@
+{
+  "status": "LOCAL_BITSTREAM_HEADER_AND_RECEIPT_PASS",
+  "design": "layer15_zcu102_top;UserID=0XFFFFFFFF;Version=2018.3",
+  "device": "xczu9eg-ffvb1156-2-e",
+  "date": "2026/12/12",
+  "time": "15:29:31",
+  "bitstream_bytes": 26510903,
+  "configuration_payload_bytes": 26510780,
+  "configuration_sync_payload_offset": 80,
+  "bitstream_sha256": "cf2cf7b7e9bbf038d1fbd79958cff5ae8478f77044de1321ca9a4fecdd5538be",
+  "physical_device_programmed": false
+}

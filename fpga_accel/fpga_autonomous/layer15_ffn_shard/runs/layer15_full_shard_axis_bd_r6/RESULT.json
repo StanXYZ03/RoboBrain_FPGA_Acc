@@ -1,0 +1,34 @@
+{
+  "status": "ZCU102_DMA_BLOCK_DESIGN_VALIDATED",
+  "phase": {
+    "returncode": 0,
+    "elapsed_s": 89.14,
+    "minimum": {
+      "available_physical": 5610749952,
+      "available_commit": 37427875840,
+      "memory_load_pct": 55
+    },
+    "stop_reason": null,
+    "max_threads": 4,
+    "affinity_mask": "0xF",
+    "vivado_version": "2018.3"
+  },
+  "assignment": [
+    "/ps/Data/SEG_dma_Reg offset=0x00A0000000 range=0x0000001000",
+    "ps_clock_actual_mhz 99.990005",
+    "compute_clock_hz 199980010",
+    "dma_length_width 23",
+    "dma_s2mm_stream_bits 32",
+    "reset_external_active_high 0",
+    "reset_auxiliary_active_high 0"
+  ],
+  "batch_stream": true,
+  "overlap_feedback": true,
+  "serial_load": true,
+  "pipelined_scan": true,
+  "compute_clock_hz": 199980010.0,
+  "design_tcl_sha256": "46dc72d69cdcb06d02e549d70a94e8a88f6468da17535fc39b65c0dfcf0ef2fe",
+  "build_tcl_sha256": "cdaa2f74fcde897fb4a5baf4bc4de05ca22927ea58a3a990ac0bbf93aa22ab33",
+  "board_operations": 0,
+  "nx_fpga_e2e_measured": false
+}

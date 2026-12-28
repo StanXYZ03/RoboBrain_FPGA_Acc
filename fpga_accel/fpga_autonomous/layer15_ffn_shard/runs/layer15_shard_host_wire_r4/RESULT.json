@@ -1,0 +1,27 @@
+{
+  "status": "HOST_CODEC_REFERENCE_PASS",
+  "real_activation_rows": 2,
+  "weight_frame_bytes": 2088976,
+  "row_request_bytes": 2896,
+  "row_reply_bytes": 10264,
+  "verified_fp32_merges": 5120,
+  "rejections_verified": 6,
+  "actual_transport_measured": false,
+  "raw_cuda_abi_verified": false,
+  "nx_complement": "synthetic fixture, no NX latency or arithmetic claim",
+  "fixture_sha256": {
+    "weights.hex": "d504cc164dca92a0fe1023f2f2cfee824d3a218fbf657b63ff228665a6b605b6",
+    "input_g32.hex": "3c5450df69901c35029aa92387f98171a1686156aa7d45514759f633f8f24a8b",
+    "down_gold.hex": "e3be748c12e5a2a6521585b03bc80f4d9837d3e677b5b720f1bae0376a22d4b0"
+  },
+  "supplied_reply_check": null,
+  "output_sha256": {
+    "batch02.bin": "9495751cf856cf4da7eece799c72ac451c9cdbd6d7c5573f5d6105a625367080",
+    "golden_reply0.bin": "ef094786fe70d2be3ad624a7a25d2ffa70f19a8cc18bb994a0d3bea7b5f55c8f",
+    "golden_reply1.bin": "2a8d0d0fdd3abd4af474c71efc485840b93f269b52db9a19ff4b026f4b1558be",
+    "load.bin": "de69d29fb4a5166dd7bec7741a6b9872976e71ff69ea84f555269bb553f0325a",
+    "merged.bin": "3b82af3f838a6ae89bf22640e969fac0cf9c13bcf269b68977002f79f34308c4",
+    "row0.bin": "63835047a3e4f6cec304d49ee6b1d37be6bbc4b193119c99bf2b7849fb025cfa",
+    "row1.bin": "07c99a2254343b55620d05a0660d158ec1c682ff13d38ce73881c189a1f4d46c"
+  }
+}

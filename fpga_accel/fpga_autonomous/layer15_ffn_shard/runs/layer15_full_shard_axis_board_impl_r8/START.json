@@ -1,0 +1,42 @@
+{
+  "block_design": "$ARCHIVE/runs\\layer15_full_shard_axis_bd_r6",
+  "functional_proof_sha256": "95b94faff78972a9f154851f423a9f396337e1c25951a571b3697f984cc65851",
+  "source_sha256": {
+    "$ARCHIVE/runs\\layer15_full_shard_l64_ram_overlap_r1\\packed_mac8.sv": "7810f012e19b2bab48c75cd5829147f9eccd7383c07a08e11023cb2bacd9c2d0",
+    "$ARCHIVE/runs\\layer15_full_shard_l64_ram_overlap_r1\\shard_swiglu.sv": "4765ab70dd00a1ef1ff9d885122f73f9661aef5cc941bc4c93cd5c02210cc55d",
+    "$ARCHIVE/runs\\layer15_full_shard_l64_ram_overlap_r1\\shard_swiglu_quantized_group.sv": "008cb53c4a2fb157317fef744b134f35ad8d5b8cc49469cc25a48e566419aed1",
+    "$ARCHIVE/runs\\layer15_full_shard_l64_ram_overlap_r1\\dual_mode_scaled_mac_r1.sv": "247dceab4f61fce6508ed955f7d6a491493bb0e1b68e0e19dfdf37f15d3c454d",
+    "$ARCHIVE/runs\\layer15_full_shard_l64_ram_overlap_r1\\paired_mode_scaled_mac_r3.sv": "409d0797e679c001e68acadaead95f2828f489704ddddc2c6ab574303291ac36",
+    "$ARCHIVE/runs\\layer15_full_shard_l64_ram_overlap_r1\\sigmoid_q24.hex": "328f57fc92cdb7bfd5642e701ea6d06364e9a2552af8af49a2c4a439cf1994e0",
+    "$ARCHIVE/runs\\layer15_full_shard_batch_axis_abi_ram_r1\\shard_dma_batch_axis.sv": "95f477ad8af1a60781f9980c7b96d219c0eb6ab2a7eac4c12ab0be3e90d4b5cf",
+    "$ARCHIVE/runs\\layer15_full_shard_batch_axis_ram_overlap_serial_load_pipelined_scan_r1\\q8_weight_pair_loader.sv": "66d661dc4962543b0a10ff82bb4b61ae862054743a2f5def6a7443a04ad0d7fc",
+    "$ARCHIVE/runs\\layer15_full_shard_batch_axis_ram_overlap_serial_load_pipelined_scan_r1\\resident_q8_g32_compact.sv": "e2b8d04e94ef1412fd82c59811477ecd6d3a87ee18046e0468fb88a8cef0d7bd",
+    "$ARCHIVE/runs\\layer15_full_shard_batch_axis_ram_overlap_serial_load_pipelined_scan_r1\\tiled_q8_projection.sv": "97f3ba171c6c85235b19f6557f9e15d7fbd2458ed0cefc029a21059a3220d603",
+    "$ARCHIVE/runs\\layer15_full_shard_batch_axis_ram_overlap_serial_load_pipelined_scan_r1\\full_ffn_shard.sv": "cd4564ecd18803ae91be085baba0b8997aa129d93661ae097e1708feba381520",
+    "$ARCHIVE/runs\\layer15_full_shard_batch_axis_ram_overlap_serial_load_pipelined_scan_r1\\shard_axis_adapter.sv": "49dc5e6f301b0e0d4b6661429b0bcd668abf6eac7e87e5ae93c038141289cb76",
+    "$ARCHIVE/runs\\layer15_full_shard_batch_axis_ram_overlap_serial_load_pipelined_scan_r1\\shard_quantize_g32.sv": "bcc8b37cc37a64727e9299912fec3aab7228e16a02baa5c40a4ac5b812baf736",
+    "$ARCHIVE/deliveries\\local2018_3_serialized_arithmetic_r1\\physical\\fp_pair_unit_ap_fadd_8_no_dsp_32_ip.tcl": "66f9f917868d4487fa2aab992d3a7a0c84454dabce334fd53dbf6a3d23e6a602",
+    "$ARCHIVE/deliveries\\local2018_3_serialized_arithmetic_r1\\physical\\fp_pair_unit_ap_fmul_4_med_dsp_32_ip.tcl": "2a48cbf875bb1de37316f438af38eb0d6378c0188e41deddf8707190fc8c54a4",
+    "$ARCHIVE/deliveries\\local2018_3_shared_arithmetic_proof_r1\\connected\\attention\\pv_final_reciprocal_fdiv_32ns_32ns_32_16_no_dsp_1_ip.tcl": "8834a4fb375929ac9340b87dd4cd837e7b13bb1e0e8f06ec5c3c086be37b2e5e",
+    "$ARCHIVE/ports\\layer15_fpga_shard_full_r1\\shard_stream_bd.v": "e5e26d4d6c079275b9139a62119a4095d68c9c9218947aa8faf6602f3c54b87a",
+    "$ARCHIVE/ports\\layer15_fpga_shard_full_r1\\create_zcu102_bd.tcl": "5a9be4ee2d3f7393d95b6c82cc2ec772a8dfe259ecc5f30b851ff3cd772cc4ff",
+    "$ARCHIVE/ports\\layer15_fpga_shard_full_r1\\layer15_zcu102_top.v": "722900c13b0c5d5d1fec25cac18131c392f7cc1e83c2cd92bc645d32b0be27ca"
+  },
+  "route_tcl_sha256": "a84fcdb2e331656bcacad2083eecba846db7f815f66aac56339df9e3fb2ec616",
+  "synthesis_partitions": {
+    "compute_run": "$ARCHIVE/runs\\layer15_full_shard_axis_map_r5",
+    "compute_mapped_sha256": "8e5f22ce2bc5ab9c3eaf143ba4ea74907c7fdf9f0555e5c184ff656779e8e753",
+    "shell_tcl_sha256": "c9bd4760ca80c36b6e658fd9bdba334ecfe2b63a03cfef2325523a643ba21ea2",
+    "stub_sha256": "5c0b7014ff56cd4458306d39c56ba6e1a4bfffa87be948369413912d4ffd6aa7"
+  },
+  "generated_tcl_sha256": "35ef2e1828512ab576db381ee61476f00dd29f5491245d4d6513a374d0b3a9f3",
+  "implementation_timeout_s": 10800,
+  "route_threads": 2,
+  "incremental_reference": {
+    "reference_run": "$ARCHIVE/runs\\layer15_full_shard_axis_board_impl_r7",
+    "checkpoint_sha256": "41ad05e984927291bf944f6528ac26ddc22b80364f58a3b3f0e357b0c7966d5c",
+    "changed_rtl": [
+      "shard_quantize_g32.sv"
+    ]
+  }
+}

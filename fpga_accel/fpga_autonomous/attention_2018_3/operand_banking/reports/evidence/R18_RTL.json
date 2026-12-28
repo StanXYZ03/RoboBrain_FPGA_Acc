@@ -1,0 +1,125 @@
+{
+  "status": "LOCAL_OPERAND_BANKING_EVIDENCE_VERIFIED",
+  "storage_only_resources": {
+    "R15": {
+      "LUT": 2129.0,
+      "logic_LUT": 2129.0,
+      "LUTRAM": 0.0,
+      "FF": 2.0,
+      "BRAM36eq": 424.0,
+      "DSP": 0.0
+    },
+    "R16": {
+      "LUT": 3184.0,
+      "logic_LUT": 3184.0,
+      "LUTRAM": 0.0,
+      "FF": 2.0,
+      "BRAM36eq": 232.0,
+      "DSP": 0.0
+    },
+    "R17": {
+      "LUT": 7155.0,
+      "logic_LUT": 7155.0,
+      "LUTRAM": 0.0,
+      "FF": 446.0,
+      "BRAM36eq": 88.0,
+      "DSP": 0.0
+    },
+    "R18": {
+      "LUT": 7538.0,
+      "logic_LUT": 7538.0,
+      "LUTRAM": 0.0,
+      "FF": 1014.0,
+      "BRAM36eq": 88.0,
+      "DSP": 0.0
+    }
+  },
+  "r18_gate_cases": {
+    "normal": "runs\\operand_beats_queued_normal18_r2\\RESULT.json",
+    "head352": "runs\\operand_beats_queued_head35218_r1\\RESULT.json",
+    "early_identity": "runs\\operand_beats_queued_early_identity18_r1\\RESULT.json",
+    "faults": "runs\\operand_beats_queued_faults18_r1\\RESULT.json",
+    "shapes": "runs\\operand_beats_queued_shapes18_r1\\RESULT.json"
+  },
+  "actual_heads": {
+    "R15": 108986,
+    "R18": 110210,
+    "delta": 1224,
+    "fraction_delta": 0.011230800286275301,
+    "partitions": {
+      "QK_load_and_prescan": 26120,
+      "connected_root": 82700,
+      "other_actual_elapsed": 1390
+    }
+  },
+  "verified_scope": "Exact R18 operand data under actual accepted private RTL contracts and existing fixtures",
+  "optional_evidence": {
+    "actual_R18_composite": {
+      "kind": "RESULT.json",
+      "path": "runs\\r18_operand_banking_ckpt18_r1\\RESULT.json",
+      "sha256": "c5733380132c9f6959ebcb179783911d2d812baf3b3609f3772bbb63fe757cdf",
+      "status": "R18_ACTUAL_COMPLETE_CORE_SYNTHESIS_CLOSED"
+    },
+    "R18_routed_5ns": {
+      "kind": "FAILURE.json",
+      "path": "runs\\r18_operand_banking_physical18_r1\\FAILURE.json",
+      "sha256": "044169884cb7b50365a566bc9f8253214f2d13d2b1cfc3baeacd89836bc1bb23",
+      "status": null
+    },
+    "isolated_V_residency": {
+      "kind": "RESULT.json",
+      "path": "runs\\resident_v_store18_r1\\RESULT.json",
+      "sha256": "3a61fe5c22f0a1ba8d2c3461b0a84e9d302550de6cdcd479adb12921357b3b98",
+      "status": "NATIVE_ISOLATED_RESIDENT_V_STORE_QUALIFIED"
+    },
+    "R19_array": {
+      "kind": "RESULT.json",
+      "path": "runs\\operand_beats_region_unit18_r1\\RESULT.json",
+      "sha256": "86fdd0318a7a0d13f917c4a9868d76e9cfdacfdd9d87f062546ca24d03334fae",
+      "status": "OPERAND_BEATS_ARRAY_NATIVE_PASS"
+    },
+    "R19_connected_normal": {
+      "kind": "RESULT.json",
+      "path": "runs\\operand_beats_region_normal18_r1\\RESULT.json",
+      "sha256": "67ecb3ee8381476a9e29db0504fc6722110c969f00461c0b07be7c653f6c7576",
+      "status": "OPERAND_BEATS_CONNECTED_FROZEN_RTL_PASS"
+    },
+    "R19_connected_head": {
+      "kind": "RESULT.json",
+      "path": "runs\\operand_beats_region_head35218_r1\\RESULT.json",
+      "sha256": "6d22049f0518fa0dfba50578c76ff64db090628a6bb16034847db3804077ba07",
+      "status": "OPERAND_BEATS_CONNECTED_FROZEN_RTL_PASS"
+    }
+  },
+  "full_model_system_net_gain_qualified": false,
+  "source_sha256": {
+    "tools\\review_operand_banking_r1.py": "f84bd1ffcb5ec931dfc34e2eda1c10f59b8eecd79c8ab41d42a0413d446f0cb0",
+    "ports\\vivado2018_3_r18_operand_queued_r3\\PORT_MANIFEST.json": "d9195a262d06f7d48bad56d3db402a35d29d3597bc4061325734447f6fc36186",
+    "reports\\column_fold_full_suite_review_r1\\RESULT.json": "1204604284e7f1a1b82ba52207baa2173b7fb706de221acc2af75e8c62694a31",
+    "runs\\operand_beats_queued_normal18_r2\\RESULT.json": "2ec5ed768d0172d2e55d328483734e9b93bd2fc8dba63e87a53433ee1f55f049",
+    "runs\\operand_beats_queued_head35218_r1\\RESULT.json": "c1ee163a24d5aba8f3d9d29e79a620d141c833ca4c96472e815d8f46bc796267",
+    "runs\\operand_beats_queued_early_identity18_r1\\RESULT.json": "2ae84a949cf9309d8d30a9f5b421fe16c090d373bc5a4b93fd11f077371c249f",
+    "runs\\operand_beats_queued_faults18_r1\\RESULT.json": "0d6bc85e9bf4ab76dfd6df7d664e286b5eddb4d6822fef219a0b240dec3200e1",
+    "runs\\operand_beats_queued_shapes18_r1\\RESULT.json": "b9478abe3734ee2773e880fab3641f72c44ce9a124f91b381a0e1e5ca6997850",
+    "runs\\operand_beats_store_cost18_r1\\R15\\RESULT.json": "290a4de6ade9b8152dc09df72fff132a63765f4f05324ce3a8e1789a3acb3854",
+    "runs\\operand_beats_store_cost18_r1\\wide\\RESULT.json": "0b19d2754f61dc961a4d34afc7d0d04e1d47c89d5c98b24aab240442d46295a4",
+    "runs\\operand_beats_store_cost18_r2\\temporal\\RESULT.json": "0288b89e9be90970cfb935b774a2e969d876ded5d33eadc201fd3ed212ab7979",
+    "runs\\operand_beats_store_cost18_r3\\queued\\RESULT.json": "297717567fd72d340d6c0418bfb758e04159678fbf6649e4d846eb74c87a38ec",
+    "runs\\operand_bank_queue_stress18_r2\\RESULT.json": "70bfb034642646a9e918797ceedbe34550e2d4dbb5162a9029c5d4845644a9d9",
+    "runs\\r18_operand_banking_ckpt18_r1\\RESULT.json": "c5733380132c9f6959ebcb179783911d2d812baf3b3609f3772bbb63fe757cdf",
+    "runs\\r18_operand_banking_physical18_r1\\FAILURE.json": "044169884cb7b50365a566bc9f8253214f2d13d2b1cfc3baeacd89836bc1bb23",
+    "runs\\resident_v_store18_r1\\RESULT.json": "3a61fe5c22f0a1ba8d2c3461b0a84e9d302550de6cdcd479adb12921357b3b98",
+    "runs\\operand_beats_region_unit18_r1\\RESULT.json": "86fdd0318a7a0d13f917c4a9868d76e9cfdacfdd9d87f062546ca24d03334fae",
+    "runs\\operand_beats_region_normal18_r1\\RESULT.json": "67ecb3ee8381476a9e29db0504fc6722110c969f00461c0b07be7c653f6c7576",
+    "runs\\operand_beats_region_head35218_r1\\RESULT.json": "6d22049f0518fa0dfba50578c76ff64db090628a6bb16034847db3804077ba07",
+    "HANDOFF_INDEX_LOCAL2018_3_COLUMN_FOLD_R1.json": "341769258750e483c4fa17b69d798a7ff60b5c4430ae1a42416101cdcd5f2222",
+    "reports\\OPERAND_BANKING_RESEARCH_20261208_CN.md": "a72d77a604c065774d6dc57e821db454dd1e3da0dce043b0ccfcd393fdc852ce",
+    "reports\\RESIDENT_V_INTEGRATION_SPEC_R1_CN.md": "f9054cccbd2514f7b963da30f520417f9082ebccdbde7a800879e4eafebc6485",
+    "reports\\operand_bank_schedule_replay_r1\\RESULT.json": "17191d2e47e6240e725a998ec9d910683a461e7a765b9a8469284ea8516a628e",
+    "reports\\resident_kv_trace_audit_r1\\RESULT.json": "7061439343dc09b69c22de1e700c216e7e2bb6408ec91fffe550082831f22056",
+    "reports\\resident_k_scale_audit_r1\\RESULT.json": "59ff262a38b9ee8effbca357074d330acdda3bd8bb278361cf81b31c8c33babe",
+    "reports\\pv_strip_overlap_contract_r1\\RESULT.json": "4778fd97d6fcb7186423d60a9486157704453f74465c310dec0cc3cf56687ee9",
+    "reports\\probability_exact_skip_audit_r1\\RESULT.json": "6f24ae2219ceeb869c75b9cecda90b67f373ff9d7421cc1736d6f48cc1b920d5",
+    "reports\\prefix_attention_budget_audit_r2\\RESULT.json": "35bd28d87fec3d68031141f447196b488c2136f4c5b1f6fc9ac39c1c0806e6f9"
+  }
+}

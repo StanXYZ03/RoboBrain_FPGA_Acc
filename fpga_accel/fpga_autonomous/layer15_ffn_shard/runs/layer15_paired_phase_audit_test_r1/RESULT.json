@@ -1,0 +1,10 @@
+{
+  "status": "PAIRED_PHASE_REVIEW_SYNTHETIC_CASES_PASS",
+  "fixture_pairs": 95,
+  "rejections": {
+    "includes_internal_time_twice": "phase times cannot fit inside the measured hybrid wall time",
+    "nonfinite_subphase": "invalid hybrid phase time",
+    "precision_regression": "nonfinite time or failed same-precision replay"
+  },
+  "physical_trials": 0
+}

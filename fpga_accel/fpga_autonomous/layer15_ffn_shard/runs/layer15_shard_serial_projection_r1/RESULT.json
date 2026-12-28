@@ -1,0 +1,44 @@
+{
+  "status": "SERIAL_LOADED_PROJECTION_PASS",
+  "lanes": 4,
+  "serial": {
+    "retired": 27,
+    "paused": 58,
+    "fp32_bitwise_values_including_replayed_gate": 100,
+    "gate_up_cycles": [
+      1221,
+      1221
+    ],
+    "down_cycles": [
+      141,
+      141
+    ],
+    "elaboration": {
+      "returncode": 0,
+      "elapsed_s": 17.063,
+      "minimum": {
+        "available_physical": 877027328,
+        "available_commit": 32684101632,
+        "memory_load_pct": 92
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    },
+    "simulation": {
+      "returncode": 0,
+      "elapsed_s": 18.063,
+      "minimum": {
+        "available_physical": 1053110272,
+        "available_commit": 32721559552,
+        "memory_load_pct": 93
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    }
+  },
+  "reference_sha256": "4e881ad0cc3111b9d01854be3658831888165391415d4d0b3202a3ae8e242d48"
+}

@@ -1,0 +1,36 @@
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2018.3 (win64) Build 2405991 Thu Dec  6 23:38:27 MST 2018
+| Date         : Thu Dec 10 22:43:58 2026
+------------------------------------------------------------------------------------
+
+IP Status Summary
+
+1. Project IP Status
+--------------------
+Your project uses 3 IP. Some of these IP may have undergone changes in this release of the software. Please review the recommended actions.
+
+More information on the Xilinx versioning policy is available at www.xilinx.com.
+
+Project IP Instances
++------------------------------------+------------+---------------------+-----------+--------------------+---------+--------------+------------+----------------------+
+| Instance Name                      | Status     | Recommendation      | Change    | IP Name            | IP      | New Version  | New        | Original Part        |
+|                                    |            |                     | Log       |                    | Version |              | License    |                      |
++------------------------------------+------------+---------------------+-----------+--------------------+---------+--------------+------------+----------------------+
+| fp_pair_unit_ap_fadd_8_no_dsp_32   | Up-to-date | No changes required |  *(1)     | Floating-point     | 7.1     | 7.1 (Rev. 7) | Included   | xczu9eg-ffvb1156-2-e |
+|                                    |            |                     |           |                    | (Rev.   |              |            |                      |
+|                                    |            |                     |           |                    | 7)      |              |            |                      |
++------------------------------------+------------+---------------------+-----------+--------------------+---------+--------------+------------+----------------------+
+| fp_pair_unit_ap_fmul_4_med_dsp_32  | Up-to-date | No changes required |  *(2)     | Floating-point     | 7.1     | 7.1 (Rev. 7) | Included   | xczu9eg-ffvb1156-2-e |
+|                                    |            |                     |           |                    | (Rev.   |              |            |                      |
+|                                    |            |                     |           |                    | 7)      |              |            |                      |
++------------------------------------+------------+---------------------+-----------+--------------------+---------+--------------+------------+----------------------+
+| fp_pair_unit_ap_sitofp_4_no_dsp_32 | Up-to-date | No changes required |  *(3)     | Floating-point     | 7.1     | 7.1 (Rev. 7) | Included   | xczu9eg-ffvb1156-2-e |
+|                                    |            |                     |           |                    | (Rev.   |              |            |                      |
+|                                    |            |                     |           |                    | 7)      |              |            |                      |
++------------------------------------+------------+---------------------+-----------+--------------------+---------+--------------+------------+----------------------+
+*(1) $VIVADO_HOME/data/ip/xilinx/floating_point_v7_1/doc/floating_point_v7_1_changelog.txt
+*(2) $VIVADO_HOME/data/ip/xilinx/floating_point_v7_1/doc/floating_point_v7_1_changelog.txt
+*(3) $VIVADO_HOME/data/ip/xilinx/floating_point_v7_1/doc/floating_point_v7_1_changelog.txt
+
+

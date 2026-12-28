@@ -1,0 +1,10 @@
+{
+  "stage": "CUPTI driver activity capture",
+  "exit_code": 1,
+  "cuda_error": "CUPTI_ERROR_INSUFFICIENT_PRIVILEGES",
+  "operator_graphs_started": 0,
+  "operator_graphs_completed": 0,
+  "FPGA_operations": 0,
+  "nx_run": "$USER_HOME/RoboBrain2.5/fpga_accel/jetson_q8/reports/layer15_visual_split_cupti_r1_20261211",
+  "original_stdout": "CUPTI_ERROR_INSUFFICIENT_PRIVILEGES\n{\n  \"error\": \"CUPTI_ERROR_INSUFFICIENT_PRIVILEGES\"\n}\n{\n  \"FPGA_operations\": 0,\n  \"full_model_calls\": 0,\n  \"operator_graphs_completed\": 0,\n  \"operator_graphs_started\": 0,\n  \"training_updates\": 0\n}"
+}

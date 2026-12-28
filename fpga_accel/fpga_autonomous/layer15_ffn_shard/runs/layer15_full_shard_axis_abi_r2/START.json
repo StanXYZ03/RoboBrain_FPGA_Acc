@@ -1,0 +1,15 @@
+{
+  "pins_sha256": {
+    "down_gold.hex": "e3be748c12e5a2a6521585b03bc80f4d9837d3e677b5b720f1bae0376a22d4b0",
+    "glbl.v": "c48753ff3481f46872a09160eee14b5596b37444c1bf2b84bf2acd922e7c982d",
+    "input_g32.hex": "3c5450df69901c35029aa92387f98171a1686156aa7d45514759f633f8f24a8b",
+    "shard_axis_adapter.sv": "4d676bf4518fe90ee14177b8ca07be15c220c103cdac8dd298ecf808638412b1",
+    "tb_axis_fixture_core.sv": "3edb929cd4659d8267e695bdd350735cf8d9eca5664b0cdb305b1607bd99d3af",
+    "tb_shard_axis_adapter.sv": "96eee1a989e9852f838903c677790c1198e2893d72469607c6e450c60801064e",
+    "unit.prj": "5efb126e9c8e4883c8d4931152792a5108ac6b8434ea7ca4bdf559826ed97af0",
+    "weights.hex": "d504cc164dca92a0fe1023f2f2cfee824d3a218fbf657b63ff228665a6b605b6"
+  },
+  "source_run": "$ARCHIVE/runs\\layer15_full_shard_l64_r1",
+  "fixture_replaces_compute": true,
+  "scope": "actual 32-bit stream RTL, all 2,088,960 weight bytes, two real rows, five malformed or failed frames"
+}

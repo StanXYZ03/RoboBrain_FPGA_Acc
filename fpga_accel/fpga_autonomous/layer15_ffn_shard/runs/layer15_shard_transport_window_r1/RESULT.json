@@ -1,0 +1,3074 @@
+{
+  "status": "TRANSPORT_SCHEDULE_SCREEN_ONLY",
+  "link_bits_per_second_assumed": 1000000000,
+  "nx_reference_source": {
+    "path": "reports/layer15_visual_split_r1/RESULT.json",
+    "sha256": "aea15832f91e9b53ff56ff904d92d820826cf6fe0c1117a727e02eeaa6c2e65a"
+  },
+  "model_scope": [
+    "Full-duplex line-rate serialization of application frames, excluding TCP/Ethernet overhead.",
+    "Board computation starts after its entire chunk request is received. The reply starts after chunk DMA completion.",
+    "Compute time is linearly extrapolated from two real rows in RTL, including their recorded test stalls.",
+    "Receive, compute, and transmit may overlap across chunks without buffer or thread scheduling costs.",
+    "GPU preparation, NX prefix, DMA software costs, merge and writeback are unmeasured and excluded.",
+    "The earlier NX replay is a reference. Every paired baseline and candidate must be measured together."
+  ],
+  "cases": [
+    {
+      "case_id": "vsr-zs-train-2930",
+      "exact_rows": 40,
+      "nx_reference_median_ms": 5.993657,
+      "one_frame_link_serialization_floor_ms": 4.211328,
+      "clocks": [
+        {
+          "nominal_fpga_mhz": 160,
+          "observed_rtl_two_row_cycles": 33918,
+          "rtl_source": {
+            "path": "runs/layer15_full_shard_batch_axis_ram_overlap_serial_load_r1/RESULT.json",
+            "sha256": "e292bfeebcaab39e6f29195c3f7177949f8dbbebbff66791d65f0d8ceade12b0"
+          },
+          "raw_one_frame": {
+            "chunk_rows": 40,
+            "request_bytes": 115852,
+            "response_bytes": 410564,
+            "predicted_branch_ms": 8.451078
+          },
+          "raw_chunk_models": [
+            {
+              "chunk_rows": 1,
+              "request_bytes": 116336,
+              "response_bytes": 410720,
+              "predicted_branch_ms": 4.345286
+            },
+            {
+              "chunk_rows": 2,
+              "request_bytes": 116096,
+              "response_bytes": 410640,
+              "predicted_branch_ms": 4.450566
+            },
+            {
+              "chunk_rows": 3,
+              "request_bytes": 116024,
+              "response_bytes": 410616,
+              "predicted_branch_ms": 4.531996
+            },
+            {
+              "chunk_rows": 4,
+              "request_bytes": 115976,
+              "response_bytes": 410600,
+              "predicted_branch_ms": 4.661126
+            },
+            {
+              "chunk_rows": 5,
+              "request_bytes": 115952,
+              "response_bytes": 410592,
+              "predicted_branch_ms": 4.766406
+            },
+            {
+              "chunk_rows": 6,
+              "request_bytes": 115940,
+              "response_bytes": 410588,
+              "predicted_branch_ms": 4.776191
+            },
+            {
+              "chunk_rows": 7,
+              "request_bytes": 115928,
+              "response_bytes": 410584,
+              "predicted_branch_ms": 4.857589
+            },
+            {
+              "chunk_rows": 8,
+              "request_bytes": 115916,
+              "response_bytes": 410580,
+              "predicted_branch_ms": 5.082246
+            },
+            {
+              "chunk_rows": 9,
+              "request_bytes": 115916,
+              "response_bytes": 410580,
+              "predicted_branch_ms": 5.092031
+            },
+            {
+              "chunk_rows": 10,
+              "request_bytes": 115904,
+              "response_bytes": 410576,
+              "predicted_branch_ms": 5.292806
+            },
+            {
+              "chunk_rows": 11,
+              "request_bytes": 115904,
+              "response_bytes": 410576,
+              "predicted_branch_ms": 5.230946
+            },
+            {
+              "chunk_rows": 12,
+              "request_bytes": 115904,
+              "response_bytes": 410576,
+              "predicted_branch_ms": 5.407871
+            },
+            {
+              "chunk_rows": 13,
+              "request_bytes": 115904,
+              "response_bytes": 410576,
+              "predicted_branch_ms": 5.584796
+            },
+            {
+              "chunk_rows": 14,
+              "request_bytes": 115892,
+              "response_bytes": 410572,
+              "predicted_branch_ms": 5.549702
+            },
+            {
+              "chunk_rows": 15,
+              "request_bytes": 115892,
+              "response_bytes": 410572,
+              "predicted_branch_ms": 5.58042
+            },
+            {
+              "chunk_rows": 16,
+              "request_bytes": 115892,
+              "response_bytes": 410572,
+              "predicted_branch_ms": 5.733464
+            },
+            {
+              "chunk_rows": 17,
+              "request_bytes": 115892,
+              "response_bytes": 410572,
+              "predicted_branch_ms": 5.886508
+            },
+            {
+              "chunk_rows": 18,
+              "request_bytes": 115892,
+              "response_bytes": 410572,
+              "predicted_branch_ms": 6.039551
+            },
+            {
+              "chunk_rows": 19,
+              "request_bytes": 115892,
+              "response_bytes": 410572,
+              "predicted_branch_ms": 6.192595
+            },
+            {
+              "chunk_rows": 20,
+              "request_bytes": 115880,
+              "response_bytes": 410568,
+              "predicted_branch_ms": 6.345606
+            },
+            {
+              "chunk_rows": 21,
+              "request_bytes": 115880,
+              "response_bytes": 410568,
+              "predicted_branch_ms": 6.286662
+            },
+            {
+              "chunk_rows": 22,
+              "request_bytes": 115880,
+              "response_bytes": 410568,
+              "predicted_branch_ms": 6.227718
+            },
+            {
+              "chunk_rows": 23,
+              "request_bytes": 115880,
+              "response_bytes": 410568,
+              "predicted_branch_ms": 6.255488
+            },
+            {
+              "chunk_rows": 24,
+              "request_bytes": 115880,
+              "response_bytes": 410568,
+              "predicted_branch_ms": 6.38465
+            },
+            {
+              "chunk_rows": 25,
+              "request_bytes": 115880,
+              "response_bytes": 410568,
+              "predicted_branch_ms": 6.513812
+            },
+            {
+              "chunk_rows": 26,
+              "request_bytes": 115880,
+              "response_bytes": 410568,
+              "predicted_branch_ms": 6.642974
+            },
+            {
+              "chunk_rows": 27,
+              "request_bytes": 115880,
+              "response_bytes": 410568,
+              "predicted_branch_ms": 6.772135
+            },
+            {
+              "chunk_rows": 28,
+              "request_bytes": 115880,
+              "response_bytes": 410568,
+              "predicted_branch_ms": 6.901297
+            },
+            {
+              "chunk_rows": 29,
+              "request_bytes": 115880,
+              "response_bytes": 410568,
+              "predicted_branch_ms": 7.030459
+            },
+            {
+              "chunk_rows": 30,
+              "request_bytes": 115880,
+              "response_bytes": 410568,
+              "predicted_branch_ms": 7.15962
+            },
+            {
+              "chunk_rows": 31,
+              "request_bytes": 115880,
+              "response_bytes": 410568,
+              "predicted_branch_ms": 7.288782
+            },
+            {
+              "chunk_rows": 32,
+              "request_bytes": 115880,
+              "response_bytes": 410568,
+              "predicted_branch_ms": 7.417944
+            },
+            {
+              "chunk_rows": 33,
+              "request_bytes": 115880,
+              "response_bytes": 410568,
+              "predicted_branch_ms": 7.547106
+            },
+            {
+              "chunk_rows": 34,
+              "request_bytes": 115880,
+              "response_bytes": 410568,
+              "predicted_branch_ms": 7.676267
+            },
+            {
+              "chunk_rows": 35,
+              "request_bytes": 115880,
+              "response_bytes": 410568,
+              "predicted_branch_ms": 7.805429
+            },
+            {
+              "chunk_rows": 36,
+              "request_bytes": 115880,
+              "response_bytes": 410568,
+              "predicted_branch_ms": 7.934591
+            },
+            {
+              "chunk_rows": 37,
+              "request_bytes": 115880,
+              "response_bytes": 410568,
+              "predicted_branch_ms": 8.063753
+            },
+            {
+              "chunk_rows": 38,
+              "request_bytes": 115880,
+              "response_bytes": 410568,
+              "predicted_branch_ms": 8.192915
+            },
+            {
+              "chunk_rows": 39,
+              "request_bytes": 115880,
+              "response_bytes": 410568,
+              "predicted_branch_ms": 8.322076
+            },
+            {
+              "chunk_rows": 40,
+              "request_bytes": 115868,
+              "response_bytes": 410564,
+              "predicted_branch_ms": 8.451206
+            }
+          ],
+          "raw_fastest_modeled_chunk": {
+            "chunk_rows": 1,
+            "request_bytes": 116336,
+            "response_bytes": 410720,
+            "predicted_branch_ms": 4.345286
+          },
+          "reference_nx_minus_fastest_fpga_branch_ms": 1.648371
+        },
+        {
+          "nominal_fpga_mhz": 200,
+          "observed_rtl_two_row_cycles": 33922,
+          "rtl_source": {
+            "path": "runs/layer15_full_shard_batch_axis_ram_overlap_serial_load_pipelined_scan_r1/RESULT.json",
+            "sha256": "95b94faff78972a9f154851f423a9f396337e1c25951a571b3697f984cc65851"
+          },
+          "raw_one_frame": {
+            "chunk_rows": 40,
+            "request_bytes": 115852,
+            "response_bytes": 410564,
+            "predicted_branch_ms": 7.603528
+          },
+          "raw_chunk_models": [
+            {
+              "chunk_rows": 1,
+              "request_bytes": 116336,
+              "response_bytes": 410720,
+              "predicted_branch_ms": 3.497736
+            },
+            {
+              "chunk_rows": 2,
+              "request_bytes": 116096,
+              "response_bytes": 410640,
+              "predicted_branch_ms": 3.603016
+            },
+            {
+              "chunk_rows": 3,
+              "request_bytes": 116024,
+              "response_bytes": 410616,
+              "predicted_branch_ms": 3.705635
+            },
+            {
+              "chunk_rows": 4,
+              "request_bytes": 115976,
+              "response_bytes": 410600,
+              "predicted_branch_ms": 3.813576
+            },
+            {
+              "chunk_rows": 5,
+              "request_bytes": 115952,
+              "response_bytes": 410592,
+              "predicted_branch_ms": 3.918856
+            },
+            {
+              "chunk_rows": 6,
+              "request_bytes": 115940,
+              "response_bytes": 410588,
+              "predicted_branch_ms": 4.013396
+            },
+            {
+              "chunk_rows": 7,
+              "request_bytes": 115928,
+              "response_bytes": 410584,
+              "predicted_branch_ms": 4.115983
+            },
+            {
+              "chunk_rows": 8,
+              "request_bytes": 115916,
+              "response_bytes": 410580,
+              "predicted_branch_ms": 4.234696
+            },
+            {
+              "chunk_rows": 9,
+              "request_bytes": 115916,
+              "response_bytes": 410580,
+              "predicted_branch_ms": 4.329236
+            },
+            {
+              "chunk_rows": 10,
+              "request_bytes": 115904,
+              "response_bytes": 410576,
+              "predicted_branch_ms": 4.445256
+            },
+            {
+              "chunk_rows": 11,
+              "request_bytes": 115904,
+              "response_bytes": 410576,
+              "predicted_branch_ms": 4.531717
+            },
+            {
+              "chunk_rows": 12,
+              "request_bytes": 115904,
+              "response_bytes": 410576,
+              "predicted_branch_ms": 4.645076
+            },
+            {
+              "chunk_rows": 13,
+              "request_bytes": 115904,
+              "response_bytes": 410576,
+              "predicted_branch_ms": 4.758435
+            },
+            {
+              "chunk_rows": 14,
+              "request_bytes": 115892,
+              "response_bytes": 410572,
+              "predicted_branch_ms": 4.834092
+            },
+            {
+              "chunk_rows": 15,
+              "request_bytes": 115892,
+              "response_bytes": 410572,
+              "predicted_branch_ms": 4.944758
+            },
+            {
+              "chunk_rows": 16,
+              "request_bytes": 115892,
+              "response_bytes": 410572,
+              "predicted_branch_ms": 5.055424
+            },
+            {
+              "chunk_rows": 17,
+              "request_bytes": 115892,
+              "response_bytes": 410572,
+              "predicted_branch_ms": 5.16609
+            },
+            {
+              "chunk_rows": 18,
+              "request_bytes": 115892,
+              "response_bytes": 410572,
+              "predicted_branch_ms": 5.276756
+            },
+            {
+              "chunk_rows": 19,
+              "request_bytes": 115892,
+              "response_bytes": 410572,
+              "predicted_branch_ms": 5.387422
+            },
+            {
+              "chunk_rows": 20,
+              "request_bytes": 115880,
+              "response_bytes": 410568,
+              "predicted_branch_ms": 5.498056
+            },
+            {
+              "chunk_rows": 21,
+              "request_bytes": 115880,
+              "response_bytes": 410568,
+              "predicted_branch_ms": 5.552201
+            },
+            {
+              "chunk_rows": 22,
+              "request_bytes": 115880,
+              "response_bytes": 410568,
+              "predicted_branch_ms": 5.660174
+            },
+            {
+              "chunk_rows": 23,
+              "request_bytes": 115880,
+              "response_bytes": 410568,
+              "predicted_branch_ms": 5.768147
+            },
+            {
+              "chunk_rows": 24,
+              "request_bytes": 115880,
+              "response_bytes": 410568,
+              "predicted_branch_ms": 5.87612
+            },
+            {
+              "chunk_rows": 25,
+              "request_bytes": 115880,
+              "response_bytes": 410568,
+              "predicted_branch_ms": 5.984093
+            },
+            {
+              "chunk_rows": 26,
+              "request_bytes": 115880,
+              "response_bytes": 410568,
+              "predicted_branch_ms": 6.092066
+            },
+            {
+              "chunk_rows": 27,
+              "request_bytes": 115880,
+              "response_bytes": 410568,
+              "predicted_branch_ms": 6.200039
+            },
+            {
+              "chunk_rows": 28,
+              "request_bytes": 115880,
+              "response_bytes": 410568,
+              "predicted_branch_ms": 6.308012
+            },
+            {
+              "chunk_rows": 29,
+              "request_bytes": 115880,
+              "response_bytes": 410568,
+              "predicted_branch_ms": 6.415985
+            },
+            {
+              "chunk_rows": 30,
+              "request_bytes": 115880,
+              "response_bytes": 410568,
+              "predicted_branch_ms": 6.523958
+            },
+            {
+              "chunk_rows": 31,
+              "request_bytes": 115880,
+              "response_bytes": 410568,
+              "predicted_branch_ms": 6.631931
+            },
+            {
+              "chunk_rows": 32,
+              "request_bytes": 115880,
+              "response_bytes": 410568,
+              "predicted_branch_ms": 6.739904
+            },
+            {
+              "chunk_rows": 33,
+              "request_bytes": 115880,
+              "response_bytes": 410568,
+              "predicted_branch_ms": 6.847877
+            },
+            {
+              "chunk_rows": 34,
+              "request_bytes": 115880,
+              "response_bytes": 410568,
+              "predicted_branch_ms": 6.95585
+            },
+            {
+              "chunk_rows": 35,
+              "request_bytes": 115880,
+              "response_bytes": 410568,
+              "predicted_branch_ms": 7.063823
+            },
+            {
+              "chunk_rows": 36,
+              "request_bytes": 115880,
+              "response_bytes": 410568,
+              "predicted_branch_ms": 7.171796
+            },
+            {
+              "chunk_rows": 37,
+              "request_bytes": 115880,
+              "response_bytes": 410568,
+              "predicted_branch_ms": 7.279769
+            },
+            {
+              "chunk_rows": 38,
+              "request_bytes": 115880,
+              "response_bytes": 410568,
+              "predicted_branch_ms": 7.387742
+            },
+            {
+              "chunk_rows": 39,
+              "request_bytes": 115880,
+              "response_bytes": 410568,
+              "predicted_branch_ms": 7.495715
+            },
+            {
+              "chunk_rows": 40,
+              "request_bytes": 115868,
+              "response_bytes": 410564,
+              "predicted_branch_ms": 7.603656
+            }
+          ],
+          "raw_fastest_modeled_chunk": {
+            "chunk_rows": 1,
+            "request_bytes": 116336,
+            "response_bytes": 410720,
+            "predicted_branch_ms": 3.497736
+          },
+          "reference_nx_minus_fastest_fpga_branch_ms": 2.495921
+        }
+      ]
+    },
+    {
+      "case_id": "vsr-zs-train-2610",
+      "exact_rows": 48,
+      "nx_reference_median_ms": 6.478902,
+      "one_frame_link_serialization_floor_ms": 5.053568,
+      "clocks": [
+        {
+          "nominal_fpga_mhz": 160,
+          "observed_rtl_two_row_cycles": 33918,
+          "rtl_source": {
+            "path": "runs/layer15_full_shard_batch_axis_ram_overlap_serial_load_r1/RESULT.json",
+            "sha256": "e292bfeebcaab39e6f29195c3f7177949f8dbbebbff66791d65f0d8ceade12b0"
+          },
+          "raw_one_frame": {
+            "chunk_rows": 48,
+            "request_bytes": 139020,
+            "response_bytes": 492676,
+            "predicted_branch_ms": 10.141268
+          },
+          "raw_chunk_models": [
+            {
+              "chunk_rows": 1,
+              "request_bytes": 139600,
+              "response_bytes": 492864,
+              "predicted_branch_ms": 5.193236
+            },
+            {
+              "chunk_rows": 2,
+              "request_bytes": 139312,
+              "response_bytes": 492768,
+              "predicted_branch_ms": 5.298516
+            },
+            {
+              "chunk_rows": 3,
+              "request_bytes": 139216,
+              "response_bytes": 492736,
+              "predicted_branch_ms": 5.403796
+            },
+            {
+              "chunk_rows": 4,
+              "request_bytes": 139168,
+              "response_bytes": 492720,
+              "predicted_branch_ms": 5.509076
+            },
+            {
+              "chunk_rows": 5,
+              "request_bytes": 139144,
+              "response_bytes": 492712,
+              "predicted_branch_ms": 5.542743
+            },
+            {
+              "chunk_rows": 6,
+              "request_bytes": 139120,
+              "response_bytes": 492704,
+              "predicted_branch_ms": 5.719636
+            },
+            {
+              "chunk_rows": 7,
+              "request_bytes": 139108,
+              "response_bytes": 492700,
+              "predicted_branch_ms": 5.742804
+            },
+            {
+              "chunk_rows": 8,
+              "request_bytes": 139096,
+              "response_bytes": 492696,
+              "predicted_branch_ms": 5.930196
+            },
+            {
+              "chunk_rows": 9,
+              "request_bytes": 139096,
+              "response_bytes": 492696,
+              "predicted_branch_ms": 5.963863
+            },
+            {
+              "chunk_rows": 10,
+              "request_bytes": 139084,
+              "response_bytes": 492692,
+              "predicted_branch_ms": 5.976532
+            },
+            {
+              "chunk_rows": 11,
+              "request_bytes": 139084,
+              "response_bytes": 492692,
+              "predicted_branch_ms": 6.150541
+            },
+            {
+              "chunk_rows": 12,
+              "request_bytes": 139072,
+              "response_bytes": 492688,
+              "predicted_branch_ms": 6.351316
+            },
+            {
+              "chunk_rows": 13,
+              "request_bytes": 139072,
+              "response_bytes": 492688,
+              "predicted_branch_ms": 6.241692
+            },
+            {
+              "chunk_rows": 14,
+              "request_bytes": 139072,
+              "response_bytes": 492688,
+              "predicted_branch_ms": 6.418617
+            },
+            {
+              "chunk_rows": 15,
+              "request_bytes": 139072,
+              "response_bytes": 492688,
+              "predicted_branch_ms": 6.595543
+            },
+            {
+              "chunk_rows": 16,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 6.772436
+            },
+            {
+              "chunk_rows": 17,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 6.63138
+            },
+            {
+              "chunk_rows": 18,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 6.696447
+            },
+            {
+              "chunk_rows": 19,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 6.84949
+            },
+            {
+              "chunk_rows": 20,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 7.002534
+            },
+            {
+              "chunk_rows": 21,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 7.155577
+            },
+            {
+              "chunk_rows": 22,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 7.308621
+            },
+            {
+              "chunk_rows": 23,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 7.461664
+            },
+            {
+              "chunk_rows": 24,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.614676
+            },
+            {
+              "chunk_rows": 25,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.555732
+            },
+            {
+              "chunk_rows": 26,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.496788
+            },
+            {
+              "chunk_rows": 27,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.437844
+            },
+            {
+              "chunk_rows": 28,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.558193
+            },
+            {
+              "chunk_rows": 29,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.687355
+            },
+            {
+              "chunk_rows": 30,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.816516
+            },
+            {
+              "chunk_rows": 31,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.945678
+            },
+            {
+              "chunk_rows": 32,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.07484
+            },
+            {
+              "chunk_rows": 33,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.204002
+            },
+            {
+              "chunk_rows": 34,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.333163
+            },
+            {
+              "chunk_rows": 35,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.462325
+            },
+            {
+              "chunk_rows": 36,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.591487
+            },
+            {
+              "chunk_rows": 37,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.720649
+            },
+            {
+              "chunk_rows": 38,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.849811
+            },
+            {
+              "chunk_rows": 39,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.978972
+            },
+            {
+              "chunk_rows": 40,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 9.108134
+            },
+            {
+              "chunk_rows": 41,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 9.237296
+            },
+            {
+              "chunk_rows": 42,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 9.366457
+            },
+            {
+              "chunk_rows": 43,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 9.495619
+            },
+            {
+              "chunk_rows": 44,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 9.624781
+            },
+            {
+              "chunk_rows": 45,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 9.753943
+            },
+            {
+              "chunk_rows": 46,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 9.883104
+            },
+            {
+              "chunk_rows": 47,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 10.012266
+            },
+            {
+              "chunk_rows": 48,
+              "request_bytes": 139036,
+              "response_bytes": 492676,
+              "predicted_branch_ms": 10.141396
+            }
+          ],
+          "raw_fastest_modeled_chunk": {
+            "chunk_rows": 1,
+            "request_bytes": 139600,
+            "response_bytes": 492864,
+            "predicted_branch_ms": 5.193236
+          },
+          "reference_nx_minus_fastest_fpga_branch_ms": 1.285666
+        },
+        {
+          "nominal_fpga_mhz": 200,
+          "observed_rtl_two_row_cycles": 33922,
+          "rtl_source": {
+            "path": "runs/layer15_full_shard_batch_axis_ram_overlap_serial_load_pipelined_scan_r1/RESULT.json",
+            "sha256": "95b94faff78972a9f154851f423a9f396337e1c25951a571b3697f984cc65851"
+          },
+          "raw_one_frame": {
+            "chunk_rows": 48,
+            "request_bytes": 139020,
+            "response_bytes": 492676,
+            "predicted_branch_ms": 9.124208
+          },
+          "raw_chunk_models": [
+            {
+              "chunk_rows": 1,
+              "request_bytes": 139600,
+              "response_bytes": 492864,
+              "predicted_branch_ms": 4.176176
+            },
+            {
+              "chunk_rows": 2,
+              "request_bytes": 139312,
+              "response_bytes": 492768,
+              "predicted_branch_ms": 4.281456
+            },
+            {
+              "chunk_rows": 3,
+              "request_bytes": 139216,
+              "response_bytes": 492736,
+              "predicted_branch_ms": 4.386736
+            },
+            {
+              "chunk_rows": 4,
+              "request_bytes": 139168,
+              "response_bytes": 492720,
+              "predicted_branch_ms": 4.492016
+            },
+            {
+              "chunk_rows": 5,
+              "request_bytes": 139144,
+              "response_bytes": 492712,
+              "predicted_branch_ms": 4.589249
+            },
+            {
+              "chunk_rows": 6,
+              "request_bytes": 139120,
+              "response_bytes": 492704,
+              "predicted_branch_ms": 4.702576
+            },
+            {
+              "chunk_rows": 7,
+              "request_bytes": 139108,
+              "response_bytes": 492700,
+              "predicted_branch_ms": 4.79173
+            },
+            {
+              "chunk_rows": 8,
+              "request_bytes": 139096,
+              "response_bytes": 492696,
+              "predicted_branch_ms": 4.913136
+            },
+            {
+              "chunk_rows": 9,
+              "request_bytes": 139096,
+              "response_bytes": 492696,
+              "predicted_branch_ms": 5.010369
+            },
+            {
+              "chunk_rows": 10,
+              "request_bytes": 139084,
+              "response_bytes": 492692,
+              "predicted_branch_ms": 5.102184
+            },
+            {
+              "chunk_rows": 11,
+              "request_bytes": 139084,
+              "response_bytes": 492692,
+              "predicted_branch_ms": 5.218236
+            },
+            {
+              "chunk_rows": 12,
+              "request_bytes": 139072,
+              "response_bytes": 492688,
+              "predicted_branch_ms": 5.334256
+            },
+            {
+              "chunk_rows": 13,
+              "request_bytes": 139072,
+              "response_bytes": 492688,
+              "predicted_branch_ms": 5.415331
+            },
+            {
+              "chunk_rows": 14,
+              "request_bytes": 139072,
+              "response_bytes": 492688,
+              "predicted_branch_ms": 5.52869
+            },
+            {
+              "chunk_rows": 15,
+              "request_bytes": 139072,
+              "response_bytes": 492688,
+              "predicted_branch_ms": 5.642049
+            },
+            {
+              "chunk_rows": 16,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 5.755376
+            },
+            {
+              "chunk_rows": 17,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 5.822986
+            },
+            {
+              "chunk_rows": 18,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 5.933652
+            },
+            {
+              "chunk_rows": 19,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 6.044318
+            },
+            {
+              "chunk_rows": 20,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 6.154984
+            },
+            {
+              "chunk_rows": 21,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 6.26565
+            },
+            {
+              "chunk_rows": 22,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 6.376316
+            },
+            {
+              "chunk_rows": 23,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 6.486982
+            },
+            {
+              "chunk_rows": 24,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 6.597616
+            },
+            {
+              "chunk_rows": 25,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 6.640989
+            },
+            {
+              "chunk_rows": 26,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 6.748962
+            },
+            {
+              "chunk_rows": 27,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 6.856935
+            },
+            {
+              "chunk_rows": 28,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 6.964908
+            },
+            {
+              "chunk_rows": 29,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.072881
+            },
+            {
+              "chunk_rows": 30,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.180854
+            },
+            {
+              "chunk_rows": 31,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.288827
+            },
+            {
+              "chunk_rows": 32,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.3968
+            },
+            {
+              "chunk_rows": 33,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.504773
+            },
+            {
+              "chunk_rows": 34,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.612746
+            },
+            {
+              "chunk_rows": 35,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.720719
+            },
+            {
+              "chunk_rows": 36,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.828692
+            },
+            {
+              "chunk_rows": 37,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.936665
+            },
+            {
+              "chunk_rows": 38,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.044638
+            },
+            {
+              "chunk_rows": 39,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.152611
+            },
+            {
+              "chunk_rows": 40,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.260584
+            },
+            {
+              "chunk_rows": 41,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.368557
+            },
+            {
+              "chunk_rows": 42,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.47653
+            },
+            {
+              "chunk_rows": 43,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.584503
+            },
+            {
+              "chunk_rows": 44,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.692476
+            },
+            {
+              "chunk_rows": 45,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.800449
+            },
+            {
+              "chunk_rows": 46,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.908422
+            },
+            {
+              "chunk_rows": 47,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 9.016395
+            },
+            {
+              "chunk_rows": 48,
+              "request_bytes": 139036,
+              "response_bytes": 492676,
+              "predicted_branch_ms": 9.124336
+            }
+          ],
+          "raw_fastest_modeled_chunk": {
+            "chunk_rows": 1,
+            "request_bytes": 139600,
+            "response_bytes": 492864,
+            "predicted_branch_ms": 4.176176
+          },
+          "reference_nx_minus_fastest_fpga_branch_ms": 2.302726
+        }
+      ]
+    },
+    {
+      "case_id": "vsr-zs-train-1561",
+      "exact_rows": 48,
+      "nx_reference_median_ms": 6.474966,
+      "one_frame_link_serialization_floor_ms": 5.053568,
+      "clocks": [
+        {
+          "nominal_fpga_mhz": 160,
+          "observed_rtl_two_row_cycles": 33918,
+          "rtl_source": {
+            "path": "runs/layer15_full_shard_batch_axis_ram_overlap_serial_load_r1/RESULT.json",
+            "sha256": "e292bfeebcaab39e6f29195c3f7177949f8dbbebbff66791d65f0d8ceade12b0"
+          },
+          "raw_one_frame": {
+            "chunk_rows": 48,
+            "request_bytes": 139020,
+            "response_bytes": 492676,
+            "predicted_branch_ms": 10.141268
+          },
+          "raw_chunk_models": [
+            {
+              "chunk_rows": 1,
+              "request_bytes": 139600,
+              "response_bytes": 492864,
+              "predicted_branch_ms": 5.193236
+            },
+            {
+              "chunk_rows": 2,
+              "request_bytes": 139312,
+              "response_bytes": 492768,
+              "predicted_branch_ms": 5.298516
+            },
+            {
+              "chunk_rows": 3,
+              "request_bytes": 139216,
+              "response_bytes": 492736,
+              "predicted_branch_ms": 5.403796
+            },
+            {
+              "chunk_rows": 4,
+              "request_bytes": 139168,
+              "response_bytes": 492720,
+              "predicted_branch_ms": 5.509076
+            },
+            {
+              "chunk_rows": 5,
+              "request_bytes": 139144,
+              "response_bytes": 492712,
+              "predicted_branch_ms": 5.542743
+            },
+            {
+              "chunk_rows": 6,
+              "request_bytes": 139120,
+              "response_bytes": 492704,
+              "predicted_branch_ms": 5.719636
+            },
+            {
+              "chunk_rows": 7,
+              "request_bytes": 139108,
+              "response_bytes": 492700,
+              "predicted_branch_ms": 5.742804
+            },
+            {
+              "chunk_rows": 8,
+              "request_bytes": 139096,
+              "response_bytes": 492696,
+              "predicted_branch_ms": 5.930196
+            },
+            {
+              "chunk_rows": 9,
+              "request_bytes": 139096,
+              "response_bytes": 492696,
+              "predicted_branch_ms": 5.963863
+            },
+            {
+              "chunk_rows": 10,
+              "request_bytes": 139084,
+              "response_bytes": 492692,
+              "predicted_branch_ms": 5.976532
+            },
+            {
+              "chunk_rows": 11,
+              "request_bytes": 139084,
+              "response_bytes": 492692,
+              "predicted_branch_ms": 6.150541
+            },
+            {
+              "chunk_rows": 12,
+              "request_bytes": 139072,
+              "response_bytes": 492688,
+              "predicted_branch_ms": 6.351316
+            },
+            {
+              "chunk_rows": 13,
+              "request_bytes": 139072,
+              "response_bytes": 492688,
+              "predicted_branch_ms": 6.241692
+            },
+            {
+              "chunk_rows": 14,
+              "request_bytes": 139072,
+              "response_bytes": 492688,
+              "predicted_branch_ms": 6.418617
+            },
+            {
+              "chunk_rows": 15,
+              "request_bytes": 139072,
+              "response_bytes": 492688,
+              "predicted_branch_ms": 6.595543
+            },
+            {
+              "chunk_rows": 16,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 6.772436
+            },
+            {
+              "chunk_rows": 17,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 6.63138
+            },
+            {
+              "chunk_rows": 18,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 6.696447
+            },
+            {
+              "chunk_rows": 19,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 6.84949
+            },
+            {
+              "chunk_rows": 20,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 7.002534
+            },
+            {
+              "chunk_rows": 21,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 7.155577
+            },
+            {
+              "chunk_rows": 22,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 7.308621
+            },
+            {
+              "chunk_rows": 23,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 7.461664
+            },
+            {
+              "chunk_rows": 24,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.614676
+            },
+            {
+              "chunk_rows": 25,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.555732
+            },
+            {
+              "chunk_rows": 26,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.496788
+            },
+            {
+              "chunk_rows": 27,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.437844
+            },
+            {
+              "chunk_rows": 28,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.558193
+            },
+            {
+              "chunk_rows": 29,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.687355
+            },
+            {
+              "chunk_rows": 30,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.816516
+            },
+            {
+              "chunk_rows": 31,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.945678
+            },
+            {
+              "chunk_rows": 32,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.07484
+            },
+            {
+              "chunk_rows": 33,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.204002
+            },
+            {
+              "chunk_rows": 34,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.333163
+            },
+            {
+              "chunk_rows": 35,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.462325
+            },
+            {
+              "chunk_rows": 36,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.591487
+            },
+            {
+              "chunk_rows": 37,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.720649
+            },
+            {
+              "chunk_rows": 38,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.849811
+            },
+            {
+              "chunk_rows": 39,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.978972
+            },
+            {
+              "chunk_rows": 40,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 9.108134
+            },
+            {
+              "chunk_rows": 41,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 9.237296
+            },
+            {
+              "chunk_rows": 42,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 9.366457
+            },
+            {
+              "chunk_rows": 43,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 9.495619
+            },
+            {
+              "chunk_rows": 44,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 9.624781
+            },
+            {
+              "chunk_rows": 45,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 9.753943
+            },
+            {
+              "chunk_rows": 46,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 9.883104
+            },
+            {
+              "chunk_rows": 47,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 10.012266
+            },
+            {
+              "chunk_rows": 48,
+              "request_bytes": 139036,
+              "response_bytes": 492676,
+              "predicted_branch_ms": 10.141396
+            }
+          ],
+          "raw_fastest_modeled_chunk": {
+            "chunk_rows": 1,
+            "request_bytes": 139600,
+            "response_bytes": 492864,
+            "predicted_branch_ms": 5.193236
+          },
+          "reference_nx_minus_fastest_fpga_branch_ms": 1.28173
+        },
+        {
+          "nominal_fpga_mhz": 200,
+          "observed_rtl_two_row_cycles": 33922,
+          "rtl_source": {
+            "path": "runs/layer15_full_shard_batch_axis_ram_overlap_serial_load_pipelined_scan_r1/RESULT.json",
+            "sha256": "95b94faff78972a9f154851f423a9f396337e1c25951a571b3697f984cc65851"
+          },
+          "raw_one_frame": {
+            "chunk_rows": 48,
+            "request_bytes": 139020,
+            "response_bytes": 492676,
+            "predicted_branch_ms": 9.124208
+          },
+          "raw_chunk_models": [
+            {
+              "chunk_rows": 1,
+              "request_bytes": 139600,
+              "response_bytes": 492864,
+              "predicted_branch_ms": 4.176176
+            },
+            {
+              "chunk_rows": 2,
+              "request_bytes": 139312,
+              "response_bytes": 492768,
+              "predicted_branch_ms": 4.281456
+            },
+            {
+              "chunk_rows": 3,
+              "request_bytes": 139216,
+              "response_bytes": 492736,
+              "predicted_branch_ms": 4.386736
+            },
+            {
+              "chunk_rows": 4,
+              "request_bytes": 139168,
+              "response_bytes": 492720,
+              "predicted_branch_ms": 4.492016
+            },
+            {
+              "chunk_rows": 5,
+              "request_bytes": 139144,
+              "response_bytes": 492712,
+              "predicted_branch_ms": 4.589249
+            },
+            {
+              "chunk_rows": 6,
+              "request_bytes": 139120,
+              "response_bytes": 492704,
+              "predicted_branch_ms": 4.702576
+            },
+            {
+              "chunk_rows": 7,
+              "request_bytes": 139108,
+              "response_bytes": 492700,
+              "predicted_branch_ms": 4.79173
+            },
+            {
+              "chunk_rows": 8,
+              "request_bytes": 139096,
+              "response_bytes": 492696,
+              "predicted_branch_ms": 4.913136
+            },
+            {
+              "chunk_rows": 9,
+              "request_bytes": 139096,
+              "response_bytes": 492696,
+              "predicted_branch_ms": 5.010369
+            },
+            {
+              "chunk_rows": 10,
+              "request_bytes": 139084,
+              "response_bytes": 492692,
+              "predicted_branch_ms": 5.102184
+            },
+            {
+              "chunk_rows": 11,
+              "request_bytes": 139084,
+              "response_bytes": 492692,
+              "predicted_branch_ms": 5.218236
+            },
+            {
+              "chunk_rows": 12,
+              "request_bytes": 139072,
+              "response_bytes": 492688,
+              "predicted_branch_ms": 5.334256
+            },
+            {
+              "chunk_rows": 13,
+              "request_bytes": 139072,
+              "response_bytes": 492688,
+              "predicted_branch_ms": 5.415331
+            },
+            {
+              "chunk_rows": 14,
+              "request_bytes": 139072,
+              "response_bytes": 492688,
+              "predicted_branch_ms": 5.52869
+            },
+            {
+              "chunk_rows": 15,
+              "request_bytes": 139072,
+              "response_bytes": 492688,
+              "predicted_branch_ms": 5.642049
+            },
+            {
+              "chunk_rows": 16,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 5.755376
+            },
+            {
+              "chunk_rows": 17,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 5.822986
+            },
+            {
+              "chunk_rows": 18,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 5.933652
+            },
+            {
+              "chunk_rows": 19,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 6.044318
+            },
+            {
+              "chunk_rows": 20,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 6.154984
+            },
+            {
+              "chunk_rows": 21,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 6.26565
+            },
+            {
+              "chunk_rows": 22,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 6.376316
+            },
+            {
+              "chunk_rows": 23,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 6.486982
+            },
+            {
+              "chunk_rows": 24,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 6.597616
+            },
+            {
+              "chunk_rows": 25,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 6.640989
+            },
+            {
+              "chunk_rows": 26,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 6.748962
+            },
+            {
+              "chunk_rows": 27,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 6.856935
+            },
+            {
+              "chunk_rows": 28,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 6.964908
+            },
+            {
+              "chunk_rows": 29,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.072881
+            },
+            {
+              "chunk_rows": 30,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.180854
+            },
+            {
+              "chunk_rows": 31,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.288827
+            },
+            {
+              "chunk_rows": 32,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.3968
+            },
+            {
+              "chunk_rows": 33,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.504773
+            },
+            {
+              "chunk_rows": 34,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.612746
+            },
+            {
+              "chunk_rows": 35,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.720719
+            },
+            {
+              "chunk_rows": 36,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.828692
+            },
+            {
+              "chunk_rows": 37,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.936665
+            },
+            {
+              "chunk_rows": 38,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.044638
+            },
+            {
+              "chunk_rows": 39,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.152611
+            },
+            {
+              "chunk_rows": 40,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.260584
+            },
+            {
+              "chunk_rows": 41,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.368557
+            },
+            {
+              "chunk_rows": 42,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.47653
+            },
+            {
+              "chunk_rows": 43,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.584503
+            },
+            {
+              "chunk_rows": 44,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.692476
+            },
+            {
+              "chunk_rows": 45,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.800449
+            },
+            {
+              "chunk_rows": 46,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.908422
+            },
+            {
+              "chunk_rows": 47,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 9.016395
+            },
+            {
+              "chunk_rows": 48,
+              "request_bytes": 139036,
+              "response_bytes": 492676,
+              "predicted_branch_ms": 9.124336
+            }
+          ],
+          "raw_fastest_modeled_chunk": {
+            "chunk_rows": 1,
+            "request_bytes": 139600,
+            "response_bytes": 492864,
+            "predicted_branch_ms": 4.176176
+          },
+          "reference_nx_minus_fastest_fpga_branch_ms": 2.29879
+        }
+      ]
+    },
+    {
+      "case_id": "vsr-zs-train-2017",
+      "exact_rows": 48,
+      "nx_reference_median_ms": 6.465974,
+      "one_frame_link_serialization_floor_ms": 5.053568,
+      "clocks": [
+        {
+          "nominal_fpga_mhz": 160,
+          "observed_rtl_two_row_cycles": 33918,
+          "rtl_source": {
+            "path": "runs/layer15_full_shard_batch_axis_ram_overlap_serial_load_r1/RESULT.json",
+            "sha256": "e292bfeebcaab39e6f29195c3f7177949f8dbbebbff66791d65f0d8ceade12b0"
+          },
+          "raw_one_frame": {
+            "chunk_rows": 48,
+            "request_bytes": 139020,
+            "response_bytes": 492676,
+            "predicted_branch_ms": 10.141268
+          },
+          "raw_chunk_models": [
+            {
+              "chunk_rows": 1,
+              "request_bytes": 139600,
+              "response_bytes": 492864,
+              "predicted_branch_ms": 5.193236
+            },
+            {
+              "chunk_rows": 2,
+              "request_bytes": 139312,
+              "response_bytes": 492768,
+              "predicted_branch_ms": 5.298516
+            },
+            {
+              "chunk_rows": 3,
+              "request_bytes": 139216,
+              "response_bytes": 492736,
+              "predicted_branch_ms": 5.403796
+            },
+            {
+              "chunk_rows": 4,
+              "request_bytes": 139168,
+              "response_bytes": 492720,
+              "predicted_branch_ms": 5.509076
+            },
+            {
+              "chunk_rows": 5,
+              "request_bytes": 139144,
+              "response_bytes": 492712,
+              "predicted_branch_ms": 5.542743
+            },
+            {
+              "chunk_rows": 6,
+              "request_bytes": 139120,
+              "response_bytes": 492704,
+              "predicted_branch_ms": 5.719636
+            },
+            {
+              "chunk_rows": 7,
+              "request_bytes": 139108,
+              "response_bytes": 492700,
+              "predicted_branch_ms": 5.742804
+            },
+            {
+              "chunk_rows": 8,
+              "request_bytes": 139096,
+              "response_bytes": 492696,
+              "predicted_branch_ms": 5.930196
+            },
+            {
+              "chunk_rows": 9,
+              "request_bytes": 139096,
+              "response_bytes": 492696,
+              "predicted_branch_ms": 5.963863
+            },
+            {
+              "chunk_rows": 10,
+              "request_bytes": 139084,
+              "response_bytes": 492692,
+              "predicted_branch_ms": 5.976532
+            },
+            {
+              "chunk_rows": 11,
+              "request_bytes": 139084,
+              "response_bytes": 492692,
+              "predicted_branch_ms": 6.150541
+            },
+            {
+              "chunk_rows": 12,
+              "request_bytes": 139072,
+              "response_bytes": 492688,
+              "predicted_branch_ms": 6.351316
+            },
+            {
+              "chunk_rows": 13,
+              "request_bytes": 139072,
+              "response_bytes": 492688,
+              "predicted_branch_ms": 6.241692
+            },
+            {
+              "chunk_rows": 14,
+              "request_bytes": 139072,
+              "response_bytes": 492688,
+              "predicted_branch_ms": 6.418617
+            },
+            {
+              "chunk_rows": 15,
+              "request_bytes": 139072,
+              "response_bytes": 492688,
+              "predicted_branch_ms": 6.595543
+            },
+            {
+              "chunk_rows": 16,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 6.772436
+            },
+            {
+              "chunk_rows": 17,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 6.63138
+            },
+            {
+              "chunk_rows": 18,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 6.696447
+            },
+            {
+              "chunk_rows": 19,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 6.84949
+            },
+            {
+              "chunk_rows": 20,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 7.002534
+            },
+            {
+              "chunk_rows": 21,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 7.155577
+            },
+            {
+              "chunk_rows": 22,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 7.308621
+            },
+            {
+              "chunk_rows": 23,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 7.461664
+            },
+            {
+              "chunk_rows": 24,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.614676
+            },
+            {
+              "chunk_rows": 25,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.555732
+            },
+            {
+              "chunk_rows": 26,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.496788
+            },
+            {
+              "chunk_rows": 27,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.437844
+            },
+            {
+              "chunk_rows": 28,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.558193
+            },
+            {
+              "chunk_rows": 29,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.687355
+            },
+            {
+              "chunk_rows": 30,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.816516
+            },
+            {
+              "chunk_rows": 31,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.945678
+            },
+            {
+              "chunk_rows": 32,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.07484
+            },
+            {
+              "chunk_rows": 33,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.204002
+            },
+            {
+              "chunk_rows": 34,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.333163
+            },
+            {
+              "chunk_rows": 35,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.462325
+            },
+            {
+              "chunk_rows": 36,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.591487
+            },
+            {
+              "chunk_rows": 37,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.720649
+            },
+            {
+              "chunk_rows": 38,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.849811
+            },
+            {
+              "chunk_rows": 39,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.978972
+            },
+            {
+              "chunk_rows": 40,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 9.108134
+            },
+            {
+              "chunk_rows": 41,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 9.237296
+            },
+            {
+              "chunk_rows": 42,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 9.366457
+            },
+            {
+              "chunk_rows": 43,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 9.495619
+            },
+            {
+              "chunk_rows": 44,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 9.624781
+            },
+            {
+              "chunk_rows": 45,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 9.753943
+            },
+            {
+              "chunk_rows": 46,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 9.883104
+            },
+            {
+              "chunk_rows": 47,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 10.012266
+            },
+            {
+              "chunk_rows": 48,
+              "request_bytes": 139036,
+              "response_bytes": 492676,
+              "predicted_branch_ms": 10.141396
+            }
+          ],
+          "raw_fastest_modeled_chunk": {
+            "chunk_rows": 1,
+            "request_bytes": 139600,
+            "response_bytes": 492864,
+            "predicted_branch_ms": 5.193236
+          },
+          "reference_nx_minus_fastest_fpga_branch_ms": 1.272738
+        },
+        {
+          "nominal_fpga_mhz": 200,
+          "observed_rtl_two_row_cycles": 33922,
+          "rtl_source": {
+            "path": "runs/layer15_full_shard_batch_axis_ram_overlap_serial_load_pipelined_scan_r1/RESULT.json",
+            "sha256": "95b94faff78972a9f154851f423a9f396337e1c25951a571b3697f984cc65851"
+          },
+          "raw_one_frame": {
+            "chunk_rows": 48,
+            "request_bytes": 139020,
+            "response_bytes": 492676,
+            "predicted_branch_ms": 9.124208
+          },
+          "raw_chunk_models": [
+            {
+              "chunk_rows": 1,
+              "request_bytes": 139600,
+              "response_bytes": 492864,
+              "predicted_branch_ms": 4.176176
+            },
+            {
+              "chunk_rows": 2,
+              "request_bytes": 139312,
+              "response_bytes": 492768,
+              "predicted_branch_ms": 4.281456
+            },
+            {
+              "chunk_rows": 3,
+              "request_bytes": 139216,
+              "response_bytes": 492736,
+              "predicted_branch_ms": 4.386736
+            },
+            {
+              "chunk_rows": 4,
+              "request_bytes": 139168,
+              "response_bytes": 492720,
+              "predicted_branch_ms": 4.492016
+            },
+            {
+              "chunk_rows": 5,
+              "request_bytes": 139144,
+              "response_bytes": 492712,
+              "predicted_branch_ms": 4.589249
+            },
+            {
+              "chunk_rows": 6,
+              "request_bytes": 139120,
+              "response_bytes": 492704,
+              "predicted_branch_ms": 4.702576
+            },
+            {
+              "chunk_rows": 7,
+              "request_bytes": 139108,
+              "response_bytes": 492700,
+              "predicted_branch_ms": 4.79173
+            },
+            {
+              "chunk_rows": 8,
+              "request_bytes": 139096,
+              "response_bytes": 492696,
+              "predicted_branch_ms": 4.913136
+            },
+            {
+              "chunk_rows": 9,
+              "request_bytes": 139096,
+              "response_bytes": 492696,
+              "predicted_branch_ms": 5.010369
+            },
+            {
+              "chunk_rows": 10,
+              "request_bytes": 139084,
+              "response_bytes": 492692,
+              "predicted_branch_ms": 5.102184
+            },
+            {
+              "chunk_rows": 11,
+              "request_bytes": 139084,
+              "response_bytes": 492692,
+              "predicted_branch_ms": 5.218236
+            },
+            {
+              "chunk_rows": 12,
+              "request_bytes": 139072,
+              "response_bytes": 492688,
+              "predicted_branch_ms": 5.334256
+            },
+            {
+              "chunk_rows": 13,
+              "request_bytes": 139072,
+              "response_bytes": 492688,
+              "predicted_branch_ms": 5.415331
+            },
+            {
+              "chunk_rows": 14,
+              "request_bytes": 139072,
+              "response_bytes": 492688,
+              "predicted_branch_ms": 5.52869
+            },
+            {
+              "chunk_rows": 15,
+              "request_bytes": 139072,
+              "response_bytes": 492688,
+              "predicted_branch_ms": 5.642049
+            },
+            {
+              "chunk_rows": 16,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 5.755376
+            },
+            {
+              "chunk_rows": 17,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 5.822986
+            },
+            {
+              "chunk_rows": 18,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 5.933652
+            },
+            {
+              "chunk_rows": 19,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 6.044318
+            },
+            {
+              "chunk_rows": 20,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 6.154984
+            },
+            {
+              "chunk_rows": 21,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 6.26565
+            },
+            {
+              "chunk_rows": 22,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 6.376316
+            },
+            {
+              "chunk_rows": 23,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 6.486982
+            },
+            {
+              "chunk_rows": 24,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 6.597616
+            },
+            {
+              "chunk_rows": 25,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 6.640989
+            },
+            {
+              "chunk_rows": 26,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 6.748962
+            },
+            {
+              "chunk_rows": 27,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 6.856935
+            },
+            {
+              "chunk_rows": 28,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 6.964908
+            },
+            {
+              "chunk_rows": 29,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.072881
+            },
+            {
+              "chunk_rows": 30,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.180854
+            },
+            {
+              "chunk_rows": 31,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.288827
+            },
+            {
+              "chunk_rows": 32,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.3968
+            },
+            {
+              "chunk_rows": 33,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.504773
+            },
+            {
+              "chunk_rows": 34,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.612746
+            },
+            {
+              "chunk_rows": 35,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.720719
+            },
+            {
+              "chunk_rows": 36,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.828692
+            },
+            {
+              "chunk_rows": 37,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.936665
+            },
+            {
+              "chunk_rows": 38,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.044638
+            },
+            {
+              "chunk_rows": 39,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.152611
+            },
+            {
+              "chunk_rows": 40,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.260584
+            },
+            {
+              "chunk_rows": 41,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.368557
+            },
+            {
+              "chunk_rows": 42,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.47653
+            },
+            {
+              "chunk_rows": 43,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.584503
+            },
+            {
+              "chunk_rows": 44,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.692476
+            },
+            {
+              "chunk_rows": 45,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.800449
+            },
+            {
+              "chunk_rows": 46,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.908422
+            },
+            {
+              "chunk_rows": 47,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 9.016395
+            },
+            {
+              "chunk_rows": 48,
+              "request_bytes": 139036,
+              "response_bytes": 492676,
+              "predicted_branch_ms": 9.124336
+            }
+          ],
+          "raw_fastest_modeled_chunk": {
+            "chunk_rows": 1,
+            "request_bytes": 139600,
+            "response_bytes": 492864,
+            "predicted_branch_ms": 4.176176
+          },
+          "reference_nx_minus_fastest_fpga_branch_ms": 2.289798
+        }
+      ]
+    },
+    {
+      "case_id": "vsr-zs-train-3344",
+      "exact_rows": 48,
+      "nx_reference_median_ms": 6.469526,
+      "one_frame_link_serialization_floor_ms": 5.053568,
+      "clocks": [
+        {
+          "nominal_fpga_mhz": 160,
+          "observed_rtl_two_row_cycles": 33918,
+          "rtl_source": {
+            "path": "runs/layer15_full_shard_batch_axis_ram_overlap_serial_load_r1/RESULT.json",
+            "sha256": "e292bfeebcaab39e6f29195c3f7177949f8dbbebbff66791d65f0d8ceade12b0"
+          },
+          "raw_one_frame": {
+            "chunk_rows": 48,
+            "request_bytes": 139020,
+            "response_bytes": 492676,
+            "predicted_branch_ms": 10.141268
+          },
+          "raw_chunk_models": [
+            {
+              "chunk_rows": 1,
+              "request_bytes": 139600,
+              "response_bytes": 492864,
+              "predicted_branch_ms": 5.193236
+            },
+            {
+              "chunk_rows": 2,
+              "request_bytes": 139312,
+              "response_bytes": 492768,
+              "predicted_branch_ms": 5.298516
+            },
+            {
+              "chunk_rows": 3,
+              "request_bytes": 139216,
+              "response_bytes": 492736,
+              "predicted_branch_ms": 5.403796
+            },
+            {
+              "chunk_rows": 4,
+              "request_bytes": 139168,
+              "response_bytes": 492720,
+              "predicted_branch_ms": 5.509076
+            },
+            {
+              "chunk_rows": 5,
+              "request_bytes": 139144,
+              "response_bytes": 492712,
+              "predicted_branch_ms": 5.542743
+            },
+            {
+              "chunk_rows": 6,
+              "request_bytes": 139120,
+              "response_bytes": 492704,
+              "predicted_branch_ms": 5.719636
+            },
+            {
+              "chunk_rows": 7,
+              "request_bytes": 139108,
+              "response_bytes": 492700,
+              "predicted_branch_ms": 5.742804
+            },
+            {
+              "chunk_rows": 8,
+              "request_bytes": 139096,
+              "response_bytes": 492696,
+              "predicted_branch_ms": 5.930196
+            },
+            {
+              "chunk_rows": 9,
+              "request_bytes": 139096,
+              "response_bytes": 492696,
+              "predicted_branch_ms": 5.963863
+            },
+            {
+              "chunk_rows": 10,
+              "request_bytes": 139084,
+              "response_bytes": 492692,
+              "predicted_branch_ms": 5.976532
+            },
+            {
+              "chunk_rows": 11,
+              "request_bytes": 139084,
+              "response_bytes": 492692,
+              "predicted_branch_ms": 6.150541
+            },
+            {
+              "chunk_rows": 12,
+              "request_bytes": 139072,
+              "response_bytes": 492688,
+              "predicted_branch_ms": 6.351316
+            },
+            {
+              "chunk_rows": 13,
+              "request_bytes": 139072,
+              "response_bytes": 492688,
+              "predicted_branch_ms": 6.241692
+            },
+            {
+              "chunk_rows": 14,
+              "request_bytes": 139072,
+              "response_bytes": 492688,
+              "predicted_branch_ms": 6.418617
+            },
+            {
+              "chunk_rows": 15,
+              "request_bytes": 139072,
+              "response_bytes": 492688,
+              "predicted_branch_ms": 6.595543
+            },
+            {
+              "chunk_rows": 16,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 6.772436
+            },
+            {
+              "chunk_rows": 17,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 6.63138
+            },
+            {
+              "chunk_rows": 18,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 6.696447
+            },
+            {
+              "chunk_rows": 19,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 6.84949
+            },
+            {
+              "chunk_rows": 20,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 7.002534
+            },
+            {
+              "chunk_rows": 21,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 7.155577
+            },
+            {
+              "chunk_rows": 22,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 7.308621
+            },
+            {
+              "chunk_rows": 23,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 7.461664
+            },
+            {
+              "chunk_rows": 24,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.614676
+            },
+            {
+              "chunk_rows": 25,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.555732
+            },
+            {
+              "chunk_rows": 26,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.496788
+            },
+            {
+              "chunk_rows": 27,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.437844
+            },
+            {
+              "chunk_rows": 28,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.558193
+            },
+            {
+              "chunk_rows": 29,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.687355
+            },
+            {
+              "chunk_rows": 30,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.816516
+            },
+            {
+              "chunk_rows": 31,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.945678
+            },
+            {
+              "chunk_rows": 32,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.07484
+            },
+            {
+              "chunk_rows": 33,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.204002
+            },
+            {
+              "chunk_rows": 34,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.333163
+            },
+            {
+              "chunk_rows": 35,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.462325
+            },
+            {
+              "chunk_rows": 36,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.591487
+            },
+            {
+              "chunk_rows": 37,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.720649
+            },
+            {
+              "chunk_rows": 38,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.849811
+            },
+            {
+              "chunk_rows": 39,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.978972
+            },
+            {
+              "chunk_rows": 40,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 9.108134
+            },
+            {
+              "chunk_rows": 41,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 9.237296
+            },
+            {
+              "chunk_rows": 42,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 9.366457
+            },
+            {
+              "chunk_rows": 43,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 9.495619
+            },
+            {
+              "chunk_rows": 44,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 9.624781
+            },
+            {
+              "chunk_rows": 45,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 9.753943
+            },
+            {
+              "chunk_rows": 46,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 9.883104
+            },
+            {
+              "chunk_rows": 47,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 10.012266
+            },
+            {
+              "chunk_rows": 48,
+              "request_bytes": 139036,
+              "response_bytes": 492676,
+              "predicted_branch_ms": 10.141396
+            }
+          ],
+          "raw_fastest_modeled_chunk": {
+            "chunk_rows": 1,
+            "request_bytes": 139600,
+            "response_bytes": 492864,
+            "predicted_branch_ms": 5.193236
+          },
+          "reference_nx_minus_fastest_fpga_branch_ms": 1.27629
+        },
+        {
+          "nominal_fpga_mhz": 200,
+          "observed_rtl_two_row_cycles": 33922,
+          "rtl_source": {
+            "path": "runs/layer15_full_shard_batch_axis_ram_overlap_serial_load_pipelined_scan_r1/RESULT.json",
+            "sha256": "95b94faff78972a9f154851f423a9f396337e1c25951a571b3697f984cc65851"
+          },
+          "raw_one_frame": {
+            "chunk_rows": 48,
+            "request_bytes": 139020,
+            "response_bytes": 492676,
+            "predicted_branch_ms": 9.124208
+          },
+          "raw_chunk_models": [
+            {
+              "chunk_rows": 1,
+              "request_bytes": 139600,
+              "response_bytes": 492864,
+              "predicted_branch_ms": 4.176176
+            },
+            {
+              "chunk_rows": 2,
+              "request_bytes": 139312,
+              "response_bytes": 492768,
+              "predicted_branch_ms": 4.281456
+            },
+            {
+              "chunk_rows": 3,
+              "request_bytes": 139216,
+              "response_bytes": 492736,
+              "predicted_branch_ms": 4.386736
+            },
+            {
+              "chunk_rows": 4,
+              "request_bytes": 139168,
+              "response_bytes": 492720,
+              "predicted_branch_ms": 4.492016
+            },
+            {
+              "chunk_rows": 5,
+              "request_bytes": 139144,
+              "response_bytes": 492712,
+              "predicted_branch_ms": 4.589249
+            },
+            {
+              "chunk_rows": 6,
+              "request_bytes": 139120,
+              "response_bytes": 492704,
+              "predicted_branch_ms": 4.702576
+            },
+            {
+              "chunk_rows": 7,
+              "request_bytes": 139108,
+              "response_bytes": 492700,
+              "predicted_branch_ms": 4.79173
+            },
+            {
+              "chunk_rows": 8,
+              "request_bytes": 139096,
+              "response_bytes": 492696,
+              "predicted_branch_ms": 4.913136
+            },
+            {
+              "chunk_rows": 9,
+              "request_bytes": 139096,
+              "response_bytes": 492696,
+              "predicted_branch_ms": 5.010369
+            },
+            {
+              "chunk_rows": 10,
+              "request_bytes": 139084,
+              "response_bytes": 492692,
+              "predicted_branch_ms": 5.102184
+            },
+            {
+              "chunk_rows": 11,
+              "request_bytes": 139084,
+              "response_bytes": 492692,
+              "predicted_branch_ms": 5.218236
+            },
+            {
+              "chunk_rows": 12,
+              "request_bytes": 139072,
+              "response_bytes": 492688,
+              "predicted_branch_ms": 5.334256
+            },
+            {
+              "chunk_rows": 13,
+              "request_bytes": 139072,
+              "response_bytes": 492688,
+              "predicted_branch_ms": 5.415331
+            },
+            {
+              "chunk_rows": 14,
+              "request_bytes": 139072,
+              "response_bytes": 492688,
+              "predicted_branch_ms": 5.52869
+            },
+            {
+              "chunk_rows": 15,
+              "request_bytes": 139072,
+              "response_bytes": 492688,
+              "predicted_branch_ms": 5.642049
+            },
+            {
+              "chunk_rows": 16,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 5.755376
+            },
+            {
+              "chunk_rows": 17,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 5.822986
+            },
+            {
+              "chunk_rows": 18,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 5.933652
+            },
+            {
+              "chunk_rows": 19,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 6.044318
+            },
+            {
+              "chunk_rows": 20,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 6.154984
+            },
+            {
+              "chunk_rows": 21,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 6.26565
+            },
+            {
+              "chunk_rows": 22,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 6.376316
+            },
+            {
+              "chunk_rows": 23,
+              "request_bytes": 139060,
+              "response_bytes": 492684,
+              "predicted_branch_ms": 6.486982
+            },
+            {
+              "chunk_rows": 24,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 6.597616
+            },
+            {
+              "chunk_rows": 25,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 6.640989
+            },
+            {
+              "chunk_rows": 26,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 6.748962
+            },
+            {
+              "chunk_rows": 27,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 6.856935
+            },
+            {
+              "chunk_rows": 28,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 6.964908
+            },
+            {
+              "chunk_rows": 29,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.072881
+            },
+            {
+              "chunk_rows": 30,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.180854
+            },
+            {
+              "chunk_rows": 31,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.288827
+            },
+            {
+              "chunk_rows": 32,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.3968
+            },
+            {
+              "chunk_rows": 33,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.504773
+            },
+            {
+              "chunk_rows": 34,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.612746
+            },
+            {
+              "chunk_rows": 35,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.720719
+            },
+            {
+              "chunk_rows": 36,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.828692
+            },
+            {
+              "chunk_rows": 37,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 7.936665
+            },
+            {
+              "chunk_rows": 38,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.044638
+            },
+            {
+              "chunk_rows": 39,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.152611
+            },
+            {
+              "chunk_rows": 40,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.260584
+            },
+            {
+              "chunk_rows": 41,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.368557
+            },
+            {
+              "chunk_rows": 42,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.47653
+            },
+            {
+              "chunk_rows": 43,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.584503
+            },
+            {
+              "chunk_rows": 44,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.692476
+            },
+            {
+              "chunk_rows": 45,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.800449
+            },
+            {
+              "chunk_rows": 46,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 8.908422
+            },
+            {
+              "chunk_rows": 47,
+              "request_bytes": 139048,
+              "response_bytes": 492680,
+              "predicted_branch_ms": 9.016395
+            },
+            {
+              "chunk_rows": 48,
+              "request_bytes": 139036,
+              "response_bytes": 492676,
+              "predicted_branch_ms": 9.124336
+            }
+          ],
+          "raw_fastest_modeled_chunk": {
+            "chunk_rows": 1,
+            "request_bytes": 139600,
+            "response_bytes": 492864,
+            "predicted_branch_ms": 4.176176
+          },
+          "reference_nx_minus_fastest_fpga_branch_ms": 2.29335
+        }
+      ]
+    }
+  ],
+  "physical_pairs": 0,
+  "verified_net_speedup_ms": null
+}

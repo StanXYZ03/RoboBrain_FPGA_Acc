@@ -1,0 +1,197 @@
+{
+  "status": "EXACT_PARALLEL_PSCALE_CONNECTED_K128_PASS",
+  "phases": {
+    "xelab": {
+      "returncode": 0,
+      "elapsed_s": 47.094,
+      "minimum": {
+        "available_physical": 4300750848,
+        "available_commit": 32879136768,
+        "memory_load_pct": 63
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    },
+    "xsim": {
+      "returncode": 0,
+      "elapsed_s": 133.235,
+      "minimum": {
+        "available_physical": 5717594112,
+        "available_commit": 34417606656,
+        "memory_load_pct": 63
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    }
+  },
+  "legacy_cycles": 11473,
+  "parallel_cycles": 10743,
+  "last_coeff_to_scale": [
+    {
+      "owner": "02ff441a907fff3880000000020000000000400040560e6",
+      "tag": 65520,
+      "before": 70,
+      "after": 26
+    },
+    {
+      "owner": "02ff441a907fff3880000080020000003000400040520e6",
+      "tag": 65520,
+      "before": 26,
+      "after": 12
+    },
+    {
+      "owner": "02ff441a907fff3880000200020005000000400040560e6",
+      "tag": 65521,
+      "before": 70,
+      "after": 26
+    },
+    {
+      "owner": "02ff441a907fff3880000280020005003000400040520e6",
+      "tag": 65521,
+      "before": 26,
+      "after": 12
+    },
+    {
+      "owner": "02ff441a907fff388000040002000a000000400040560e6",
+      "tag": 65522,
+      "before": 70,
+      "after": 26
+    },
+    {
+      "owner": "02ff441a907fff388000048002000a003000400040520e6",
+      "tag": 65522,
+      "before": 26,
+      "after": 12
+    },
+    {
+      "owner": "02ff441a907fff388000060002000f000000400040560e6",
+      "tag": 65523,
+      "before": 70,
+      "after": 26
+    },
+    {
+      "owner": "02ff441a907fff388000068002000f003000400040520e6",
+      "tag": 65523,
+      "before": 26,
+      "after": 12
+    },
+    {
+      "owner": "02ff441a907fff3880000800020014000000400040560e6",
+      "tag": 65524,
+      "before": 70,
+      "after": 26
+    },
+    {
+      "owner": "02ff441a907fff3880000880020014003000400040520e6",
+      "tag": 65524,
+      "before": 26,
+      "after": 12
+    },
+    {
+      "owner": "02ff441a907fff3880000a00020019000000400040560e6",
+      "tag": 65525,
+      "before": 70,
+      "after": 26
+    },
+    {
+      "owner": "02ff441a907fff3880000a80020019003000400040520e6",
+      "tag": 65525,
+      "before": 26,
+      "after": 12
+    },
+    {
+      "owner": "02ff441a907fff3880000c0002001e000000400040560e6",
+      "tag": 65526,
+      "before": 70,
+      "after": 26
+    },
+    {
+      "owner": "02ff441a907fff3880000c8002001e003000400040520e6",
+      "tag": 65526,
+      "before": 26,
+      "after": 12
+    },
+    {
+      "owner": "02ff441a907fff3880000e00020023000000400040560e6",
+      "tag": 65527,
+      "before": 70,
+      "after": 26
+    },
+    {
+      "owner": "02ff441a907fff3880000e80020023003000400040520e6",
+      "tag": 65527,
+      "before": 26,
+      "after": 12
+    },
+    {
+      "owner": "02ff441a907fff3880001000020028000000400040560e6",
+      "tag": 65528,
+      "before": 70,
+      "after": 26
+    },
+    {
+      "owner": "02ff441a907fff3880001080020028003000400040520e6",
+      "tag": 65528,
+      "before": 26,
+      "after": 12
+    },
+    {
+      "owner": "02ff441a907fff388000120002002d000000400040560e6",
+      "tag": 65529,
+      "before": 70,
+      "after": 26
+    },
+    {
+      "owner": "02ff441a907fff388000128002002d003000400040520e6",
+      "tag": 65529,
+      "before": 26,
+      "after": 12
+    },
+    {
+      "owner": "02ff441a907fff3880001400020032000000400040560e6",
+      "tag": 65530,
+      "before": 70,
+      "after": 26
+    },
+    {
+      "owner": "02ff441a907fff3880001480020032003000400040520e6",
+      "tag": 65530,
+      "before": 26,
+      "after": 12
+    },
+    {
+      "owner": "02ff441a907fff3880001600020037000000400040560e6",
+      "tag": 65531,
+      "before": 70,
+      "after": 26
+    },
+    {
+      "owner": "02ff441a907fff3880001680020037003000400040520e6",
+      "tag": 65531,
+      "before": 26,
+      "after": 12
+    },
+    {
+      "owner": "02ff441a907fff388000180002003c000000400040460e6",
+      "tag": 65532,
+      "before": 58,
+      "after": 23
+    },
+    {
+      "owner": "02ff441a907fff388000188002003c003000400040420e6",
+      "tag": 65532,
+      "before": 22,
+      "after": 11
+    }
+  ],
+  "final_FP32_packets": 2048,
+  "trace_sha256": {
+    "transactions.tsv": "257a09cc078e324e19b79971cf6318e918298f9da132e61f2ecf6ccd76cf4eb0",
+    "typed_math.tsv": "cf0045103506f6a61ddc2af1e4fcf6c427c9cb589b1b90354bfd0deb8b67a483",
+    "head_lifetimes.tsv": "3cab39438be28f11b64acf5c91d232a5ffb42d354370fdafcd9ea17b2b9c4cf0"
+  }
+}

@@ -1,0 +1,21 @@
+
+****** xsim v2018.3 (64-bit)
+  **** SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+  **** IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+    ** Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+
+source xsim.dir/delta_slot_tb/xsim_script.tcl
+# xsim {delta_slot_tb} -autoloadwcfg -runall
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+run -all
+SHARD_BATCH_COLD_PROGRESS words=130560
+SHARD_BATCH_COLD_PROGRESS words=261120
+SHARD_BATCH_COLD_PROGRESS words=391680
+SHARD_BATCH_COLD_PROGRESS words=522240
+SHARD_BATCH_COLD_PASS words=522240 cycles=768011
+SHARD_BATCH_PASS words=5120 fails=1 outer=1 pauses=14 core_frames=3 first_cycles=34018
+$finish called at time : 8020360 ns : File "$ARCHIVE/runs/layer15_shard_delta_slot_batch_r1/tb_shard_dma_batch_axis.sv" Line 161
+run: Time (s): cpu = 00:00:00 ; elapsed = 00:26:55 . Memory (MB): peak = 217.832 ; gain = 0.000
+exit
+INFO: [Common 17-206] Exiting xsim at Sat Dec 12 13:06:39 2026...

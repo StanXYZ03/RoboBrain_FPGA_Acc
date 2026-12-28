@@ -1,0 +1,39 @@
+{
+  "status": "FPGA_BATCH_REAL_RTL_PASS",
+  "fixture_replaces_compute": false,
+  "cold_load_serializer_bypassed": true,
+  "exact_fp32_words_transmitted": 5120,
+  "faults": 1,
+  "outer_row_responses": 1,
+  "paused_cycles": 14,
+  "core_frames": 2,
+  "first_two_row_rtl_cycles": 33918,
+  "phases": [
+    {
+      "returncode": 0,
+      "elapsed_s": 40.094,
+      "minimum": {
+        "available_physical": 6163406848,
+        "available_commit": 37412372480,
+        "memory_load_pct": 54
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    },
+    {
+      "returncode": 0,
+      "elapsed_s": 225.36,
+      "minimum": {
+        "available_physical": 7150497792,
+        "available_commit": 38405459968,
+        "memory_load_pct": 55
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    }
+  ]
+}

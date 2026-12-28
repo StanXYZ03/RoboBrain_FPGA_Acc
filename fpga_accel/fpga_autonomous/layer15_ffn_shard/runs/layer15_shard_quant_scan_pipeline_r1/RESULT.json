@@ -1,0 +1,44 @@
+{
+  "status": "G32_PIPELINED_MAXIMUM_RTL_PASS",
+  "groups": 704,
+  "q8_codes": 22528,
+  "bitwise_fp32_scales": 704,
+  "baseline_cycles": [
+    59,
+    59
+  ],
+  "cycles": [
+    61,
+    61
+  ],
+  "paused_cycles": 54,
+  "phases": [
+    {
+      "returncode": 0,
+      "elapsed_s": 16.047,
+      "minimum": {
+        "available_physical": 5073285120,
+        "available_commit": 35685040128,
+        "memory_load_pct": 68
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    },
+    {
+      "returncode": 0,
+      "elapsed_s": 12.047,
+      "minimum": {
+        "available_physical": 4767715328,
+        "available_commit": 35197370368,
+        "memory_load_pct": 67
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    }
+  ],
+  "board_operations": 0
+}

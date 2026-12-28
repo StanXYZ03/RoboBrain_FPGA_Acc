@@ -1,0 +1,30 @@
+{
+  "status": "STATIC_FP32_HLS_MODEL_ONLY",
+  "phases": {
+    "hls": {
+      "returncode": 0,
+      "elapsed_s": 29.078,
+      "minimum": {
+        "available_physical": 5787549696,
+        "available_commit": 34701332480,
+        "memory_load_pct": 63
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    }
+  },
+  "C_simulation_record_count": 4096,
+  "C_simulation_scalar_checks": 8192,
+  "hls_synthesis_report_sha256": "71c57731d4ce544a3e18ba82068cbef740750f8f9a4bde034116d18b7ea2b87e",
+  "rtl_and_sim_inputs": {
+    "p/s/syn/verilog/fp_pair_unit.v": "a863b3b752e20597afb1a1bb313035fd19d98d403f2167b10f51cb01a6f5cb38",
+    "p/s/syn/verilog/fp_pair_unit_ap_fadd_8_no_dsp_32_ip.tcl": "66f9f917868d4487fa2aab992d3a7a0c84454dabce334fd53dbf6a3d23e6a602",
+    "p/s/syn/verilog/fp_pair_unit_ap_fmul_4_med_dsp_32_ip.tcl": "2a48cbf875bb1de37316f438af38eb0d6378c0188e41deddf8707190fc8c54a4",
+    "p/s/syn/verilog/fp_pair_unit_ap_sitofp_4_no_dsp_32_ip.tcl": "c7cea2b555a999014a88d77832429d25085b36b1b282414ea6c20b43b0f064b5",
+    "p/s/syn/verilog/fp_pair_unit_faddbkb.v": "25b4fd26abad908db6e42691d54e594e862b4fcfbd0059d133370c8fcadaf460",
+    "p/s/syn/verilog/fp_pair_unit_fmulcud.v": "66469368c9795f9aa5a77509cb84764b5126605a07441f52263d6fad5c2a79bd",
+    "p/s/syn/verilog/fp_pair_unit_sitodEe.v": "c9087ab716973ed9de7a63d982f9e6a569fe77926ac4827bf8dbe2a9a3d047a3"
+  }
+}

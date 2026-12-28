@@ -1,0 +1,89 @@
+{
+  "status": "EXACT_PARALLEL_PSCALE_CONNECTED_SMOKE_PASS",
+  "phases": {
+    "xelab": {
+      "returncode": 0,
+      "elapsed_s": 44.093,
+      "minimum": {
+        "available_physical": 4292829184,
+        "available_commit": 32949112832,
+        "memory_load_pct": 63
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    },
+    "xsim": {
+      "returncode": 0,
+      "elapsed_s": 59.125,
+      "minimum": {
+        "available_physical": 5748133888,
+        "available_commit": 34448711680,
+        "memory_load_pct": 63
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    }
+  },
+  "legacy_cycles": 4643,
+  "parallel_cycles": 4321,
+  "last_coeff_to_scale": [
+    {
+      "owner": "02ff441a907fff3880000000020000000000b000b0560e6",
+      "tag": 65520,
+      "before": 70,
+      "after": 26
+    },
+    {
+      "owner": "02ff441a907fff3880000080020000003000b000b0560e6",
+      "tag": 65520,
+      "before": 70,
+      "after": 26
+    },
+    {
+      "owner": "02ff441a907fff3880000100020000006000b000b0560e6",
+      "tag": 65520,
+      "before": 70,
+      "after": 26
+    },
+    {
+      "owner": "02ff441a907fff3880000180020000009000b000b0540e6",
+      "tag": 65520,
+      "before": 48,
+      "after": 19
+    },
+    {
+      "owner": "02ff441a907fff3880000200020005000000b000b0560e6",
+      "tag": 65521,
+      "before": 70,
+      "after": 26
+    },
+    {
+      "owner": "02ff441a907fff3880000280020005003000b000b0560e6",
+      "tag": 65521,
+      "before": 70,
+      "after": 26
+    },
+    {
+      "owner": "02ff441a907fff3880000300020005006000b000b0560e6",
+      "tag": 65521,
+      "before": 70,
+      "after": 26
+    },
+    {
+      "owner": "02ff441a907fff3880000380020005009000b000b0540e6",
+      "tag": 65521,
+      "before": 48,
+      "after": 19
+    }
+  ],
+  "final_FP32_packets": 320,
+  "trace_sha256": {
+    "transactions.tsv": "f1af5f8f760164f0dff7e6715407a78fca990f68bf82d5823ee13a42cd39670b",
+    "typed_math.tsv": "0b842e54102374537a7b28e2c3fc504a20ae08b62f9befd0c9c2afb231c954c0",
+    "head_lifetimes.tsv": "c62003db2263efcfd90f288e28c7fd138f1f20b07cd56c73e6d937750fb562df"
+  }
+}

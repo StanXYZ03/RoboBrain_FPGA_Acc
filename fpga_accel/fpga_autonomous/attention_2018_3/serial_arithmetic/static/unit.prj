@@ -1,0 +1,18 @@
+sv xil_defaultlib "tb_fullwidth_shared_array_r1.sv"
+sv xil_defaultlib "banked_dot_array_live_r1.sv"
+sv xil_defaultlib "banked_operand_store_r1.sv"
+sv xil_defaultlib "packed_mac8_control_r1.sv"
+sv xil_defaultlib "packed_mac8_shared_datapath_r1.sv"
+verilog xil_defaultlib "glbl.v"
+sv xil_defaultlib "banked_accumulator_stream.sv"
+sv xil_defaultlib "fp_pair_unit.v"
+vhdl xil_defaultlib "fp_pair_unit_ap_fadd_8_no_dsp_32.vhd"
+vhdl xil_defaultlib "fp_pair_unit_ap_fmul_4_med_dsp_32.vhd"
+vhdl xil_defaultlib "fp_pair_unit_ap_sitofp_4_no_dsp_32.vhd"
+sv xil_defaultlib "fp_pair_unit_faddbkb.v"
+sv xil_defaultlib "fp_pair_unit_fmulcud.v"
+sv xil_defaultlib "fp_pair_unit_sitodEe.v"
+
+sv xil_defaultlib "dual_mode_scaled_mac_r1.sv"
+
+sv xil_defaultlib "paired_mode_scaled_mac_r3.sv"

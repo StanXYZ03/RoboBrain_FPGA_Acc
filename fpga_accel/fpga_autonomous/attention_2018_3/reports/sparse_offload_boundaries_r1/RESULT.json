@@ -1,0 +1,159 @@
+{
+  "status": "SPARSE_OPERATOR_BOUNDARY_COST_SCREENED",
+  "original_P8_fixtures": {
+    "K128": {
+      "valid_codes": 16384,
+      "zero_codes": 52,
+      "valid_row_groups": 512,
+      "all_zero_row_groups": 0,
+      "valid_G32_groups": 52,
+      "all_zero_G32_groups": 0,
+      "all_zero_four_position_beats_across_active_rows": 0,
+      "actual_qk_frames_fitting_one_48_column_strip": 13
+    },
+    "K352": {
+      "valid_codes": 123904,
+      "zero_codes": 560,
+      "valid_row_groups": 3872,
+      "all_zero_row_groups": 0,
+      "valid_G32_groups": 396,
+      "all_zero_G32_groups": 0,
+      "all_zero_four_position_beats_across_active_rows": 0,
+      "actual_qk_frames_fitting_one_48_column_strip": 0
+    }
+  },
+  "bram_bytes_total_bound": 4202496,
+  "no_prune_weights": {
+    "weights": 3633315840,
+    "bf16_zeros": 0,
+    "q8_zeros": 28248333,
+    "zero_q8_blocks": 0,
+    "q8_blocks_exactly_encodable_by_2of4": 1,
+    "q8_dense_bytes": 3860398080,
+    "q8_all_bitmap_bytes": 4286314227,
+    "q8_hybrid_bitmap_bytes": 3874577833,
+    "q8_free_index_lower_bound_bytes": 3832149747,
+    "q8_block_occupancy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      3,
+      4,
+      3,
+      7,
+      8,
+      14,
+      21,
+      59,
+      154,
+      542,
+      1630,
+      6576,
+      31762,
+      267714,
+      2762301,
+      21744558,
+      88725761
+    ],
+    "q8_quad_occupancy": [
+      47,
+      3301,
+      360937,
+      27516368,
+      880448307
+    ],
+    "matrices": 252
+  },
+  "ffn": {
+    "original_q8_layer_bytes": 79380480,
+    "existing_2of4_layer_bytes": 49029120,
+    "ideal_q8_read_ms_at_single_3p2_GBs": 24.8064,
+    "ideal_2of4_read_ms_at_single_3p2_GBs": 15.3216,
+    "ideal_2of4_read_ms_at_historical_14p928_GBs": 3.2843729903536976,
+    "latest_preserved_single_layer_15_normal_GPU_refill_ms": [
+      13.8046,
+      12.2009,
+      14.2524,
+      14.3662
+    ],
+    "selected_row_wire": {
+      "4": {
+        "rows": 4,
+        "sent_fp32_bytes": 40960,
+        "returned_fp32_bytes": 40960,
+        "ideal_serial_payload_ms": 0.7281777777777778
+      },
+      "8": {
+        "rows": 8,
+        "sent_fp32_bytes": 81920,
+        "returned_fp32_bytes": 81920,
+        "ideal_serial_payload_ms": 1.4563555555555556
+      },
+      "11": {
+        "rows": 11,
+        "sent_fp32_bytes": 112640,
+        "returned_fp32_bytes": 112640,
+        "ideal_serial_payload_ms": 2.0024888888888888
+      }
+    },
+    "ideal_mixed_full_decoder_weight_read_ms": 213.09050375133975,
+    "original_single_case_decode_ms": 120.61
+  },
+  "retrieval": {
+    "scope": "Hypothetical attention indexing in 36 dependent decode layers. Payload-only, warm index unless noted. Full Q FP32; top-8 uint16 per query head.",
+    "full_Q_bytes_per_decode": 589824,
+    "top8_index_bytes_per_decode": 18432,
+    "warm_Q_plus_indices_ideal_serial_ms": 5.40672,
+    "note": "Key updates, returns of full KV, DMA, scheduling, serialization inside a request, accuracy, and GPU comparison all remain to be paid or measured.",
+    "context_cases": {
+      "74": {
+        "fp16_k_bytes": 5455872,
+        "fp16_kv_bytes": 10911744,
+        "ideal_first_K_load_ms": 48.49664,
+        "minmax_fp16_page16_bytes": 737280,
+        "ideal_first_minmax_load_ms": 6.5536
+      },
+      "512": {
+        "fp16_k_bytes": 37748736,
+        "fp16_kv_bytes": 75497472,
+        "ideal_first_K_load_ms": 335.54432,
+        "minmax_fp16_page16_bytes": 4718592,
+        "ideal_first_minmax_load_ms": 41.94304
+      },
+      "2048": {
+        "fp16_k_bytes": 150994944,
+        "fp16_kv_bytes": 301989888,
+        "ideal_first_K_load_ms": 1342.17728,
+        "minmax_fp16_page16_bytes": 18874368,
+        "ideal_first_minmax_load_ms": 167.77216
+      },
+      "8192": {
+        "fp16_k_bytes": 603979776,
+        "fp16_kv_bytes": 1207959552,
+        "ideal_first_K_load_ms": 5368.70912,
+        "minmax_fp16_page16_bytes": 75497472,
+        "ideal_first_minmax_load_ms": 671.08864
+      }
+    }
+  },
+  "source_sha256": {
+    "RoboBrain2.5-4B/config.json": "2e5533f64b7a1a18e5846b76a95c53cfe90a2b400b0e24e75089a7dc992d5420",
+    "fpga_local/mirror/project/CURRENT_STATUS.md": "7cbe5d9ec9bc9e2112c65a36dda91738a87ac67b8fb4356ffbbddb6e7196ba0a",
+    "fpga_local/reports/native_weight_sparsity_r1/RESULT.json": "10d4f6035a57088f8e9e0739b90264e5ba8d6b5a7f77ffb99307f42d69f706b1",
+    "fpga_local/runs/de18_attention_r1/transactions.tsv": "257a09cc078e324e19b79971cf6318e918298f9da132e61f2ecf6ccd76cf4eb0",
+    "fpga_local/runs/resident_kv_head18_r1/transactions.tsv": "735f9a89b0b2f5f2a9fca006509cf3eaebbee96856659a8932f547dfd7db05dd"
+  }
+}

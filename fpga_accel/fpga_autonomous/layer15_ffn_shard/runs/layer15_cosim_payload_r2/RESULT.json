@@ -1,0 +1,19 @@
+{
+  "status": "PORTABLE_FP32_PAYLOAD_PASS",
+  "exact_batches": 20,
+  "late_failures_rejected": 8,
+  "source_and_fixture_sha256": {
+    "ports/layer15_cosim_r1/test_shard_link_payload.cpp": "48259c02e8f80ca801139b95151eba0042d16f9e2d9a2bedd63148072b045196",
+    "ports/layer15_cosim_r1/shard_link_payload.hpp": "04b2012a59dfb06dea13e39c606da6c440bedcc27f99f09d010b192ee58a12c3",
+    "ports/layer15_fpga_shard_full_r1/shard_wire.hpp": "ec49c9dcc71da65b5735edea4b6b61528b75da1c381c53547a1eed15c6d92060",
+    "ports/layer15_fpga_shard_full_r1/shard_link_pipeline.hpp": "e45b51f136b76adc2e04d71e22bb9dfcb3ed8bcc99a4d889a361c3594c82b14c",
+    "runs/layer15_link_capture_geometry_r1/vsr-zs-train-2930_batch.bin": "6224858b840c49b224831e07c88f0debce20a267ee9412da028619c1d73c8dc3",
+    "runs/layer15_link_capture_geometry_r1/vsr-zs-train-2930_expected_reply.bin": "4f1b6d7e04bcaa41ae8fd204af6764d50f509de8cb5fc94d1819c37b2e944bb2",
+    "runs/layer15_link_capture_geometry_r1/vsr-zs-train-3344_batch.bin": "3956c1d34d48f50e6126afb6620d52890722840922b9396af64f48f8579e8e6d",
+    "runs/layer15_link_capture_geometry_r1/vsr-zs-train-3344_expected_reply.bin": "02429cb6b6f97b8e1bd29cd464c87972177ef689c411165e7a245b4e645edb91"
+  },
+  "log": [
+    "rows=40 exact_batches=10 late_failures_rejected=4",
+    "rows=48 exact_batches=10 late_failures_rejected=4"
+  ]
+}

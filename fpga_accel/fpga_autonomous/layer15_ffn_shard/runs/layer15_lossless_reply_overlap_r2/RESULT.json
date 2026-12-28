@@ -1,0 +1,57 @@
+{
+  "status": "LOSSLESS_REPLY_OVERLAP_AB_PASS",
+  "scope": "stalls",
+  "arms": {
+    "stalls": {
+      "serial": {
+        "expected": {
+          "input_words": 7789,
+          "output_words": 6941,
+          "real_rows": 2,
+          "real_values": 5120,
+          "faults": 3,
+          "fallback_rows": 1,
+          "real_fp32_frame_bytes": 20528,
+          "real_lossless_frame_bytes": 18288
+        },
+        "stalls": 1250,
+        "cycles": 16918,
+        "sources_and_inputs": {
+          "fp32_tile_pack.sv": "33859d4f3ca52e30f598071976a764188ce5bbaff603748de0b56a53d69697e7",
+          "in.hex": "c79882b2ec516cbead54b8ffe7acc9f1aa4cef8eca7b52b0ef9d14488a0adc6b",
+          "out.hex": "e2167f659ae4ed92308ce95a019f4e34909669e1850f94ea2bc48c03503c40f4",
+          "reply_counts.vh": "e1582884ed1221dadb352cd8c6e916ce47dcbf6d44207879f4810aea65a2694f",
+          "shard_lossless_reply_axis.sv": "1298d35820e09da1ea317d02914dbd6769f31630a3d738957410d33eb318a510",
+          "tb_lossless_reply.sv": "9f5150b4ebbc0255bf0e4be45be39c78ab66dea9ada606dab44a25dc8e9acea5",
+          "unit.prj": "564b96c0378df57a57d321da498117a01a76780b6bd680cebb6f86815fe725a2"
+        }
+      },
+      "overlap": {
+        "expected": {
+          "input_words": 7789,
+          "output_words": 6941,
+          "real_rows": 2,
+          "real_values": 5120,
+          "faults": 3,
+          "fallback_rows": 1,
+          "real_fp32_frame_bytes": 20528,
+          "real_lossless_frame_bytes": 18288
+        },
+        "stalls": 1284,
+        "cycles": 8880,
+        "sources_and_inputs": {
+          "fp32_tile_pack.sv": "33859d4f3ca52e30f598071976a764188ce5bbaff603748de0b56a53d69697e7",
+          "in.hex": "c79882b2ec516cbead54b8ffe7acc9f1aa4cef8eca7b52b0ef9d14488a0adc6b",
+          "out.hex": "e2167f659ae4ed92308ce95a019f4e34909669e1850f94ea2bc48c03503c40f4",
+          "reply_counts.vh": "e1582884ed1221dadb352cd8c6e916ce47dcbf6d44207879f4810aea65a2694f",
+          "shard_lossless_reply_axis.sv": "f82f53380bac37dfc959ce680e01c76a194f9db6b1fab1c1ff715d83bfd23013",
+          "tb_lossless_reply.sv": "9f5150b4ebbc0255bf0e4be45be39c78ab66dea9ada606dab44a25dc8e9acea5",
+          "unit.prj": "564b96c0378df57a57d321da498117a01a76780b6bd680cebb6f86815fe725a2"
+        }
+      }
+    }
+  },
+  "reset_while_output_held": true,
+  "faults_after_complete_tile_checked": true,
+  "board_operations": 0
+}

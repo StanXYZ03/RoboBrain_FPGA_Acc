@@ -1,0 +1,28 @@
+{
+  "status": "SERIAL_EXPORT_MAKES_FIXED_CUT_INFEASIBLE_EVEN_WITH_PACKED_PV_ISSUE_MODEL",
+  "variants": {
+    "current_array": {
+      "issue_only_cycles": 10944,
+      "nonoverlapped_128bit_export_cycles": 5632,
+      "combined_lower_bound_cycles": 16576,
+      "repeated_96_head_floor_ms_at_200MHz": 7.95648
+    },
+    "packed_PV_issue_hypothesis": {
+      "issue_only_cycles": 8928,
+      "nonoverlapped_128bit_export_cycles": 5632,
+      "combined_lower_bound_cycles": 14560,
+      "repeated_96_head_floor_ms_at_200MHz": 6.9888
+    }
+  },
+  "historical_1G_RGB8_residual_ms": 4.545749,
+  "scope": "The original one-root-at-a-time controller and single 128-bit export retain the final-tile commit barrier. All final beats are disjoint from array issue in this protocol, even when V/K can be resident. All other omitted costs are set to zero. A new export, cut, multi-root architecture, board, bandwidth, or target clock requires independent evidence.",
+  "source_sha256": {
+    "tools\\audit_attention_export_floor_r1.py": "6ecad8d9872010f369aa0c17c1454f7e0f754b2c20c062b651fb6216225fbb65",
+    "runs\\operand_beats_queued_head35218_r1\\START.json": "13039edbc0388a441ed313221b8815933963e67b16ab08857cacefe117e3c1e9",
+    "runs\\operand_beats_queued_head35218_r1\\RESULT.json": "c1ee163a24d5aba8f3d9d29e79a620d141c833ca4c96472e815d8f46bc796267",
+    "runs\\operand_beats_queued_head35218_r1\\live_shared_attention_r1.sv": "d95439604a1b4687b501f124d8d29dd2f3a0e52c828de996c31ab274aa294b0e",
+    "runs\\operand_beats_queued_head35218_r1\\pv_query_state40_r1.sv": "54c6d4580e3ff0834a2520ed987875d5e7efc1a010cdc1cb455abe3d2f727e80",
+    "reports\\attention_structural_floor_r1\\RESULT.json": "f2a0a781fe32d5312362845a92ece6dfbca2558d341d95bfb5fd2af8a99cac2c",
+    "reports\\pv_column_packing_audit_r2\\RESULT.json": "ff68d0f52f3a87edf639ba84c4eb0523f6c59c07b152247e3ef1d2367c865e9d"
+  }
+}

@@ -1,0 +1,1802 @@
+{
+  "schema": 1,
+  "source_scope": "fpga_local",
+  "files": {
+    "benches/tb_resident_q8_projection.sv": {
+      "source": "runs/layer15_shard_delta_slot_projection_r1/tb_resident_q8_projection.sv",
+      "source_sha256": "a96e705b3e984e9d0fc60155ee412a336e350d44ed9c764fb50c101377ecd24b",
+      "archive_sha256": "a96e705b3e984e9d0fc60155ee412a336e350d44ed9c764fb50c101377ecd24b",
+      "archive_treatment": "unchanged"
+    },
+    "benches/tb_warm_chunks.sv": {
+      "source": "runs/layer15_cosim_warm_chunks_r1/tb_warm_chunks.sv",
+      "source_sha256": "cacaa390953b0f17a9a46d9de4f317019f33b8ac5690b93436ed8acf066a18ec",
+      "archive_sha256": "cacaa390953b0f17a9a46d9de4f317019f33b8ac5690b93436ed8acf066a18ec",
+      "archive_treatment": "unchanged"
+    },
+    "benches/warm_chunks.prj": {
+      "source": "runs/layer15_cosim_warm_chunks_r1/unit.prj",
+      "source_sha256": "f3f7a90c956811b78f03ba6be7a801aa054206e2f6de3394474abc3c464483ec",
+      "archive_sha256": "f3f7a90c956811b78f03ba6be7a801aa054206e2f6de3394474abc3c464483ec",
+      "archive_treatment": "unchanged"
+    },
+    "hardware/clock_177mhz.tcl": {
+      "source": "runs/layer15_zcu102_clock_divider_eco_r3/clock_eco.tcl",
+      "source_sha256": "c604091274aa3529bcee7da5859e529958358c74cf5e8156a88726e68c333fbe",
+      "archive_sha256": "c604091274aa3529bcee7da5859e529958358c74cf5e8156a88726e68c333fbe",
+      "archive_treatment": "unchanged"
+    },
+    "hardware/constraints/core.xdc": {
+      "source": "runs/layer15_full_shard_axis_map_r6/core.xdc",
+      "source_sha256": "a4c17455266a5d45c9d2c5cc7838aec86dd1eb1be8d1a0376c35102bfeca1159",
+      "archive_sha256": "a4c17455266a5d45c9d2c5cc7838aec86dd1eb1be8d1a0376c35102bfeca1159",
+      "archive_treatment": "unchanged"
+    },
+    "hardware/generate_bit.tcl": {
+      "source": "runs/layer15_zcu102_clock_divider_eco_bit_r3/generate_bit.tcl",
+      "source_sha256": "8d92026cac401170f95825a9e0d3a92951ecf581e376b0bdbeb48e003f353b10",
+      "archive_sha256": "8d92026cac401170f95825a9e0d3a92951ecf581e376b0bdbeb48e003f353b10",
+      "archive_treatment": "unchanged"
+    },
+    "hardware/ip/fp_pair_unit_ap_fadd_8_no_dsp_32_ip.tcl": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r11/fp_pair_unit_ap_fadd_8_no_dsp_32_ip.tcl",
+      "source_sha256": "66f9f917868d4487fa2aab992d3a7a0c84454dabce334fd53dbf6a3d23e6a602",
+      "archive_sha256": "66f9f917868d4487fa2aab992d3a7a0c84454dabce334fd53dbf6a3d23e6a602",
+      "archive_treatment": "unchanged"
+    },
+    "hardware/ip/fp_pair_unit_ap_fmul_4_med_dsp_32_ip.tcl": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r11/fp_pair_unit_ap_fmul_4_med_dsp_32_ip.tcl",
+      "source_sha256": "2a48cbf875bb1de37316f438af38eb0d6378c0188e41deddf8707190fc8c54a4",
+      "archive_sha256": "2a48cbf875bb1de37316f438af38eb0d6378c0188e41deddf8707190fc8c54a4",
+      "archive_treatment": "unchanged"
+    },
+    "hardware/ip/pv_final_reciprocal_fdiv_32ns_32ns_32_16_no_dsp_1_ip.tcl": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r11/pv_final_reciprocal_fdiv_32ns_32ns_32_16_no_dsp_1_ip.tcl",
+      "source_sha256": "8834a4fb375929ac9340b87dd4cd837e7b13bb1e0e8f06ec5c3c086be37b2e5e",
+      "archive_sha256": "8834a4fb375929ac9340b87dd4cd837e7b13bb1e0e8f06ec5c3c086be37b2e5e",
+      "archive_treatment": "unchanged"
+    },
+    "hardware/route_explore.tcl": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r11/implement.tcl",
+      "source_sha256": "fd94f816c078d13dda770ffd01e62ddf87713595ad9fc72cc71a0fedb4d69b9d",
+      "archive_sha256": "fd94f816c078d13dda770ffd01e62ddf87713595ad9fc72cc71a0fedb4d69b9d",
+      "archive_treatment": "unchanged"
+    },
+    "hardware/rtl/dual_mode_scaled_mac_r1.sv": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r11/dual_mode_scaled_mac_r1.sv",
+      "source_sha256": "247dceab4f61fce6508ed955f7d6a491493bb0e1b68e0e19dfdf37f15d3c454d",
+      "archive_sha256": "247dceab4f61fce6508ed955f7d6a491493bb0e1b68e0e19dfdf37f15d3c454d",
+      "archive_treatment": "unchanged"
+    },
+    "hardware/rtl/full_ffn_shard.sv": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r11/full_ffn_shard.sv",
+      "source_sha256": "cd4564ecd18803ae91be085baba0b8997aa129d93661ae097e1708feba381520",
+      "archive_sha256": "cd4564ecd18803ae91be085baba0b8997aa129d93661ae097e1708feba381520",
+      "archive_treatment": "unchanged"
+    },
+    "hardware/rtl/layer15_zcu102_top.v": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r11/layer15_zcu102_top.v",
+      "source_sha256": "722900c13b0c5d5d1fec25cac18131c392f7cc1e83c2cd92bc645d32b0be27ca",
+      "archive_sha256": "722900c13b0c5d5d1fec25cac18131c392f7cc1e83c2cd92bc645d32b0be27ca",
+      "archive_treatment": "unchanged"
+    },
+    "hardware/rtl/packed_mac8.sv": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r11/packed_mac8.sv",
+      "source_sha256": "7810f012e19b2bab48c75cd5829147f9eccd7383c07a08e11023cb2bacd9c2d0",
+      "archive_sha256": "7810f012e19b2bab48c75cd5829147f9eccd7383c07a08e11023cb2bacd9c2d0",
+      "archive_treatment": "unchanged"
+    },
+    "hardware/rtl/paired_mode_scaled_mac_r3.sv": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r11/paired_mode_scaled_mac_r3.sv",
+      "source_sha256": "409d0797e679c001e68acadaead95f2828f489704ddddc2c6ab574303291ac36",
+      "archive_sha256": "409d0797e679c001e68acadaead95f2828f489704ddddc2c6ab574303291ac36",
+      "archive_treatment": "unchanged"
+    },
+    "hardware/rtl/q8_weight_pair_loader.sv": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r11/q8_weight_pair_loader.sv",
+      "source_sha256": "66d661dc4962543b0a10ff82bb4b61ae862054743a2f5def6a7443a04ad0d7fc",
+      "archive_sha256": "66d661dc4962543b0a10ff82bb4b61ae862054743a2f5def6a7443a04ad0d7fc",
+      "archive_treatment": "unchanged"
+    },
+    "hardware/rtl/resident_q8_g32_compact.sv": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r11/resident_q8_g32_compact.sv",
+      "source_sha256": "e2b8d04e94ef1412fd82c59811477ecd6d3a87ee18046e0468fb88a8cef0d7bd",
+      "archive_sha256": "e2b8d04e94ef1412fd82c59811477ecd6d3a87ee18046e0468fb88a8cef0d7bd",
+      "archive_treatment": "unchanged"
+    },
+    "hardware/rtl/shard_axis_adapter.sv": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r11/shard_axis_adapter.sv",
+      "source_sha256": "49dc5e6f301b0e0d4b6661429b0bcd668abf6eac7e87e5ae93c038141289cb76",
+      "archive_sha256": "49dc5e6f301b0e0d4b6661429b0bcd668abf6eac7e87e5ae93c038141289cb76",
+      "archive_treatment": "unchanged"
+    },
+    "hardware/rtl/shard_dma_batch_axis.sv": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r11/shard_dma_batch_axis.sv",
+      "source_sha256": "95f477ad8af1a60781f9980c7b96d219c0eb6ab2a7eac4c12ab0be3e90d4b5cf",
+      "archive_sha256": "95f477ad8af1a60781f9980c7b96d219c0eb6ab2a7eac4c12ab0be3e90d4b5cf",
+      "archive_treatment": "unchanged"
+    },
+    "hardware/rtl/shard_quantize_g32.sv": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r11/shard_quantize_g32.sv",
+      "source_sha256": "bcc8b37cc37a64727e9299912fec3aab7228e16a02baa5c40a4ac5b812baf736",
+      "archive_sha256": "bcc8b37cc37a64727e9299912fec3aab7228e16a02baa5c40a4ac5b812baf736",
+      "archive_treatment": "unchanged"
+    },
+    "hardware/rtl/shard_stream_bd.v": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r11/shard_stream_bd.v",
+      "source_sha256": "e5e26d4d6c079275b9139a62119a4095d68c9c9218947aa8faf6602f3c54b87a",
+      "archive_sha256": "e5e26d4d6c079275b9139a62119a4095d68c9c9218947aa8faf6602f3c54b87a",
+      "archive_treatment": "unchanged"
+    },
+    "hardware/rtl/shard_swiglu.sv": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r11/shard_swiglu.sv",
+      "source_sha256": "4765ab70dd00a1ef1ff9d885122f73f9661aef5cc941bc4c93cd5c02210cc55d",
+      "archive_sha256": "4765ab70dd00a1ef1ff9d885122f73f9661aef5cc941bc4c93cd5c02210cc55d",
+      "archive_treatment": "unchanged"
+    },
+    "hardware/rtl/shard_swiglu_quantized_group.sv": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r11/shard_swiglu_quantized_group.sv",
+      "source_sha256": "008cb53c4a2fb157317fef744b134f35ad8d5b8cc49469cc25a48e566419aed1",
+      "archive_sha256": "008cb53c4a2fb157317fef744b134f35ad8d5b8cc49469cc25a48e566419aed1",
+      "archive_treatment": "unchanged"
+    },
+    "hardware/rtl/sigmoid_q24.hex": {
+      "source": "runs/layer15_cosim_warm_chunks_r1/sigmoid_q24.hex",
+      "source_sha256": "328f57fc92cdb7bfd5642e701ea6d06364e9a2552af8af49a2c4a439cf1994e0",
+      "archive_sha256": "328f57fc92cdb7bfd5642e701ea6d06364e9a2552af8af49a2c4a439cf1994e0",
+      "archive_treatment": "unchanged"
+    },
+    "hardware/rtl/tiled_q8_projection.sv": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r11/tiled_q8_projection.sv",
+      "source_sha256": "d5fcca67faa08ca7bf955b976841c88881e6863a3ec776880c4eceb610a295cf",
+      "archive_sha256": "d5fcca67faa08ca7bf955b976841c88881e6863a3ec776880c4eceb610a295cf",
+      "archive_treatment": "unchanged"
+    },
+    "ports/include/native_ffn_gate_common.h": {
+      "source": "reports/layer15_visual_split_r1/nx_evidence/native_ffn_gate_common.h",
+      "source_sha256": "b8edefc1e96a681ad51d3d09f72e94810dc4599b956a770b3128123ce7f55269",
+      "archive_sha256": "b8edefc1e96a681ad51d3d09f72e94810dc4599b956a770b3128123ce7f55269",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_cosim_r1/review_layer_cosim.py": {
+      "source": "ports/layer15_cosim_r1/review_layer_cosim.py",
+      "source_sha256": "a90442091a58514dde1967f774ed97c91541a121143d88286311a138dd67c122",
+      "archive_sha256": "a90442091a58514dde1967f774ed97c91541a121143d88286311a138dd67c122",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_cosim_r1/run_payload_check.py": {
+      "source": "ports/layer15_cosim_r1/run_payload_check.py",
+      "source_sha256": "40a614cf6ae87a4aa2482bbce792e2e2096dd25bc48dd70b040c45c3e9f9b888",
+      "archive_sha256": "40a614cf6ae87a4aa2482bbce792e2e2096dd25bc48dd70b040c45c3e9f9b888",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_cosim_r1/shard_link_payload.hpp": {
+      "source": "ports/layer15_cosim_r1/shard_link_payload.hpp",
+      "source_sha256": "04b2012a59dfb06dea13e39c606da6c440bedcc27f99f09d010b192ee58a12c3",
+      "archive_sha256": "04b2012a59dfb06dea13e39c606da6c440bedcc27f99f09d010b192ee58a12c3",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_cosim_r1/tb_warm_chunks.sv": {
+      "source": "ports/layer15_cosim_r1/tb_warm_chunks.sv",
+      "source_sha256": "cacaa390953b0f17a9a46d9de4f317019f33b8ac5690b93436ed8acf066a18ec",
+      "archive_sha256": "cacaa390953b0f17a9a46d9de4f317019f33b8ac5690b93436ed8acf066a18ec",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_cosim_r1/test_shard_link_payload.cpp": {
+      "source": "ports/layer15_cosim_r1/test_shard_link_payload.cpp",
+      "source_sha256": "48259c02e8f80ca801139b95151eba0042d16f9e2d9a2bedd63148072b045196",
+      "archive_sha256": "48259c02e8f80ca801139b95151eba0042d16f9e2d9a2bedd63148072b045196",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_neuron_shard_r1/export_nx_inputs.py": {
+      "source": "ports/layer15_fpga_neuron_shard_r1/export_nx_inputs.py",
+      "source_sha256": "2ee1d838f49750f44e914bc6da4a0ab35aff4d65863c47a678ab266e702ff091",
+      "archive_sha256": "f7b81c6b2264a9e3eaf71d5642ed86edfbb9af016dbcdcb97969900d02132a5d",
+      "archive_treatment": "portable_path_or_archive_reference"
+    },
+    "ports/layer15_fpga_neuron_shard_r1/make_fixture.py": {
+      "source": "ports/layer15_fpga_neuron_shard_r1/make_fixture.py",
+      "source_sha256": "669636400be5caf0f747d37cc3e38d8886d6063a29feb3d0d88db9f3357c61de",
+      "archive_sha256": "669636400be5caf0f747d37cc3e38d8886d6063a29feb3d0d88db9f3357c61de",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_neuron_shard_r1/packed_mac8.sv": {
+      "source": "ports/layer15_fpga_neuron_shard_r1/packed_mac8.sv",
+      "source_sha256": "7810f012e19b2bab48c75cd5829147f9eccd7383c07a08e11023cb2bacd9c2d0",
+      "archive_sha256": "7810f012e19b2bab48c75cd5829147f9eccd7383c07a08e11023cb2bacd9c2d0",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_neuron_shard_r1/resident_q8_g32.sv": {
+      "source": "ports/layer15_fpga_neuron_shard_r1/resident_q8_g32.sv",
+      "source_sha256": "d6dde9699aad3f416f7984207c7cf3719ae78f4e216a6f1478f27b311f75c816",
+      "archive_sha256": "d6dde9699aad3f416f7984207c7cf3719ae78f4e216a6f1478f27b311f75c816",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_neuron_shard_r1/resident_q8_g32_compact.sv": {
+      "source": "ports/layer15_fpga_neuron_shard_r1/resident_q8_g32_compact.sv",
+      "source_sha256": "4ca9dad1f05d732db7759b1e8eb34fe1815a4cf9f37e5b1575ba2d5a68d698cd",
+      "archive_sha256": "4ca9dad1f05d732db7759b1e8eb34fe1815a4cf9f37e5b1575ba2d5a68d698cd",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_neuron_shard_r1/resident_q8_projection.sv": {
+      "source": "ports/layer15_fpga_neuron_shard_r1/resident_q8_projection.sv",
+      "source_sha256": "b704d040de02e85126a7d11f307ed48edb03f87721d657e0d90dc48e954924c7",
+      "archive_sha256": "b704d040de02e85126a7d11f307ed48edb03f87721d657e0d90dc48e954924c7",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_neuron_shard_r1/resident_q8_projection_overlap.sv": {
+      "source": "ports/layer15_fpga_neuron_shard_r1/resident_q8_projection_overlap.sv",
+      "source_sha256": "fe44dc8b4cc3919f2bba9858e70dbbe67a8cdd53c0133feba85653b8947528e9",
+      "archive_sha256": "fe44dc8b4cc3919f2bba9858e70dbbe67a8cdd53c0133feba85653b8947528e9",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_neuron_shard_r1/shard_quantize_g32.sv": {
+      "source": "ports/layer15_fpga_neuron_shard_r1/shard_quantize_g32.sv",
+      "source_sha256": "bac764a6f855b9cbcc42c06d473c72877521200df58c8e168a7eacc0bd3a8d13",
+      "archive_sha256": "bac764a6f855b9cbcc42c06d473c72877521200df58c8e168a7eacc0bd3a8d13",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_neuron_shard_r1/shard_swiglu.sv": {
+      "source": "ports/layer15_fpga_neuron_shard_r1/shard_swiglu.sv",
+      "source_sha256": "f55f1ace95938dd87b68da336993e429cae2ff0bf6411deb552664ef87ccee11",
+      "archive_sha256": "f55f1ace95938dd87b68da336993e429cae2ff0bf6411deb552664ef87ccee11",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_neuron_shard_r1/shard_swiglu_quantized_group.sv": {
+      "source": "ports/layer15_fpga_neuron_shard_r1/shard_swiglu_quantized_group.sv",
+      "source_sha256": "008cb53c4a2fb157317fef744b134f35ad8d5b8cc49469cc25a48e566419aed1",
+      "archive_sha256": "008cb53c4a2fb157317fef744b134f35ad8d5b8cc49469cc25a48e566419aed1",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_neuron_shard_r1/tb_resident_q8_g32.sv": {
+      "source": "ports/layer15_fpga_neuron_shard_r1/tb_resident_q8_g32.sv",
+      "source_sha256": "c16ea60aabef426546c3b145f6acfbc215351e58accc86dfd97f39743baf99f8",
+      "archive_sha256": "c16ea60aabef426546c3b145f6acfbc215351e58accc86dfd97f39743baf99f8",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_neuron_shard_r1/tb_resident_q8_projection.sv": {
+      "source": "ports/layer15_fpga_neuron_shard_r1/tb_resident_q8_projection.sv",
+      "source_sha256": "92ba911c551cd18ff2c0b241f770c49af25424baab6547e07593c65638765575",
+      "archive_sha256": "92ba911c551cd18ff2c0b241f770c49af25424baab6547e07593c65638765575",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_neuron_shard_r1/tb_shard_down_chain.sv": {
+      "source": "ports/layer15_fpga_neuron_shard_r1/tb_shard_down_chain.sv",
+      "source_sha256": "f7b3b55692d020a44e31ab6c0c0e0c5fd815d80b9bf27e29e46504f7b48941a8",
+      "archive_sha256": "f7b3b55692d020a44e31ab6c0c0e0c5fd815d80b9bf27e29e46504f7b48941a8",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_neuron_shard_r1/tb_shard_quantize_g32.sv": {
+      "source": "ports/layer15_fpga_neuron_shard_r1/tb_shard_quantize_g32.sv",
+      "source_sha256": "e569ed0ac1e3656ae6eda00c6c58bf9915a924c8fa07c4e5a322406b726752d9",
+      "archive_sha256": "e569ed0ac1e3656ae6eda00c6c58bf9915a924c8fa07c4e5a322406b726752d9",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_neuron_shard_r1/tb_shard_swiglu.sv": {
+      "source": "ports/layer15_fpga_neuron_shard_r1/tb_shard_swiglu.sv",
+      "source_sha256": "d082fd1dff096ff10d33d7e3cc670d394d1155dede845aecad127a2de74156b0",
+      "archive_sha256": "d082fd1dff096ff10d33d7e3cc670d394d1155dede845aecad127a2de74156b0",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_full_r1/assemble_zcu102_partitions.tcl": {
+      "source": "ports/layer15_fpga_shard_full_r1/assemble_zcu102_partitions.tcl",
+      "source_sha256": "35ef2e1828512ab576db381ee61476f00dd29f5491245d4d6513a374d0b3a9f3",
+      "archive_sha256": "35ef2e1828512ab576db381ee61476f00dd29f5491245d4d6513a374d0b3a9f3",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_full_r1/audit_shard_numeric.cpp": {
+      "source": "ports/layer15_fpga_shard_full_r1/audit_shard_numeric.cpp",
+      "source_sha256": "4e180d3de3a5c25c9760c7e4c75cdc2bc974458d4c3fdc0959dbee8f601f6c4d",
+      "archive_sha256": "4e180d3de3a5c25c9760c7e4c75cdc2bc974458d4c3fdc0959dbee8f601f6c4d",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_full_r1/capture_cuda_d4.cpp": {
+      "source": "ports/layer15_fpga_shard_full_r1/capture_cuda_d4.cpp",
+      "source_sha256": "220d89804f3acde08b6d683609f54dc8125d308dc3ebd7c3a889c02c187116a6",
+      "archive_sha256": "220d89804f3acde08b6d683609f54dc8125d308dc3ebd7c3a889c02c187116a6",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_full_r1/create_zcu102_bd.tcl": {
+      "source": "ports/layer15_fpga_shard_full_r1/create_zcu102_bd.tcl",
+      "source_sha256": "5a9be4ee2d3f7393d95b6c82cc2ec772a8dfe259ecc5f30b851ff3cd772cc4ff",
+      "archive_sha256": "5a9be4ee2d3f7393d95b6c82cc2ec772a8dfe259ecc5f30b851ff3cd772cc4ff",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_full_r1/full_ffn_shard.sv": {
+      "source": "ports/layer15_fpga_shard_full_r1/full_ffn_shard.sv",
+      "source_sha256": "3fde814c92851d6c65672872ca213aa2b864a265d543b11f117cc71d9d9664fe",
+      "archive_sha256": "3fde814c92851d6c65672872ca213aa2b864a265d543b11f117cc71d9d9664fe",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_full_r1/hybrid_shard_run.hpp": {
+      "source": "ports/layer15_fpga_shard_full_r1/hybrid_shard_run.hpp",
+      "source_sha256": "a0eac4d92c1466fba8e5dd9f88df97cd1df6c810a2315464f0e60b5355365224",
+      "archive_sha256": "a0eac4d92c1466fba8e5dd9f88df97cd1df6c810a2315464f0e60b5355365224",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_full_r1/implement_zcu102_bd.tcl": {
+      "source": "ports/layer15_fpga_shard_full_r1/implement_zcu102_bd.tcl",
+      "source_sha256": "141e0d0854fa998e8684d7a7de5d9b1fca67936c27bc192e8fba6e1ea6b0f0a0",
+      "archive_sha256": "141e0d0854fa998e8684d7a7de5d9b1fca67936c27bc192e8fba6e1ea6b0f0a0",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_full_r1/layer15_zcu102_top.v": {
+      "source": "ports/layer15_fpga_shard_full_r1/layer15_zcu102_top.v",
+      "source_sha256": "722900c13b0c5d5d1fec25cac18131c392f7cc1e83c2cd92bc645d32b0be27ca",
+      "archive_sha256": "722900c13b0c5d5d1fec25cac18131c392f7cc1e83c2cd92bc645d32b0be27ca",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_full_r1/linux_shard_link.hpp": {
+      "source": "ports/layer15_fpga_shard_full_r1/linux_shard_link.hpp",
+      "source_sha256": "a78613551d9cb48dbae9638a9155faaa41c1288c727797935271b87897526cca",
+      "archive_sha256": "a78613551d9cb48dbae9638a9155faaa41c1288c727797935271b87897526cca",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_full_r1/make_full_fixture.py": {
+      "source": "ports/layer15_fpga_shard_full_r1/make_full_fixture.py",
+      "source_sha256": "2a20602ecaf4391d636ca0766ac9dbf601738523a7d8dacffa456c159ea4ba90",
+      "archive_sha256": "2a20602ecaf4391d636ca0766ac9dbf601738523a7d8dacffa456c159ea4ba90",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_full_r1/nx_fpga_link_measure.cpp": {
+      "source": "ports/layer15_fpga_shard_full_r1/nx_fpga_link_measure.cpp",
+      "source_sha256": "c95f1e7150ba260569ad54e17073db7425e6edecb9f2bd3cd9e2d5b42dd09797",
+      "archive_sha256": "c95f1e7150ba260569ad54e17073db7425e6edecb9f2bd3cd9e2d5b42dd09797",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_full_r1/packed_mac8.sv": {
+      "source": "ports/layer15_fpga_shard_full_r1/packed_mac8.sv",
+      "source_sha256": "7810f012e19b2bab48c75cd5829147f9eccd7383c07a08e11023cb2bacd9c2d0",
+      "archive_sha256": "7810f012e19b2bab48c75cd5829147f9eccd7383c07a08e11023cb2bacd9c2d0",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_full_r1/prepare_link_replay.py": {
+      "source": "ports/layer15_fpga_shard_full_r1/prepare_link_replay.py",
+      "source_sha256": "9bb049328bacb9b4d330d35f6d700581d775978b91cf2911ed0ad767a9ab9210",
+      "archive_sha256": "9bb049328bacb9b4d330d35f6d700581d775978b91cf2911ed0ad767a9ab9210",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_full_r1/resident_q8_g32_compact.sv": {
+      "source": "ports/layer15_fpga_shard_full_r1/resident_q8_g32_compact.sv",
+      "source_sha256": "4ca9dad1f05d732db7759b1e8eb34fe1815a4cf9f37e5b1575ba2d5a68d698cd",
+      "archive_sha256": "4ca9dad1f05d732db7759b1e8eb34fe1815a4cf9f37e5b1575ba2d5a68d698cd",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_full_r1/review_board_platform.py": {
+      "source": "ports/layer15_fpga_shard_full_r1/review_board_platform.py",
+      "source_sha256": "1525fb0336a6132292864517a749396e6cab5d5caac25169927eca47c4882b3c",
+      "archive_sha256": "1525fb0336a6132292864517a749396e6cab5d5caac25169927eca47c4882b3c",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_full_r1/review_transport_window.py": {
+      "source": "ports/layer15_fpga_shard_full_r1/review_transport_window.py",
+      "source_sha256": "27a5d1b335c5d1e7e89106a7c5a22084b590caa5ee52df0b64dae48f415323cd",
+      "archive_sha256": "27a5d1b335c5d1e7e89106a7c5a22084b590caa5ee52df0b64dae48f415323cd",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_full_r1/route_zcu102.tcl": {
+      "source": "ports/layer15_fpga_shard_full_r1/route_zcu102.tcl",
+      "source_sha256": "e5992ded27bff7ee53ae423225787333d8624cfa09cb7460aec01c2f695c9143",
+      "archive_sha256": "e5992ded27bff7ee53ae423225787333d8624cfa09cb7460aec01c2f695c9143",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_full_r1/shard_axis_adapter.sv": {
+      "source": "ports/layer15_fpga_shard_full_r1/shard_axis_adapter.sv",
+      "source_sha256": "4d676bf4518fe90ee14177b8ca07be15c220c103cdac8dd298ecf808638412b1",
+      "archive_sha256": "4d676bf4518fe90ee14177b8ca07be15c220c103cdac8dd298ecf808638412b1",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_full_r1/shard_dma.hpp": {
+      "source": "ports/layer15_fpga_shard_full_r1/shard_dma.hpp",
+      "source_sha256": "01601d4f2bb842b943e474e2170a3b0e0507e239ddf692e7a0b4d3ceaa32e3c8",
+      "archive_sha256": "01601d4f2bb842b943e474e2170a3b0e0507e239ddf692e7a0b4d3ceaa32e3c8",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_full_r1/shard_dma_batch_axis.sv": {
+      "source": "ports/layer15_fpga_shard_full_r1/shard_dma_batch_axis.sv",
+      "source_sha256": "95f477ad8af1a60781f9980c7b96d219c0eb6ab2a7eac4c12ab0be3e90d4b5cf",
+      "archive_sha256": "95f477ad8af1a60781f9980c7b96d219c0eb6ab2a7eac4c12ab0be3e90d4b5cf",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_full_r1/shard_link_pipeline.hpp": {
+      "source": "ports/layer15_fpga_shard_full_r1/shard_link_pipeline.hpp",
+      "source_sha256": "e45b51f136b76adc2e04d71e22bb9dfcb3ed8bcc99a4d889a361c3594c82b14c",
+      "archive_sha256": "e45b51f136b76adc2e04d71e22bb9dfcb3ed8bcc99a4d889a361c3594c82b14c",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_full_r1/shard_quantize_g32.sv": {
+      "source": "ports/layer15_fpga_shard_full_r1/shard_quantize_g32.sv",
+      "source_sha256": "bac764a6f855b9cbcc42c06d473c72877521200df58c8e168a7eacc0bd3a8d13",
+      "archive_sha256": "bac764a6f855b9cbcc42c06d473c72877521200df58c8e168a7eacc0bd3a8d13",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_full_r1/shard_stream_bd.v": {
+      "source": "ports/layer15_fpga_shard_full_r1/shard_stream_bd.v",
+      "source_sha256": "e5e26d4d6c079275b9139a62119a4095d68c9c9218947aa8faf6602f3c54b87a",
+      "archive_sha256": "e5e26d4d6c079275b9139a62119a4095d68c9c9218947aa8faf6602f3c54b87a",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_full_r1/shard_swiglu.sv": {
+      "source": "ports/layer15_fpga_shard_full_r1/shard_swiglu.sv",
+      "source_sha256": "f55f1ace95938dd87b68da336993e429cae2ff0bf6411deb552664ef87ccee11",
+      "archive_sha256": "f55f1ace95938dd87b68da336993e429cae2ff0bf6411deb552664ef87ccee11",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_full_r1/shard_swiglu_quantized_group.sv": {
+      "source": "ports/layer15_fpga_shard_full_r1/shard_swiglu_quantized_group.sv",
+      "source_sha256": "008cb53c4a2fb157317fef744b134f35ad8d5b8cc49469cc25a48e566419aed1",
+      "archive_sha256": "008cb53c4a2fb157317fef744b134f35ad8d5b8cc49469cc25a48e566419aed1",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_full_r1/shard_wire.hpp": {
+      "source": "ports/layer15_fpga_shard_full_r1/shard_wire.hpp",
+      "source_sha256": "ec49c9dcc71da65b5735edea4b6b61528b75da1c381c53547a1eed15c6d92060",
+      "archive_sha256": "ec49c9dcc71da65b5735edea4b6b61528b75da1c381c53547a1eed15c6d92060",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_full_r1/shard_wire.py": {
+      "source": "ports/layer15_fpga_shard_full_r1/shard_wire.py",
+      "source_sha256": "d13decf6c34d2d5f3f32b818ba4541184f238e258f10a6ac4fae9000f0a10f71",
+      "archive_sha256": "d13decf6c34d2d5f3f32b818ba4541184f238e258f10a6ac4fae9000f0a10f71",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_full_r1/split_layer15_q8.py": {
+      "source": "ports/layer15_fpga_shard_full_r1/split_layer15_q8.py",
+      "source_sha256": "03dd3cd09cec3c01776f63cc825bd868651ff764a88de1cb557e3755c51c68f3",
+      "archive_sha256": "03dd3cd09cec3c01776f63cc825bd868651ff764a88de1cb557e3755c51c68f3",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_full_r1/synth_zcu102_shell.tcl": {
+      "source": "ports/layer15_fpga_shard_full_r1/synth_zcu102_shell.tcl",
+      "source_sha256": "b094ce3b4597bc078543a1ec5a8ae1cb7b18b1acc88184282f1c5a9c7f90d78a",
+      "archive_sha256": "b094ce3b4597bc078543a1ec5a8ae1cb7b18b1acc88184282f1c5a9c7f90d78a",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_full_r1/tb_axis_fixture_core.sv": {
+      "source": "ports/layer15_fpga_shard_full_r1/tb_axis_fixture_core.sv",
+      "source_sha256": "3edb929cd4659d8267e695bdd350735cf8d9eca5664b0cdb305b1607bd99d3af",
+      "archive_sha256": "3edb929cd4659d8267e695bdd350735cf8d9eca5664b0cdb305b1607bd99d3af",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_full_r1/tb_full_ffn_shard.sv": {
+      "source": "ports/layer15_fpga_shard_full_r1/tb_full_ffn_shard.sv",
+      "source_sha256": "b2252af588c78d7f3a03261bd764bba96f14f27b87ed44b06429f2863b8892b4",
+      "archive_sha256": "b2252af588c78d7f3a03261bd764bba96f14f27b87ed44b06429f2863b8892b4",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_full_r1/tb_shard_axis_adapter.sv": {
+      "source": "ports/layer15_fpga_shard_full_r1/tb_shard_axis_adapter.sv",
+      "source_sha256": "1ca49629915600b6f451fbcc9424f52e6206c31208f9c071cc8d63f0658d31fe",
+      "archive_sha256": "1ca49629915600b6f451fbcc9424f52e6206c31208f9c071cc8d63f0658d31fe",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_full_r1/tb_shard_dma_batch_axis.sv": {
+      "source": "ports/layer15_fpga_shard_full_r1/tb_shard_dma_batch_axis.sv",
+      "source_sha256": "74b6ffc4e1a0c64dcb86f3965bdec33ec3b7a221fb637c9856a0d66a69f73f2c",
+      "archive_sha256": "74b6ffc4e1a0c64dcb86f3965bdec33ec3b7a221fb637c9856a0d66a69f73f2c",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_full_r1/test_shard_wire.cpp": {
+      "source": "ports/layer15_fpga_shard_full_r1/test_shard_wire.cpp",
+      "source_sha256": "a160ffc2d80964c45274af48e6901f4044cf861f97b113ec9d82ef07dccf7861",
+      "archive_sha256": "a160ffc2d80964c45274af48e6901f4044cf861f97b113ec9d82ef07dccf7861",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_full_r1/tiled_q8_projection.sv": {
+      "source": "ports/layer15_fpga_shard_full_r1/tiled_q8_projection.sv",
+      "source_sha256": "56242588b2cb549212d76e5edf5b7c624943b0a2335f83d5a285b14d5911bb30",
+      "archive_sha256": "56242588b2cb549212d76e5edf5b7c624943b0a2335f83d5a285b14d5911bb30",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_full_r1/verify_board_image_header.py": {
+      "source": "ports/layer15_fpga_shard_full_r1/verify_board_image_header.py",
+      "source_sha256": "883d835fbfbfce033c5bdd7902a03541d305ad0b54135c8e7841b64d38c7f190",
+      "archive_sha256": "883d835fbfbfce033c5bdd7902a03541d305ad0b54135c8e7841b64d38c7f190",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_full_r1/zcu102_shard_exchange.cpp": {
+      "source": "ports/layer15_fpga_shard_full_r1/zcu102_shard_exchange.cpp",
+      "source_sha256": "82327a01c83f9056b474c663f1761e0ac0c50a02fa7d8615d728bd5c90e29f01",
+      "archive_sha256": "82327a01c83f9056b474c663f1761e0ac0c50a02fa7d8615d728bd5c90e29f01",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_full_r2/full_ffn_shard.sv": {
+      "source": "ports/layer15_fpga_shard_full_r2/full_ffn_shard.sv",
+      "source_sha256": "f22710114fbccd56adb811b91fc6270bfea242a707514321f3138d49faa67a26",
+      "archive_sha256": "f22710114fbccd56adb811b91fc6270bfea242a707514321f3138d49faa67a26",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_full_r2/shard_axis_adapter.sv": {
+      "source": "ports/layer15_fpga_shard_full_r2/shard_axis_adapter.sv",
+      "source_sha256": "413f2759cd40944fe1b7c5780e02dda612b180b116052ac2aac7293e58da7f03",
+      "archive_sha256": "413f2759cd40944fe1b7c5780e02dda612b180b116052ac2aac7293e58da7f03",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_full_r3/dual_mode_scaled_mac_r1.sv": {
+      "source": "ports/layer15_fpga_shard_full_r3/dual_mode_scaled_mac_r1.sv",
+      "source_sha256": "247dceab4f61fce6508ed955f7d6a491493bb0e1b68e0e19dfdf37f15d3c454d",
+      "archive_sha256": "247dceab4f61fce6508ed955f7d6a491493bb0e1b68e0e19dfdf37f15d3c454d",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_full_r3/paired_mode_scaled_mac_r3.sv": {
+      "source": "ports/layer15_fpga_shard_full_r3/paired_mode_scaled_mac_r3.sv",
+      "source_sha256": "409d0797e679c001e68acadaead95f2828f489704ddddc2c6ab574303291ac36",
+      "archive_sha256": "409d0797e679c001e68acadaead95f2828f489704ddddc2c6ab574303291ac36",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_full_r3/shard_swiglu.sv": {
+      "source": "ports/layer15_fpga_shard_full_r3/shard_swiglu.sv",
+      "source_sha256": "4765ab70dd00a1ef1ff9d885122f73f9661aef5cc941bc4c93cd5c02210cc55d",
+      "archive_sha256": "4765ab70dd00a1ef1ff9d885122f73f9661aef5cc941bc4c93cd5c02210cc55d",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_full_r3/tiled_q8_projection.sv": {
+      "source": "ports/layer15_fpga_shard_full_r3/tiled_q8_projection.sv",
+      "source_sha256": "29278ce769e986229b0535718eccd9fc1aa5543105ee1cbd42acfe754e7ee534",
+      "archive_sha256": "29278ce769e986229b0535718eccd9fc1aa5543105ee1cbd42acfe754e7ee534",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_full_r4/shard_quantize_g32.sv": {
+      "source": "ports/layer15_fpga_shard_full_r4/shard_quantize_g32.sv",
+      "source_sha256": "714b48efca6d1772ed4643696c2c09254cadc9b5de28d34a36badf96b1286786",
+      "archive_sha256": "714b48efca6d1772ed4643696c2c09254cadc9b5de28d34a36badf96b1286786",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_full_r5/full_ffn_shard.sv": {
+      "source": "ports/layer15_fpga_shard_full_r5/full_ffn_shard.sv",
+      "source_sha256": "cd4564ecd18803ae91be085baba0b8997aa129d93661ae097e1708feba381520",
+      "archive_sha256": "cd4564ecd18803ae91be085baba0b8997aa129d93661ae097e1708feba381520",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_full_r5/q8_weight_pair_loader.sv": {
+      "source": "ports/layer15_fpga_shard_full_r5/q8_weight_pair_loader.sv",
+      "source_sha256": "66d661dc4962543b0a10ff82bb4b61ae862054743a2f5def6a7443a04ad0d7fc",
+      "archive_sha256": "66d661dc4962543b0a10ff82bb4b61ae862054743a2f5def6a7443a04ad0d7fc",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_full_r5/resident_q8_g32_compact.sv": {
+      "source": "ports/layer15_fpga_shard_full_r5/resident_q8_g32_compact.sv",
+      "source_sha256": "e2b8d04e94ef1412fd82c59811477ecd6d3a87ee18046e0468fb88a8cef0d7bd",
+      "archive_sha256": "e2b8d04e94ef1412fd82c59811477ecd6d3a87ee18046e0468fb88a8cef0d7bd",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_full_r5/shard_axis_adapter.sv": {
+      "source": "ports/layer15_fpga_shard_full_r5/shard_axis_adapter.sv",
+      "source_sha256": "49dc5e6f301b0e0d4b6661429b0bcd668abf6eac7e87e5ae93c038141289cb76",
+      "archive_sha256": "49dc5e6f301b0e0d4b6661429b0bcd668abf6eac7e87e5ae93c038141289cb76",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_full_r5/tb_q8_weight_pair_loader.sv": {
+      "source": "ports/layer15_fpga_shard_full_r5/tb_q8_weight_pair_loader.sv",
+      "source_sha256": "7eaee96c8f857c1b778b79e3652de962291d68d4b0438a2b24a90a01d53313e6",
+      "archive_sha256": "7eaee96c8f857c1b778b79e3652de962291d68d4b0438a2b24a90a01d53313e6",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_full_r5/tiled_q8_projection.sv": {
+      "source": "ports/layer15_fpga_shard_full_r5/tiled_q8_projection.sv",
+      "source_sha256": "97f3ba171c6c85235b19f6557f9e15d7fbd2458ed0cefc029a21059a3220d603",
+      "archive_sha256": "97f3ba171c6c85235b19f6557f9e15d7fbd2458ed0cefc029a21059a3220d603",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_full_r6/shard_quantize_g32.sv": {
+      "source": "ports/layer15_fpga_shard_full_r6/shard_quantize_g32.sv",
+      "source_sha256": "bcc8b37cc37a64727e9299912fec3aab7228e16a02baa5c40a4ac5b812baf736",
+      "archive_sha256": "bcc8b37cc37a64727e9299912fec3aab7228e16a02baa5c40a4ac5b812baf736",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_full_r7/tiled_q8_projection.sv": {
+      "source": "ports/layer15_fpga_shard_full_r7/tiled_q8_projection.sv",
+      "source_sha256": "d5fcca67faa08ca7bf955b976841c88881e6863a3ec776880c4eceb610a295cf",
+      "archive_sha256": "d5fcca67faa08ca7bf955b976841c88881e6863a3ec776880c4eceb610a295cf",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_hybrid_r2/README_CN.md": {
+      "source": "ports/layer15_fpga_shard_hybrid_r2/README_CN.md",
+      "source_sha256": "e1d927c93f04fd79bc2a755647e4d2c67491d4413fedee609a4c4cbfad9debd6",
+      "archive_sha256": "bc4676e0e666eea3b37a0b391f74a66a077ef5cccc3ab849fbc24ce81be0636b",
+      "archive_treatment": "release_document_paths"
+    },
+    "ports/layer15_fpga_shard_hybrid_r2/build_nx.py": {
+      "source": "ports/layer15_fpga_shard_hybrid_r2/build_nx.py",
+      "source_sha256": "1a895a12654c264b9aac415b28ed8da83a8b86ce5b0ca0d0a1c5ade19a819e9c",
+      "archive_sha256": "1a895a12654c264b9aac415b28ed8da83a8b86ce5b0ca0d0a1c5ade19a819e9c",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_hybrid_r2/paired_layer15.cpp": {
+      "source": "ports/layer15_fpga_shard_hybrid_r2/paired_layer15.cpp",
+      "source_sha256": "707f8e7321905b1748bd0cc1af359c157f8512664fb001aaab91787aba5f1068",
+      "archive_sha256": "707f8e7321905b1748bd0cc1af359c157f8512664fb001aaab91787aba5f1068",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_hybrid_r2/review_pairs.py": {
+      "source": "ports/layer15_fpga_shard_hybrid_r2/review_pairs.py",
+      "source_sha256": "3d996e1bfac2f6b37f70d996e5eede23666d4570a471d9c2e070900632687b71",
+      "archive_sha256": "3d996e1bfac2f6b37f70d996e5eede23666d4570a471d9c2e070900632687b71",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_hybrid_r3/review_branch_budget.py": {
+      "source": "ports/layer15_fpga_shard_hybrid_r3/review_branch_budget.py",
+      "source_sha256": "20f27aa71792d379361d30b7b61ed22634e90c9a773fce1d5c5cad81f4365b22",
+      "archive_sha256": "20f27aa71792d379361d30b7b61ed22634e90c9a773fce1d5c5cad81f4365b22",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_lossless_r1/fp32_tile_pack.sv": {
+      "source": "ports/layer15_fpga_shard_lossless_r1/fp32_tile_pack.sv",
+      "source_sha256": "33859d4f3ca52e30f598071976a764188ce5bbaff603748de0b56a53d69697e7",
+      "archive_sha256": "33859d4f3ca52e30f598071976a764188ce5bbaff603748de0b56a53d69697e7",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_lossless_r1/tb_fp32_tile_pack.sv": {
+      "source": "ports/layer15_fpga_shard_lossless_r1/tb_fp32_tile_pack.sv",
+      "source_sha256": "f4afe968b1b67eeafd788c3d49b489b11be878b318872e39d286c0f919046fe0",
+      "archive_sha256": "f4afe968b1b67eeafd788c3d49b489b11be878b318872e39d286c0f919046fe0",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_lossless_r2/lossless_reply.hpp": {
+      "source": "ports/layer15_fpga_shard_lossless_r2/lossless_reply.hpp",
+      "source_sha256": "c3f77627680ef1f4f91581890093360156075199aeef67899be36dd739611248",
+      "archive_sha256": "c3f77627680ef1f4f91581890093360156075199aeef67899be36dd739611248",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_lossless_r2/shard_lossless_reply_axis.sv": {
+      "source": "ports/layer15_fpga_shard_lossless_r2/shard_lossless_reply_axis.sv",
+      "source_sha256": "1298d35820e09da1ea317d02914dbd6769f31630a3d738957410d33eb318a510",
+      "archive_sha256": "1298d35820e09da1ea317d02914dbd6769f31630a3d738957410d33eb318a510",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_lossless_r2/tb_lossless_reply.sv": {
+      "source": "ports/layer15_fpga_shard_lossless_r2/tb_lossless_reply.sv",
+      "source_sha256": "644b19b04387cd804acaaed3ad550677759cf8620a1c549b7eb1633b63ea5c30",
+      "archive_sha256": "644b19b04387cd804acaaed3ad550677759cf8620a1c549b7eb1633b63ea5c30",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_lossless_r2/test_lossless_reply.cpp": {
+      "source": "ports/layer15_fpga_shard_lossless_r2/test_lossless_reply.cpp",
+      "source_sha256": "f7afdee07d1e55b8651025183298f3579090b32a5a8f0af8ae87db9393b47756",
+      "archive_sha256": "f7afdee07d1e55b8651025183298f3579090b32a5a8f0af8ae87db9393b47756",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_lossless_r3/lossless_reply.hpp": {
+      "source": "ports/layer15_fpga_shard_lossless_r3/lossless_reply.hpp",
+      "source_sha256": "8c49f05263f64c4a36fe19e93bbb62932da212aa2e4fd226a97ba8afad719c8c",
+      "archive_sha256": "8c49f05263f64c4a36fe19e93bbb62932da212aa2e4fd226a97ba8afad719c8c",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_lossless_r3/shard_lossless_reply_axis.sv": {
+      "source": "ports/layer15_fpga_shard_lossless_r3/shard_lossless_reply_axis.sv",
+      "source_sha256": "f82f53380bac37dfc959ce680e01c76a194f9db6b1fab1c1ff715d83bfd23013",
+      "archive_sha256": "f82f53380bac37dfc959ce680e01c76a194f9db6b1fab1c1ff715d83bfd23013",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_lossless_r3/tb_lossless_reply.sv": {
+      "source": "ports/layer15_fpga_shard_lossless_r3/tb_lossless_reply.sv",
+      "source_sha256": "9f5150b4ebbc0255bf0e4be45be39c78ab66dea9ada606dab44a25dc8e9acea5",
+      "archive_sha256": "9f5150b4ebbc0255bf0e4be45be39c78ab66dea9ada606dab44a25dc8e9acea5",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_lossless_r3/test_lossless_reply.cpp": {
+      "source": "ports/layer15_fpga_shard_lossless_r3/test_lossless_reply.cpp",
+      "source_sha256": "9b50750bdffb146773cabd2563f8bbca10597f6b9dc7c5d9c9c6f9294b9de688",
+      "archive_sha256": "9b50750bdffb146773cabd2563f8bbca10597f6b9dc7c5d9c9c6f9294b9de688",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_transport_r2/shard_board_pipeline.hpp": {
+      "source": "ports/layer15_fpga_shard_transport_r2/shard_board_pipeline.hpp",
+      "source_sha256": "2946842211cdfeb7ee7e68e55f653a490505304527215c3e88f521ae118a968b",
+      "archive_sha256": "2946842211cdfeb7ee7e68e55f653a490505304527215c3e88f521ae118a968b",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_transport_r2/test_board_pipeline.cpp": {
+      "source": "ports/layer15_fpga_shard_transport_r2/test_board_pipeline.cpp",
+      "source_sha256": "7a5aaad2e1af262d91a7a1fece6a734ae2d29fbc7d99e8d4c75a76bb4dda1216",
+      "archive_sha256": "7a5aaad2e1af262d91a7a1fece6a734ae2d29fbc7d99e8d4c75a76bb4dda1216",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_transport_r2/zcu102_shard_exchange.cpp": {
+      "source": "ports/layer15_fpga_shard_transport_r2/zcu102_shard_exchange.cpp",
+      "source_sha256": "f0611ee0f3aa162213dadc631e8fda041e7c313ed0203ea1e46213c224d8ecad",
+      "archive_sha256": "f0611ee0f3aa162213dadc631e8fda041e7c313ed0203ea1e46213c224d8ecad",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_gate_up_fusion_r1/ffn_fuse.cpp": {
+      "source": "ports/layer15_gate_up_fusion_r1/ffn_fuse.cpp",
+      "source_sha256": "236823578e4b5017bbfa4e0dff3cb86fdfd4e72a43fa844212546d08d4fb02e9",
+      "archive_sha256": "236823578e4b5017bbfa4e0dff3cb86fdfd4e72a43fa844212546d08d4fb02e9",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_gate_up_fusion_r1/review.py": {
+      "source": "ports/layer15_gate_up_fusion_r1/review.py",
+      "source_sha256": "7b267912605b14cae3ca93d46b752f92670849504776faf8934ee2c89297b499",
+      "archive_sha256": "7b267912605b14cae3ca93d46b752f92670849504776faf8934ee2c89297b499",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_visual_split_cupti_r1/ffn_split.cpp": {
+      "source": "ports/layer15_visual_split_cupti_r1/ffn_split.cpp",
+      "source_sha256": "6f4300d23261341f86e71080f21424f00e6364d5a1d13bfd6ebb9a7ca7df817f",
+      "archive_sha256": "6f4300d23261341f86e71080f21424f00e6364d5a1d13bfd6ebb9a7ca7df817f",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_visual_split_cupti_r1/review_trace.py": {
+      "source": "ports/layer15_visual_split_cupti_r1/review_trace.py",
+      "source_sha256": "01db62f1a611203ea2d27d8811035ea595892d869cadc33c3d44a283ba68d4ae",
+      "archive_sha256": "01db62f1a611203ea2d27d8811035ea595892d869cadc33c3d44a283ba68d4ae",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_visual_split_r1/OPERATOR_SCOPE.json": {
+      "source": "ports/layer15_visual_split_r1/OPERATOR_SCOPE.json",
+      "source_sha256": "08aa0e138b12725564957ae6b828cc41f248eb9c253011f17222644c6a7bc292",
+      "archive_sha256": "cd303ea0e01666cd395ffbdcc9aeddc507bc76d6c97c88bdafdfc634aadfa31c",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "ports/layer15_visual_split_r1/ffn_split.cpp": {
+      "source": "ports/layer15_visual_split_r1/ffn_split.cpp",
+      "source_sha256": "fedb33488914569e47a27b93a1d2756b929402cef47e0c222592178b21e4a407",
+      "archive_sha256": "fedb33488914569e47a27b93a1d2756b929402cef47e0c222592178b21e4a407",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_visual_split_r1/report.py": {
+      "source": "ports/layer15_visual_split_r1/report.py",
+      "source_sha256": "c40d9fc79ffb6b1c6c443e213469ff0aad7f5f539391dfb50ad29a9c41da7120",
+      "archive_sha256": "c40d9fc79ffb6b1c6c443e213469ff0aad7f5f539391dfb50ad29a9c41da7120",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_visual_split_r1/review.py": {
+      "source": "ports/layer15_visual_split_r1/review.py",
+      "source_sha256": "3955a1d240d1d83a3f9fa24ef8917559b840c70d8a610b940efc28474bf20b55",
+      "archive_sha256": "3955a1d240d1d83a3f9fa24ef8917559b840c70d8a610b940efc28474bf20b55",
+      "archive_treatment": "unchanged"
+    },
+    "reports/layer15_cosim_r1/RESULT.json": {
+      "source": "reports/layer15_cosim_r1/RESULT.json",
+      "source_sha256": "0bd1dcbe6c54a0be8edcfe50a76cea831295e212c6afdef4574ada0da7b7dece",
+      "archive_sha256": "39a5f1beac38a45f8004d45794904955ddb2f9135bb0655ab61c83fae9b6cf3a",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "reports/layer15_cosim_r1/RESULT_CN.md": {
+      "source": "reports/layer15_cosim_r1/RESULT_CN.md",
+      "source_sha256": "97acbd2f70b88e4814d117cb195cd5e0640f5acb579c6b692380c1042ff9c756",
+      "archive_sha256": "97acbd2f70b88e4814d117cb195cd5e0640f5acb579c6b692380c1042ff9c756",
+      "archive_treatment": "unchanged"
+    },
+    "reports/layer15_cosim_r1/STRONG_BASELINE.json": {
+      "source": "reports/layer15_cosim_r1/STRONG_BASELINE.json",
+      "source_sha256": "faaa48faa06c99e6249f9d6bb8393cd73820d986ec9d815a4966695b51efebae",
+      "archive_sha256": "a84e0043b476a672178d7c768b8e06954fe61c9e6949c1dd683a5763ddb4c247",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "reports/layer15_fpga_shard_full_r1/FPGA_HANDOFF_RESULT.json": {
+      "source": "reports/layer15_fpga_shard_full_r1/FPGA_HANDOFF_RESULT.json",
+      "source_sha256": "8ae04ea9e37345145e09d95a5c0a4ca9c246145a3bd2fa948948b44d413478a6",
+      "archive_sha256": "cab7808ba8b8ec07ce959e6614da32a4c4fd972206e6afcf0102b3d14840a7b5",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "reports/layer15_fpga_shard_full_r1/RESULT_CN.md": {
+      "source": "reports/layer15_fpga_shard_full_r1/RESULT_CN.md",
+      "source_sha256": "af6bd9888d4bc743d9192349117bf3043ba12bf4601a3ea0e41a24684708a602",
+      "archive_sha256": "fa984531d1432ffa14afffd88b08e2d9710922e06e9b6b61b73e268f52fc6b03",
+      "archive_treatment": "release_document_paths"
+    },
+    "reports/layer15_gate_up_fusion_r1/RESULT.json": {
+      "source": "reports/layer15_gate_up_fusion_r1/RESULT.json",
+      "source_sha256": "9e327b8717dccdbf6643dce745a203ee72598a719554f8567f577611c2315a9d",
+      "archive_sha256": "3375046b08458be6ac43af29dfb0a003d8be6187e9f311f4d083bcfae4fa17a9",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "reports/layer15_gate_up_fusion_r1/RESULT_CN.md": {
+      "source": "reports/layer15_gate_up_fusion_r1/RESULT_CN.md",
+      "source_sha256": "57fe7f32119da2c92bb40886dd0dcbc35970064d8a1dbec719a6bd4241f68b01",
+      "archive_sha256": "57fe7f32119da2c92bb40886dd0dcbc35970064d8a1dbec719a6bd4241f68b01",
+      "archive_treatment": "unchanged"
+    },
+    "reports/layer15_gate_up_fusion_r1/nx_evidence/forced_mmq/runs.csv": {
+      "source": "reports/layer15_gate_up_fusion_r1/nx_evidence/forced_mmq/runs.csv",
+      "source_sha256": "b4ff70d91fe30b2c52d9822d1619ddbd2e06611cd09583c425cb896f7a469668",
+      "archive_sha256": "b4ff70d91fe30b2c52d9822d1619ddbd2e06611cd09583c425cb896f7a469668",
+      "archive_treatment": "unchanged"
+    },
+    "reports/layer15_projection_delta_slot_r1/FPGA_HANDOFF_RESULT.json": {
+      "source": "reports/layer15_projection_delta_slot_r1/FPGA_HANDOFF_RESULT.json",
+      "source_sha256": "b7eceb8d67d9e5355595384b920280fa6d320edf1beecf18a2946bc9ca17aac1",
+      "archive_sha256": "f721536a2522ed9ec57a57f2c69b932f1839ec7ff34d26b3694fcbf28ca549f5",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "reports/layer15_projection_delta_slot_r1/RESULT_CN.md": {
+      "source": "reports/layer15_projection_delta_slot_r1/RESULT_CN.md",
+      "source_sha256": "7038206b8d5495b8d531043b1337fe8459d8fc1e7ab439826f1eb490ef3956b8",
+      "archive_sha256": "921026a3c46f4dfc9336aa9d8c483dfdd3111281822e58be7b7c401f44b9e83d",
+      "archive_treatment": "release_document_paths"
+    },
+    "reports/layer15_visual_split_r1/RESULT.json": {
+      "source": "reports/layer15_visual_split_r1/RESULT.json",
+      "source_sha256": "aea15832f91e9b53ff56ff904d92d820826cf6fe0c1117a727e02eeaa6c2e65a",
+      "archive_sha256": "ae44d709736daa6df93455bcf5c38a5ad0936df3110c4e640d67b41fc6282acc",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "reports/layer15_visual_split_r1/RESULT_CN.md": {
+      "source": "reports/layer15_visual_split_r1/RESULT_CN.md",
+      "source_sha256": "e027aa72bd5190656ff94860101429a0278bbd985f0749055338a56ecd571f45",
+      "archive_sha256": "e610bb70f98bb3c5be6a3970eae8522f75e2a32bf3c04730f6b8d0b21e3b3a45",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "reports/layer15_visual_split_r1/nx_evidence/forced_mmq/runs.csv": {
+      "source": "reports/layer15_visual_split_r1/nx_evidence/forced_mmq/runs.csv",
+      "source_sha256": "89db1a97629f9f4753a388720244b5a5e1ff63a723eae3e377a087a8f381927c",
+      "archive_sha256": "89db1a97629f9f4753a388720244b5a5e1ff63a723eae3e377a087a8f381927c",
+      "archive_treatment": "unchanged"
+    },
+    "reports/layer15_visual_split_r1/nx_evidence/stock/runs.csv": {
+      "source": "reports/layer15_visual_split_r1/nx_evidence/stock/runs.csv",
+      "source_sha256": "98d51560282b1abf3bd425abebf47055c80492baeb9db2fc777fe6e2defd6171",
+      "archive_sha256": "98d51560282b1abf3bd425abebf47055c80492baeb9db2fc777fe6e2defd6171",
+      "archive_treatment": "unchanged"
+    },
+    "reports/layer15_visual_split_r1/stock_driver_trace/TRACE_FAILURE.json": {
+      "source": "reports/layer15_visual_split_r1/stock_driver_trace/TRACE_FAILURE.json",
+      "source_sha256": "71198a01fe4aa55340c11f816576df38e5bd0c0f89b4f00e75f21e49067d1ad1",
+      "archive_sha256": "0dd417529644081f2c2a5cf2e90a3b106d663917bb97224f38e759a246312edc",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_branch_budget_audit_test_r1/RESULT.json": {
+      "source": "runs/layer15_branch_budget_audit_test_r1/RESULT.json",
+      "source_sha256": "5d54ac224a1064b47ffd23bb593641862151fb104b259801001603a7e3c319c4",
+      "archive_sha256": "06edb428afa25b31e0c57af57b26a591f2bffb1b8626cb2f3be08e41e054ded7",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_cosim_payload_r2/RESULT.json": {
+      "source": "runs/layer15_cosim_payload_r2/RESULT.json",
+      "source_sha256": "deb652d861b1283be9122f8485d6b249b287f9eebcd7a6e759977725fb3bfcf9",
+      "archive_sha256": "5d11d150af30db9412d6a80e7c5d1b0f899837cfb7dfe93567b26d044e8cdd21",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_cosim_warm_chunks_r1/RESULT.json": {
+      "source": "runs/layer15_cosim_warm_chunks_r1/RESULT.json",
+      "source_sha256": "61a8dcd4ab50f2d769ea3b72dac0925da3e47aba0d3598d2fc3202742a18309f",
+      "archive_sha256": "21dc435413aee39400086dbdce1efce527a2133bdba91f4873f336767066640a",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_cosim_warm_chunks_r1/START.json": {
+      "source": "runs/layer15_cosim_warm_chunks_r1/START.json",
+      "source_sha256": "3704606c9008f14c3cf8122a0a4bb8bb72c66e1183e00a3562ca02f2eb0dc8c2",
+      "archive_sha256": "9ad1ea6a7060d288fe758daff092a5ae8fd802d4514fd3642274d9adc6d528b0",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_cosim_warm_chunks_r1/xsim_console.log": {
+      "source": "runs/layer15_cosim_warm_chunks_r1/xsim_console.log",
+      "source_sha256": "0af0afa33dd4f61693ac91cba40f81636d1678be6968571dbacfc6dbd45c7ad6",
+      "archive_sha256": "5d217a628081da9956c174bf15017c5261357a0cbf4f697770bfda21ec835524",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_delta_slot_isolated_map_r1/RESULT.json": {
+      "source": "runs/layer15_delta_slot_isolated_map_r1/RESULT.json",
+      "source_sha256": "d8986a1c2a80cd9222c8d910ade37ca4b412a0f5980a59ec310b034d8fd98bb7",
+      "archive_sha256": "9d7e294e765f7eaf473f0728f48e88516edcd7648e14ef9b597141ba70f96bad",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_delta_slot_isolated_route_r1/RESULT.json": {
+      "source": "runs/layer15_delta_slot_isolated_route_r1/RESULT.json",
+      "source_sha256": "61a3ecd4035a9c2065aa943fcce11200f607862270e2dca72d8cc718bff847b6",
+      "archive_sha256": "75658405bee1e9d6bd9dfeed2a4766124f7a2184a4fe1594c908c1a4bf94125e",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_fpga_shard_hybrid_syntax_r2/FROZEN_API.json": {
+      "source": "runs/layer15_fpga_shard_hybrid_syntax_r2/FROZEN_API.json",
+      "source_sha256": "e7704150b22cea9a5c64f595937a0b2dacee0ba281f9bf443bdd78cb7c3a22f5",
+      "archive_sha256": "8dbb01f06af9341c5ddbd796fa8aea326c0e2e2479f0e758f98abf4c0b7dfafa",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_fpga_shard_hybrid_syntax_r2/RESULT.json": {
+      "source": "runs/layer15_fpga_shard_hybrid_syntax_r2/RESULT.json",
+      "source_sha256": "99a0e65fd890165c037214b156fc78240d64173c98ed37a358d441d3fc381041",
+      "archive_sha256": "458163a6ffbae55dc15a905559010f4eee86ac5c08115a43f739da9aaedd648d",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_fpga_shard_hybrid_syntax_r4/RESULT.json": {
+      "source": "runs/layer15_fpga_shard_hybrid_syntax_r4/RESULT.json",
+      "source_sha256": "a54d05af41b2e5594a4af988d0e75a34c13bd6469644d710c0d1ee60ca4081da",
+      "archive_sha256": "aab1a43c2452162d7dfd3e17a4a4dc7608c7593946623490a65a15c9ff22942c",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_abi_r2/RESULT.json": {
+      "source": "runs/layer15_full_shard_axis_abi_r2/RESULT.json",
+      "source_sha256": "6cbb12dc2b1f1a0ece542b65c8a34dbe1ed876ea86ac96effa920cd55770a2e0",
+      "archive_sha256": "4990ccbcda654315b3738b38d2574dd0935b7a5900910b4e892557f6ec4b5e77",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_abi_r2/START.json": {
+      "source": "runs/layer15_full_shard_axis_abi_r2/START.json",
+      "source_sha256": "52937e9a8c4c849f468b7986f13ee4883d4a52f156c805405e9b3713efe2c064",
+      "archive_sha256": "2b58505a1aaa1bfed764b62269f321d4dc5702f423445e5dca5f9bf1908260a6",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_bd_r1/RESULT.json": {
+      "source": "runs/layer15_full_shard_axis_bd_r1/RESULT.json",
+      "source_sha256": "78b494908cd2152ee9558870d83af277fefb68817dbd71c9acfe50f4ab0813af",
+      "archive_sha256": "a22f77634b0c0abb74a4c6ba52e2bc0d164dab5283aa431358357cef5b898d04",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_bd_r1/START.json": {
+      "source": "runs/layer15_full_shard_axis_bd_r1/START.json",
+      "source_sha256": "148ae52bf73e93d5992139c729e06be82295117e649540664888dc25cfaae147",
+      "archive_sha256": "584a31900c0478b9ed9d20a2c810e8aa9bea74a8ee3cd5cc49bb1d3393b05737",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_bd_r4/RESULT.json": {
+      "source": "runs/layer15_full_shard_axis_bd_r4/RESULT.json",
+      "source_sha256": "d9c30ce9146e209c630edd2a40d532d541b1e293d85aefdaef168ff7595f6a59",
+      "archive_sha256": "ee7444e30ab4148e32bc4ac9516c73da49a5f801f761e23cacef8f311126c514",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_bd_r4/START.json": {
+      "source": "runs/layer15_full_shard_axis_bd_r4/START.json",
+      "source_sha256": "326ef25e51f314270f129abd629354b0680a8f316c90041c17409de5bd519ccb",
+      "archive_sha256": "8b181e648bd1709af7143157ab0bac502d50263c2d0100f07930d98d339043e2",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_bd_r5/RESULT.json": {
+      "source": "runs/layer15_full_shard_axis_bd_r5/RESULT.json",
+      "source_sha256": "92f77a853c8e1756a2ef26bc2de2000fc15b6a8d8e20809194060e5fa98eddc0",
+      "archive_sha256": "2f6a7cc22636f6b85d1f425414911d9837cdee4a463674cc15c251ac1434ff6a",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_bd_r5/START.json": {
+      "source": "runs/layer15_full_shard_axis_bd_r5/START.json",
+      "source_sha256": "d5b3acfd3106f954425c4ff647ec3c50de7b9c923f71f26505274e86c777cf80",
+      "archive_sha256": "c42c59497b0ce482e16bbeedac08a93768124ee0a3fc3a182b2e34cf576572f4",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_bd_r6/RESULT.json": {
+      "source": "runs/layer15_full_shard_axis_bd_r6/RESULT.json",
+      "source_sha256": "479a654faad555e6c3bc52e08544be7abeab3c6d1de431ca51f838c00ac6427b",
+      "archive_sha256": "fbd0f5093d271d59ff9dda3629852b387d0cfbc86b3213e01244fd0c3d851267",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_bd_r6/START.json": {
+      "source": "runs/layer15_full_shard_axis_bd_r6/START.json",
+      "source_sha256": "9ff05fc81a9409ce41c225cc746040f6b486aa1016e66c8359b16d69582453a2",
+      "archive_sha256": "d5cef75f16776d45fee6ef6e16e393296c732a39c73bf60947c013d9a2dd8c74",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_board_impl_r1/START.json": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r1/START.json",
+      "source_sha256": "f5da928779465e02c9f9e614ae1c8a239ba217ee47f886a17127c96322b0f433",
+      "archive_sha256": "9a0321e1cb0aa4dcd8b71befaed532912eb9aefddea1f393e450af41e2c5bcbb",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_board_impl_r1/implement.json": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r1/implement.json",
+      "source_sha256": "0df295463bf25d14f498697407c5245cf26e24356e3dc9fceb2019aa53f02f17",
+      "archive_sha256": "7812cd706db9c8a755a28c56afe380eb075e3dd3972b04e120330e28ce186bd9",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_board_impl_r10/RESULT.json": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r10/RESULT.json",
+      "source_sha256": "4f51d53008526b31731dfc3a7a45fb85b238c73912f2b3d06cecba645e93b17d",
+      "archive_sha256": "388cc2053a50edee824304bdd04f2a9f482579cf5e1da258119f32fd1eb00e85",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_board_impl_r10/START.json": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r10/START.json",
+      "source_sha256": "0dbce6fa9429c5e69835021e9154fba60bf332bf72a1a08472347b7a749d1d84",
+      "archive_sha256": "f29da5c7995532be2afeb1b23d5725a44f5b114ba749c4fb2bb558555ce1322d",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_board_impl_r10/implement.json": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r10/implement.json",
+      "source_sha256": "b9c17f93f61917686a478528cc07eba4c262bb4d47d0721f5fd0a63c22c6b767",
+      "archive_sha256": "1e6d49e284ac9389bb63b4ead0431fa5b367e5e82126895356bb52e714a1241a",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_board_impl_r11/RESULT.json": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r11/RESULT.json",
+      "source_sha256": "f9afe0a7495901139504b7b656e319530014ddc5a7e01e16a5391950a1c49af8",
+      "archive_sha256": "e58f573ac9d58c617936c1f6682aa6935c99f5758e02da3a089a716163841944",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_board_impl_r11/START.json": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r11/START.json",
+      "source_sha256": "84e6d123418f2cdf69cf9f44b47d5918ac1376f85d0a4f24e486b32569c41f63",
+      "archive_sha256": "6524e8ab7dcffba59b398079352f8ba5e6a7af43f886cb8ef170d38606cfb4bc",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_board_impl_r11/board_clock_coverage.rpt": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r11/board_clock_coverage.rpt",
+      "source_sha256": "14c893fc516681028c4190583dd5e55840ab5b294fc10f90e8ed412658c1a768",
+      "archive_sha256": "2f59a6498fd388d81fb39521db1bf5b864bcbb331576ad4315da00f6c3e4c538",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_board_impl_r11/board_drc.rpt": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r11/board_drc.rpt",
+      "source_sha256": "884a479da50f856211582abe6f9c8379f7254c4e33cdae6b5b688bb63d961029",
+      "archive_sha256": "aad3207cd0a65c652717732419b7d45ec119556fe60e57c7181c6b60e8f598e5",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_board_impl_r11/board_hold.rpt": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r11/board_hold.rpt",
+      "source_sha256": "90d962a4cc840d02c8c1b77fcf01c82cce8fa7c8120c8f22e34932ba0b9cf086",
+      "archive_sha256": "9933c03e0cfb3a1ba674cb0c9a309c7f546eb040cdd9530c7ffcd5f6a450008c",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_board_impl_r11/board_mapped_structural_drc.rpt": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r11/board_mapped_structural_drc.rpt",
+      "source_sha256": "a741ecb5d936b3b7eec97ec1f71c9c01b9f34eda1e4908cd0c8543db850f268e",
+      "archive_sha256": "957edffe505b41eb1611082d13c2a1b4e13e43be69c109aae86eb65f3a0c2243",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_board_impl_r11/board_mapped_timing_summary.rpt": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r11/board_mapped_timing_summary.rpt",
+      "source_sha256": "86abc4908e6287749af4fd21d4cdc0ee75cb1c03d48627cba7a8a3a28c01c1d0",
+      "archive_sha256": "4a6d09dd724d24c65f09a732fb5a7e2b1158a09ff69e1215f2ae344643547f8e",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_board_impl_r11/board_mapped_utilization.rpt": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r11/board_mapped_utilization.rpt",
+      "source_sha256": "cec51b8d6acda201052005ce78b2939f491735bfd62321abdd65881fb0a67947",
+      "archive_sha256": "b709a54d36bef0072f92ba057b40844b0190c206833482d6a9b35b879224e2e8",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_board_impl_r11/board_route_status.rpt": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r11/board_route_status.rpt",
+      "source_sha256": "b3b733031d2fca75e3167407c7283dfe87ea2ce5fcdcfed6d039a0f5ac73f642",
+      "archive_sha256": "b3b733031d2fca75e3167407c7283dfe87ea2ce5fcdcfed6d039a0f5ac73f642",
+      "archive_treatment": "unchanged"
+    },
+    "runs/layer15_full_shard_axis_board_impl_r11/board_routed_utilization.rpt": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r11/board_routed_utilization.rpt",
+      "source_sha256": "d85507825853a0503c355f5c0c70671842245b1f8ee51f831072bf4209ccb816",
+      "archive_sha256": "dfd963db768bcb18941bb3ebf18bab057211ca597124361de7dad1d82142e8b2",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_board_impl_r11/board_setup.rpt": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r11/board_setup.rpt",
+      "source_sha256": "f8f3a43767a6b00365d3f34af7a28bc5cc6267d071bf05cd13f181b144cac67a",
+      "archive_sha256": "b459d6229d827f01fd13bf9e55463e75ef0830465addb1daef480838969379d6",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_board_impl_r11/board_timing_summary.rpt": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r11/board_timing_summary.rpt",
+      "source_sha256": "b8136fe4345e4bf346603f37708b5519b81d999d07d7770cb02fa5fc95726ef9",
+      "archive_sha256": "259b09aadef8f39550b8764cc19c75f932a2a6b32f863c60cfad5a57a0721cbc",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_board_impl_r11/implement.json": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r11/implement.json",
+      "source_sha256": "55f398bc74f6f4fb9dc3d9368b3c1f242aebc1958c567ae458107d53ff8a8943",
+      "archive_sha256": "ff4a18ae6424097e35154dc3f40ee5d9e0390d930b95d9f5f1e9ab10452f2fb0",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_board_impl_r5/START.json": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r5/START.json",
+      "source_sha256": "d9ce996269ccfdc3b80918cd956c3d4d559889fde447ff88443761e16692e0c6",
+      "archive_sha256": "ee62a809822fa406bc74a0b1a6006780d22cddb5253f07fdba3e8199bf1c0c4f",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_board_impl_r5/implement.json": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r5/implement.json",
+      "source_sha256": "df7eead9487ffbc6a52461305b27d8b37267f40f68696459917e19223bef1642",
+      "archive_sha256": "49ed2ad3e7ddfc173d3477246366aaef01986381a1835c7fd623cb357afbccfd",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_board_impl_r6/START.json": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r6/START.json",
+      "source_sha256": "7a2b68747c6d3b6ed9bac60591edbae98faf03ed96e774b9bba9f4f057a857bc",
+      "archive_sha256": "bb7c931a4fe04b59e36a4181d9f79a343bdf9fbe3a2c419b659e7b74508ae0f3",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_board_impl_r6/implement.json": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r6/implement.json",
+      "source_sha256": "da619d4596c5874a3efd2f9d2ffdc6e6b86dc15c3d89739805026d28f4d88919",
+      "archive_sha256": "94f66b1dcaa58185b993070a967c14817cb7d9d7295a610b33ba5f0d64892e45",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_board_impl_r7/PLACEMENT_REVIEW.json": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r7/PLACEMENT_REVIEW.json",
+      "source_sha256": "bd7f9b4983a0c325171111dfaa2f4b499a01186327ea731423f9253e6a98308d",
+      "archive_sha256": "8c686d31efd25f1c86364b86304152399bb6492443697e67b2c72a1f2ae8fcb5",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_board_impl_r7/RESULT.json": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r7/RESULT.json",
+      "source_sha256": "962e35ac205ee2419c09a8c1190de3a89e6cbf7dfedafe9b43e676105431d612",
+      "archive_sha256": "830b1c2d90d5e6de282df2b6de63e0e2efcd4bda23805fa84d3920fed948c12f",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_board_impl_r7/START.json": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r7/START.json",
+      "source_sha256": "e2cadbb72bc759ab92e60e3b466723b7a2e30c64d2362cc937d592b10525d67b",
+      "archive_sha256": "18a892fb0c1a12ca951f0043f179c250dc31852ffa5fe6ec214145888e9e2a02",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_board_impl_r7/implement.json": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r7/implement.json",
+      "source_sha256": "942944959708523f98bf4c8684a2dce5716223a90d5ae385f5979e2d464689e8",
+      "archive_sha256": "52fa082f4a8c189480685818d177ddc68ab6ebff7bc6385823d8b11a590089ad",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_board_impl_r8/RESULT.json": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r8/RESULT.json",
+      "source_sha256": "e95abaf396c3e99e439f6c4c82aeb47716b9e99b805d73a20675b097ff42b38c",
+      "archive_sha256": "ac8ad42e7487172ac2fe42bff9c50eb9f461eb2aaaf1c54f1fb4495341780a21",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_board_impl_r8/START.json": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r8/START.json",
+      "source_sha256": "e6f08c1ca1ce845e48e8d87c28fc4b4b633a4b1b389c5127bdc331232c8d268b",
+      "archive_sha256": "5b22fb9033b29c835c6ea38b89241cb306a4e51ed8dbf335ee8701137752db64",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_board_impl_r8/board_clock_coverage.rpt": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r8/board_clock_coverage.rpt",
+      "source_sha256": "5ba29324747460de58b5dc8fe27794a478facab1d9b124b4bc428684e5cbf7c1",
+      "archive_sha256": "fd40aedc394bc30bf8054324b8e056bf377644e4259fa2334ce4f3bbe294e696",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_board_impl_r8/board_drc.rpt": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r8/board_drc.rpt",
+      "source_sha256": "b6bb757188e13e5fba0981bcc2bb18964441c914883e8e6ef59073680d8c888b",
+      "archive_sha256": "7562e84e3f8637f2b1b7efddc9ead55e28370c711f6990f1a19072087879b3fc",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_board_impl_r8/board_hold.rpt": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r8/board_hold.rpt",
+      "source_sha256": "fe7f414703d39936a5cf7a042a4813fd4a0955b3bdbe3c72b189126d526f8db2",
+      "archive_sha256": "5154b82e6328e6e5dcfd5f1e608a2f6abb38b903c24d0c19414f7a997891408f",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_board_impl_r8/board_mapped_structural_drc.rpt": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r8/board_mapped_structural_drc.rpt",
+      "source_sha256": "389cf36fae53f118f5c21b9a3224c63eea13164aa528a96bbbacb9941fa3cd0f",
+      "archive_sha256": "92ea5935a54812f1babc23415bedb043530d3c8b2e5eeabf3040807b3558eef1",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_board_impl_r8/board_mapped_timing_summary.rpt": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r8/board_mapped_timing_summary.rpt",
+      "source_sha256": "28acbdeb9897f9696cc9084916e8119c6fb7c91b186efde524b108ca5bd3c133",
+      "archive_sha256": "f47da9cb4a25fd34905f12d0da47cf1495fa6c1f54716280fb26ec5b207b81ab",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_board_impl_r8/board_mapped_utilization.rpt": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r8/board_mapped_utilization.rpt",
+      "source_sha256": "f3769857d66791ef0afbb72b37e92730cfab3e34937d69e14a88dcdddb2fa2f8",
+      "archive_sha256": "daff6b3479d3eb0386a67fb70a8905b7b08debdb1524e986247bd2701494fae0",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_board_impl_r8/board_route_status.rpt": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r8/board_route_status.rpt",
+      "source_sha256": "0c42f0cecf8ce7ce33dd776b81dadfac2cb1cdfdf70e95dcf38d84c2d6548300",
+      "archive_sha256": "0c42f0cecf8ce7ce33dd776b81dadfac2cb1cdfdf70e95dcf38d84c2d6548300",
+      "archive_treatment": "unchanged"
+    },
+    "runs/layer15_full_shard_axis_board_impl_r8/board_routed_reuse.rpt": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r8/board_routed_reuse.rpt",
+      "source_sha256": "8f837e6e468f3579df95abe7e71a31d8d27e2fb0d889597a5f9762c68b50553f",
+      "archive_sha256": "9b3548df97e52638f2cddd645c7fd86f008544cb36eea3196bb981ac536f12b2",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_board_impl_r8/board_routed_utilization.rpt": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r8/board_routed_utilization.rpt",
+      "source_sha256": "7352cace90fa9bc42837085f3995abac1b25fd4676fcdfe3177a231a0340e3b1",
+      "archive_sha256": "3cb873791b1459437c8b02632ec70ada5e2e05b29b86870b41deda98723c53fb",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_board_impl_r8/board_setup.rpt": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r8/board_setup.rpt",
+      "source_sha256": "95a75beb1983bcfb4213409c300939f4d4e222ae6f75f8664c076f80330a0fc6",
+      "archive_sha256": "ebdc2194f5fb1ed5cba83a3a42da0608bceadf945342dea1e03ec0cd71b3f203",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_board_impl_r8/board_timing_summary.rpt": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r8/board_timing_summary.rpt",
+      "source_sha256": "684579ddd9f4bc50acd90c31fae649a7ff51bb289ac89a9f389b6a9c39cf257d",
+      "archive_sha256": "307b51b038a50341f549ad4bfb7e0b45a59400f1e820438abf1f606d6a9a2405",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_board_impl_r8/implement.json": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r8/implement.json",
+      "source_sha256": "207a45d25d25368a44064ccc195c3c206f5f18c75a1b1fb013244a2ce07a3972",
+      "archive_sha256": "e05e92af7d2e2924771e71d74b0c2d9f98dcebe37978113251bb4cf476a80f9d",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_board_impl_r8/shell_mapped_utilization.rpt": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r8/shell_mapped_utilization.rpt",
+      "source_sha256": "30d7f0059e4734c30ed97a155725df5fef307a49607628a6aa5c4dffda02d784",
+      "archive_sha256": "16beda2c52987cfdbc1881ee2969602f762e0ccb66e23534ab6d0705cde8a677",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_board_impl_r9/START.json": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r9/START.json",
+      "source_sha256": "b3cc7cbe7455e5b63564fc4ee985c6b31324c55f63e3b575c0eb2ef448813d85",
+      "archive_sha256": "38670e696f55fb5ce1fa750c01b1a08c8beb97cb718a2958f8659d6ed15408ef",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_board_impl_r9/implement.json": {
+      "source": "runs/layer15_full_shard_axis_board_impl_r9/implement.json",
+      "source_sha256": "383b29f2e810baeeac1bfce78e2edb10d680f05ed72afdd9847a910243f4fa9b",
+      "archive_sha256": "29a2d08ab47e2b2123ec1c616b17c15feaece71592d0f898febb98b0360ab2c9",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_map_r2/RESULT.json": {
+      "source": "runs/layer15_full_shard_axis_map_r2/RESULT.json",
+      "source_sha256": "97b3bd10ab35baf07e8397f6b186cdcb6f62acffa787ae2ee7b2f2be17ba949b",
+      "archive_sha256": "e853942bd34013a828c5592940a89b3833e5311dd10c07f3b91b20d3be63896d",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_map_r2/START.json": {
+      "source": "runs/layer15_full_shard_axis_map_r2/START.json",
+      "source_sha256": "62020004bb3b4ef2daed0647dafd83fd3fa069a5946dd3367e0d30ea22dc6043",
+      "archive_sha256": "c2afa9eb5a61cbd25681a85882b144fd8150089a3f169cb7fb315420b426db95",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_map_r3/RESULT.json": {
+      "source": "runs/layer15_full_shard_axis_map_r3/RESULT.json",
+      "source_sha256": "76da62dd5d34f15dd763f41e217798fc7806f69633944ea93c5c0a36a2ec34b8",
+      "archive_sha256": "f16a62161f702a4c096cbdbfd59bf67c13159e72034fe1ed35407ccefc2b3ba5",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_map_r3/START.json": {
+      "source": "runs/layer15_full_shard_axis_map_r3/START.json",
+      "source_sha256": "eea68c97d1e36f7b232a7007fd00b5b7cd1962ca0b570a45e6aa47f3022de94f",
+      "archive_sha256": "31dc276cc53f6f4c807ab91a62726eb5bce994fa8a882f02bd5c16ae90007056",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_map_r4/RESULT.json": {
+      "source": "runs/layer15_full_shard_axis_map_r4/RESULT.json",
+      "source_sha256": "0dad145583bc9c86da9f1b282e771382c3bf60ff3c37062b3e15d4e67934a818",
+      "archive_sha256": "aedf21b8a651002acc289cabf2ffa28c8a8d5689af96506c77aee9f6c11eeb64",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_map_r4/START.json": {
+      "source": "runs/layer15_full_shard_axis_map_r4/START.json",
+      "source_sha256": "ce9ad8c8cf8e0c43bb0d864ae0054f71914e4ec3c35d9344644cc2368989b405",
+      "archive_sha256": "2cd9d40528ff25816b0ef671f5ab0d1a9f5723aa3d2e54b1a698b34fc01b62cb",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_map_r5/RESULT.json": {
+      "source": "runs/layer15_full_shard_axis_map_r5/RESULT.json",
+      "source_sha256": "d4d67e62d05ee34e6718e9fe8912dc1f9878fea8e8f6e0989f6fd465e21124b6",
+      "archive_sha256": "64cd72e8eeb1ff9fbf1e0378ef9d1581b7db9d9510a767e608976694d12efba1",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_map_r5/START.json": {
+      "source": "runs/layer15_full_shard_axis_map_r5/START.json",
+      "source_sha256": "c2e71d8eca713be4e130a639b2d1ea324aeaa2f6c20d3675b9f428d3b5d3ee4b",
+      "archive_sha256": "fe9947dada8d3695fd633c41dc5a3991543a4807d188d204c657fa65ddffa40d",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_map_r6/RESULT.json": {
+      "source": "runs/layer15_full_shard_axis_map_r6/RESULT.json",
+      "source_sha256": "2ea569f40a851a11882c0396643aa41c600458594dc0c59bd9b9b17c718513cd",
+      "archive_sha256": "65097000c026a7b453ea2e7898f5dfbe376b0f155e57f5bfdae683e04ff6fc25",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_map_r6/START.json": {
+      "source": "runs/layer15_full_shard_axis_map_r6/START.json",
+      "source_sha256": "9dbde9efb675a7c0213e30abdbba672bf1a5f2b514200dcfee6f166f5e43ffe5",
+      "archive_sha256": "2aa75afd4bff0802dc0691473985f8c1740441790cbd8184da3b6f9bef6dae84",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_map_r6/mapped_hierarchy.rpt": {
+      "source": "runs/layer15_full_shard_axis_map_r6/mapped_hierarchy.rpt",
+      "source_sha256": "9940c6afcf98834f4720598fd01714dfca7b2d0f5ace293bea0888d7350ceceb",
+      "archive_sha256": "08ca4cce5d70f215d7f443fc2900dc7ad8b2995487b1a6e04c9589820244ab2b",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_map_r6/mapped_hold.rpt": {
+      "source": "runs/layer15_full_shard_axis_map_r6/mapped_hold.rpt",
+      "source_sha256": "50387ca403ad47bbb86ef9268fccf3e05741e207387479a9b8c0a0c402f6d947",
+      "archive_sha256": "44e52a1937cd47e3211a2d498326b184f8eecc314917198d4f968acf7744c9b3",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_map_r6/mapped_setup.rpt": {
+      "source": "runs/layer15_full_shard_axis_map_r6/mapped_setup.rpt",
+      "source_sha256": "cb7b136cf0b12a8598fe1d6c6e8484c054113b7ac29e4567e40f134b004e2210",
+      "archive_sha256": "855c6258276190e97f231092e972c57fae00d8904a4a26a486cb24830982b864",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_map_r6/mapped_structural_drc.rpt": {
+      "source": "runs/layer15_full_shard_axis_map_r6/mapped_structural_drc.rpt",
+      "source_sha256": "ce9db10f2b22230704910db933dc017afaf8261d2f1fdbb796ff1c066c915c1f",
+      "archive_sha256": "89a4b6002ce49468faf1ef05c61e3b740a00c188eae7766852f6c5a3c9ea6fec",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_map_r6/mapped_timing_summary.rpt": {
+      "source": "runs/layer15_full_shard_axis_map_r6/mapped_timing_summary.rpt",
+      "source_sha256": "90f6f3d558b01c90ff9c624fcc1d1368b9375427d9a38d8f97a40e96694e0d5b",
+      "archive_sha256": "35d753d447b4202775f813e4b0568c977cdbb8a43780d4f26546505bba755372",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_axis_map_r6/mapped_utilization.rpt": {
+      "source": "runs/layer15_full_shard_axis_map_r6/mapped_utilization.rpt",
+      "source_sha256": "e2046a1901a9485f01a5dbf54105906880972ef080bda06433d5b39243e52b34",
+      "archive_sha256": "2ff8dc474d8f81fdce16b3d3fd41b5890ec31d65f6a8e27c03a7a3b40a8239cd",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_batch_axis_abi_ram_r1/RESULT.json": {
+      "source": "runs/layer15_full_shard_batch_axis_abi_ram_r1/RESULT.json",
+      "source_sha256": "36e29dc7f9c1dde0323ef1a2764de0bea289d08bf51c5b276d402bd909489892",
+      "archive_sha256": "236d9ee2513b8f021a6472c92873364c4e925d28304a1310927ec891e388ae70",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_batch_axis_abi_ram_r1/START.json": {
+      "source": "runs/layer15_full_shard_batch_axis_abi_ram_r1/START.json",
+      "source_sha256": "fad0e2507307c2b12bb4063551cec9b466a0019638f61f8216919d7217239021",
+      "archive_sha256": "878318148a030ea4a217d95d89630f005f86a765c6a7a3dfa0ec13f919aa1a5e",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_batch_axis_ram_overlap_serial_load_pipelined_scan_r1/RESULT.json": {
+      "source": "runs/layer15_full_shard_batch_axis_ram_overlap_serial_load_pipelined_scan_r1/RESULT.json",
+      "source_sha256": "95b94faff78972a9f154851f423a9f396337e1c25951a571b3697f984cc65851",
+      "archive_sha256": "eeed628ef622a53892987ef52ae645ab4564286545d9eb5e3bbbe277a227391f",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_batch_axis_ram_overlap_serial_load_pipelined_scan_r1/START.json": {
+      "source": "runs/layer15_full_shard_batch_axis_ram_overlap_serial_load_pipelined_scan_r1/START.json",
+      "source_sha256": "7c69af27222dd0422ae570e0a9eab42c846b3ebef594f06a3a0c81c6a3f5a7c5",
+      "archive_sha256": "a6edaf794e97704ce4d4db1a58f4ad019e10c5ee473b5d16154dbde6e5a05995",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_batch_axis_ram_overlap_serial_load_r1/RESULT.json": {
+      "source": "runs/layer15_full_shard_batch_axis_ram_overlap_serial_load_r1/RESULT.json",
+      "source_sha256": "e292bfeebcaab39e6f29195c3f7177949f8dbbebbff66791d65f0d8ceade12b0",
+      "archive_sha256": "25d19af73550c0e5571145c51a62cdb7e9f5b028e2a7205c8c7986f45f57b52f",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_batch_axis_ram_overlap_serial_load_r1/START.json": {
+      "source": "runs/layer15_full_shard_batch_axis_ram_overlap_serial_load_r1/START.json",
+      "source_sha256": "e8abd5de1fd0dd48c2220b7e31b1d5495ada9774a14e43f3c33572d801052649",
+      "archive_sha256": "56b931a5dbc326e4e63975f09ce99e555af6ce5a3356e731396330e5c86762f1",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_batch_axis_seed_ram_overlap_r1/RESULT.json": {
+      "source": "runs/layer15_full_shard_batch_axis_seed_ram_overlap_r1/RESULT.json",
+      "source_sha256": "f3101f6f90406851329a7828d3826507fa3a8b6a826ecf4d4e518dd2a326cf83",
+      "archive_sha256": "4ba0512f559c355aca7dc73616d22ccfe008b5206d118259efb129628883d1ec",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_batch_axis_seed_ram_overlap_r1/START.json": {
+      "source": "runs/layer15_full_shard_batch_axis_seed_ram_overlap_r1/START.json",
+      "source_sha256": "a0ddbd0502ac4b4ff6c78b7b12dc83cab49526d391979a631e2ba63085eba5f4",
+      "archive_sha256": "9cadb7f2d2c98ffff5f8990ec96bb68a4ff5e34924b70429db21e524b370a5c1",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_batch_axis_seed_ram_r1/RESULT.json": {
+      "source": "runs/layer15_full_shard_batch_axis_seed_ram_r1/RESULT.json",
+      "source_sha256": "89689cf89a94089c5db6c89c49460bd28ad23c54c4e6db449aa35544e9bb2618",
+      "archive_sha256": "139131b469e22c1834c733eedf3aee84599434e5b4f2b25c5c4fe260724e483c",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_batch_axis_seed_ram_r1/START.json": {
+      "source": "runs/layer15_full_shard_batch_axis_seed_ram_r1/START.json",
+      "source_sha256": "ed68ac421577906bf4f25f27750a1a3aeef230d972db54097328b89463ad09ac",
+      "archive_sha256": "020c58ee30d0da3bbbc98a599556ed0acc9f080f3a742c5295e3918ac0812234",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_l64_r1/RESULT.json": {
+      "source": "runs/layer15_full_shard_l64_r1/RESULT.json",
+      "source_sha256": "56f816e2e153d66d29bd651fc9a0142224f0dcff69f24fbd39e392a057b2d247",
+      "archive_sha256": "fc2e4b6036b5c594cad5ed87e40a31e466ae894369e72be58a83e04ea329613c",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_l64_r1/START.json": {
+      "source": "runs/layer15_full_shard_l64_r1/START.json",
+      "source_sha256": "11c2535fe00db4eaa4bf6f4faeb0b2e99657a778eacd901350d0277a25150794",
+      "archive_sha256": "ec0ed159fa3ed4bcdf05a4596ac2529758f2b09b15065868e092ae8b1f4c8e15",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_l64_ram_overlap_r1/RESULT.json": {
+      "source": "runs/layer15_full_shard_l64_ram_overlap_r1/RESULT.json",
+      "source_sha256": "ed6a9df6c62fa42e11e52dcc5e202f46bcf6fcf2c82ca566595042d47f37801f",
+      "archive_sha256": "4227397ea401e71523fdb27d050d7592f739af115a4dafd047adfae0f5e9ddb1",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_l64_ram_overlap_r1/START.json": {
+      "source": "runs/layer15_full_shard_l64_ram_overlap_r1/START.json",
+      "source_sha256": "404f7c264193066c0ee137a8b732da49c3a283499fb0254a7466b3ea1e2c6524",
+      "archive_sha256": "1007359cd9915cdd9a23fdda30c60015aa7cf2f1d0f289727941864ffa0626ee",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_l64_ram_r1/RESULT.json": {
+      "source": "runs/layer15_full_shard_l64_ram_r1/RESULT.json",
+      "source_sha256": "49ed2a2b2eaced107ab8b265d4b38e715fb0153a0f0a8f00662e27c62acb1b34",
+      "archive_sha256": "8a6c4de431c02d5f04a5ac4e1eaaa0218c0ea9fe5ed697bff6f1c4ffadf5ca45",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_full_shard_l64_ram_r1/START.json": {
+      "source": "runs/layer15_full_shard_l64_ram_r1/START.json",
+      "source_sha256": "e0f57ab9a8f922d019d37a2114df3470a172bb52d702dd3239c492f89f65a1c7",
+      "archive_sha256": "20a5c03a7d873570193d3afa574b210bc777ce10f487d579f4fe5383dfd67fa1",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_link_capture_geometry_r1/LOCAL_VERIFIER_TEST.json": {
+      "source": "runs/layer15_link_capture_geometry_r1/LOCAL_VERIFIER_TEST.json",
+      "source_sha256": "d50a6d517621823ed28a1df70bf069fc43ec1ef752f5853b37a6ce38fe2a86c6",
+      "archive_sha256": "9130fc468d10a02ed220dc13a97b97ae0c0bf306002e65778d0356e20eea5ff1",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_link_capture_geometry_r1/RESULT.json": {
+      "source": "runs/layer15_link_capture_geometry_r1/RESULT.json",
+      "source_sha256": "e119b2dd91db5b0e9813c3a52535421763857914e0edb473599aaf5cd05af7c2",
+      "archive_sha256": "389394bb63d191a800835d35040fe856aa368ed64191b3e655cb51073d7f39fc",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_lossless_reply_overlap_r2/RESULT.json": {
+      "source": "runs/layer15_lossless_reply_overlap_r2/RESULT.json",
+      "source_sha256": "036298af56c3cd09478f949f70b23a057095e75cf9ffbdf7ae1d572acfaaa39e",
+      "archive_sha256": "6d547e972f80d9bb322c4661cc25c2147a4c528d23d47bd28c5fb9dca6e26be7",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_paired_phase_audit_test_r1/RESULT.json": {
+      "source": "runs/layer15_paired_phase_audit_test_r1/RESULT.json",
+      "source_sha256": "3907061d0e0d252578795267666d8e76a5e232f92f7b40b021601177a6320d4e",
+      "archive_sha256": "3aeaaa613f943e5d3d4382bcd4ec2e6e21b04ca8588b3674a65fcfb45b584cb8",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_shard_delta_slot_batch_r1/RESULT.json": {
+      "source": "runs/layer15_shard_delta_slot_batch_r1/RESULT.json",
+      "source_sha256": "90907d00dbf80f91a3d5411f581c0b41481a6b7f2e43aeae2782fe3635874c3d",
+      "archive_sha256": "924fda9996944b242b644d176366d366dae617b26501e5fa5813bedce363c034",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_shard_delta_slot_batch_r1/START.json": {
+      "source": "runs/layer15_shard_delta_slot_batch_r1/START.json",
+      "source_sha256": "13aceeed569c6bc66e4b68f0e03b70c8ce8408233f7559efa9bd80381109fcc0",
+      "archive_sha256": "e82c78b65c82893e0c0ca38e5c15299f4acfe46e584b274e1493a3436ebb7b49",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_shard_delta_slot_batch_r1/xsim_console.log": {
+      "source": "runs/layer15_shard_delta_slot_batch_r1/xsim_console.log",
+      "source_sha256": "d6ca1d350d20e67ab834ce8855c999f3b47b7c2d5d7d440ba188bc01b0ae212a",
+      "archive_sha256": "6074623cc48815e4a2c9fd47794c6495f65e690b06ae7c08b85ba3a7ef8904d3",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_shard_delta_slot_projection_r1/RESULT.json": {
+      "source": "runs/layer15_shard_delta_slot_projection_r1/RESULT.json",
+      "source_sha256": "785d41d6accc13c557d52ca47f3b9e44704f8b5fd4f3b189434ecefc37db46fb",
+      "archive_sha256": "de49f603bb93428d01a94ef22077dae8dfaf0fada0f35aaf8266da502482cd5b",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_shard_delta_slot_projection_r1/START.json": {
+      "source": "runs/layer15_shard_delta_slot_projection_r1/START.json",
+      "source_sha256": "7ff1c6b89ecfad4368d5850b5140e3a77832a5508a6ea3359713d1acd90054da",
+      "archive_sha256": "41aaa2aba40d3cb123ff7b5edc412f0971547c4ce3d0a78b658e82306d67542e",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_shard_delta_slot_projection_r1/xsim_console.log": {
+      "source": "runs/layer15_shard_delta_slot_projection_r1/xsim_console.log",
+      "source_sha256": "3305ee0e7b16412b3ecb5c2e4ae9f7b53dd551f6a5149ce7d11e6a1cba876082",
+      "archive_sha256": "0d635d9136eff48a9ec502885bfb819dee02c8d01ab87957932a6f0a2c883068",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_shard_feedback_pair_r2/RESULT.json": {
+      "source": "runs/layer15_shard_feedback_pair_r2/RESULT.json",
+      "source_sha256": "4e881ad0cc3111b9d01854be3658831888165391415d4d0b3202a3ae8e242d48",
+      "archive_sha256": "090811edee50f8bf0133025ec5d720a812dfd90c8972aefca1c7a4b0b1a92a28",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_shard_host_wire_r3/RESULT.json": {
+      "source": "runs/layer15_shard_host_wire_r3/RESULT.json",
+      "source_sha256": "ff0a523d295c7faa06cc14d03812cde1d07d890db59cf3837f624360071c08cf",
+      "archive_sha256": "6d7a69763b281435341ccfb9692c4fefa0630a605476dc2235c95d8d4f58149b",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_shard_host_wire_r4/RESULT.json": {
+      "source": "runs/layer15_shard_host_wire_r4/RESULT.json",
+      "source_sha256": "28be70879a27077164eae4568b41964bc0e6b77d469c8e6bf37000691f28558d",
+      "archive_sha256": "802846f256d69c58c3e320f24e83471a48c838744681c26e0b4146f778fdcfaa",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_shard_numeric_all_rows_r1/RESULT.json": {
+      "source": "runs/layer15_shard_numeric_all_rows_r1/RESULT.json",
+      "source_sha256": "6ae24fedeffb6ec710cece692dace52182757ff4ef888a4c96e62d8638b5b1d9",
+      "archive_sha256": "e3268e992d9914a42659a4da6af0e049e02f3cc42dfbedc6f94e7c2a3ccdf028",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_shard_numeric_all_rows_r1/vsr-zs-train-2930.csv": {
+      "source": "runs/layer15_shard_numeric_all_rows_r1/vsr-zs-train-2930.csv",
+      "source_sha256": "4e3a253e4b0121c577c4cb0816027774ba703930a6e79066efc36f2caa82f346",
+      "archive_sha256": "4e3a253e4b0121c577c4cb0816027774ba703930a6e79066efc36f2caa82f346",
+      "archive_treatment": "unchanged"
+    },
+    "runs/layer15_shard_numeric_all_rows_r1/vsr-zs-train-3344.csv": {
+      "source": "runs/layer15_shard_numeric_all_rows_r1/vsr-zs-train-3344.csv",
+      "source_sha256": "d89517febcfb2893a8b02ff1eda063b2f8109e51a55b9ef134d38860c8f2bb13",
+      "archive_sha256": "d89517febcfb2893a8b02ff1eda063b2f8109e51a55b9ef134d38860c8f2bb13",
+      "archive_treatment": "unchanged"
+    },
+    "runs/layer15_shard_numeric_all_rows_r2/vsr-zs-train-2930.csv": {
+      "source": "runs/layer15_shard_numeric_all_rows_r2/vsr-zs-train-2930.csv",
+      "source_sha256": "4e3a253e4b0121c577c4cb0816027774ba703930a6e79066efc36f2caa82f346",
+      "archive_sha256": "4e3a253e4b0121c577c4cb0816027774ba703930a6e79066efc36f2caa82f346",
+      "archive_treatment": "unchanged"
+    },
+    "runs/layer15_shard_numeric_all_rows_r2/vsr-zs-train-3344.csv": {
+      "source": "runs/layer15_shard_numeric_all_rows_r2/vsr-zs-train-3344.csv",
+      "source_sha256": "d89517febcfb2893a8b02ff1eda063b2f8109e51a55b9ef134d38860c8f2bb13",
+      "archive_sha256": "d89517febcfb2893a8b02ff1eda063b2f8109e51a55b9ef134d38860c8f2bb13",
+      "archive_treatment": "unchanged"
+    },
+    "runs/layer15_shard_quant_prefetch_r1/RESULT.json": {
+      "source": "runs/layer15_shard_quant_prefetch_r1/RESULT.json",
+      "source_sha256": "547315fd76ca3f885fb0179f2952d8711ca72eb4c3ca5a697693055edeec6119",
+      "archive_sha256": "e301ccd8553d301f5cab637feb5b5ae21ae284fce5831ce4294450ca1999e05e",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_shard_quant_prefetch_r1/START.json": {
+      "source": "runs/layer15_shard_quant_prefetch_r1/START.json",
+      "source_sha256": "552acafba4445729a0eed6d986a97a00a194baad85cae221d5b6372d711b0be4",
+      "archive_sha256": "92d19e969b000eec436257193b574323d3ed63b957e317a4d80f0edfc147f1a1",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_shard_quant_scan_pipeline_r1/RESULT.json": {
+      "source": "runs/layer15_shard_quant_scan_pipeline_r1/RESULT.json",
+      "source_sha256": "3a3e3210c14645502d8703b66b6e1081b556ceaa3c28e05c21a984e72176bd63",
+      "archive_sha256": "c0a7932b4060a0a138b3c459568baa855e7e7e251219e31fb7c28408f0ef89ee",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_shard_quant_scan_pipeline_r1/START.json": {
+      "source": "runs/layer15_shard_quant_scan_pipeline_r1/START.json",
+      "source_sha256": "f83c706f4dacb4b7926694c0e8e699e7d3498542a956c68f01d0cff16123312b",
+      "archive_sha256": "000974086486e56272a06e8bdbe37f908cbb33dc0cdda683b55797c4040ef974",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_shard_serial_cold_load_r1/RESULT.json": {
+      "source": "runs/layer15_shard_serial_cold_load_r1/RESULT.json",
+      "source_sha256": "af9b19ec016912efdc3d86b4209e91b9ea0170433beec580595c7fa68aa8366e",
+      "archive_sha256": "cdb3b47793ab49e6743faf8d5a333d185c3fa92f67e3502c23dd6978764dfdbe",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_shard_serial_cold_load_r1/START.json": {
+      "source": "runs/layer15_shard_serial_cold_load_r1/START.json",
+      "source_sha256": "64026e10daf6c85b5185af879a771aaa0cdc9129bb2f70a72d667e4d5d728f75",
+      "archive_sha256": "bf927108d7166ff91a09300ae5edfe499e5325bcae582bbd992d58718c8003ce",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_shard_serial_projection_r1/RESULT.json": {
+      "source": "runs/layer15_shard_serial_projection_r1/RESULT.json",
+      "source_sha256": "351e922b895f7794fa0d7ca89d611de04d5450176a7152c4bef0337955a593c0",
+      "archive_sha256": "4abe5ce9d070473830ec541b751eea1957de66906149e561951cee6058aafc1f",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_shard_swiglu_pipeline_r1/RESULT.json": {
+      "source": "runs/layer15_shard_swiglu_pipeline_r1/RESULT.json",
+      "source_sha256": "00b5808c21b023c166743ec0be03aa4fcb216a79ae8011a955b31f54e1791401",
+      "archive_sha256": "835e3a3fe8aa2634fb1301507e4e58d53618eb3682fc058fc94e178f0d79a345",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_shard_swiglu_pipeline_r1/START.json": {
+      "source": "runs/layer15_shard_swiglu_pipeline_r1/START.json",
+      "source_sha256": "0c2adbabe88822550189b4ea262e99a735d5f744208dc4366500b0a82db0654d",
+      "archive_sha256": "d54b09d3d9a42167a073190d5be0428b5265aefc3d9b271638a7095ed6a1a645",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_shard_transport_window_r1/RESULT.json": {
+      "source": "runs/layer15_shard_transport_window_r1/RESULT.json",
+      "source_sha256": "ef75bac29ce5f8a2f74c9fd3cad7812519d0ac13fc87feb3d38df3f1c5fd5410",
+      "archive_sha256": "b192f877d98efb57278530ea80e711e4c8b77adf5997fd0aeff49e61a4c65f74",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_shard_transport_workers_r3/RESULT.json": {
+      "source": "runs/layer15_shard_transport_workers_r3/RESULT.json",
+      "source_sha256": "c215fb4838f7aa3206d396e56fa0b81274d5fc694137abcea3b5e111abce3c31",
+      "archive_sha256": "b00a55e527b0317091233de84acef4277af8a3a6e02ab51d86d2f0815401a829",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_shard_transport_workers_r3/test.log": {
+      "source": "runs/layer15_shard_transport_workers_r3/test.log",
+      "source_sha256": "baa7894dc7ab04a3e72299adc3c3344addb73dfaf316c7b3c98b86bd7c3a8bca",
+      "archive_sha256": "49a0c63631fedc0a49addfe26fd2d2e4de61a353a2748ed0a7e3f34af0f57527",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_zcu102_clock_divider_eco_bit_r3/BITSTREAM_HEADER_REVIEW.json": {
+      "source": "runs/layer15_zcu102_clock_divider_eco_bit_r3/BITSTREAM_HEADER_REVIEW.json",
+      "source_sha256": "bf3c28b3880be200bfb4416f5bd9ccf30fd09952a720b475e9e726c348518e3c",
+      "archive_sha256": "4dc53f68a9ef41d9d1162b507209c29b751c264d58c6ba92e3227ab469752e54",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_zcu102_clock_divider_eco_bit_r3/RESULT.json": {
+      "source": "runs/layer15_zcu102_clock_divider_eco_bit_r3/RESULT.json",
+      "source_sha256": "cbfa31442a456df8d15a4f2019c72c9e7a3f71addc0131f9720a4d23751a0107",
+      "archive_sha256": "78204a2b1257079b59700118f159cfc24e0ad231d299db9df9fbea0cb77b08ab",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_zcu102_clock_divider_eco_bit_r3/START.json": {
+      "source": "runs/layer15_zcu102_clock_divider_eco_bit_r3/START.json",
+      "source_sha256": "a84ae1a21e73a30a37abb0e10f4b3a0dfa01b6f3a0829520648b7dce12d9b1cf",
+      "archive_sha256": "a9593124181922f0f14357de1353674b996958155e057b4ef3f9bcbafd7b4d44",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_zcu102_clock_divider_eco_r1/RESULT.json": {
+      "source": "runs/layer15_zcu102_clock_divider_eco_r1/RESULT.json",
+      "source_sha256": "fcb5634835f1b5fdd82c88c900682a7032c4a1b30924950dadcac669b803f80b",
+      "archive_sha256": "495076bbbeaa87dcb2d01e3fe2e627e5a68ae39f83cc00e437d71e6056f5b499",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_zcu102_clock_divider_eco_r1/START.json": {
+      "source": "runs/layer15_zcu102_clock_divider_eco_r1/START.json",
+      "source_sha256": "c1105ed065a80bf358477d1863b262be6919d010c2a10e435998c45cd6ddd06a",
+      "archive_sha256": "9fe960dd3c715e45f315e4d2fc868442e855564e1251468591b09ba4dcc7e5c8",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_zcu102_clock_divider_eco_r2/RESULT.json": {
+      "source": "runs/layer15_zcu102_clock_divider_eco_r2/RESULT.json",
+      "source_sha256": "e78ebbea7f4784e615bd602ae7416f0bae6b71c94e2236800d309be2ba7b85b1",
+      "archive_sha256": "5fdb75a220d4064eece8d640e2178ff8347e1a3ec5d4b1b69eb5999bf0731524",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_zcu102_clock_divider_eco_r2/START.json": {
+      "source": "runs/layer15_zcu102_clock_divider_eco_r2/START.json",
+      "source_sha256": "36741edf099197a070e763f605891ae6495fb43fe02d338936aba9843032fda0",
+      "archive_sha256": "33e7b17ad307422c8c79c0db50ddf49bdb77990d56b52131e49800d9b2d23556",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_zcu102_clock_divider_eco_r3/RESULT.json": {
+      "source": "runs/layer15_zcu102_clock_divider_eco_r3/RESULT.json",
+      "source_sha256": "09837804ba87ec9a63eb4e5debef234b7a55d858680b295179e24c526956a78f",
+      "archive_sha256": "9ec88302228350838c9a9fbe86e0fcf97ce1c03fb7c7c3b64215621881e34bbf",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_zcu102_clock_divider_eco_r3/START.json": {
+      "source": "runs/layer15_zcu102_clock_divider_eco_r3/START.json",
+      "source_sha256": "03b8c53b87929a5954509945fc37282751674ccd5a95c90b2fabdabb72441bcc",
+      "archive_sha256": "abb5f41eb4ac55a5337aa9e459fcbafb1b170c0d6dafbf6f90cb5303b43ac7d0",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_zcu102_clock_divider_eco_r3/board_clock_coverage.rpt": {
+      "source": "runs/layer15_zcu102_clock_divider_eco_r3/board_clock_coverage.rpt",
+      "source_sha256": "c5334e6312561d66121c69122f75f093fb7a907a279624ff16828ee6a1c56380",
+      "archive_sha256": "b53e01af8229d7e4ae8462cb472e24c6c91f78d0d9f36a2a5a3e3ebb8e528677",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_zcu102_clock_divider_eco_r3/board_clocks.rpt": {
+      "source": "runs/layer15_zcu102_clock_divider_eco_r3/board_clocks.rpt",
+      "source_sha256": "4a29c978cd8510b6a3bec7932c1e8576f560732d1c8f7203df4cd74ef1d508e6",
+      "archive_sha256": "4b83f88aca5475b675eefe6a6c190e7a2d18d062605982416fd2bf8edcb2631d",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_zcu102_clock_divider_eco_r3/board_drc.rpt": {
+      "source": "runs/layer15_zcu102_clock_divider_eco_r3/board_drc.rpt",
+      "source_sha256": "dbad934f9b33f3ba412a3820c1d0750cb93e9378943ed0f33e6a302c9d08b5ec",
+      "archive_sha256": "437e4d35b4f3db9eb2a905b9cfd2805d9bf0beb31859ecdec2c216f537b579ed",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_zcu102_clock_divider_eco_r3/board_hold.rpt": {
+      "source": "runs/layer15_zcu102_clock_divider_eco_r3/board_hold.rpt",
+      "source_sha256": "9ae23bece5cd63d694eef2803a3ac52a97d5da3f3ccc394ce7a77ee6076829fd",
+      "archive_sha256": "d927a3fe94528d66d9042cec560a569576ac6e582ae4dee71dc2deb6ca897e2e",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_zcu102_clock_divider_eco_r3/board_route_status.rpt": {
+      "source": "runs/layer15_zcu102_clock_divider_eco_r3/board_route_status.rpt",
+      "source_sha256": "b3b733031d2fca75e3167407c7283dfe87ea2ce5fcdcfed6d039a0f5ac73f642",
+      "archive_sha256": "b3b733031d2fca75e3167407c7283dfe87ea2ce5fcdcfed6d039a0f5ac73f642",
+      "archive_treatment": "unchanged"
+    },
+    "runs/layer15_zcu102_clock_divider_eco_r3/board_routed_utilization.rpt": {
+      "source": "runs/layer15_zcu102_clock_divider_eco_r3/board_routed_utilization.rpt",
+      "source_sha256": "493d4bfd83795f62dc0c77daf81e4cc899a83ea32394adb5f08f0578dd09c0e9",
+      "archive_sha256": "cbce2c485482a426eeb4ab3278830762070b81461bf0de931965576843acf8df",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_zcu102_clock_divider_eco_r3/board_setup.rpt": {
+      "source": "runs/layer15_zcu102_clock_divider_eco_r3/board_setup.rpt",
+      "source_sha256": "7a02052482eaebfa3b44e346588102d98aff97a8c1d1578ef669eebbcfd5dbfb",
+      "archive_sha256": "167479fbe71af69bb9ee5b7512ab404fcd4995cc7ee2079ce7cc9c44bee2b552",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_zcu102_clock_divider_eco_r3/board_timing_summary.rpt": {
+      "source": "runs/layer15_zcu102_clock_divider_eco_r3/board_timing_summary.rpt",
+      "source_sha256": "2532d7755401fb021837b3f33ff63096df57bdd1382bbe07fa48843f6c40ab52",
+      "archive_sha256": "d313559b06a958ee04ab81211dff8b2ac00394f4a2b39503bfe3db3203e2424a",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_zcu102_physical_review_r2/RESULT.json": {
+      "source": "runs/layer15_zcu102_physical_review_r2/RESULT.json",
+      "source_sha256": "873e8d3f5a35b8660dc8846e0a8139827f60a0c018822c740b5b920a7272f56c",
+      "archive_sha256": "ab7a898467da6d5c57455ab1c428d5ebaf14c3d629a67ab677b479d2abcd7679",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_zcu102_physical_review_r3/RESULT.json": {
+      "source": "runs/layer15_zcu102_physical_review_r3/RESULT.json",
+      "source_sha256": "01d76c243b6621104f00846b5493b10f4f26c185182b4cbbec98dff9610a82d0",
+      "archive_sha256": "29ae3ffbb77c652f87bf6d1eda42160d221b337967428168614ed62f7a7eb4ee",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_zcu102_physical_review_r4/RESULT.json": {
+      "source": "runs/layer15_zcu102_physical_review_r4/RESULT.json",
+      "source_sha256": "7c948c0a9b2e3adb52db5dc1477af3d82fac0ade2b49df3e2dba68d4fc437643",
+      "archive_sha256": "02e995573b048b77f13a6ce212853d84a5b2d58d0512e18205dc844667a28660",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_zcu102_physical_review_r5/RESULT.json": {
+      "source": "runs/layer15_zcu102_physical_review_r5/RESULT.json",
+      "source_sha256": "576b11f512cd9be890ca18e156ebd7dcde4031f8f1a038c1dbb6b4d8c75a1993",
+      "archive_sha256": "b9aff228292775627ddf6320f466f38cce31940285d350aa485e16212775880e",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_zcu102_physical_review_r6/RESULT.json": {
+      "source": "runs/layer15_zcu102_physical_review_r6/RESULT.json",
+      "source_sha256": "14715e3b8b5785ac984a1f484f500ee6075c3d522bcaf79edddb6753a477df5e",
+      "archive_sha256": "3d303858a8989d7c258e2f245911cf4841566ea71eb09a121793a89c10a1e863",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_zcu102_physical_review_r7/RESULT.json": {
+      "source": "runs/layer15_zcu102_physical_review_r7/RESULT.json",
+      "source_sha256": "f0d7bbd1267b3d28812df43c46904529c6fb4334ec606d3983d67137ff84afe9",
+      "archive_sha256": "7f0cf2964643c872280e33efe002da06c88b4962de338b6266f70da059b5bf7a",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_zcu102_platform_review_r1/RESULT.json": {
+      "source": "runs/layer15_zcu102_platform_review_r1/RESULT.json",
+      "source_sha256": "d383cf4a38f1b9a11419fa7387750a51ab51530b80ed47e76850d2ae3d40af73",
+      "archive_sha256": "ca2b2337cc3821a67830b87f8fe2790086f378df56969e9515f302b9eed7dcb5",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "runs/layer15_zcu102_ps_platform_r1/RESULT.json": {
+      "source": "runs/layer15_zcu102_ps_platform_r1/RESULT.json",
+      "source_sha256": "2bfcc978f5e2a6cb56e22e5e2f7feef2a824a7a36efda1d279b53c18ab65f4e7",
+      "archive_sha256": "c41f41f2b1b010859cf5fee87a69e41bbf95a46da759e244c4e686f222e4e048",
+      "archive_treatment": "report_paths_or_execution_metadata"
+    },
+    "ports/include/mmq_request_policy.h": {
+      "source_root": "server_project_release",
+      "source": "fpga_accel/system_redesign/mmq_request_policy.h",
+      "source_sha256": "8d614e8b1fae29431893545c8fec93632ed3821c6b66b40fb138a4d3a69db0fe",
+      "archive_sha256": "8d614e8b1fae29431893545c8fec93632ed3821c6b66b40fb138a4d3a69db0fe",
+      "archive_treatment": "unchanged"
+    },
+    "ports/include/mmq_route_policy.h": {
+      "source_root": "server_project_release",
+      "source": "fpga_accel/system_redesign/artifacts/native_ffn_gate_r1/package_operator/mmq_route_policy.h",
+      "source_sha256": "a8a1dda2bac4ac1ab22d76c6d25774bc7c715c4ce7538ea7f88239a5b6bede76",
+      "archive_sha256": "a8a1dda2bac4ac1ab22d76c6d25774bc7c715c4ce7538ea7f88239a5b6bede76",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_lossless_r2/reply_counts.vh": {
+      "source": "runs/layer15_lossless_reply_axis_r1/reply_counts.vh",
+      "source_sha256": "62f790e610c611fb309e9815a75e9c2814d552e37f3e2e932e3776a07236548b",
+      "archive_sha256": "62f790e610c611fb309e9815a75e9c2814d552e37f3e2e932e3776a07236548b",
+      "archive_treatment": "unchanged"
+    },
+    "ports/layer15_fpga_shard_lossless_r3/reply_counts.vh": {
+      "source": "runs/layer15_lossless_reply_overlap_r2/stalls_overlap/reply_counts.vh",
+      "source_sha256": "e1582884ed1221dadb352cd8c6e916ce47dcbf6d44207879f4810aea65a2694f",
+      "archive_sha256": "e1582884ed1221dadb352cd8c6e916ce47dcbf6d44207879f4810aea65a2694f",
+      "archive_treatment": "unchanged"
+    }
+  },
+  "omitted_original_launchers": [
+    "ports/layer15_cosim_r1/run_warm_chunks.py",
+    "ports/layer15_fpga_neuron_shard_r1/run_down_chain_sim.py",
+    "ports/layer15_fpga_neuron_shard_r1/run_projection_map.py",
+    "ports/layer15_fpga_neuron_shard_r1/run_projection_sim.py",
+    "ports/layer15_fpga_neuron_shard_r1/run_quant_sim.py",
+    "ports/layer15_fpga_neuron_shard_r1/run_sim.py",
+    "ports/layer15_fpga_neuron_shard_r1/run_swiglu_sim.py",
+    "ports/layer15_fpga_shard_full_r1/audit_board_clock_buffer.py",
+    "ports/layer15_fpga_shard_full_r1/audit_lossless_fp32_tiles.py",
+    "ports/layer15_fpga_shard_full_r1/clock_divider_eco.py",
+    "ports/layer15_fpga_shard_full_r1/resume_zcu102_route.py",
+    "ports/layer15_fpga_shard_full_r1/review_board_evidence.py",
+    "ports/layer15_fpga_shard_full_r1/run_axis_map.py",
+    "ports/layer15_fpga_shard_full_r1/run_axis_sim.py",
+    "ports/layer15_fpga_shard_full_r1/run_full_sim.py",
+    "ports/layer15_fpga_shard_full_r1/verify_shard_wire.py",
+    "ports/layer15_fpga_shard_full_r3/run_feedback_pair.py",
+    "ports/layer15_fpga_shard_full_r5/run_cold_pair_sim.py",
+    "ports/layer15_fpga_shard_full_r6/run_quant_scan_map.py",
+    "ports/layer15_fpga_shard_full_r6/run_quant_scan_sim.py",
+    "ports/layer15_fpga_shard_full_r7/implement_delta_slot.py",
+    "ports/layer15_fpga_shard_full_r7/probe_delta_slot_map.py",
+    "ports/layer15_fpga_shard_full_r7/recover_board_placement.py",
+    "ports/layer15_fpga_shard_full_r7/run_projection_queue.py",
+    "ports/layer15_fpga_shard_lossless_r1/run_sim.py",
+    "ports/layer15_fpga_shard_lossless_r2/run_reply_sim.py",
+    "ports/layer15_fpga_shard_lossless_r3/run_reply_comparison.py"
+  ],
+  "archive_build_adapters": {
+    "hardware/prepare_build.py": "Stages frozen RTL and Git-tracked build inputs in an empty directory.",
+    "hardware/synth_core.tcl": "Derived from runs/layer15_full_shard_axis_map_r6/synth.tcl; host-local probe removed and checkpoint renamed for assembly.",
+    "hardware/generate_simulation.tcl": "Regenerates vendor IP simulation files from the archived Tcl recipes.",
+    "hardware/prepare_warm_fixture.py": "Derived from ports/layer15_cosim_r1/run_warm_chunks.py; explicit private data paths replace original host layout.",
+    "verify_host.py": "Synthetic transport test harness, independent of model captures."
+  }
+}

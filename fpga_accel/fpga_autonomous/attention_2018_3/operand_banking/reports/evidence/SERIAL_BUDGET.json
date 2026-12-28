@@ -1,0 +1,97 @@
+{
+  "status": "HISTORICAL_SERIAL_PREFIX_CONDITIONAL_BUDGET_REVIEWED",
+  "historical_single_frame_NX_window_ms": 49.175253,
+  "scenarios": {
+    "1_FP32": {
+      "assumed_link_Gbit_s": 1,
+      "encoding": "FP32",
+      "input_payload_bytes": 1081408,
+      "output_payload_bytes": 526528,
+      "serial_input_ms": 8.651264,
+      "serial_output_ms": 4.212224,
+      "static_experiment_previous_conditional_ms": 38.25408,
+      "omitted_ops_window_ms": -1.9423150000000033
+    },
+    "1_RGB8_ready_resize": {
+      "assumed_link_Gbit_s": 1,
+      "encoding": "RGB8_ready_resize",
+      "input_payload_bytes": 270400,
+      "output_payload_bytes": 526528,
+      "serial_input_ms": 2.1632,
+      "serial_output_ms": 4.212224,
+      "static_experiment_previous_conditional_ms": 38.25408,
+      "omitted_ops_window_ms": 4.545748999999996,
+      "whole_attention_budget_cycles_per_head_6layers_16heads_at_200MHz_other_missing_costs_zero": 9470.310416666658
+    },
+    "2.5_FP32": {
+      "assumed_link_Gbit_s": 2.5,
+      "encoding": "FP32",
+      "input_payload_bytes": 1081408,
+      "output_payload_bytes": 526528,
+      "serial_input_ms": 3.4605056,
+      "serial_output_ms": 1.6848896,
+      "static_experiment_previous_conditional_ms": 38.25408,
+      "omitted_ops_window_ms": 5.775777799999997,
+      "whole_attention_budget_cycles_per_head_6layers_16heads_at_200MHz_other_missing_costs_zero": 12032.87041666666
+    },
+    "2.5_RGB8_ready_resize": {
+      "assumed_link_Gbit_s": 2.5,
+      "encoding": "RGB8_ready_resize",
+      "input_payload_bytes": 270400,
+      "output_payload_bytes": 526528,
+      "serial_input_ms": 0.86528,
+      "serial_output_ms": 1.6848896,
+      "static_experiment_previous_conditional_ms": 38.25408,
+      "omitted_ops_window_ms": 8.371003399999996,
+      "whole_attention_budget_cycles_per_head_6layers_16heads_at_200MHz_other_missing_costs_zero": 17439.59041666666
+    },
+    "10_FP32": {
+      "assumed_link_Gbit_s": 10,
+      "encoding": "FP32",
+      "input_payload_bytes": 1081408,
+      "output_payload_bytes": 526528,
+      "serial_input_ms": 0.8651264,
+      "serial_output_ms": 0.4212224,
+      "static_experiment_previous_conditional_ms": 38.25408,
+      "omitted_ops_window_ms": 9.634824199999997,
+      "whole_attention_budget_cycles_per_head_6layers_16heads_at_200MHz_other_missing_costs_zero": 20072.55041666666
+    },
+    "10_RGB8_ready_resize": {
+      "assumed_link_Gbit_s": 10,
+      "encoding": "RGB8_ready_resize",
+      "input_payload_bytes": 270400,
+      "output_payload_bytes": 526528,
+      "serial_input_ms": 0.21632,
+      "serial_output_ms": 0.4212224,
+      "static_experiment_previous_conditional_ms": 38.25408,
+      "omitted_ops_window_ms": 10.283630599999997,
+      "whole_attention_budget_cycles_per_head_6layers_16heads_at_200MHz_other_missing_costs_zero": 21424.23041666666
+    }
+  },
+  "observed_frozen_connected_head_cycles": {
+    "R15": 108986,
+    "R18": 110210
+  },
+  "conditional_serial_dynamic_6layers_16heads_ms": {
+    "R15": {
+      "100": 104.62656,
+      "125": 83.701248,
+      "150": 69.75104,
+      "200": 52.31328
+    },
+    "R18": {
+      "100": 105.8016,
+      "125": 84.64128,
+      "150": 70.5344,
+      "200": 52.9008
+    }
+  },
+  "qualifier": "One old fit_01 budget and repeated K352 fixture. No real Ethernet, first/last tile, overlap, peak hardware clock, model speed or power measured. Different cuts and schedules require their own runtime model.",
+  "sources_sha256": {
+    "tools\\audit_prefix_attention_budget_r1.py": "e6eef52c09971655d0098a6eb7a39b78469d7fb5b6811a1fcf21d62cdeb448a0",
+    "reports\\column_fold_full_suite_review_r1\\RESULT.json": "1204604284e7f1a1b82ba52207baa2173b7fb706de221acc2af75e8c62694a31",
+    "mirror\\project\\CURRENT_STATUS.md": "7cbe5d9ec9bc9e2112c65a36dda91738a87ac67b8fb4356ffbbddb6e7196ba0a",
+    "mirror\\project\\docs\\FPGA_AUTONOMOUS_DEVELOPMENT_BRIEF_CN.md": "4bf66211333870be56a01952948943592040e97ed4637b1a1648ff54df68e909",
+    "runs\\operand_beats_queued_head35218_r1\\RESULT.json": "c1ee163a24d5aba8f3d9d29e79a620d141c833ca4c96472e815d8f46bc796267"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "status": "ROTATED_V_IN_EXISTING_48_BANKS_RTL_PREPARED",
+  "source_sha256": "e25da59208a47ce7bfdf269624f42dc3b02be65b773021ad65867357cba4f346",
+  "fixture_sha256": "927e0775e8a04471dfc6a2ebf2ab9e95551f6d7c164c46304c26b300f9615a3f",
+  "baseline_sha256": "7b96f9ee93f8f665647404fd3ac5a5eb5d89a8c7adffc95da1d6b044f1d7aa95",
+  "baseline_manifest_sha256": "f2e112a759f3ead06a59fc9a7b57cd660ce5d9c070ac4fbd4e8e046f5e4e35df",
+  "generator_sha256": "89bcf6a9f96519158589c99863bdbb17ea53e7588510d25c2f449a89a1e07c8a",
+  "V_ingress_format_unchanged": true,
+  "V_write_bank": "(64*absolute_group+logical_column)%48",
+  "V_read": "Three physical regions of 16 banks, each with its own group, half and valid bit",
+  "full_owner_and_PV_path_integrated": false
+}

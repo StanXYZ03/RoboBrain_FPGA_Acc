@@ -1,0 +1,43 @@
+{
+  "status": "ACTUAL_R18_AND_R19_ROOT_TIMELINES_PARTITIONED",
+  "R18": {
+    "pre_QK": 72,
+    "QK_header_through_last_score": 10692,
+    "score_end_to_PV_frame": 16404,
+    "PV_frame_through_last_V_accept": 30924,
+    "last_V_to_tile_commit": 17680,
+    "post_commit_to_first_export": 1152,
+    "export_first_to_last_inclusive": 5632,
+    "last_export_to_root_done": 144
+  },
+  "R19": {
+    "pre_QK": 72,
+    "QK_header_through_last_score": 10692,
+    "score_end_to_PV_frame": 16404,
+    "PV_frame_through_last_V_accept": 30168,
+    "last_V_to_tile_commit": 17248,
+    "post_commit_to_first_export": 1152,
+    "export_first_to_last_inclusive": 5632,
+    "last_export_to_root_done": 144
+  },
+  "R19_minus_R18": {
+    "pre_QK": 0,
+    "QK_header_through_last_score": 0,
+    "score_end_to_PV_frame": 0,
+    "PV_frame_through_last_V_accept": -756,
+    "last_V_to_tile_commit": -432,
+    "post_commit_to_first_export": 0,
+    "export_first_to_last_inclusive": 0,
+    "last_export_to_root_done": 0
+  },
+  "scope": "Actual half-open, disjoint root event intervals, excluding external Q/K and V loading. Operators can run concurrently inside an interval. A label does not assign all of the time in it to one operator and deletion of a stream does not automatically remove an interval.",
+  "source_sha256": {
+    "tools\\audit_connected_phase_budget_r2.py": "9eedc212b1d936ac52c35f037287337f8d967ff1c1a4f08265b522b29345609e",
+    "runs\\operand_beats_queued_head35218_r1\\RESULT.json": "c1ee163a24d5aba8f3d9d29e79a620d141c833ca4c96472e815d8f46bc796267",
+    "runs\\operand_beats_queued_head35218_r1\\transactions.tsv": "26916830652f3a2fffc1f979c628beb7068643b32039afda80c16a80b8464cf8",
+    "runs\\operand_beats_queued_head35218_r1\\typed_math.tsv": "eb212fc767bbda6669a80683abc751ff0ed3f5c9d9b8ec4157efd96832b40e81",
+    "runs\\operand_beats_region_head35218_r1\\RESULT.json": "6d22049f0518fa0dfba50578c76ff64db090628a6bb16034847db3804077ba07",
+    "runs\\operand_beats_region_head35218_r1\\transactions.tsv": "5fde03dc3306c7ae1cfb795df85e29112fd8629cb33387097fb2ba453774624b",
+    "runs\\operand_beats_region_head35218_r1\\typed_math.tsv": "1ff1792f85c52d0308fe583e3e48020d771252f65e307fa630b0beb1c8792228"
+  }
+}

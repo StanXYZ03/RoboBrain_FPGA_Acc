@@ -1,0 +1,28 @@
+{
+  "status": "MAPPED_CHECKPOINT_VERIFIED",
+  "implementation_evidence": "$ARCHIVE/runs\\layer15_full_shard_axis_board_impl_r7",
+  "fpga_nx_net_gain_ms": null,
+  "physical_board_programmed": false,
+  "mapped_checkpoint_sha256": "0857f450708846f7a8c39474c6ea104ac602ce9ce628c1fa9462aab4718b6f95",
+  "mapped_resources": {
+    "LUT": 86250.0,
+    "logic_LUT": 82038.0,
+    "LUTRAM": 4212.0,
+    "FF": 138733.0,
+    "BRAM36eq": 577.0,
+    "DSP": 248.0
+  },
+  "mapped_timing": {
+    "registers_without_clock": 8,
+    "unconstrained_maximum_delay_pins": 0,
+    "unbound_generated_clocks": 0,
+    "combinational_loops": 0,
+    "unconstrained_due_to_constant_clock": 1,
+    "wns_ns": -0.122,
+    "setup_endpoints": 369064,
+    "whs_ns": -0.112,
+    "hold_endpoints": 369064,
+    "wpws_ns": 0.998,
+    "pulse_width_endpoints": 145682
+  }
+}

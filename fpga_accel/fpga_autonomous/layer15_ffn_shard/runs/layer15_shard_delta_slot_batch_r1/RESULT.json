@@ -1,0 +1,40 @@
+{
+  "exact_fp32_words": 5120,
+  "cold_words": 522240,
+  "cold_cycles": 768011,
+  "warm_two_row_cycles": 34018,
+  "baseline_warm_two_row_cycles": 33922,
+  "paused_cycles": 14,
+  "bad_outer_frames": 1,
+  "status": "PROJECTION_DELTA_SLOT_RTL_PASS",
+  "stage": "batch",
+  "phases": [
+    {
+      "returncode": 0,
+      "elapsed_s": 42.094,
+      "minimum": {
+        "available_physical": 4982075392,
+        "available_commit": 36050944000,
+        "memory_load_pct": 62
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    },
+    {
+      "returncode": 0,
+      "elapsed_s": 1624.141,
+      "minimum": {
+        "available_physical": 2661208064,
+        "available_commit": 33145208832,
+        "memory_load_pct": 62
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    }
+  ],
+  "physical_board_runs": 0
+}

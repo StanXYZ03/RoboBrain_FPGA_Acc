@@ -1,0 +1,64 @@
+{
+  "fixture_and_source_sha256": {
+    "down_gold.hex": "e3be748c12e5a2a6521585b03bc80f4d9837d3e677b5b720f1bae0376a22d4b0",
+    "dual_mode_scaled_mac_r1.sv": "1ef0015bacd9a3a2d2b355e52b403316e6d1f7fd8c930de446c06c3d7e8a29c3",
+    "FIXTURE.json": "9fb702782ff4f89a22a85f5577f65c7451bcd663fc7f6892b6608a8109ad3693",
+    "fp_pair_unit_ap_fadd_8_no_dsp_32.vhd": "907ba634d65933725ed8d03b861e76d25dd47abfe81c5cf12d58e37fcb912a5c",
+    "fp_pair_unit_ap_fmul_4_med_dsp_32.vhd": "494362daaf0a08e25e1a62b73226fd99dbfd3984dd1ca81ea7a23f3eb63d70e6",
+    "full_ffn_shard.sv": "f22710114fbccd56adb811b91fc6270bfea242a707514321f3138d49faa67a26",
+    "gate_gold.hex": "c959d51a9e46509615c8d2d7930b412eb6bea47ee7f80999b783d3bea45df5b2",
+    "glbl.v": "c48753ff3481f46872a09160eee14b5596b37444c1bf2b84bf2acd922e7c982d",
+    "input_g32.hex": "3c5450df69901c35029aa92387f98171a1686156aa7d45514759f633f8f24a8b",
+    "packed_mac8.sv": "7810f012e19b2bab48c75cd5829147f9eccd7383c07a08e11023cb2bacd9c2d0",
+    "paired_mode_scaled_mac_r3.sv": "5f42c8cf96ac84189d3dc650219d6a0f1fa76da60962b43c135d424a1972445c",
+    "pv_final_reciprocal_fdiv_32ns_32ns_32_16_no_dsp_1_ip.vhd": "43c4be5c1a5cbe2c90c78b6d8ccf9ee050f318f3eac0cac9c094b4f4760f3aa7",
+    "quant_gold.hex": "7ac5daa57fa844f97b7906ddb6b8ccf4da180f7309ad003283166928e1096c31",
+    "resident_q8_g32_compact.sv": "4ca9dad1f05d732db7759b1e8eb34fe1815a4cf9f37e5b1575ba2d5a68d698cd",
+    "shard_quantize_g32.sv": "bac764a6f855b9cbcc42c06d473c72877521200df58c8e168a7eacc0bd3a8d13",
+    "shard_swiglu.sv": "f55f1ace95938dd87b68da336993e429cae2ff0bf6411deb552664ef87ccee11",
+    "shard_swiglu_quantized_group.sv": "008cb53c4a2fb157317fef744b134f35ad8d5b8cc49469cc25a48e566419aed1",
+    "sigmoid_q24.hex": "328f57fc92cdb7bfd5642e701ea6d06364e9a2552af8af49a2c4a439cf1994e0",
+    "tb_full_ffn_shard.sv": "b2252af588c78d7f3a03261bd764bba96f14f27b87ed44b06429f2863b8892b4",
+    "tiled_q8_projection.sv": "56242588b2cb549212d76e5edf5b7c624943b0a2335f83d5a285b14d5911bb30",
+    "unit.prj": "a6a163326cf41c87418eccc7443c8d38921b9df45bd9cdef3ae3e8e43d41188a",
+    "up_gold.hex": "0a335d27ff3ac1cf4b43d68e52f5074facd5209854a0ec239e397eb233615abc",
+    "weights.hex": "d504cc164dca92a0fe1023f2f2cfee824d3a218fbf657b63ff228665a6b605b6"
+  },
+  "fixture": {
+    "lanes": 64,
+    "resident_words": 960,
+    "resident_bytes": 2088960,
+    "shape": {
+      "input_cols": 2560,
+      "shard_channels": 256,
+      "down_output_cols": 2560
+    },
+    "cases": [
+      {
+        "source_case_id": "vsr-zs-train-2930",
+        "row": 0,
+        "down_relative_l2_vs_double_exp": 4.751145097425407e-07,
+        "down_max_abs_vs_double_exp": 7.078051567077637e-08
+      },
+      {
+        "source_case_id": "vsr-zs-train-3344",
+        "row": 39,
+        "down_relative_l2_vs_double_exp": 3.684828996496064e-07,
+        "down_max_abs_vs_double_exp": 4.0978193283081055e-08
+      }
+    ],
+    "source_weights_sha256": "835b78ff8c298acc358d682d3bf44d620d084a4ccd4c90da07e4e1afba3349eb",
+    "source_files_sha256": {
+      "gate_tail256.q8": "e33446df4b56b03fe000e43bd48cef5cfbb887edbeeb6b025200ffcaee1e9c18",
+      "up_tail256.q8": "251f5bd9685301dc958cd707b48cb81e4aefa5b3bac7a5d58620c5749d5c8f73",
+      "down_tail256.q8": "e0ba14ca033ad5405306f8937ee4bdd2a2b53ade4547b93c21ae652578d4d781",
+      "vsr-zs-train-2930_ffn_norm-15.f32": "76cdc5b200674835173bce9ed14149d9807e8d369af387a85ac7e00efd0d75f2",
+      "vsr-zs-train-3344_ffn_norm-15.f32": "3434772b882b0152c361ea69f8b7ec3aef64c6214741b5aa0ba67f249c29484e"
+    },
+    "activation_scope": "G32 integer values and f32 scales reconstructed from the pinned raw activations by the tested CUDA-style quantizer",
+    "comparison_scope": "full FPGA shard CPU scalar reference with the same binary32 accumulation order"
+  },
+  "registered_banks": true,
+  "inside_fpga_precision_gate_rel_l2": 2e-06,
+  "board_operations_authorized_for_this_run": false
+}

@@ -1,0 +1,10 @@
+{
+  "pins_sha256": {
+    "q8_weight_pair_loader.sv": "66d661dc4962543b0a10ff82bb4b61ae862054743a2f5def6a7443a04ad0d7fc",
+    "tb_q8_weight_pair_loader.sv": "7eaee96c8f857c1b778b79e3652de962291d68d4b0438a2b24a90a01d53313e6",
+    "unit.prj": "7b92062ed121f1997916f0ee6ca5c849a561d5595949b16ceffc106addb9c766",
+    "weights.hex": "d504cc164dca92a0fe1023f2f2cfee824d3a218fbf657b63ff228665a6b605b6",
+    "words.hex": "fc534c4fbb999ae43ce5a890118b0b7b41008c12ee00f545d0b1f4b99941be08"
+  },
+  "load_frame_sha256": "de69d29fb4a5166dd7bec7741a6b9872976e71ff69ea84f555269bb553f0325a"
+}

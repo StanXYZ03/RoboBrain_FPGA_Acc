@@ -1,0 +1,124 @@
+{
+  "status": "OPERAND_BEATS_CONNECTED_FROZEN_RTL_PASS",
+  "variant": "region",
+  "source_revision": 19,
+  "case": "normal",
+  "phases": [
+    {
+      "returncode": 0,
+      "elapsed_s": 48.094,
+      "minimum": {
+        "available_physical": 5142323200,
+        "available_commit": 35502100480,
+        "memory_load_pct": 57
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    },
+    {
+      "returncode": 0,
+      "elapsed_s": 79.141,
+      "minimum": {
+        "available_physical": 6572109824,
+        "available_commit": 37026766848,
+        "memory_load_pct": 58
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    }
+  ],
+  "exact_R15_trace_including_cycles": {
+    "transactions.tsv": false,
+    "typed_math.tsv": false
+  },
+  "check": {
+    "transactions.tsv": {
+      "complete_per_channel_payloads_and_order_equal": true,
+      "cycle_equality_required": false,
+      "cross_channel_interleaving_equality_claimed": false,
+      "actual_rows_by_kind": {
+        "VB": 2,
+        "VA": 2,
+        "QI": 1384,
+        "QL": 2,
+        "QB": 2,
+        "F": 8,
+        "Q": 16,
+        "W": 64,
+        "P": 210,
+        "C": 21,
+        "S": 8,
+        "J": 1344,
+        "X": 32,
+        "T": 320,
+        "M": 320,
+        "K": 8,
+        "O": 320,
+        "D": 2,
+        "VE": 2,
+        "MAX_SHAPE_COVERAGE": 1
+      },
+      "reference_rows_by_kind": {
+        "VB": 2,
+        "VA": 2,
+        "QI": 1384,
+        "QL": 2,
+        "QB": 2,
+        "F": 8,
+        "Q": 16,
+        "W": 64,
+        "P": 210,
+        "C": 21,
+        "S": 8,
+        "J": 1344,
+        "X": 32,
+        "T": 320,
+        "M": 320,
+        "K": 8,
+        "O": 320,
+        "D": 2,
+        "VE": 2,
+        "MAX_SHAPE_COVERAGE": 1
+      }
+    },
+    "typed_math.tsv": {
+      "complete_per_channel_payloads_and_order_equal": true,
+      "cycle_equality_required": false,
+      "cross_channel_interleaving_equality_claimed": false,
+      "actual_rows_by_kind": {
+        "B": 16,
+        "C": 16,
+        "P": 296,
+        "W": 128,
+        "S": 64,
+        "D": 16,
+        "E": 16,
+        "L": 21,
+        "V": 1344,
+        "T": 320
+      },
+      "reference_rows_by_kind": {
+        "B": 16,
+        "C": 16,
+        "P": 296,
+        "W": 128,
+        "S": 64,
+        "D": 16,
+        "E": 16,
+        "L": 21,
+        "V": 1344,
+        "T": 320
+      }
+    }
+  },
+  "actual_head": null,
+  "trace_sha256": {
+    "transactions.tsv": "b267df60cd168e8bf4a9fea8a12686207eca708c0d311b7324db34ce31a3c2bc",
+    "typed_math.tsv": "cfb2f5f0d7fb51f65e18a96305751d5eb0c6cf5353334caba9fc2bd4ce49b4e8"
+  },
+  "start_sha256": "ff910796f0fdf80c013d867619f5900564636c489a2556a122b996d328ce6e96"
+}

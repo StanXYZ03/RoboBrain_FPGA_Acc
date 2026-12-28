@@ -1,0 +1,472 @@
+{
+  "files": {
+    "banked_dot_array_live_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/banked_dot_array_live_r1.sv",
+      "sha256": "a9f34807324a0bc8d986d246797993b6f58d4aabfedbe6360ceef48feff19b5e"
+    },
+    "banked_operand_store_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/banked_operand_store_r1.sv",
+      "sha256": "09f2b36fc4795912ce9a9b8991fa729bc03941db85ad5e320eb838b3b5e88cba"
+    },
+    "coefficient_scale_repeat_r1.sv": {
+      "path": "overlays/vivado2018_3_parallel_pscale_r1/coefficient_scale_repeat_r1.sv",
+      "sha256": "6291f97cf0d09fe34505409d3a3f3cc599585ea0ad05d581f2605479849de6c3"
+    },
+    "coefficient_scale_tile_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/coefficient_scale_tile_r1.sv",
+      "sha256": "65bdfb4566482384882965fcdb7690c0153f65edb63db33cd599b5bdc0a04e9a"
+    },
+    "coefficient_scale_tile_r2.sv": {
+      "path": "shared_arithmetic/connected/attention/coefficient_scale_tile_r2.sv",
+      "sha256": "02ec694e654f2a53b646154d8b82cb54e7bde3b7732780c7c04cf40b0b3c054a"
+    },
+    "coefficient_scale_tile_r3.sv": {
+      "path": "shared_arithmetic/connected/attention/coefficient_scale_tile_r3.sv",
+      "sha256": "ad361f2cf0241cce4f5cbc9bdaff83738e0f407b9e69d2dfffdc81cc86702ddf"
+    },
+    "dense_dot_array_narrow_pv_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/dense_dot_array_narrow_pv_r1.sv",
+      "sha256": "0a934401acd8158fa581652d35b9d8701286d31fb6ba2d1577bfea0424f3baad"
+    },
+    "exp_lookup_rom.sv": {
+      "path": "shared_arithmetic/connected/attention/exp_lookup_rom.sv",
+      "sha256": "700f4192d7c86b80304518ae1cd9f70af248c4d9b2e4a2f05811975e98e875db"
+    },
+    "exp_rom.mem": {
+      "path": "shared_arithmetic/connected/attention/exp_rom.mem",
+      "sha256": "c511b1de3ddd22101c9539bb451fd6f46e864ddb7d43eab2e90980fa342f3a82"
+    },
+    "fixed_probability_mass_lane.v": {
+      "path": "shared_arithmetic/connected/attention/fixed_probability_mass_lane.v",
+      "sha256": "6c8e3d9fcad7e18bce6812d3fe6eb3fb876afb7c523f54743eef7e05421819c4"
+    },
+    "fixed_probability_mass_lane_mul_21ns_16ns_37_1_1.v": {
+      "path": "shared_arithmetic/connected/attention/fixed_probability_mass_lane_mul_21ns_16ns_37_1_1.v",
+      "sha256": "0ce91159eeb34983f4b2101d8737cf6ffbc6a0d7f5c02de9e078f21bd54d9af7"
+    },
+    "fixed_probability_mass_lane_mul_25ns_16ns_41_1_1.v": {
+      "path": "shared_arithmetic/connected/attention/fixed_probability_mass_lane_mul_25ns_16ns_41_1_1.v",
+      "sha256": "0eef17c64621f768f71d4ff9d0ae0c5c9e6d6c7fb56dff3129af6da6cd89661f"
+    },
+    "fixed_scale_epilogue.v": {
+      "path": "shared_arithmetic/connected/attention/fixed_scale_epilogue.v",
+      "sha256": "bd5243981a0cf01948cfd4a997de945fb4b599bed83b891c19d9d5e148b6bc9f"
+    },
+    "grouped_w40_audited_dsp3_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/grouped_w40_audited_dsp3_r1.sv",
+      "sha256": "fc780ca16b3535b4f589846d138f15d0b49fc6483b43aa8ec579668ae56ff3b3"
+    },
+    "grouped_w40_folded60_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/grouped_w40_folded60_r1.sv",
+      "sha256": "9d73303607178f253b880740ced15cd67148683cd6044fd380b59ce2fc455e8c"
+    },
+    "integer_pv_rescale_32.v": {
+      "path": "shared_arithmetic/connected/attention/integer_pv_rescale_32.v",
+      "sha256": "7a9b57afa6b9b35e4b65e43e0d437fcf3edc0dd65d7ce3a5e2419b4515478698"
+    },
+    "integer_pv_rescale_32_mul_32ns_16ns_48_1_1.v": {
+      "path": "shared_arithmetic/connected/attention/integer_pv_rescale_32_mul_32ns_16ns_48_1_1.v",
+      "sha256": "1a671897f9bb61b3b27029bfa10451f734476b461749812744cab1eb0884bd03"
+    },
+    "integer_pv_rescale_40.v": {
+      "path": "shared_arithmetic/connected/attention/integer_pv_rescale_40.v",
+      "sha256": "94712ad42f96c028f4f14419cbd629753edc1bcfbd7fd8e1151e85a3eff8a3dd"
+    },
+    "integer_pv_rescale_40_mul_40ns_16ns_56_1_1.v": {
+      "path": "shared_arithmetic/connected/attention/integer_pv_rescale_40_mul_40ns_16ns_56_1_1.v",
+      "sha256": "e6a1f26364e4d7581a6a3acbdcdb5431448690a6302e68554604c45cf3167f98"
+    },
+    "live_shared_attention_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/live_shared_attention_r1.sv",
+      "sha256": "cf480604027bb00d90899fadaf5749a97c55dce4b258e1bf340a18b564f91fd9"
+    },
+    "native_capacity_cache_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/native_capacity_cache_r1.sv",
+      "sha256": "25189a91f1ba7a0db995c22231254921afd7923f7da33c319e7ed0377ad7ad97"
+    },
+    "native_capacity_retire_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/native_capacity_retire_r1.sv",
+      "sha256": "25d406d36a5a78aa4831d8acc1d50a3341a53e69d7124d8f4f0fb114be28f874"
+    },
+    "native_capacity_scale_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/native_capacity_scale_r1.sv",
+      "sha256": "6aea59213fdd349fab75d441bf184e1861157bf83533ac85c413ba61e73f42cf"
+    },
+    "native_codefirst_cache_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/native_codefirst_cache_r1.sv",
+      "sha256": "13a106f5d4b258f30688dc89d770e964cdc58ebc44f1d416cbf21d157f531ef2"
+    },
+    "native_feedback_cache_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/native_feedback_cache_r1.sv",
+      "sha256": "fb72c95cc7e1bc0298d63b110bc40acc23a0e49231fc55a67dbdaece01c59ef3"
+    },
+    "native_feedback_retire_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/native_feedback_retire_r1.sv",
+      "sha256": "4534ad5ef78771ead9da5296e7e848d569f05fe026302d0b14fed12cd1076f44"
+    },
+    "native_feedback_scale_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/native_feedback_scale_r1.sv",
+      "sha256": "43e5a30943057988366b0e5c16606b78777f319f71bc3b3fc361d2d1a589f0a4"
+    },
+    "native_guard_bridge_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/native_guard_bridge_r1.sv",
+      "sha256": "2353e299c1a93c1871511311c473668f34411ce477c3bc0809df244d29126995"
+    },
+    "native_guard_retire_bridge_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/native_guard_retire_bridge_r1.sv",
+      "sha256": "6ad9a1fc4b5dd5717369c3de38c2d7f80c684b8c55db9243c2a4e8cf72abc5ce"
+    },
+    "native_mass_cache_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/native_mass_cache_r1.sv",
+      "sha256": "9f5b9840efd916321ee2e4f251a7ff85c6da6504d55ec918b1c52afc076c0564"
+    },
+    "native_payload_cache_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/native_payload_cache_r1.sv",
+      "sha256": "9166188bdfe8ce976857426fea485f65dfe1e1b8e126e2311fb0fd89f69a2364"
+    },
+    "native_probability_cache_bridge_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/native_probability_cache_bridge_r1.sv",
+      "sha256": "f40c462d0475ba9aaadaf69defce7437bc6a00a599ac66f75b1b54e26e7eb012"
+    },
+    "native_probability_cache_bridge_r2.sv": {
+      "path": "shared_arithmetic/connected/attention/native_probability_cache_bridge_r2.sv",
+      "sha256": "bc9da2635c2dd07127ff366a5c2dcac8fc7b7f6b4c271909d3fc1c8598581017"
+    },
+    "native_probability_cache_bridge_r3.sv": {
+      "path": "shared_arithmetic/connected/attention/native_probability_cache_bridge_r3.sv",
+      "sha256": "6db06539a6bfd00a4a6341953aefd263e4c922993b3f84595949aff726ab6b8f"
+    },
+    "native_probability_cache_bridge_r4.sv": {
+      "path": "shared_arithmetic/connected/attention/native_probability_cache_bridge_r4.sv",
+      "sha256": "103934821e3742a87362ed0ac583a606700ebf47aba1b9b6b8fb627fec0353ef"
+    },
+    "native_probability_cache_control_r1.svh": {
+      "path": "shared_arithmetic/connected/attention/native_probability_cache_control_r1.svh",
+      "sha256": "f6847c0422ac598969b2918fe0e9c44af75b6e8eb33e4e4e239de360007ee53b"
+    },
+    "native_probability_cache_control_r2.svh": {
+      "path": "shared_arithmetic/connected/attention/native_probability_cache_control_r2.svh",
+      "sha256": "eac225c4055996c40d2f54e85354e5201e4eecc1990fe5fc431d50687e0e1dca"
+    },
+    "native_probability_cache_control_r3.svh": {
+      "path": "shared_arithmetic/connected/attention/native_probability_cache_control_r3.svh",
+      "sha256": "cf55a304145d5ab1d939af28d9b9ef99751dc8bb5e6ce45bc8f5cb2e482f2102"
+    },
+    "native_probability_scale_bridge_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/native_probability_scale_bridge_r1.sv",
+      "sha256": "6b5340ee79b9127628e1a827a300ddc798ab54e3cbc4f9d2640e45936d3de4b6"
+    },
+    "native_probability_scale_bridge_r2.sv": {
+      "path": "shared_arithmetic/connected/attention/native_probability_scale_bridge_r2.sv",
+      "sha256": "7da370e48794ac23791ec396a672647df3ceffb632f8bb81a17a36d90ab9acf1"
+    },
+    "native_probability_scale_retire_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/native_probability_scale_retire_r1.sv",
+      "sha256": "ee4d189fa28fd9b5601c11046b0a468c0d90aa0c3c0fbe21a071aa5028f3599b"
+    },
+    "native_probability_scale_retire_r2.sv": {
+      "path": "shared_arithmetic/connected/attention/native_probability_scale_retire_r2.sv",
+      "sha256": "fd1063ba513825948d80a2a862f568219e9d6da0b8a1a6d0cce24d2b67917c91"
+    },
+    "native_probability_scale_retire_r3.sv": {
+      "path": "shared_arithmetic/connected/attention/native_probability_scale_retire_r3.sv",
+      "sha256": "b36870ea19ccdd28703e15d853c8bf6f525d0c95e0c44ac478d44ba40035675b"
+    },
+    "native_probability_scale_retire_r4.sv": {
+      "path": "shared_arithmetic/connected/attention/native_probability_scale_retire_r4.sv",
+      "sha256": "6dc8798dcf1e11f548af268cc54002e920a0f98b0ffa8a3267ca077459c5ef87"
+    },
+    "native_read_capacity_cache_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/native_read_capacity_cache_r1.sv",
+      "sha256": "3a9e5a4a8a3dcd5e70803475306c441fd3f2a5d6c32411cdd4ba88855b9cf28a"
+    },
+    "native_read_capacity_retire_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/native_read_capacity_retire_r1.sv",
+      "sha256": "a7297d439b90bc4b6606b669df557cb3496642e2930e94bca8bd66020f0d8a1d"
+    },
+    "native_read_capacity_scale_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/native_read_capacity_scale_r1.sv",
+      "sha256": "b83f97844ad68009e3369a64741e63456b2d048f1a0cc05b2b250c1e27c2b647"
+    },
+    "native_repeat_cache_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/native_repeat_cache_r1.sv",
+      "sha256": "2296185e81190e4b2e66bf8f8c1b5f990093da12ab468bfc3c425081f234002a"
+    },
+    "native_repeat_scale_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/native_repeat_scale_r1.sv",
+      "sha256": "5a4a9d19e9c0044653308a1be858a766c7ff698306e0fd783ef179fe26bd56f6"
+    },
+    "native_shared_prefix_bridge_r5.sv": {
+      "path": "shared_arithmetic/connected/attention/native_shared_prefix_bridge_r5.sv",
+      "sha256": "9562a00c3b7b6034573dc8057914a17b36f0d69fa168c6d78ba09c41e2d55103"
+    },
+    "native_shared_prefix_control_r1.svh": {
+      "path": "shared_arithmetic/connected/attention/native_shared_prefix_control_r1.svh",
+      "sha256": "c6f524d3253bc2946a9018cd0162314f1a2b14a31c623fb517de278c2c936c7f"
+    },
+    "native_u25_mass_state_r2.sv": {
+      "path": "shared_arithmetic/connected/attention/native_u25_mass_state_r2.sv",
+      "sha256": "0d3d09126042b7a0692396bbbfd1e1dd93ad41dcc17d90d55bffd6b6c6322969"
+    },
+    "native_vbank_join_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/native_vbank_join_r1.sv",
+      "sha256": "d68bf9ce64a503590aa5bf951f2e58aab83a0bc445990fee9093f0617db09e0b"
+    },
+    "native_verified_cache_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/native_verified_cache_r1.sv",
+      "sha256": "02eacc22999eab54014da71eea4f995d789ac9ae9f5b84056eb8ca2b026df76f"
+    },
+    "owned_distance_index_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/owned_distance_index_r1.sv",
+      "sha256": "31797874e1db68cbfc460b3a219543a3c0d8a04128f7918efa4069c7314aac3c"
+    },
+    "owned_exp_lookup_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/owned_exp_lookup_r1.sv",
+      "sha256": "a985321daef780164cf0e952776e054fcb6fcfa6fad8990aa300dfbf1b40c529"
+    },
+    "owned_probability_code_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/owned_probability_code_r1.sv",
+      "sha256": "d23bc5a350298e5e1ff941b540402553ffea8a3bfcde828ae53d50b94a0e3ccd"
+    },
+    "owned_score_exp_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/owned_score_exp_r1.sv",
+      "sha256": "bc14a38cb902b7dc46bb24e13e6e1a22c040dd354f98559eae414ae6d69710ef"
+    },
+    "owned_score_frame_diag_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/owned_score_frame_diag_r1.sv",
+      "sha256": "9de98ea2bf8739b83a0c276071b73deae1be6d8498eaa99ca983c55ca830b198"
+    },
+    "owned_score_frame_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/owned_score_frame_r1.sv",
+      "sha256": "eeb0d168496c006ca21ef1017942aee9c5c51823edebc008c380549505465f71"
+    },
+    "p_scale_u16_pipe_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/p_scale_u16_pipe_r1.sv",
+      "sha256": "ac1baa90d6f515412c0007379dab9e45713f94c813a5f511f3c6017cc113eca8"
+    },
+    "p_scale_u16_repeat_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/p_scale_u16_repeat_r1.sv",
+      "sha256": "183e1dbe0af934c2a4e7fc6c60025f3f655520f573321abd2917f9ab6f1815e0"
+    },
+    "packed_mac8.sv": {
+      "path": "shared_arithmetic/connected/attention/packed_mac8.sv",
+      "sha256": "7810f012e19b2bab48c75cd5829147f9eccd7383c07a08e11023cb2bacd9c2d0"
+    },
+    "packed_mac8_control_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/packed_mac8_control_r1.sv",
+      "sha256": "6dcaa053e75aaf371130c936625f75907e9246b20fb4fbbac58f5a0a26544344"
+    },
+    "packed_mac8_shared_datapath_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/packed_mac8_shared_datapath_r1.sv",
+      "sha256": "7d438abf8cd8e7b9c62cb2171dcd1a34a860d6ed17e435c0677309a3e8116a43"
+    },
+    "pair_elastic_register_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/pair_elastic_register_r1.sv",
+      "sha256": "435cef1a06856780338a0aae772bda832d0e092c0242f636ea7d87a2765854b5"
+    },
+    "pcache_v_typed_loader_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/pcache_v_typed_loader_r1.sv",
+      "sha256": "27a616793a68500425aa42b6102aef549f8b2db35e36265d9e7c4cac397be83d"
+    },
+    "prefix_norm_capacity_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/prefix_norm_capacity_r1.sv",
+      "sha256": "7d07fddf441e9c31987693f2ae97261a275df753d31695a8c758ed0cd6b327b4"
+    },
+    "prefix_norm_guard_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/prefix_norm_guard_r1.sv",
+      "sha256": "4551b7358b53e0f18db06b1879c5be017a62f7c1a3cc99a939bccd283563876a"
+    },
+    "prefix_norm_query_compact_r2.sv": {
+      "path": "shared_arithmetic/connected/attention/prefix_norm_query_compact_r2.sv",
+      "sha256": "a66a3de2f640e880338d486916f914a83f54e580dcf965bf870ac38c3528425c"
+    },
+    "probability_cache_owned_scale_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/probability_cache_owned_scale_r1.sv",
+      "sha256": "425f675e6e2f083f8d48f67fe01f9addc14c2d45563522cd5acdbe9163e26a05"
+    },
+    "probability_cache_payload_guard_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/probability_cache_payload_guard_r1.sv",
+      "sha256": "7da93a2f335d75e17bfab4dcfd8fd17e1912466fa32268288c421e9c2893bd49"
+    },
+    "probability_code_stream.sv": {
+      "path": "shared_arithmetic/connected/attention/probability_code_stream.sv",
+      "sha256": "75fc7114b6bb7d0603ad5a06c07940b289fec680c7ff8f1553b78eb5a62f159e"
+    },
+    "probability_mass_ratio_encoder.v": {
+      "path": "shared_arithmetic/connected/attention/probability_mass_ratio_encoder.v",
+      "sha256": "fc2649c01435ca0cb38d5aea9d7d7d6123a00b335a4a80a30e9ed2437e713ffa"
+    },
+    "probability_packet_cache.sv": {
+      "path": "shared_arithmetic/connected/attention/probability_packet_cache.sv",
+      "sha256": "96bf7078484a895b02488749a6dd11b080e4eaacbbe5162c7f75eb0f2d15f368"
+    },
+    "pv_final_multiply.v": {
+      "path": "shared_arithmetic/connected/attention/pv_final_multiply.v",
+      "sha256": "833650bfaa54393987b9d034e4119d8e1ebdafa087849b5d2d1c01601edc9ac1"
+    },
+    "pv_final_multiply_fmul_32ns_32ns_32_5_max_dsp_1.v": {
+      "path": "shared_arithmetic/connected/attention/pv_final_multiply_fmul_32ns_32ns_32_5_max_dsp_1.v",
+      "sha256": "69aed12d666eab39cb993fe59523913310d224e6a5ecbc1de6f85b6d362b1189"
+    },
+    "pv_final_multiply_fmul_32ns_32ns_32_5_max_dsp_1_ip.tcl": {
+      "path": "shared_arithmetic/connected/attention/pv_final_multiply_fmul_32ns_32ns_32_5_max_dsp_1_ip.tcl",
+      "sha256": "8122b8d14b4fa486ed09d22c62b216bd554a36432cf7d74f70381319e32d56e0"
+    },
+    "pv_final_reciprocal.v": {
+      "path": "shared_arithmetic/connected/attention/pv_final_reciprocal.v",
+      "sha256": "2c64f7c8df5edeb81de931d9286921ba18c829c07f5e1bbbdc59a3cd9269282b"
+    },
+    "pv_final_reciprocal_fdiv_32ns_32ns_32_16_no_dsp_1.v": {
+      "path": "shared_arithmetic/connected/attention/pv_final_reciprocal_fdiv_32ns_32ns_32_16_no_dsp_1.v",
+      "sha256": "6144a6a47cd669554417b8016d55bb89c6eb39051f915891ae69bf77c20ae0c1"
+    },
+    "pv_final_reciprocal_fdiv_32ns_32ns_32_16_no_dsp_1_ip.tcl": {
+      "path": "shared_arithmetic/connected/attention/pv_final_reciprocal_fdiv_32ns_32ns_32_16_no_dsp_1_ip.tcl",
+      "sha256": "8834a4fb375929ac9340b87dd4cd837e7b13bb1e0e8f06ec5c3c086be37b2e5e"
+    },
+    "pv_final_stream.sv": {
+      "path": "shared_arithmetic/connected/attention/pv_final_stream.sv",
+      "sha256": "0b018d645527897feb6537e3b7889ad9fb64635e45968da174ff2eb927773ebb"
+    },
+    "pv_head_radix_prescan_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/pv_head_radix_prescan_r1.sv",
+      "sha256": "2b177cd675057fe9670bdd1c3adfed601a5315ded2662caf255e25ca83f6451b"
+    },
+    "pv_query_state40_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/pv_query_state40_r1.sv",
+      "sha256": "54c6d4580e3ff0834a2520ed987875d5e7efc1a010cdc1cb455abe3d2f727e80"
+    },
+    "pv_state_pipeline.sv": {
+      "path": "shared_arithmetic/connected/attention/pv_state_pipeline.sv",
+      "sha256": "f4552e7a83eb672f844b0d090a2495bc6b8d79dc4ece450f598f4e56861d6df9"
+    },
+    "pv_state_store.sv": {
+      "path": "shared_arithmetic/connected/attention/pv_state_store.sv",
+      "sha256": "455b93b438b5af9694644cf796351190afa43bc589847e975932dd8da97ec40d"
+    },
+    "pv_w40_retire16_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/pv_w40_retire16_r1.sv",
+      "sha256": "35b2f26c1c358f7dffe76f59ee9f4084749c3e0fab1eff087496113f891a6f35"
+    },
+    "qk_head64_radix_contract_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/qk_head64_radix_contract_r1.sv",
+      "sha256": "0dcf98ea85609d5ee24bf8b6062398763e4e3c856a682d0d4838d15000cea4d9"
+    },
+    "qk_operand_load_guard_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/qk_operand_load_guard_r1.sv",
+      "sha256": "81109afc0d28903d90e425480b15be6099e813643bb61d72da263c58ba07bd63"
+    },
+    "qk_point_guard_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/qk_point_guard_r1.sv",
+      "sha256": "4c6e38a3c2cea3e609ff690db900def0c1a8f8c66227d158656258ba735ee79d"
+    },
+    "row_maximum_state_typed_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/row_maximum_state_typed_r1.sv",
+      "sha256": "d941e485f69dbc65f272655d688fd69d6bc2481484c945a2a2b997e194fd2502"
+    },
+    "scale_delta_dsp3_r1.sv": {
+      "path": "shared_arithmetic/physical/b/scale_delta_dsp3_r1.sv",
+      "sha256": "dc29f33506c7fe44eb673834343fda8177083ea388b65328badfb14fcb8c8c0a"
+    },
+    "score_distance_index.sv": {
+      "path": "shared_arithmetic/connected/attention/score_distance_index.sv",
+      "sha256": "1bab1e38cb322010b1c9a07d4ec476969bbdfe77f0f62031a73d8bbe32cf77cc"
+    },
+    "score_endpoint32.sv": {
+      "path": "shared_arithmetic/connected/attention/score_endpoint32.sv",
+      "sha256": "9eacfab5352f92a4bd53fea4948fec64dede5e72e1bcf8399e783c395b379b48"
+    },
+    "score_exp_stream.sv": {
+      "path": "shared_arithmetic/connected/attention/score_exp_stream.sv",
+      "sha256": "195fbcad1646d5b0f33b0a334e922d8939f42d7755940b50a8b87ca4e7dca8b3"
+    },
+    "score_frame_capture_r2.sv": {
+      "path": "shared_arithmetic/connected/attention/score_frame_capture_r2.sv",
+      "sha256": "04d9936096f201d3acb8b07646ad0772146f14baa526a73f45d4e3fc87a5948f"
+    },
+    "score_frame_stream.sv": {
+      "path": "shared_arithmetic/connected/attention/score_frame_stream.sv",
+      "sha256": "6b492ed12464d7496522c6c76ccb878bb839ae0826e6bc067942a99444118dd4"
+    },
+    "score_ingest_max_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/score_ingest_max_r1.sv",
+      "sha256": "0429c0767d6cf027abf3456d074bb7dff2a6cbafa5dcff0507bfca16148ad1d8"
+    },
+    "score_readmap32.svh": {
+      "path": "shared_arithmetic/connected/attention/score_readmap32.svh",
+      "sha256": "a34237cbdbef94944fa9e1d7deeafd0595e40061a28a09ea7a00ffcc781fb358"
+    },
+    "score_tile_buffer32.sv": {
+      "path": "shared_arithmetic/connected/attention/score_tile_buffer32.sv",
+      "sha256": "f7b30798b823cb26ef303ce2a05e257b154610fb725fee6b9765f3389482c732"
+    },
+    "sequential_feedback_norm_diag_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/sequential_feedback_norm_diag_r1.sv",
+      "sha256": "a94d2588bb7e26698905b2863450279e2d3df7d5b339f8102b7f13cc56b1d17e"
+    },
+    "sequential_feedback_norm_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/sequential_feedback_norm_r1.sv",
+      "sha256": "a0c247d080ebf8499ebe4d38b7afefa14b498fcd434d923923e9205b45b595c6"
+    },
+    "stream_integer_pv_merge.sv": {
+      "path": "shared_arithmetic/connected/attention/stream_integer_pv_merge.sv",
+      "sha256": "44f6b418f2d628f8375021594bbf4bc2841abbec41d3ded60f822da2bd19ff58"
+    },
+    "stream_retire_bridge.sv": {
+      "path": "shared_arithmetic/connected/attention/stream_retire_bridge.sv",
+      "sha256": "dbc77d3087ee52459f9865864d291eaf25c76a8ddd43eee7fe517f0cd5e3dc30"
+    },
+    "tb_live_shared_attention_r1.sv": {
+      "path": "connected_snapshots/resident_kv_head18_r1/tb_live_shared_attention_r1.sv",
+      "sha256": "1885716f40744fe6e621da2db9f0f4d0fa4b043261957eca806358f46caa49b1"
+    },
+    "typed_pv_state_join_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/typed_pv_state_join_r1.sv",
+      "sha256": "bcae8c7fc991483647c1895530d65e95d5b42ab68d277740637a5333592e7d97"
+    },
+    "typed_shared_matrix_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/typed_shared_matrix_r1.sv",
+      "sha256": "69519ccd1af10121f0258a08bfb3d111a643e787dea16744a7dcb15348a1b7a6"
+    },
+    "u16_fold_product_pipe_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/u16_fold_product_pipe_r1.sv",
+      "sha256": "18f0bd7b4d589bb79d8a0fc05a37ef4efc637e438b3bfc81ef286921bb4246ad"
+    },
+    "unit.prj": {
+      "path": "connected_snapshots/resident_kv_head18_r1/unit.prj",
+      "sha256": "2946a3f3315ec68618d7919b7906e1d5ca98fde9b07d6264f4250cbb0905400b"
+    },
+    "vbank_prescan_provider_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/vbank_prescan_provider_r1.sv",
+      "sha256": "163b73a7645568a6652bfd4e55ed14039082060422db2823a09f2e8da4091fcc"
+    },
+    "vbank_resident_group_provider_r1.sv": {
+      "path": "shared_arithmetic/connected/attention/vbank_resident_group_provider_r1.sv",
+      "sha256": "0390f44800ba1dc2241d59340cc3436c6057ede61916ebc3502967bf4eb66093"
+    }
+  },
+  "external_generated_simulation_files": [
+    "pv_final_multiply_fmul_32ns_32ns_32_5_max_dsp_1_ip.vhd",
+    "pv_final_reciprocal_fdiv_32ns_32ns_32_16_no_dsp_1_ip.vhd",
+    "glbl.v"
+  ],
+  "external_replay_fixture_sha256": {
+    "coefficient_rows.mem": "e2e6b89ee51c6e3c5271eea295b69783c93d888b42af7b85084a7ada5d411b30",
+    "final_gold.mem": "7d9581e6f0d09fdeb706a88cdc3a677fef2ec6b92dd90667beca8d8e1156ea4b",
+    "gamma_rows.mem": "6bce9c9a114b3d2ced807824fd347ce92514af63314537647cf0c67533af8552",
+    "mass_rows.mem": "90188ef874c7c534ea86a718c11164de7ea8aea4584a6960eeee04eeb0ff156f",
+    "P8_rows.mem": "211432954595ab2978dca7f712ec7fbc8a158a98b75ed68d601148a82f2a3ffe",
+    "PV_outputs.mem": "7ec180bbeaf5a3f62c491a330e778c04905594d0071ab62ce5cf37e6dcbc326c",
+    "QK_contexts.mem": "a73b474c2aa43553c40025a99170be1bfb3a836f7bdcfcd9812068117a93aff9",
+    "QK_scores.mem": "4303e21f2979646424bb487ec9f4f8ea25ba89b1ef6279cc7410e6c2e93b0293",
+    "scale_rows.mem": "3b47972c91b68bcec38a486159691374831de591127d41d6b82664ca2fad0ca4",
+    "shape_gammas.mem": "da7bf8d672cea3d593c4dc3951eb27a1f5d506506af98af45a10b3b95a594fbd",
+    "shape_scales.mem": "40c653e85b6ae8ad3e537fbcc4c9cf793cbfe53d346a3005d38d737199b3a9eb",
+    "shape_snapshots.mem": "db3ecd327ea4ac38e8f5e18e57a487721081fd56a48503d0f70582ad45f33766",
+    "shape_weights.mem": "3cd4e5b9cd64209f55bd40e613aa78b08892d816ccf52d5e7f304c49f2d2cf71",
+    "snapshot_rows.mem": "99c0b7b17c1c7c293a88a2595e89b680eb1ca6c32fbf8986b305cde8ef6589fe",
+    "state_gold.mem": "258e9d316b52b0c80895af0c6b1f5092190b96ce2cbb751a5acc9e26aaf86536",
+    "V_blocks.mem": "dc0a2a595ed183c693f9f5087c9ca658f00e405bf4648bae865611b14189b26d",
+    "weight_rows.mem": "70dfcd31b8c4d043105ae97b6413ef4935b3dc9737857ae29372170509089e96"
+  }
+}

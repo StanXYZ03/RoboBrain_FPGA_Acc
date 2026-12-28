@@ -1,0 +1,57 @@
+{
+  "status": "SERIALIZED_RESTART_EXACT_NATIVE_AND_ROUTED",
+  "phases": {
+    "t_xelab": {
+      "returncode": 0,
+      "elapsed_s": 12.062,
+      "minimum": {
+        "available_physical": 5823414272,
+        "available_commit": 34648485888,
+        "memory_load_pct": 63
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    },
+    "t_xsim": {
+      "returncode": 0,
+      "elapsed_s": 8.047,
+      "minimum": {
+        "available_physical": 5866029056,
+        "available_commit": 34656006144,
+        "memory_load_pct": 63
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    },
+    "g_xelab": {
+      "returncode": 0,
+      "elapsed_s": 14.047,
+      "minimum": {
+        "available_physical": 5735055360,
+        "available_commit": 34581450752,
+        "memory_load_pct": 63
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    },
+    "g_xsim": {
+      "returncode": 0,
+      "elapsed_s": 7.062,
+      "minimum": {
+        "available_physical": 5853319168,
+        "available_commit": 34634162176,
+        "memory_load_pct": 63
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    }
+  }
+}

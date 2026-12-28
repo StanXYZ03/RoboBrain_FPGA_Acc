@@ -1,0 +1,1013 @@
+{
+  "status": "LOCAL_RESOURCE_CYCLE_RESEARCH_VERIFIED_SYSTEM_GAIN_OPEN",
+  "baseline_reference": {
+    "revision": 15,
+    "entry": "HANDOFF_INDEX_LOCAL2018_3_COLUMN_FOLD_R1.json",
+    "sha256": "341769258750e483c4fa17b69d798a7ff60b5c4430ae1a42416101cdcd5f2222",
+    "comparison": "Same XCZU9EG and Vivado 2018.3, same external payload, fixed-point format and fixtures"
+  },
+  "evidence_level": {
+    "R18": "Connected RTL, full synthesis and bounded physical attempt",
+    "R19": "Unit and connected RTL with pinned references",
+    "R20": "Actual A/B stress and DSP unit",
+    "packed_PV": "CPU mathematical replay and isolated native store evidence",
+    "model_gain": "unmeasured"
+  },
+  "numerical_results": {
+    "R18_actual_five_gate_cases": {
+      "normal": "runs\\operand_beats_queued_normal18_r2\\RESULT.json",
+      "head352": "runs\\operand_beats_queued_head35218_r1\\RESULT.json",
+      "early_identity": "runs\\operand_beats_queued_early_identity18_r1\\RESULT.json",
+      "faults": "runs\\operand_beats_queued_faults18_r1\\RESULT.json",
+      "shapes": "runs\\operand_beats_queued_shapes18_r1\\RESULT.json"
+    },
+    "packed_PV_reference_word_count": 190080
+  },
+  "resource_and_timing": {
+    "synthesis": {
+      "LUT": 175862.0,
+      "logic_LUT": 155272.0,
+      "LUTRAM": 20590.0,
+      "FF": 132813.0,
+      "BRAM36eq": 297.0,
+      "DSP": 1190.0
+    },
+    "physical_record": "runs/r18_operand_banking_physical18_r1/FAILURE.json",
+    "secondary_record": "runs/r18_operand_banking_secondary_clocks18_r1/RESULT.json"
+  },
+  "memory_and_link_assumptions": {
+    "structural_floor": {
+      "status": "REPLAYED_FIXED_GEOMETRY_ARITHMETIC_AND_INGRESS_LOWER_BOUNDS",
+      "operations": 288,
+      "contexts": {
+        "QK": 288,
+        "PV": 396
+      },
+      "backend_pair_packets": 5472,
+      "actual_head_cycles": 110210,
+      "actual_QK_load_prescan_cycles": 26120,
+      "current_array_issue_cycles_by_phase": {
+        "QK": 4608,
+        "PV": 6336
+      },
+      "current_array_issue_only_floor_cycles": 10944,
+      "separate_QK_ingress_only_floor_cycles": 26048,
+      "V_words_on_separate_port": 704,
+      "hypothetical_ideal_use_of_all_column_lanes_floor_cycles": 8448,
+      "hypothetical_ideal_use_of_all_row_and_column_lanes_floor_cycles": 8261,
+      "assumption": {
+        "clock_MHz": 200,
+        "sequential_heads": 96
+      },
+      "historical_scenarios": {
+        "1_FP32": {
+          "historical_residual_ms": -1.942315,
+          "available_cycles_per_head_if_positive": 0.0,
+          "residual_after_array_issue_only_ms": -7.195435,
+          "residual_after_QK_ingress_only_ms": -14.445355
+        },
+        "1_RGB8_ready_resize": {
+          "historical_residual_ms": 4.545749,
+          "available_cycles_per_head_if_positive": 9470.310416666667,
+          "residual_after_array_issue_only_ms": -0.707371,
+          "residual_after_QK_ingress_only_ms": -7.957291
+        },
+        "2.5_FP32": {
+          "historical_residual_ms": 5.775778,
+          "available_cycles_per_head_if_positive": 12032.870833333332,
+          "residual_after_array_issue_only_ms": 0.522658,
+          "residual_after_QK_ingress_only_ms": -6.727262
+        },
+        "2.5_RGB8_ready_resize": {
+          "historical_residual_ms": 8.371003,
+          "available_cycles_per_head_if_positive": 17439.589583333334,
+          "residual_after_array_issue_only_ms": 3.117883,
+          "residual_after_QK_ingress_only_ms": -4.132037
+        },
+        "10_FP32": {
+          "historical_residual_ms": 9.634824,
+          "available_cycles_per_head_if_positive": 20072.55,
+          "residual_after_array_issue_only_ms": 4.381704,
+          "residual_after_QK_ingress_only_ms": -2.868216
+        },
+        "10_RGB8_ready_resize": {
+          "historical_residual_ms": 10.283631,
+          "available_cycles_per_head_if_positive": 21424.23125,
+          "residual_after_array_issue_only_ms": 5.030511,
+          "residual_after_QK_ingress_only_ms": -2.219409
+        }
+      },
+      "scope": "One full K352 repeated head, current 48 physical columns, two strips, 8 issue cycles per strip. Issue and ingress are separate optimistic bounds and are never added. Hypothetical packing floors omit routing, legal dependencies, idle cycles, and every non-array operator. 200 MHz is conditional.",
+      "source_sha256": {
+        "tools\\audit_attention_structural_floor_r1.py": "3de3fdca2cb2708f68f5189356f02327377d7c58a7e90efb0903aade598c0c4f",
+        "runs\\operand_beats_queued_head35218_r1\\RESULT.json": "c1ee163a24d5aba8f3d9d29e79a620d141c833ca4c96472e815d8f46bc796267",
+        "runs\\operand_beats_queued_head35218_r1\\typed_math.tsv": "eb212fc767bbda6669a80683abc751ff0ed3f5c9d9b8ec4157efd96832b40e81",
+        "runs\\operand_beats_queued_head35218_r1\\START.json": "13039edbc0388a441ed313221b8815933963e67b16ab08857cacefe117e3c1e9",
+        "reports\\prefix_attention_budget_audit_r2\\RESULT.json": "35bd28d87fec3d68031141f447196b488c2136f4c5b1f6fc9ac39c1c0806e6f9",
+        "runs\\operand_beats_queued_head35218_r1\\banked_dot_array_live_r1.sv": "d6c0d3b9a917ca457cb20ff30960353b302e87c7c3870e27e8807ae46af03b5e",
+        "runs\\operand_beats_queued_head35218_r1\\typed_shared_matrix_r1.sv": "262fb74f7ee52bde8c3e34e0db7f410607e662798c10ee47b5d4135db3c4b651"
+      }
+    },
+    "serial_export_floor": {
+      "status": "SERIAL_EXPORT_MAKES_FIXED_CUT_INFEASIBLE_EVEN_WITH_PACKED_PV_ISSUE_MODEL",
+      "variants": {
+        "current_array": {
+          "issue_only_cycles": 10944,
+          "nonoverlapped_128bit_export_cycles": 5632,
+          "combined_lower_bound_cycles": 16576,
+          "repeated_96_head_floor_ms_at_200MHz": 7.95648
+        },
+        "packed_PV_issue_hypothesis": {
+          "issue_only_cycles": 8928,
+          "nonoverlapped_128bit_export_cycles": 5632,
+          "combined_lower_bound_cycles": 14560,
+          "repeated_96_head_floor_ms_at_200MHz": 6.9888
+        }
+      },
+      "historical_1G_RGB8_residual_ms": 4.545749,
+      "scope": "The original one-root-at-a-time controller and single 128-bit export retain the final-tile commit barrier. All final beats are disjoint from array issue in this protocol, even when V/K can be resident. All other omitted costs are set to zero. A new export, cut, multi-root architecture, board, bandwidth, or target clock requires independent evidence.",
+      "source_sha256": {
+        "tools\\audit_attention_export_floor_r1.py": "6ecad8d9872010f369aa0c17c1454f7e0f754b2c20c062b651fb6216225fbb65",
+        "runs\\operand_beats_queued_head35218_r1\\START.json": "13039edbc0388a441ed313221b8815933963e67b16ab08857cacefe117e3c1e9",
+        "runs\\operand_beats_queued_head35218_r1\\RESULT.json": "c1ee163a24d5aba8f3d9d29e79a620d141c833ca4c96472e815d8f46bc796267",
+        "runs\\operand_beats_queued_head35218_r1\\live_shared_attention_r1.sv": "d95439604a1b4687b501f124d8d29dd2f3a0e52c828de996c31ab274aa294b0e",
+        "runs\\operand_beats_queued_head35218_r1\\pv_query_state40_r1.sv": "54c6d4580e3ff0834a2520ed987875d5e7efc1a010cdc1cb455abe3d2f727e80",
+        "reports\\attention_structural_floor_r1\\RESULT.json": "f2a0a781fe32d5312362845a92ece6dfbca2558d341d95bfb5fd2af8a99cac2c",
+        "reports\\pv_column_packing_audit_r2\\RESULT.json": "ff68d0f52f3a87edf639ba84c4eb0523f6c59c07b152247e3ef1d2367c865e9d"
+      }
+    },
+    "serial_budget_record": "reports/prefix_attention_budget_audit_r2/RESULT.json"
+  },
+  "full_connected_R18": {
+    "resources": {
+      "LUT": 175862.0,
+      "logic_LUT": 155272.0,
+      "LUTRAM": 20590.0,
+      "FF": 132813.0,
+      "BRAM36eq": 297.0,
+      "DSP": 1190.0
+    },
+    "original5_mapped_slacks": {
+      "max": -2.391,
+      "min": 0.033
+    },
+    "all_five_RTL_cases": {
+      "normal": "runs\\operand_beats_queued_normal18_r2\\RESULT.json",
+      "head352": "runs\\operand_beats_queued_head35218_r1\\RESULT.json",
+      "early_identity": "runs\\operand_beats_queued_early_identity18_r1\\RESULT.json",
+      "faults": "runs\\operand_beats_queued_faults18_r1\\RESULT.json",
+      "shapes": "runs\\operand_beats_queued_shapes18_r1\\RESULT.json"
+    },
+    "cycle_comparison": {
+      "R15": 108986,
+      "R18": 110210,
+      "delta": 1224,
+      "fraction_delta": 0.011230800286275301,
+      "partitions": {
+        "QK_load_and_prescan": 26120,
+        "connected_root": 82700,
+        "other_actual_elapsed": 1390
+      }
+    }
+  },
+  "physical": {
+    "terminal": "FAILURE.json",
+    "results": {
+      "reason": "RuntimeError(('route', 98, 'timeout'))",
+      "last_phase": "route",
+      "completed": {
+        "opt": {
+          "returncode": 0,
+          "elapsed_s": 380.532,
+          "minimum": {
+            "available_physical": 2069549056,
+            "available_commit": 30878445568,
+            "memory_load_pct": 60
+          },
+          "stop_reason": null,
+          "max_threads": 4,
+          "affinity_mask": "0xF",
+          "vivado_version": "2018.3",
+          "working_set_reclaim_record_sha256": "edd33114cf9c6873c77f11d85c4ddbbda506685ced6555b0a93256dad9765111",
+          "working_set_reclaim_attempts": 0
+        },
+        "place": {
+          "returncode": 0,
+          "elapsed_s": 4022.265,
+          "minimum": {
+            "available_physical": 528154624,
+            "available_commit": 25601830912,
+            "memory_load_pct": 60
+          },
+          "stop_reason": null,
+          "max_threads": 4,
+          "affinity_mask": "0xF",
+          "vivado_version": "2018.3",
+          "working_set_reclaim_record_sha256": "5bf163028dd960259e89b68752f114e3e7cc0337f87e7278cfb74b86dcc8bfbf",
+          "working_set_reclaim_attempts": 3
+        },
+        "place_reports": {
+          "returncode": 0,
+          "elapsed_s": 580.75,
+          "minimum": {
+            "available_physical": 1564635136,
+            "available_commit": 28456247296,
+            "memory_load_pct": 54
+          },
+          "stop_reason": null,
+          "max_threads": 4,
+          "affinity_mask": "0xF",
+          "vivado_version": "2018.3",
+          "working_set_reclaim_record_sha256": "5f616367fa61b9e87549f12a23219cc0ef1a227c5429addbb150b7ca83b88d72",
+          "working_set_reclaim_attempts": 3
+        }
+      },
+      "closed_checkpoints": {
+        "opt": {
+          "sha256": "5ea5015325eb28d5b04e3fc48115749a64b01f8bbae0841f8c19a983b9fdfd38",
+          "bytes": 103095416,
+          "CRC": true
+        },
+        "place": {
+          "sha256": "556bb370cf1a759bdd5e993cdf93dd236d932f8519c7ad4ada86732a2e172e94",
+          "bytes": 164953219,
+          "CRC": true
+        }
+      },
+      "actual_reports": {
+        "place_reports": {
+          "resources": {
+            "LUT": 172901,
+            "FF": 133046,
+            "BRAM36_equivalent": 297,
+            "DSP": 1190,
+            "CLB": 30395
+          },
+          "device_capacities": {
+            "LUT": 274080,
+            "FF": 548160,
+            "BRAM36_equivalent": 912,
+            "DSP": 2520,
+            "CLB": 34260
+          },
+          "constrained_internal_timing_ns": {
+            "max_slack_ns": -2.362,
+            "min_slack_ns": -0.152
+          },
+          "critical_paths": {
+            "max": {
+              "source": "native/vbank/vowner_reg[1]/C",
+              "destination": "matrix_state/engine/array/operands/W[11].memory_reg/DINADIN[30]",
+              "logic_levels": "28  (CARRY8=8 LUT2=2 LUT3=3 LUT4=1 LUT5=3 LUT6=11)",
+              "data_path_delay": "6.755ns  (logic 1.699ns (25.152%)  route 5.056ns (74.848%))"
+            },
+            "min": {
+              "source": "native/native/base/base/endpoint/u_buffer/response_data_reg[427]/C",
+              "destination": "native/native/base/base/packets_reg_0_1_462_475/RAMC_D1/I",
+              "logic_levels": "0",
+              "data_path_delay": "0.198ns  (logic 0.058ns (29.293%)  route 0.140ns (70.707%))"
+            }
+          },
+          "structure": {
+            "black_boxes": 0,
+            "latches": 0
+          },
+          "LUT_loop_violations": 0,
+          "route_status_numbers": {
+            "logical nets": 1389406,
+            "nets not needing routing": 1048168,
+            "internally routed nets": 893235,
+            "nets with no loads": 149180,
+            "implicitly routed ports": 5753,
+            "routable nets": 341238,
+            "nets with explicit gaps": 1,
+            "unrouted nets": 341238,
+            "nets with routing errors": 0
+          },
+          "route_status_lines": [
+            ":      # nets :",
+            "# of logical nets.......................... :     1389406 :",
+            "# of nets not needing routing.......... :     1048168 :",
+            "# of internally routed nets........ :      893235 :",
+            "# of nets with no loads............ :      149180 :",
+            "# of implicitly routed ports....... :        5753 :",
+            "# of routable nets..................... :      341238 :",
+            "# of nets with explicit gaps....... :           1 :",
+            "# of unrouted nets................. :      341238 :",
+            "# of nets with routing errors.......... :           0 :"
+          ],
+          "total_DRC_violations": 290,
+          "DRC_rules": {
+            "RTSTAT-13": {
+              "severity": "Critical Warning",
+              "description": "Insufficient Routing",
+              "violations": 1
+            },
+            "DPIP-2": {
+              "severity": "Warning",
+              "description": "Input pipelining",
+              "violations": 137
+            },
+            "DPOP-3": {
+              "severity": "Warning",
+              "description": "PREG Output pipelining",
+              "violations": 31
+            },
+            "DPOP-4": {
+              "severity": "Warning",
+              "description": "MREG Output pipelining",
+              "violations": 105
+            },
+            "AVAL-155": {
+              "severity": "Advisory",
+              "description": "enum_AMULTSEL_BMULTSEL_enum_DREG_ADREG_0_connects_CED_CEAD_RSTD_GND",
+              "violations": 12
+            },
+            "AVAL-156": {
+              "severity": "Advisory",
+              "description": "enum_USE_MULT_NONE__enum_DREG_ADREG_0_connects_CED_CEAD_RSTD_GND",
+              "violations": 4
+            }
+          },
+          "internal_clock_constraint_checks": {
+            "register_latch_pins_no_clock": 0,
+            "register_latch_pins_constant_clock": 0,
+            "unconstrained_internal_max_delay_pins": 0
+          },
+          "DRC_summary_lines": [
+            "Violations found: 290",
+            "| RTSTAT-13 | Critical Warning | Insufficient Routing                                                | 1          |",
+            "| DPIP-2    | Warning          | Input pipelining                                                    | 137        |",
+            "| DPOP-3    | Warning          | PREG Output pipelining                                              | 31         |",
+            "| DPOP-4    | Warning          | MREG Output pipelining                                              | 105        |",
+            "RTSTAT-13#1 Critical Warning",
+            "DPIP-2#1 Warning",
+            "DPIP-2#2 Warning",
+            "DPIP-2#3 Warning",
+            "DPIP-2#4 Warning",
+            "DPIP-2#5 Warning",
+            "DPIP-2#6 Warning",
+            "DPIP-2#7 Warning",
+            "DPIP-2#8 Warning",
+            "DPIP-2#9 Warning",
+            "DPIP-2#10 Warning",
+            "DPIP-2#11 Warning",
+            "DPIP-2#12 Warning",
+            "DPIP-2#13 Warning",
+            "DPIP-2#14 Warning",
+            "DPIP-2#15 Warning",
+            "DPIP-2#16 Warning",
+            "DPIP-2#17 Warning",
+            "DPIP-2#18 Warning",
+            "DPIP-2#19 Warning",
+            "DPIP-2#20 Warning",
+            "DPIP-2#21 Warning",
+            "DPIP-2#22 Warning",
+            "DPIP-2#23 Warning",
+            "DPIP-2#24 Warning",
+            "DPIP-2#25 Warning",
+            "DPIP-2#26 Warning",
+            "DPIP-2#27 Warning",
+            "DPIP-2#28 Warning",
+            "DPIP-2#29 Warning",
+            "DPIP-2#30 Warning",
+            "DPIP-2#31 Warning",
+            "DPIP-2#32 Warning",
+            "DPIP-2#33 Warning",
+            "DPIP-2#34 Warning",
+            "DPIP-2#35 Warning",
+            "DPIP-2#36 Warning",
+            "DPIP-2#37 Warning",
+            "DPIP-2#38 Warning",
+            "DPIP-2#39 Warning",
+            "DPIP-2#40 Warning",
+            "DPIP-2#41 Warning",
+            "DPIP-2#42 Warning",
+            "DPIP-2#43 Warning",
+            "DPIP-2#44 Warning",
+            "DPIP-2#45 Warning",
+            "DPIP-2#46 Warning",
+            "DPIP-2#47 Warning",
+            "DPIP-2#48 Warning",
+            "DPIP-2#49 Warning",
+            "DPIP-2#50 Warning",
+            "DPIP-2#51 Warning",
+            "DPIP-2#52 Warning",
+            "DPIP-2#53 Warning",
+            "DPIP-2#54 Warning",
+            "DPIP-2#55 Warning",
+            "DPIP-2#56 Warning",
+            "DPIP-2#57 Warning",
+            "DPIP-2#58 Warning",
+            "DPIP-2#59 Warning",
+            "DPIP-2#60 Warning",
+            "DPIP-2#61 Warning",
+            "DPIP-2#62 Warning",
+            "DPIP-2#63 Warning",
+            "DPIP-2#64 Warning",
+            "DPIP-2#65 Warning",
+            "DPIP-2#66 Warning",
+            "DPIP-2#67 Warning",
+            "DPIP-2#68 Warning",
+            "DPIP-2#69 Warning",
+            "DPIP-2#70 Warning",
+            "DPIP-2#71 Warning",
+            "DPIP-2#72 Warning",
+            "DPIP-2#73 Warning",
+            "DPIP-2#74 Warning",
+            "DPIP-2#75 Warning",
+            "DPIP-2#76 Warning",
+            "DPIP-2#77 Warning",
+            "DPIP-2#78 Warning",
+            "DPIP-2#79 Warning",
+            "DPIP-2#80 Warning",
+            "DPIP-2#81 Warning",
+            "DPIP-2#82 Warning",
+            "DPIP-2#83 Warning",
+            "DPIP-2#84 Warning",
+            "DPIP-2#85 Warning",
+            "DPIP-2#86 Warning",
+            "DPIP-2#87 Warning",
+            "DPIP-2#88 Warning",
+            "DPIP-2#89 Warning",
+            "DPIP-2#90 Warning",
+            "DPIP-2#91 Warning",
+            "DPIP-2#92 Warning",
+            "DPIP-2#93 Warning",
+            "DPIP-2#94 Warning",
+            "DPIP-2#95 Warning",
+            "DPIP-2#96 Warning",
+            "DPIP-2#97 Warning",
+            "DPIP-2#98 Warning",
+            "DPIP-2#99 Warning",
+            "DPIP-2#100 Warning",
+            "DPIP-2#101 Warning",
+            "DPIP-2#102 Warning",
+            "DPIP-2#103 Warning",
+            "DPIP-2#104 Warning",
+            "DPIP-2#105 Warning",
+            "DPIP-2#106 Warning",
+            "DPIP-2#107 Warning",
+            "DPIP-2#108 Warning",
+            "DPIP-2#109 Warning",
+            "DPIP-2#110 Warning",
+            "DPIP-2#111 Warning",
+            "DPIP-2#112 Warning",
+            "DPIP-2#113 Warning",
+            "DPIP-2#114 Warning",
+            "DPIP-2#115 Warning",
+            "DPIP-2#116 Warning",
+            "DPIP-2#117 Warning",
+            "DPIP-2#118 Warning",
+            "DPIP-2#119 Warning",
+            "DPIP-2#120 Warning",
+            "DPIP-2#121 Warning",
+            "DPIP-2#122 Warning",
+            "DPIP-2#123 Warning",
+            "DPIP-2#124 Warning",
+            "DPIP-2#125 Warning",
+            "DPIP-2#126 Warning",
+            "DPIP-2#127 Warning",
+            "DPIP-2#128 Warning",
+            "DPIP-2#129 Warning",
+            "DPIP-2#130 Warning",
+            "DPIP-2#131 Warning",
+            "DPIP-2#132 Warning",
+            "DPIP-2#133 Warning",
+            "DPIP-2#134 Warning",
+            "DPIP-2#135 Warning",
+            "DPIP-2#136 Warning",
+            "DPIP-2#137 Warning",
+            "DPOP-3#1 Warning",
+            "DPOP-3#2 Warning",
+            "DPOP-3#3 Warning",
+            "DPOP-3#4 Warning",
+            "DPOP-3#5 Warning",
+            "DPOP-3#6 Warning",
+            "DPOP-3#7 Warning",
+            "DPOP-3#8 Warning",
+            "DPOP-3#9 Warning",
+            "DPOP-3#10 Warning",
+            "DPOP-3#11 Warning",
+            "DPOP-3#12 Warning",
+            "DPOP-3#13 Warning",
+            "DPOP-3#14 Warning",
+            "DPOP-3#15 Warning",
+            "DPOP-3#16 Warning",
+            "DPOP-3#17 Warning",
+            "DPOP-3#18 Warning",
+            "DPOP-3#19 Warning",
+            "DPOP-3#20 Warning",
+            "DPOP-3#21 Warning",
+            "DPOP-3#22 Warning",
+            "DPOP-3#23 Warning",
+            "DPOP-3#24 Warning",
+            "DPOP-3#25 Warning",
+            "DPOP-3#26 Warning",
+            "DPOP-3#27 Warning",
+            "DPOP-3#28 Warning",
+            "DPOP-3#29 Warning",
+            "DPOP-3#30 Warning",
+            "DPOP-3#31 Warning",
+            "DPOP-4#1 Warning",
+            "DPOP-4#2 Warning",
+            "DPOP-4#3 Warning",
+            "DPOP-4#4 Warning",
+            "DPOP-4#5 Warning",
+            "DPOP-4#6 Warning",
+            "DPOP-4#7 Warning",
+            "DPOP-4#8 Warning",
+            "DPOP-4#9 Warning",
+            "DPOP-4#10 Warning",
+            "DPOP-4#11 Warning",
+            "DPOP-4#12 Warning",
+            "DPOP-4#13 Warning",
+            "DPOP-4#14 Warning",
+            "DPOP-4#15 Warning",
+            "DPOP-4#16 Warning",
+            "DPOP-4#17 Warning",
+            "DPOP-4#18 Warning",
+            "DPOP-4#19 Warning",
+            "DPOP-4#20 Warning",
+            "DPOP-4#21 Warning",
+            "DPOP-4#22 Warning",
+            "DPOP-4#23 Warning",
+            "DPOP-4#24 Warning",
+            "DPOP-4#25 Warning",
+            "DPOP-4#26 Warning",
+            "DPOP-4#27 Warning",
+            "DPOP-4#28 Warning",
+            "DPOP-4#29 Warning",
+            "DPOP-4#30 Warning",
+            "DPOP-4#31 Warning",
+            "DPOP-4#32 Warning",
+            "DPOP-4#33 Warning",
+            "DPOP-4#34 Warning",
+            "DPOP-4#35 Warning",
+            "DPOP-4#36 Warning",
+            "DPOP-4#37 Warning",
+            "DPOP-4#38 Warning",
+            "DPOP-4#39 Warning",
+            "DPOP-4#40 Warning",
+            "DPOP-4#41 Warning",
+            "DPOP-4#42 Warning",
+            "DPOP-4#43 Warning",
+            "DPOP-4#44 Warning",
+            "DPOP-4#45 Warning",
+            "DPOP-4#46 Warning",
+            "DPOP-4#47 Warning",
+            "DPOP-4#48 Warning",
+            "DPOP-4#49 Warning",
+            "DPOP-4#50 Warning",
+            "DPOP-4#51 Warning",
+            "DPOP-4#52 Warning",
+            "DPOP-4#53 Warning",
+            "DPOP-4#54 Warning",
+            "DPOP-4#55 Warning",
+            "DPOP-4#56 Warning",
+            "DPOP-4#57 Warning",
+            "DPOP-4#58 Warning",
+            "DPOP-4#59 Warning",
+            "DPOP-4#60 Warning",
+            "DPOP-4#61 Warning",
+            "DPOP-4#62 Warning",
+            "DPOP-4#63 Warning",
+            "DPOP-4#64 Warning",
+            "DPOP-4#65 Warning",
+            "DPOP-4#66 Warning",
+            "DPOP-4#67 Warning",
+            "DPOP-4#68 Warning",
+            "DPOP-4#69 Warning",
+            "DPOP-4#70 Warning",
+            "DPOP-4#71 Warning",
+            "DPOP-4#72 Warning",
+            "DPOP-4#73 Warning",
+            "DPOP-4#74 Warning",
+            "DPOP-4#75 Warning",
+            "DPOP-4#76 Warning",
+            "DPOP-4#77 Warning",
+            "DPOP-4#78 Warning",
+            "DPOP-4#79 Warning",
+            "DPOP-4#80 Warning",
+            "DPOP-4#81 Warning",
+            "DPOP-4#82 Warning",
+            "DPOP-4#83 Warning",
+            "DPOP-4#84 Warning",
+            "DPOP-4#85 Warning",
+            "DPOP-4#86 Warning",
+            "DPOP-4#87 Warning",
+            "DPOP-4#88 Warning",
+            "DPOP-4#89 Warning",
+            "DPOP-4#90 Warning",
+            "DPOP-4#91 Warning",
+            "DPOP-4#92 Warning",
+            "DPOP-4#93 Warning",
+            "DPOP-4#94 Warning",
+            "DPOP-4#95 Warning",
+            "DPOP-4#96 Warning",
+            "DPOP-4#97 Warning",
+            "DPOP-4#98 Warning",
+            "DPOP-4#99 Warning",
+            "DPOP-4#100 Warning",
+            "DPOP-4#101 Warning",
+            "DPOP-4#102 Warning",
+            "DPOP-4#103 Warning",
+            "DPOP-4#104 Warning",
+            "DPOP-4#105 Warning"
+          ],
+          "clock_period_ns": 5,
+          "no_timing_exceptions_added": true,
+          "external_IO_delays_present": false
+        }
+      }
+    },
+    "secondary": {
+      "status": "R18_STATIC_SECONDARY_CHECK_SKIPPED",
+      "reason": "NO_FULLY_ROUTED_CLOSED_CHECKPOINT",
+      "measured": null,
+      "policy_sha256": "5ab0e4a9c7866ae641af1d6809cf9639b80b6ca6d206094211491e5b87dbc696",
+      "main_evidence_sha256": "044169884cb7b50365a566bc9f8253214f2d13d2b1cfc3baeacd89836bc1bb23"
+    },
+    "original5_internal_qualified": false
+  },
+  "additional_measurements": {
+    "R19_pretest_head_cycles": 109022,
+    "R19_actual_head_cycles": 109022,
+    "R20_same_stress_fixture": {
+      "status": "ACTUAL_GAPPED_WITNESS_AND_EXACT_STORE_SCOREBOARD_PASS",
+      "results": {
+        "R18": {
+          "witness_stalls": 1,
+          "accepted_words": 6373,
+          "all_stress_stalls": 1747,
+          "dense_legal_K_coverage": 11,
+          "checked_beats": 9600,
+          "cycles": 8553,
+          "native": [
+            {
+              "returncode": 0,
+              "elapsed_s": 9.047,
+              "minimum": {
+                "available_physical": 6676553728,
+                "available_commit": 35653459968,
+                "memory_load_pct": 59
+              },
+              "stop_reason": null,
+              "max_threads": 4,
+              "affinity_mask": "0xF",
+              "vivado_version": "2018.3"
+            },
+            {
+              "returncode": 0,
+              "elapsed_s": 10.047,
+              "minimum": {
+                "available_physical": 6610681856,
+                "available_commit": 35541475328,
+                "memory_load_pct": 59
+              },
+              "stop_reason": null,
+              "max_threads": 4,
+              "affinity_mask": "0xF",
+              "vivado_version": "2018.3"
+            }
+          ]
+        },
+        "R20": {
+          "witness_stalls": 0,
+          "accepted_words": 6373,
+          "all_stress_stalls": 1747,
+          "dense_legal_K_coverage": 11,
+          "checked_beats": 9600,
+          "cycles": 8543,
+          "native": [
+            {
+              "returncode": 0,
+              "elapsed_s": 9.063,
+              "minimum": {
+                "available_physical": 6645182464,
+                "available_commit": 35646078976,
+                "memory_load_pct": 59
+              },
+              "stop_reason": null,
+              "max_threads": 4,
+              "affinity_mask": "0xF",
+              "vivado_version": "2018.3"
+            },
+            {
+              "returncode": 0,
+              "elapsed_s": 10.047,
+              "minimum": {
+                "available_physical": 6597185536,
+                "available_commit": 35589570560,
+                "memory_load_pct": 59
+              },
+              "stop_reason": null,
+              "max_threads": 4,
+              "affinity_mask": "0xF",
+              "vivado_version": "2018.3"
+            }
+          ]
+        }
+      },
+      "matching_bench_sha256": "8001a839e9964740d69b164d0aaa7ad5efca19fefb6063f77145dc9aa54f54a1",
+      "source_sha256": "5a56101d4fe6c20ac6334835623a72969e8ef134054f6f2f243f6f25e7b4a1d8",
+      "addressed_scope": "Local write policy, exact storage and pressure; no full R20 Attention or routed claim"
+    },
+    "V_resident_store": {
+      "LUT": 9403.0,
+      "logic_LUT": 9403.0,
+      "LUTRAM": 0.0,
+      "FF": 1019.0,
+      "BRAM36eq": 88.0,
+      "DSP": 0.0
+    },
+    "V_group_scope": {
+      "status": "NATIVE_RESIDENT_V_GROUP_LIFETIME_AND_DATA_PASS",
+      "written_words": 3527,
+      "published_objects": 5,
+      "granted_groups": 33,
+      "checked_68bit_beats": 12672,
+      "injected_qualified_failures": 4,
+      "ingress_stall_cycles": 339,
+      "first_V_object_reused_by_two_exact_queries_with_704_writes": true,
+      "source_sha256": {
+        "$ARCHIVE/ports\\vivado2018_3_resident_v_group_guard_r1\\actual_V_words.mem": "927e0775e8a04471dfc6a2ebf2ab9e95551f6d7c164c46304c26b300f9615a3f",
+        "$ARCHIVE/ports\\vivado2018_3_resident_v_group_guard_r1\\banked_operand_store_r1.sv": "7b96f9ee93f8f665647404fd3ac5a5eb5d89a8c7adffc95da1d6b044f1d7aa95",
+        "$ARCHIVE/ports\\vivado2018_3_resident_v_group_guard_r1\\pv_head_radix_prescan_r1.sv": "2b177cd675057fe9670bdd1c3adfed601a5315ded2662caf255e25ca83f6451b",
+        "$ARCHIVE/ports\\vivado2018_3_resident_v_group_guard_r1\\vbank_resident_group_provider_r1.sv": "0390f44800ba1dc2241d59340cc3436c6057ede61916ebc3502967bf4eb66093",
+        "$ARCHIVE/tests\\operand_banking_r1\\tb_resident_v_group_r1.sv": "c163479771c9187c92f22e46b2d037df7c072753ce1ac64ebcf53a082e836289",
+        "$ARCHIVE/ports\\vivado2018_3_resident_v_group_guard_r1\\PORT_MANIFEST.json": "1c9183975fe67ccc7a7e71b456c5701cc167e159f3707f9760aca341614d450c",
+        "$ARCHIVE/tools\\run_resident_v_group_guard_r1.py": "d9121370fe2d5ca84e8a1094d9d39f8be95c0607c0cc448821659593f4635577"
+      },
+      "native": [
+        {
+          "returncode": 0,
+          "elapsed_s": 10.032,
+          "minimum": {
+            "available_physical": 6695137280,
+            "available_commit": 35724107776,
+            "memory_load_pct": 59
+          },
+          "stop_reason": null,
+          "max_threads": 4,
+          "affinity_mask": "0xF",
+          "vivado_version": "2018.3"
+        },
+        {
+          "returncode": 0,
+          "elapsed_s": 8.046,
+          "minimum": {
+            "available_physical": 6648721408,
+            "available_commit": 35618201600,
+            "memory_load_pct": 59
+          },
+          "stop_reason": null,
+          "max_threads": 4,
+          "affinity_mask": "0xF",
+          "vivado_version": "2018.3"
+        }
+      ],
+      "live_attention_core_or_physical_qualified": false
+    },
+    "packed_PV_CPU": {
+      "status": "PV_48_BANK_ROTATED_STRIP_ARITHMETIC_REPLAY_PASS",
+      "exact_actual_native_pair_words": 190080,
+      "exact_true_signed_dots": 247808,
+      "groups": 396,
+      "complete_owner_frames": 144,
+      "original_PV_strips": 792,
+      "packed_PV_strips": 540,
+      "two_group_strips": 252,
+      "region_group_by_shape": {
+        "96": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            2,
+            2,
+            2
+          ]
+        ],
+        "64": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            null
+          ]
+        ]
+      },
+      "assumed_issue_cycles_per_strip": 8,
+      "schedule_issue_only_cycles": {
+        "original_PV": 6336,
+        "packed_PV": 4320,
+        "unchanged_QK_plus_packed_PV": 8928
+      },
+      "actual_R18_head_cycles": 110210,
+      "scope": "CPU replay; 16-bank region selects at most one P group per strip. Retains original group order and pair payload including row and column scales. W addresses are count-checked. No RTL scheduler, tagged writeback/reassembly, cost, Fmax, stalls or complete latency measured.",
+      "required": [
+        "Resident V with rotated banking frozen by physical group and object",
+        "Two simultaneous P headers and banked ordered writeback to old backend",
+        "Full frame/V generation per group, cancel without leaked partial strip",
+        "P-cache credit, output ring bandwidth, note 60 pair words per emitted packet",
+        "Two-group resource and routed-time proof under stalls and tails"
+      ],
+      "source_sha256": {
+        "tools\\audit_pv_column_packing_r2.py": "0e89d5f3f32ff98f0bc43ebd40b9dffb18364d5c97fdf5081ec1353c6deb17e4",
+        "runs\\operand_beats_queued_head35218_r1\\RESULT.json": "c1ee163a24d5aba8f3d9d29e79a620d141c833ca4c96472e815d8f46bc796267",
+        "runs\\operand_beats_queued_head35218_r1\\transactions.tsv": "26916830652f3a2fffc1f979c628beb7068643b32039afda80c16a80b8464cf8",
+        "runs\\operand_beats_queued_head35218_r1\\typed_math.tsv": "eb212fc767bbda6669a80683abc751ff0ed3f5c9d9b8ec4157efd96832b40e81",
+        "runs\\operand_beats_queued_head35218_r1\\head_lifetimes.tsv": "a6adb47faba2ece7a244cb2a30fa858a284662b7786b7d7336cbaa9a243fb5a8"
+      }
+    },
+    "packed_V_store": {
+      "status": "NATIVE_ISOLATED_ROTATED_REGION_STORE_QUALIFIED",
+      "V_source_words": 704,
+      "issue_stripes": 604,
+      "mixed_group_stripes": 272,
+      "V_checked_68bit_beats": 115968,
+      "K_checked_68bit_beats_after_V_readback": 3072,
+      "ingress_stall_count": 0,
+      "elapsed_fixture_cycles": 4265,
+      "native_phases": {
+        "xelab": {
+          "returncode": 0,
+          "elapsed_s": 9.047,
+          "minimum": {
+            "available_physical": 6493179904,
+            "available_commit": 35580350464,
+            "memory_load_pct": 60
+          },
+          "stop_reason": null,
+          "max_threads": 4,
+          "affinity_mask": "0xF",
+          "vivado_version": "2018.3"
+        },
+        "xsim": {
+          "returncode": 0,
+          "elapsed_s": 8.062,
+          "minimum": {
+            "available_physical": 6417104896,
+            "available_commit": 35407724544,
+            "memory_load_pct": 60
+          },
+          "stop_reason": null,
+          "max_threads": 4,
+          "affinity_mask": "0xF",
+          "vivado_version": "2018.3"
+        },
+        "synthesis": {
+          "returncode": 0,
+          "elapsed_s": 108.171,
+          "minimum": {
+            "available_physical": 3115716608,
+            "available_commit": 31989166080,
+            "memory_load_pct": 60
+          },
+          "stop_reason": null,
+          "max_threads": 4,
+          "affinity_mask": "0xF",
+          "vivado_version": "2018.3"
+        }
+      },
+      "resources": {
+        "LUT": 9415.0,
+        "logic_LUT": 9415.0,
+        "LUTRAM": 0.0,
+        "FF": 1019.0,
+        "BRAM36eq": 88.0,
+        "DSP": 0.0
+      },
+      "primitives": {
+        "RAMB36E2": 88,
+        "RAMB18E2": 0,
+        "URAM288": 0,
+        "DSP48E2": 0,
+        "blackboxes": 0,
+        "latches": 0
+      },
+      "baseline_resources": {
+        "LUT": 9403.0,
+        "logic_LUT": 9403.0,
+        "LUTRAM": 0.0,
+        "FF": 1019.0,
+        "BRAM36eq": 88.0,
+        "DSP": 0.0
+      },
+      "matched_synthesis_Tcl_and_part": true,
+      "resource_delta": {
+        "LUT": 12.0,
+        "logic_LUT": 12.0,
+        "LUTRAM": 0.0,
+        "FF": 0.0,
+        "BRAM36eq": 0.0,
+        "DSP": 0.0
+      },
+      "qualifier": "Rotated isolated store with actual V words, tested 1/2/3-group tails and legacy K guard. Does not include paired P delivery or ordered hardware writeback.",
+      "evidence_sha256": {
+        "banked_operand_store_r1.sv": "e25da59208a47ce7bfdf269624f42dc3b02be65b773021ad65867357cba4f346",
+        "mapped_internal_max.rpt": "595e2c9bfec59dc3cbc37091c2b5a82e3ea87677d99f3ed590cb63e83aaef646",
+        "mapped_internal_min.rpt": "e876d67c3b9ba319c64b9379757fbf38d6299d0afc4da08e86f85512c5fbe009",
+        "MAPPED_PRIMITIVES.tsv": "2f6877ee7cb58fac990f4f3a9fbbcf9e9c236e8421c81ba158189e89c3673906",
+        "operand_store_cost_top.sv": "4b95522ff1f2a59ad0603a4abffc643d4152b1735febf7e7bbc752e66470b102",
+        "run.tcl": "2c88076a5e3805916de9195c8185ac5260eee798c0e925e20695500eae9d3d62",
+        "START.json": "2835c599bdb690f8dd12fa080becc8130faebb760bdfda1ed71f4a78109aa71f",
+        "synthesis.json": "68ff3709b75e2433c2a05843117c14edb56eecf4124575e6b0686091e5776a8c",
+        "synthesis_console.log": "737e7ffcca1309188d3c2b32348e94c003dd560f10be801322ebdd2316e11605",
+        "synthesis_OWNED_PROCESS.json": "1134425ddf9faa163ba9daa551435d5de6cf5cc762c4656000235ebae8e49bbc",
+        "tb_pv_packed_store_r1.sv": "8b5e7c887abe520d156715320f978390fa383628899dd5ecb2126d23131ba353",
+        "utilization.rpt": "967db60dd8beb30643a325c3c56ea455ed98aa185c1eebfc7965f604bd9c0102",
+        "vivado.log": "f0c68b665e7779d4b95acd1bf106b1ef624446da2991767b663a14ac00658a32",
+        "webtalk.log": "0bca893d8ce7cf572d3e08a7dff718f62cdd994c771e10504a9d4a896cb8b384",
+        "webtalk_39096.backup.log": "20679c42410560fa98099a5b3d3b19ae9dd0d2d3f9b6e58e86c2b0412572ff16",
+        "xelab.json": "5898bb147302cf12529aafc006a7b9d3f02a9e639067e5cb31fefbc048cce9a5",
+        "xelab.log": "71edfdddf154790ac744114f7538c9425a973a2ab147f0046a3ea508e0a55ae8",
+        "xelab_console.log": "f10dd856d2d61df5e109ebd1a11d6e947cebb63ba62309a78d816b3972e8e4fd",
+        "xelab_OWNED_PROCESS.json": "e43a94b52878a474f3338b5848c1fdd7e911675381723ffbea704d73b957ca72",
+        "xsim.json": "ba6030d7c73490c0149057c96691d882b414cad70f47bfb3eca175ee9065a864",
+        "xsim.log": "de09e91a8034198c4ba2cb6d25d7413441411ada94773b560edab59d21a05938",
+        "xsim_console.log": "e9c646e2381e550fcf16fcabfb9c2e67d30db33a9f8269db0bdab5700ae69dac",
+        "xsim_OWNED_PROCESS.json": "f57e3b44a856de828def04a6a31e17787b48c8a3f19a67c58c1260a699e3d458"
+      }
+    }
+  },
+  "research_goal_achieved": false,
+  "recommended_partition": "Keep current NX end-to-end path for deployment. Compare an experimental FPGA export schedule before reusing the historical cut.",
+  "net_benefit_estimate": {
+    "actual_end_to_end_model_net_gain": null,
+    "actual_board_frequency_MHz": null,
+    "remaining_work": "Integrate resident V and P-group writeback only with a viable cut/export budget. Validate true I/O/board and same-model complete NX latency and energy."
+  },
+  "board_or_external_link_test_performed": false,
+  "tests_run": {
+    "R18_COMPOSITE": "runs/r18_operand_banking_ckpt18_r1/RESULT.json",
+    "R18_PHYSICAL": "runs/r18_operand_banking_physical18_r1/FAILURE.json",
+    "R18_SECONDARY": "runs/r18_operand_banking_secondary_clocks18_r1/RESULT.json",
+    "R18_RTL": "reports/operand_banking_review_r2/RESULT.json",
+    "R18_PHYSICAL_REVIEW": "reports/operand_banking_physical_review_r1/RESULT.json",
+    "R18_DSP": "runs/operand_beats_queued_unit18_r3/RESULT.json",
+    "R18_STORE_PRESSURE": "runs/operand_bank_queue_stress18_r2/RESULT.json",
+    "STORE_WIDTH_COST": "runs/operand_beats_store_cost18_r1/FAILURE.json",
+    "STORE_NARROW_COST": "runs/operand_beats_store_cost18_r2/RESULT.json",
+    "STORE_FINAL_QUEUE_COST": "runs/operand_beats_store_cost18_r3/RESULT.json",
+    "R16_DSP": "runs/operand_beats_wide_unit18_r1/RESULT.json",
+    "R17_DSP": "runs/operand_beats_temporal_unit18_r1/RESULT.json",
+    "R19_UNIT": "runs/operand_beats_region_unit18_r1/RESULT.json",
+    "R19_NORMAL": "runs/operand_beats_region_normal18_r1/RESULT.json",
+    "R19_HEAD": "runs/operand_beats_region_head35218_r1/RESULT.json",
+    "R20_STRESS": "runs/operand_queue_policy_stress18_r1/RESULT.json",
+    "R20_UNIT": "runs/operand_beats_gapped_unit18_r1/RESULT.json",
+    "V_STORE": "runs/resident_v_store18_r1/RESULT.json",
+    "V_GRANT": "runs/resident_v_group_guard18_r1/RESULT.json",
+    "SERIAL_BUDGET": "reports/prefix_attention_budget_audit_r2/RESULT.json",
+    "STRUCTURAL_FLOORS": "reports/attention_structural_floor_r1/RESULT.json",
+    "SERIAL_EXPORT_FLOOR": "reports/attention_export_floor_r1/RESULT.json",
+    "EXPORT_OVERLAP_MODEL": "reports/attention_export_overlap_audit_r1/RESULT.json",
+    "PACKED_PV_CPU": "reports/pv_column_packing_audit_r2/RESULT.json",
+    "PACKED_PV_CREDIT": "reports/pv_packed_credit_audit_r1/RESULT.json",
+    "PACKED_V_STORE": "runs/pv_packed_store18_r1/RESULT.json",
+    "OBSERVED_TILE_INTERVALS": "reports/connected_phase_budget_r2/RESULT.json",
+    "R20_SCOPE": "reports/operand_queue_policy_scope_r1/RESULT.json",
+    "R19_READ_FENCE": "reports/pv_strip_overlap_contract_r1/RESULT.json",
+    "K_SCALE": "reports/resident_k_scale_audit_r1/RESULT.json",
+    "V_REPLAY": "reports/resident_kv_trace_audit_r1/RESULT.json",
+    "WIDTH_SCHEDULE": "reports/operand_beats_frontier_r1/RESULT.json",
+    "K_QUEUE_HISTORY": "reports/operand_queue_gapped_r1/RESULT.json",
+    "ZERO_SKIP_AUDIT": "reports/probability_exact_skip_audit_r1/RESULT.json"
+  },
+  "files_changed": {
+    "validated_source_manifest": "configs/R18_PORT_MANIFEST.json",
+    "source": "src/",
+    "benchmarks": "tests/",
+    "runners": "scripts/",
+    "record": "EVIDENCE_INDEX.json"
+  },
+  "pending_user_approvals": [],
+  "next_commands": {
+    "read_only_validation": "python -B tools/verify_operand_banking_delivery_r1.py --attempt 1"
+  },
+  "recommended_next_read": "reports/RESEARCH_CN.md",
+  "workspace_is_required_for_original_traces_and_replay": true
+}

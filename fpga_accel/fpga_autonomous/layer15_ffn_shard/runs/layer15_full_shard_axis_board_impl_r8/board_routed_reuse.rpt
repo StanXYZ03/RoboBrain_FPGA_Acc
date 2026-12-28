@@ -1,0 +1,84 @@
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2018.3 (win64) Build 2405991 Thu Dec  6 23:38:27 MST 2018
+| Date         : Sat Dec 12 10:49:47 2026
+| Design       : layer15_zcu102_top
+| Device       : xczu9eg
+| Design State : Fully Routed
+------------------------------------------------------------------------------------
+
+Incremental Implementation Information
+
+Table of Contents
+-----------------
+1. Reuse Summary
+2. Reference Checkpoint Information
+3. Comparison with Reference Run
+4. Non Reuse Information
+
+1. Reuse Summary
+----------------
+
++-------+----------------------+--------------------+--------------------+---------+
+|  Type | Matched % (of Total) | Reuse % (of Total) | Fixed % (of Total) |  Total  |
++-------+----------------------+--------------------+--------------------+---------+
+| Cells |                96.83 |              96.25 |               0.00 |  250649 |
+| Nets  |                97.41 |              92.05 |               0.00 |  293233 |
+| Pins  |                    - |              79.12 |                  - | 1116456 |
+| Ports |                 0.00 |               0.00 |               0.00 |       0 |
++-------+----------------------+--------------------+--------------------+---------+
+
+
+2. Reference Checkpoint Information
+-----------------------------------
+
++----------------+----------------------------------------------------------------------------------------------+
+| DCP Location:  | $ARCHIVE/runs/layer15_full_shard_axis_board_impl_r8/incremental_reference.dcp |
++----------------+----------------------------------------------------------------------------------------------+
+
+
++--------------------------------+----------------------------+
+|         DCP Information        |            Value           |
++--------------------------------+----------------------------+
+| Vivado Version                 |                    v2018.3 |
+| DCP State                      |                 POST_ROUTE |
+| Recorded WNS                   |                     -1.088 |
+| Recorded WHS                   |                      0.010 |
+| Reference Speed File Version   | PRODUCTION 1.23 10-29-2018 |
+| Incremental Speed File Version | PRODUCTION 1.23 10-29-2018 |
++--------------------------------+----------------------------+
+* Recorded WNS/WHS timing numbers are estimated timing numbers. They may vary slightly from sign-off timing numbers.
+
+
+3. Comparison with Reference Run
+--------------------------------
+
++-----------------+---------------------------+---------------------------+---------------------------+
+|                 |          WNS(ns)          |  Runtime(elapsed)(hh:mm)  |    Runtime(cpu)(hh:mm)    |
++-----------------+-------------+-------------+-------------+-------------+-------------+-------------+
+|      Stage      |  Reference  | Incremental |  Reference  | Incremental |  Reference  | Incremental |
++-----------------+-------------+-------------+-------------+-------------+-------------+-------------+
+| synth_design    |             |             |       00:06 |       00:06 |       00:05 |       00:05 |
+| opt_design      |             |             |       00:04 |       00:04 |       00:04 |       00:04 |
+| read_checkpoint |             |             |             |       00:04 |             |       00:05 |
+| place_design    |      -0.033 |      -0.948 |       00:27 |       00:10 |       00:24 |       00:09 |
+| phys_opt_design |       0.014 |             |       00:05 |             |       00:05 |             |
+| route_design    |      -1.088 |      -0.834 |       02:01 |       00:19 |       00:35 |       00:24 |
++-----------------+-------------+-------------+-------------+-------------+-------------+-------------+
+
+
+4. Non Reuse Information
+------------------------
+
++------------------------------------------------------+------+
+|                         Type                         |   %  |
++------------------------------------------------------+------+
+| Non-Reused Cells                                     | 3.74 |
+|   New                                                | 3.13 |
+|   Discarded illegal placement due to netlist changes | 0.12 |
+|   Discarded to improve timing                        | 0.48 |
+| Partially reused nets                                | 0.00 |
+| Non-Reused nets                                      | 7.94 |
++------------------------------------------------------+------+
+
+

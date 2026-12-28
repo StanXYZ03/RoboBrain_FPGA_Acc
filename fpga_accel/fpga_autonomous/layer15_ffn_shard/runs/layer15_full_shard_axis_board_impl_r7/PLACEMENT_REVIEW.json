@@ -1,0 +1,10 @@
+{
+  "status": "NARROW_LOADER_BOARD_PLACED_AND_ROUTING",
+  "placed_checkpoint_sha256": "8f81f44274f98d8c38540f121a21e98ba5c3dd029bb84b2e8e377019fdf7c434",
+  "setup_after_place_ns": -0.033,
+  "setup_after_pre_route_optimization_ns": 0.014,
+  "pre_route_total_negative_slack_ns": 0.0,
+  "routing_cpus_verified": 2,
+  "qualified_bitstream": false,
+  "board_program_operations": 0
+}

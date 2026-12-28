@@ -1,0 +1,112 @@
+{
+  "status": "ONE_W40_TWO_FP32_SHARED_PAIR_AB_MAPPED",
+  "numerical_outputs_per_arm": {
+    "valid_geometry": 6144,
+    "W40_omitted_lane_zero_checks": 2048
+  },
+  "measurements": {
+    "a": {
+      "resource": {
+        "LUT": 2522.0,
+        "logic_LUT": 2459.0,
+        "LUTRAM": 63.0,
+        "FF": 4460.0,
+        "BRAM36eq": 0.0,
+        "DSP": 9.0
+      },
+      "counts": {
+        "DSP48E2": 9,
+        "RAMB18E2": 0,
+        "RAMB36E2": 0,
+        "blackboxes": 0,
+        "latches": 0
+      },
+      "dcp_sha256": "ed363de9af28958bc1f72e53026d8ad7675a0f628ac9277c44b8e91041c84e2d"
+    },
+    "b": {
+      "resource": {
+        "LUT": 2128.0,
+        "logic_LUT": 1866.0,
+        "LUTRAM": 262.0,
+        "FF": 2071.0,
+        "BRAM36eq": 0.0,
+        "DSP": 6.0
+      },
+      "counts": {
+        "DSP48E2": 6,
+        "RAMB18E2": 0,
+        "RAMB36E2": 0,
+        "blackboxes": 0,
+        "latches": 0
+      },
+      "dcp_sha256": "d16d70c054cd34d7a84d54e5c8612a411b03cf4f652eee3789d5fa98fee0ebeb"
+    }
+  },
+  "shared_minus_separate": {
+    "LUT": -394.0,
+    "logic_LUT": -593.0,
+    "LUTRAM": 199.0,
+    "FF": -2389.0,
+    "BRAM36eq": 0.0,
+    "DSP": -3.0
+  },
+  "conditional_system_reuse_estimate": {
+    "LUT": 312273.0,
+    "DSP": 2338.0
+  },
+  "project_cost_source_sha256": "2f31a6f6413a3f613fb0b9fd2cc8fe136531ed973771283c9fdaec5274bd4190",
+  "phases": {
+    "xelab": {
+      "returncode": 0,
+      "elapsed_s": 17.062,
+      "minimum": {
+        "available_physical": 5475643392,
+        "available_commit": 34566217728,
+        "memory_load_pct": 63
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    },
+    "xsim": {
+      "returncode": 0,
+      "elapsed_s": 15.078,
+      "minimum": {
+        "available_physical": 5818068992,
+        "available_commit": 34792181760,
+        "memory_load_pct": 64
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    },
+    "a": {
+      "returncode": 0,
+      "elapsed_s": 110.172,
+      "minimum": {
+        "available_physical": 2435260416,
+        "available_commit": 31231819776,
+        "memory_load_pct": 64
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    },
+    "b": {
+      "returncode": 0,
+      "elapsed_s": 97.141,
+      "minimum": {
+        "available_physical": 2678013952,
+        "available_commit": 31497846784,
+        "memory_load_pct": 63
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    }
+  }
+}

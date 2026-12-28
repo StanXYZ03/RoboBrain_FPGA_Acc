@@ -1,0 +1,911 @@
+{
+  "status": "MEASURED_CONNECTED_HEAD_WITH_CONDITIONAL_SYSTEM_BUDGET",
+  "measured": {
+    "resident_K": {
+      "disjoint_cycles": {
+        "QK_ingress": 1452,
+        "score_to_PV": 16404,
+        "PV_to_last_V": 30168,
+        "last_V_to_commit": 17248
+      },
+      "connected_root_cycles": 81476
+    },
+    "resident_KV": {
+      "disjoint_cycles": {
+        "QK_ingress": 1452,
+        "score_to_PV": 16404,
+        "PV_to_last_V": 7128,
+        "last_V_to_commit": 14944
+      },
+      "connected_root_cycles": 56132
+    },
+    "K128_resident_K": {
+      "disjoint_cycles": {
+        "QK_ingress": 533,
+        "score_to_PV": 2342,
+        "PV_to_last_V": 3848,
+        "last_V_to_commit": 3104
+      },
+      "connected_root_cycles": 13760
+    },
+    "K128_resident_KV": {
+      "disjoint_cycles": {
+        "QK_ingress": 533,
+        "score_to_PV": 2342,
+        "PV_to_last_V": 936,
+        "last_V_to_commit": 2688
+      },
+      "connected_root_cycles": 10432
+    },
+    "K128_resident_KV_parallel_scale": {
+      "disjoint_cycles": {
+        "QK_ingress": 533,
+        "score_to_PV": 1612,
+        "PV_to_last_V": 936,
+        "last_V_to_commit": 2688
+      },
+      "connected_root_cycles": 9702
+    }
+  },
+  "qualifier": "The V boundary is last staged word in the control and the last physical read result in the candidate. Both interval sums reuse disjoint native timed events. Historical whole-vision QK/PV issue was removed before measured complete attention was charged. The 200 MHz clock, ideal K128 comparison, independent export slots and historical system costs are conditional. No paired model-level benefit or complete physical design has been measured here.",
+  "head_counts": {
+    "pre_K32_heads": 96,
+    "post_K32_heads": 288
+  },
+  "conditional_clock_MHz": 200,
+  "best_case_post_K32_head_cycles": 2160,
+  "historical_maximum_pre_K32_head_cycles_by_additional_cost_reserve_ms": {
+    "with_ideal_post_K32": {
+      "0": [
+        42314,
+        45816
+      ],
+      "1": [
+        40230,
+        43733
+      ],
+      "2": [
+        38147,
+        41649
+      ],
+      "4": [
+        33980,
+        37483
+      ],
+      "6": [
+        29814,
+        33316
+      ]
+    },
+    "with_measured_post_K32": {
+      "0": [
+        14375,
+        17877
+      ],
+      "1": [
+        12291,
+        15794
+      ],
+      "2": [
+        10208,
+        13710
+      ],
+      "4": [
+        6041,
+        9544
+      ],
+      "6": [
+        1875,
+        5377
+      ]
+    },
+    "with_measured_parallel_scale_post_K32": {
+      "0": [
+        16565,
+        20067
+      ],
+      "1": [
+        14481,
+        17984
+      ],
+      "2": [
+        12398,
+        15900
+      ],
+      "4": [
+        8231,
+        11734
+      ],
+      "6": [
+        4065,
+        7567
+      ]
+    }
+  },
+  "post_K32_only_candidate": {
+    "geometry": {
+      "NX_retains_first_six_layers_and_first_DeepStack": true,
+      "K32_vision_rows": 128,
+      "layers_on_FPGA": 18,
+      "input_FP32_hidden_bytes": 524288,
+      "returned_FP32_merged_bytes": 983040,
+      "return_contents": [
+        "layer_12_DeepStack",
+        "layer_18_DeepStack",
+        "main_vision_projection"
+      ],
+      "omitted_transfer_items": [
+        "original selected positions and group identifiers",
+        "wire headers",
+        "per-chunk identity"
+      ],
+      "one_pass_weight_bytes_for_hypothetical_Q8_0_storage": 327548928,
+      "conditional_static_issue_cycles": 8647680,
+      "ideal_1G_tensor_bytes_only_serial_ms": 12.058624,
+      "requires_same_input_exact_post_K32_NX_removable_time": true
+    },
+    "conditional_static_ms": 43.2384,
+    "broader_injected_prefix_NX_vision_reference_min_range_ms": [
+      71.470651,
+      73.721516
+    ],
+    "exact_NX_post_K32_removable_window_ms": null,
+    "scenarios": [
+      {
+        "arm": "KV_connected_serial",
+        "native_or_modeled_K128_head_cycles": 11473,
+        "attention_ms": 16.52112,
+        "assumed_useful_DDR_GB_s": 3.2,
+        "assumed_application_Mbps": 750,
+        "one_pass_weight_ms": 102.35904,
+        "conditional_required_exact_removable_NX_ms": 134.95832533333333,
+        "apparent_remaining_against_broader_NX_reference_ms": [
+          -63.48767433333333,
+          -61.23680933333334
+        ],
+        "same_costs_without_static_weight_overlap_ms": 178.19672533333335
+      },
+      {
+        "arm": "KV_connected_serial",
+        "native_or_modeled_K128_head_cycles": 11473,
+        "attention_ms": 16.52112,
+        "assumed_useful_DDR_GB_s": 3.2,
+        "assumed_application_Mbps": 900,
+        "one_pass_weight_ms": 102.35904,
+        "conditional_required_exact_removable_NX_ms": 132.2786311111111,
+        "apparent_remaining_against_broader_NX_reference_ms": [
+          -60.80798011111111,
+          -58.557115111111116
+        ],
+        "same_costs_without_static_weight_overlap_ms": 175.51703111111112
+      },
+      {
+        "arm": "KV_connected_serial",
+        "native_or_modeled_K128_head_cycles": 11473,
+        "attention_ms": 16.52112,
+        "assumed_useful_DDR_GB_s": 3.2,
+        "assumed_application_Mbps": 1000,
+        "one_pass_weight_ms": 102.35904,
+        "conditional_required_exact_removable_NX_ms": 130.938784,
+        "apparent_remaining_against_broader_NX_reference_ms": [
+          -59.468132999999995,
+          -57.217268000000004
+        ],
+        "same_costs_without_static_weight_overlap_ms": 174.177184
+      },
+      {
+        "arm": "KV_connected_serial",
+        "native_or_modeled_K128_head_cycles": 11473,
+        "attention_ms": 16.52112,
+        "assumed_useful_DDR_GB_s": 6.4,
+        "assumed_application_Mbps": 750,
+        "one_pass_weight_ms": 51.17952,
+        "conditional_required_exact_removable_NX_ms": 83.77880533333332,
+        "apparent_remaining_against_broader_NX_reference_ms": [
+          -12.30815433333332,
+          -10.05728933333333
+        ],
+        "same_costs_without_static_weight_overlap_ms": 127.01720533333332
+      },
+      {
+        "arm": "KV_connected_serial",
+        "native_or_modeled_K128_head_cycles": 11473,
+        "attention_ms": 16.52112,
+        "assumed_useful_DDR_GB_s": 6.4,
+        "assumed_application_Mbps": 900,
+        "one_pass_weight_ms": 51.17952,
+        "conditional_required_exact_removable_NX_ms": 81.0991111111111,
+        "apparent_remaining_against_broader_NX_reference_ms": [
+          -9.628460111111096,
+          -7.3775951111111056
+        ],
+        "same_costs_without_static_weight_overlap_ms": 124.3375111111111
+      },
+      {
+        "arm": "KV_connected_serial",
+        "native_or_modeled_K128_head_cycles": 11473,
+        "attention_ms": 16.52112,
+        "assumed_useful_DDR_GB_s": 6.4,
+        "assumed_application_Mbps": 1000,
+        "one_pass_weight_ms": 51.17952,
+        "conditional_required_exact_removable_NX_ms": 79.75926399999999,
+        "apparent_remaining_against_broader_NX_reference_ms": [
+          -8.288612999999984,
+          -6.0377479999999935
+        ],
+        "same_costs_without_static_weight_overlap_ms": 122.99766399999999
+      },
+      {
+        "arm": "KV_connected_serial",
+        "native_or_modeled_K128_head_cycles": 11473,
+        "attention_ms": 16.52112,
+        "assumed_useful_DDR_GB_s": 8,
+        "assumed_application_Mbps": 750,
+        "one_pass_weight_ms": 40.943616,
+        "conditional_required_exact_removable_NX_ms": 75.83768533333333,
+        "apparent_remaining_against_broader_NX_reference_ms": [
+          -4.367034333333322,
+          -2.116169333333332
+        ],
+        "same_costs_without_static_weight_overlap_ms": 116.78130133333333
+      },
+      {
+        "arm": "KV_connected_serial",
+        "native_or_modeled_K128_head_cycles": 11473,
+        "attention_ms": 16.52112,
+        "assumed_useful_DDR_GB_s": 8,
+        "assumed_application_Mbps": 900,
+        "one_pass_weight_ms": 40.943616,
+        "conditional_required_exact_removable_NX_ms": 73.1579911111111,
+        "apparent_remaining_against_broader_NX_reference_ms": [
+          -1.687340111111098,
+          0.5635248888888924
+        ],
+        "same_costs_without_static_weight_overlap_ms": 114.10160711111111
+      },
+      {
+        "arm": "KV_connected_serial",
+        "native_or_modeled_K128_head_cycles": 11473,
+        "attention_ms": 16.52112,
+        "assumed_useful_DDR_GB_s": 8,
+        "assumed_application_Mbps": 1000,
+        "one_pass_weight_ms": 40.943616,
+        "conditional_required_exact_removable_NX_ms": 71.81814399999999,
+        "apparent_remaining_against_broader_NX_reference_ms": [
+          -0.34749299999998584,
+          1.9033720000000045
+        ],
+        "same_costs_without_static_weight_overlap_ms": 112.76176
+      },
+      {
+        "arm": "KV_connected_serial",
+        "native_or_modeled_K128_head_cycles": 11473,
+        "attention_ms": 16.52112,
+        "assumed_useful_DDR_GB_s": 10,
+        "assumed_application_Mbps": 750,
+        "one_pass_weight_ms": 32.7548928,
+        "conditional_required_exact_removable_NX_ms": 75.83768533333333,
+        "apparent_remaining_against_broader_NX_reference_ms": [
+          -4.367034333333322,
+          -2.116169333333332
+        ],
+        "same_costs_without_static_weight_overlap_ms": 108.59257813333333
+      },
+      {
+        "arm": "KV_connected_serial",
+        "native_or_modeled_K128_head_cycles": 11473,
+        "attention_ms": 16.52112,
+        "assumed_useful_DDR_GB_s": 10,
+        "assumed_application_Mbps": 900,
+        "one_pass_weight_ms": 32.7548928,
+        "conditional_required_exact_removable_NX_ms": 73.1579911111111,
+        "apparent_remaining_against_broader_NX_reference_ms": [
+          -1.687340111111098,
+          0.5635248888888924
+        ],
+        "same_costs_without_static_weight_overlap_ms": 105.91288391111111
+      },
+      {
+        "arm": "KV_connected_serial",
+        "native_or_modeled_K128_head_cycles": 11473,
+        "attention_ms": 16.52112,
+        "assumed_useful_DDR_GB_s": 10,
+        "assumed_application_Mbps": 1000,
+        "one_pass_weight_ms": 32.7548928,
+        "conditional_required_exact_removable_NX_ms": 71.81814399999999,
+        "apparent_remaining_against_broader_NX_reference_ms": [
+          -0.34749299999998584,
+          1.9033720000000045
+        ],
+        "same_costs_without_static_weight_overlap_ms": 104.5730368
+      },
+      {
+        "arm": "KV_connected_serial",
+        "native_or_modeled_K128_head_cycles": 11473,
+        "attention_ms": 16.52112,
+        "assumed_useful_DDR_GB_s": 12,
+        "assumed_application_Mbps": 750,
+        "one_pass_weight_ms": 27.295744,
+        "conditional_required_exact_removable_NX_ms": 75.83768533333333,
+        "apparent_remaining_against_broader_NX_reference_ms": [
+          -4.367034333333322,
+          -2.116169333333332
+        ],
+        "same_costs_without_static_weight_overlap_ms": 103.13342933333332
+      },
+      {
+        "arm": "KV_connected_serial",
+        "native_or_modeled_K128_head_cycles": 11473,
+        "attention_ms": 16.52112,
+        "assumed_useful_DDR_GB_s": 12,
+        "assumed_application_Mbps": 900,
+        "one_pass_weight_ms": 27.295744,
+        "conditional_required_exact_removable_NX_ms": 73.1579911111111,
+        "apparent_remaining_against_broader_NX_reference_ms": [
+          -1.687340111111098,
+          0.5635248888888924
+        ],
+        "same_costs_without_static_weight_overlap_ms": 100.4537351111111
+      },
+      {
+        "arm": "KV_connected_serial",
+        "native_or_modeled_K128_head_cycles": 11473,
+        "attention_ms": 16.52112,
+        "assumed_useful_DDR_GB_s": 12,
+        "assumed_application_Mbps": 1000,
+        "one_pass_weight_ms": 27.295744,
+        "conditional_required_exact_removable_NX_ms": 71.81814399999999,
+        "apparent_remaining_against_broader_NX_reference_ms": [
+          -0.34749299999998584,
+          1.9033720000000045
+        ],
+        "same_costs_without_static_weight_overlap_ms": 99.11388799999999
+      },
+      {
+        "arm": "parallel_scale_connected_serial",
+        "native_or_modeled_K128_head_cycles": 10743,
+        "attention_ms": 15.46992,
+        "assumed_useful_DDR_GB_s": 3.2,
+        "assumed_application_Mbps": 750,
+        "one_pass_weight_ms": 102.35904,
+        "conditional_required_exact_removable_NX_ms": 133.90712533333334,
+        "apparent_remaining_against_broader_NX_reference_ms": [
+          -62.43647433333334,
+          -60.185609333333346
+        ],
+        "same_costs_without_static_weight_overlap_ms": 177.14552533333335
+      },
+      {
+        "arm": "parallel_scale_connected_serial",
+        "native_or_modeled_K128_head_cycles": 10743,
+        "attention_ms": 15.46992,
+        "assumed_useful_DDR_GB_s": 3.2,
+        "assumed_application_Mbps": 900,
+        "one_pass_weight_ms": 102.35904,
+        "conditional_required_exact_removable_NX_ms": 131.22743111111112,
+        "apparent_remaining_against_broader_NX_reference_ms": [
+          -59.75678011111111,
+          -57.50591511111112
+        ],
+        "same_costs_without_static_weight_overlap_ms": 174.46583111111113
+      },
+      {
+        "arm": "parallel_scale_connected_serial",
+        "native_or_modeled_K128_head_cycles": 10743,
+        "attention_ms": 15.46992,
+        "assumed_useful_DDR_GB_s": 3.2,
+        "assumed_application_Mbps": 1000,
+        "one_pass_weight_ms": 102.35904,
+        "conditional_required_exact_removable_NX_ms": 129.887584,
+        "apparent_remaining_against_broader_NX_reference_ms": [
+          -58.416933,
+          -56.16606800000001
+        ],
+        "same_costs_without_static_weight_overlap_ms": 173.12598400000002
+      },
+      {
+        "arm": "parallel_scale_connected_serial",
+        "native_or_modeled_K128_head_cycles": 10743,
+        "attention_ms": 15.46992,
+        "assumed_useful_DDR_GB_s": 6.4,
+        "assumed_application_Mbps": 750,
+        "one_pass_weight_ms": 51.17952,
+        "conditional_required_exact_removable_NX_ms": 82.72760533333333,
+        "apparent_remaining_against_broader_NX_reference_ms": [
+          -11.256954333333326,
+          -9.006089333333335
+        ],
+        "same_costs_without_static_weight_overlap_ms": 125.96600533333333
+      },
+      {
+        "arm": "parallel_scale_connected_serial",
+        "native_or_modeled_K128_head_cycles": 10743,
+        "attention_ms": 15.46992,
+        "assumed_useful_DDR_GB_s": 6.4,
+        "assumed_application_Mbps": 900,
+        "one_pass_weight_ms": 51.17952,
+        "conditional_required_exact_removable_NX_ms": 80.0479111111111,
+        "apparent_remaining_against_broader_NX_reference_ms": [
+          -8.577260111111102,
+          -6.326395111111111
+        ],
+        "same_costs_without_static_weight_overlap_ms": 123.2863111111111
+      },
+      {
+        "arm": "parallel_scale_connected_serial",
+        "native_or_modeled_K128_head_cycles": 10743,
+        "attention_ms": 15.46992,
+        "assumed_useful_DDR_GB_s": 6.4,
+        "assumed_application_Mbps": 1000,
+        "one_pass_weight_ms": 51.17952,
+        "conditional_required_exact_removable_NX_ms": 78.708064,
+        "apparent_remaining_against_broader_NX_reference_ms": [
+          -7.237412999999989,
+          -4.986547999999999
+        ],
+        "same_costs_without_static_weight_overlap_ms": 121.94646399999999
+      },
+      {
+        "arm": "parallel_scale_connected_serial",
+        "native_or_modeled_K128_head_cycles": 10743,
+        "attention_ms": 15.46992,
+        "assumed_useful_DDR_GB_s": 8,
+        "assumed_application_Mbps": 750,
+        "one_pass_weight_ms": 40.943616,
+        "conditional_required_exact_removable_NX_ms": 74.78648533333333,
+        "apparent_remaining_against_broader_NX_reference_ms": [
+          -3.3158343333333278,
+          -1.0649693333333374
+        ],
+        "same_costs_without_static_weight_overlap_ms": 115.73010133333334
+      },
+      {
+        "arm": "parallel_scale_connected_serial",
+        "native_or_modeled_K128_head_cycles": 10743,
+        "attention_ms": 15.46992,
+        "assumed_useful_DDR_GB_s": 8,
+        "assumed_application_Mbps": 900,
+        "one_pass_weight_ms": 40.943616,
+        "conditional_required_exact_removable_NX_ms": 72.10679111111111,
+        "apparent_remaining_against_broader_NX_reference_ms": [
+          -0.6361401111111036,
+          1.6147248888888868
+        ],
+        "same_costs_without_static_weight_overlap_ms": 113.05040711111111
+      },
+      {
+        "arm": "parallel_scale_connected_serial",
+        "native_or_modeled_K128_head_cycles": 10743,
+        "attention_ms": 15.46992,
+        "assumed_useful_DDR_GB_s": 8,
+        "assumed_application_Mbps": 1000,
+        "one_pass_weight_ms": 40.943616,
+        "conditional_required_exact_removable_NX_ms": 70.766944,
+        "apparent_remaining_against_broader_NX_reference_ms": [
+          0.7037070000000085,
+          2.954571999999999
+        ],
+        "same_costs_without_static_weight_overlap_ms": 111.71056
+      },
+      {
+        "arm": "parallel_scale_connected_serial",
+        "native_or_modeled_K128_head_cycles": 10743,
+        "attention_ms": 15.46992,
+        "assumed_useful_DDR_GB_s": 10,
+        "assumed_application_Mbps": 750,
+        "one_pass_weight_ms": 32.7548928,
+        "conditional_required_exact_removable_NX_ms": 74.78648533333333,
+        "apparent_remaining_against_broader_NX_reference_ms": [
+          -3.3158343333333278,
+          -1.0649693333333374
+        ],
+        "same_costs_without_static_weight_overlap_ms": 107.54137813333334
+      },
+      {
+        "arm": "parallel_scale_connected_serial",
+        "native_or_modeled_K128_head_cycles": 10743,
+        "attention_ms": 15.46992,
+        "assumed_useful_DDR_GB_s": 10,
+        "assumed_application_Mbps": 900,
+        "one_pass_weight_ms": 32.7548928,
+        "conditional_required_exact_removable_NX_ms": 72.10679111111111,
+        "apparent_remaining_against_broader_NX_reference_ms": [
+          -0.6361401111111036,
+          1.6147248888888868
+        ],
+        "same_costs_without_static_weight_overlap_ms": 104.86168391111111
+      },
+      {
+        "arm": "parallel_scale_connected_serial",
+        "native_or_modeled_K128_head_cycles": 10743,
+        "attention_ms": 15.46992,
+        "assumed_useful_DDR_GB_s": 10,
+        "assumed_application_Mbps": 1000,
+        "one_pass_weight_ms": 32.7548928,
+        "conditional_required_exact_removable_NX_ms": 70.766944,
+        "apparent_remaining_against_broader_NX_reference_ms": [
+          0.7037070000000085,
+          2.954571999999999
+        ],
+        "same_costs_without_static_weight_overlap_ms": 103.5218368
+      },
+      {
+        "arm": "parallel_scale_connected_serial",
+        "native_or_modeled_K128_head_cycles": 10743,
+        "attention_ms": 15.46992,
+        "assumed_useful_DDR_GB_s": 12,
+        "assumed_application_Mbps": 750,
+        "one_pass_weight_ms": 27.295744,
+        "conditional_required_exact_removable_NX_ms": 74.78648533333333,
+        "apparent_remaining_against_broader_NX_reference_ms": [
+          -3.3158343333333278,
+          -1.0649693333333374
+        ],
+        "same_costs_without_static_weight_overlap_ms": 102.08222933333333
+      },
+      {
+        "arm": "parallel_scale_connected_serial",
+        "native_or_modeled_K128_head_cycles": 10743,
+        "attention_ms": 15.46992,
+        "assumed_useful_DDR_GB_s": 12,
+        "assumed_application_Mbps": 900,
+        "one_pass_weight_ms": 27.295744,
+        "conditional_required_exact_removable_NX_ms": 72.10679111111111,
+        "apparent_remaining_against_broader_NX_reference_ms": [
+          -0.6361401111111036,
+          1.6147248888888868
+        ],
+        "same_costs_without_static_weight_overlap_ms": 99.4025351111111
+      },
+      {
+        "arm": "parallel_scale_connected_serial",
+        "native_or_modeled_K128_head_cycles": 10743,
+        "attention_ms": 15.46992,
+        "assumed_useful_DDR_GB_s": 12,
+        "assumed_application_Mbps": 1000,
+        "one_pass_weight_ms": 27.295744,
+        "conditional_required_exact_removable_NX_ms": 70.766944,
+        "apparent_remaining_against_broader_NX_reference_ms": [
+          0.7037070000000085,
+          2.954571999999999
+        ],
+        "same_costs_without_static_weight_overlap_ms": 98.062688
+      },
+      {
+        "arm": "parallel_scale_with_two_export_slots_modeled",
+        "native_or_modeled_K128_head_cycles": 8391,
+        "attention_ms": 12.08304,
+        "assumed_useful_DDR_GB_s": 3.2,
+        "assumed_application_Mbps": 750,
+        "one_pass_weight_ms": 102.35904,
+        "conditional_required_exact_removable_NX_ms": 130.52024533333332,
+        "apparent_remaining_against_broader_NX_reference_ms": [
+          -59.04959433333332,
+          -56.79872933333333
+        ],
+        "same_costs_without_static_weight_overlap_ms": 173.75864533333336
+      },
+      {
+        "arm": "parallel_scale_with_two_export_slots_modeled",
+        "native_or_modeled_K128_head_cycles": 8391,
+        "attention_ms": 12.08304,
+        "assumed_useful_DDR_GB_s": 3.2,
+        "assumed_application_Mbps": 900,
+        "one_pass_weight_ms": 102.35904,
+        "conditional_required_exact_removable_NX_ms": 127.8405511111111,
+        "apparent_remaining_against_broader_NX_reference_ms": [
+          -56.36990011111109,
+          -54.1190351111111
+        ],
+        "same_costs_without_static_weight_overlap_ms": 171.07895111111114
+      },
+      {
+        "arm": "parallel_scale_with_two_export_slots_modeled",
+        "native_or_modeled_K128_head_cycles": 8391,
+        "attention_ms": 12.08304,
+        "assumed_useful_DDR_GB_s": 3.2,
+        "assumed_application_Mbps": 1000,
+        "one_pass_weight_ms": 102.35904,
+        "conditional_required_exact_removable_NX_ms": 126.50070399999998,
+        "apparent_remaining_against_broader_NX_reference_ms": [
+          -55.03005299999998,
+          -52.77918799999999
+        ],
+        "same_costs_without_static_weight_overlap_ms": 169.73910400000003
+      },
+      {
+        "arm": "parallel_scale_with_two_export_slots_modeled",
+        "native_or_modeled_K128_head_cycles": 8391,
+        "attention_ms": 12.08304,
+        "assumed_useful_DDR_GB_s": 6.4,
+        "assumed_application_Mbps": 750,
+        "one_pass_weight_ms": 51.17952,
+        "conditional_required_exact_removable_NX_ms": 79.34072533333332,
+        "apparent_remaining_against_broader_NX_reference_ms": [
+          -7.870074333333321,
+          -5.61920933333333
+        ],
+        "same_costs_without_static_weight_overlap_ms": 122.57912533333332
+      },
+      {
+        "arm": "parallel_scale_with_two_export_slots_modeled",
+        "native_or_modeled_K128_head_cycles": 8391,
+        "attention_ms": 12.08304,
+        "assumed_useful_DDR_GB_s": 6.4,
+        "assumed_application_Mbps": 900,
+        "one_pass_weight_ms": 51.17952,
+        "conditional_required_exact_removable_NX_ms": 76.6610311111111,
+        "apparent_remaining_against_broader_NX_reference_ms": [
+          -5.1903801111110965,
+          -2.939515111111106
+        ],
+        "same_costs_without_static_weight_overlap_ms": 119.8994311111111
+      },
+      {
+        "arm": "parallel_scale_with_two_export_slots_modeled",
+        "native_or_modeled_K128_head_cycles": 8391,
+        "attention_ms": 12.08304,
+        "assumed_useful_DDR_GB_s": 6.4,
+        "assumed_application_Mbps": 1000,
+        "one_pass_weight_ms": 51.17952,
+        "conditional_required_exact_removable_NX_ms": 75.32118399999999,
+        "apparent_remaining_against_broader_NX_reference_ms": [
+          -3.8505329999999844,
+          -1.599667999999994
+        ],
+        "same_costs_without_static_weight_overlap_ms": 118.55958399999999
+      },
+      {
+        "arm": "parallel_scale_with_two_export_slots_modeled",
+        "native_or_modeled_K128_head_cycles": 8391,
+        "attention_ms": 12.08304,
+        "assumed_useful_DDR_GB_s": 8,
+        "assumed_application_Mbps": 750,
+        "one_pass_weight_ms": 40.943616,
+        "conditional_required_exact_removable_NX_ms": 71.39960533333333,
+        "apparent_remaining_against_broader_NX_reference_ms": [
+          0.07104566666667722,
+          2.3219106666666676
+        ],
+        "same_costs_without_static_weight_overlap_ms": 112.34322133333333
+      },
+      {
+        "arm": "parallel_scale_with_two_export_slots_modeled",
+        "native_or_modeled_K128_head_cycles": 8391,
+        "attention_ms": 12.08304,
+        "assumed_useful_DDR_GB_s": 8,
+        "assumed_application_Mbps": 900,
+        "one_pass_weight_ms": 40.943616,
+        "conditional_required_exact_removable_NX_ms": 68.7199111111111,
+        "apparent_remaining_against_broader_NX_reference_ms": [
+          2.7507398888889014,
+          5.001604888888892
+        ],
+        "same_costs_without_static_weight_overlap_ms": 109.66352711111111
+      },
+      {
+        "arm": "parallel_scale_with_two_export_slots_modeled",
+        "native_or_modeled_K128_head_cycles": 8391,
+        "attention_ms": 12.08304,
+        "assumed_useful_DDR_GB_s": 8,
+        "assumed_application_Mbps": 1000,
+        "one_pass_weight_ms": 40.943616,
+        "conditional_required_exact_removable_NX_ms": 67.38006399999999,
+        "apparent_remaining_against_broader_NX_reference_ms": [
+          4.0905870000000135,
+          6.341452000000004
+        ],
+        "same_costs_without_static_weight_overlap_ms": 108.32368
+      },
+      {
+        "arm": "parallel_scale_with_two_export_slots_modeled",
+        "native_or_modeled_K128_head_cycles": 8391,
+        "attention_ms": 12.08304,
+        "assumed_useful_DDR_GB_s": 10,
+        "assumed_application_Mbps": 750,
+        "one_pass_weight_ms": 32.7548928,
+        "conditional_required_exact_removable_NX_ms": 71.39960533333333,
+        "apparent_remaining_against_broader_NX_reference_ms": [
+          0.07104566666667722,
+          2.3219106666666676
+        ],
+        "same_costs_without_static_weight_overlap_ms": 104.15449813333333
+      },
+      {
+        "arm": "parallel_scale_with_two_export_slots_modeled",
+        "native_or_modeled_K128_head_cycles": 8391,
+        "attention_ms": 12.08304,
+        "assumed_useful_DDR_GB_s": 10,
+        "assumed_application_Mbps": 900,
+        "one_pass_weight_ms": 32.7548928,
+        "conditional_required_exact_removable_NX_ms": 68.7199111111111,
+        "apparent_remaining_against_broader_NX_reference_ms": [
+          2.7507398888889014,
+          5.001604888888892
+        ],
+        "same_costs_without_static_weight_overlap_ms": 101.47480391111111
+      },
+      {
+        "arm": "parallel_scale_with_two_export_slots_modeled",
+        "native_or_modeled_K128_head_cycles": 8391,
+        "attention_ms": 12.08304,
+        "assumed_useful_DDR_GB_s": 10,
+        "assumed_application_Mbps": 1000,
+        "one_pass_weight_ms": 32.7548928,
+        "conditional_required_exact_removable_NX_ms": 67.38006399999999,
+        "apparent_remaining_against_broader_NX_reference_ms": [
+          4.0905870000000135,
+          6.341452000000004
+        ],
+        "same_costs_without_static_weight_overlap_ms": 100.1349568
+      },
+      {
+        "arm": "parallel_scale_with_two_export_slots_modeled",
+        "native_or_modeled_K128_head_cycles": 8391,
+        "attention_ms": 12.08304,
+        "assumed_useful_DDR_GB_s": 12,
+        "assumed_application_Mbps": 750,
+        "one_pass_weight_ms": 27.295744,
+        "conditional_required_exact_removable_NX_ms": 71.39960533333333,
+        "apparent_remaining_against_broader_NX_reference_ms": [
+          0.07104566666667722,
+          2.3219106666666676
+        ],
+        "same_costs_without_static_weight_overlap_ms": 98.69534933333333
+      },
+      {
+        "arm": "parallel_scale_with_two_export_slots_modeled",
+        "native_or_modeled_K128_head_cycles": 8391,
+        "attention_ms": 12.08304,
+        "assumed_useful_DDR_GB_s": 12,
+        "assumed_application_Mbps": 900,
+        "one_pass_weight_ms": 27.295744,
+        "conditional_required_exact_removable_NX_ms": 68.7199111111111,
+        "apparent_remaining_against_broader_NX_reference_ms": [
+          2.7507398888889014,
+          5.001604888888892
+        ],
+        "same_costs_without_static_weight_overlap_ms": 96.0156551111111
+      },
+      {
+        "arm": "parallel_scale_with_two_export_slots_modeled",
+        "native_or_modeled_K128_head_cycles": 8391,
+        "attention_ms": 12.08304,
+        "assumed_useful_DDR_GB_s": 12,
+        "assumed_application_Mbps": 1000,
+        "one_pass_weight_ms": 27.295744,
+        "conditional_required_exact_removable_NX_ms": 67.38006399999999,
+        "apparent_remaining_against_broader_NX_reference_ms": [
+          4.0905870000000135,
+          6.341452000000004
+        ],
+        "same_costs_without_static_weight_overlap_ms": 94.67580799999999
+      }
+    ],
+    "existing_separate_static_and_R18_attention_resource_screen": {
+      "LUT": 398182,
+      "DSP": 3597
+    },
+    "existing_static_and_attention_cores_can_coexist": false,
+    "static_dataflow_memory_screen": {
+      "one_96column_output_accumulator_tile_bytes": 61440,
+      "full_FP32_FFN_input_output_and_residual_if_all_simultaneously_live_bytes": 3145728,
+      "R18_unallocated_BRAM_theoretical_bytes": 2833920,
+      "counterfactual_weight_traffic_if_repeat_per_10row_block_bytes": 4258136064,
+      "note": "Counters apply to this explicitly tiled schedule. A shared implementation must measure actual bank packing and either retain or pay to move activations and partial sums. The remaining BRAM is a capacity check for this archived resource count, without routing or banking qualification."
+    },
+    "omitted": "Live end-to-end data path, nonmatrix work, DDR rereads and host/PS staging. The NX vision reference includes work left on NX in this candidate and cannot serve as a paired rate."
+  },
+  "scenarios": {
+    "connected_serial": {
+      "head_cycles": 58977,
+      "is_native_serial": true,
+      "removed_whole_intervals": [],
+      "pre_6_attention_ms": 28.30896,
+      "full_vision_attention_ms": 44.830079999999995,
+      "post_18_attention_ms": 16.52112,
+      "post_K32_head_cycles": 11473,
+      "historical_prefix_1G_margin_ms": -23.763211000000002,
+      "historical_prefix_zero_link_margin_ms": -17.387787000000003,
+      "whole_vision_margin_ms": [
+        -21.408860999999987,
+        -19.727793999999975
+      ],
+      "whole_vision_margin_with_ideal_post_ms": [
+        -7.9981409999999915,
+        -6.3170739999999785
+      ]
+    },
+    "two_export_slots": {
+      "head_cycles": 52117,
+      "is_native_serial": false,
+      "removed_whole_intervals": [],
+      "pre_6_attention_ms": 25.01616,
+      "full_vision_attention_ms": 38.1504,
+      "post_18_attention_ms": 13.13424,
+      "post_K32_head_cycles": 9121,
+      "historical_prefix_1G_margin_ms": -20.470411000000002,
+      "historical_prefix_zero_link_margin_ms": -14.094987000000003,
+      "whole_vision_margin_ms": [
+        -14.72918099999999,
+        -13.048113999999977
+      ],
+      "whole_vision_margin_with_ideal_post_ms": [
+        -4.705340999999992,
+        -3.0242739999999784
+      ]
+    },
+    "plus_free_score_to_PV": {
+      "head_cycles": 35713,
+      "is_native_serial": false,
+      "removed_whole_intervals": [
+        "score_to_PV"
+      ],
+      "pre_6_attention_ms": 17.14224,
+      "full_vision_attention_ms": 26.904000000000003,
+      "post_18_attention_ms": 9.76176,
+      "post_K32_head_cycles": 6779,
+      "historical_prefix_1G_margin_ms": -12.596491000000004,
+      "historical_prefix_zero_link_margin_ms": -6.221067000000005,
+      "whole_vision_margin_ms": [
+        -3.4827809999999957,
+        -1.8017139999999827
+      ],
+      "whole_vision_margin_with_ideal_post_ms": [
+        3.168579000000007,
+        4.849646000000019
+      ]
+    },
+    "plus_free_score_and_post_read_to_commit": {
+      "head_cycles": 20769,
+      "is_native_serial": false,
+      "removed_whole_intervals": [
+        "score_to_PV",
+        "last_V_to_commit"
+      ],
+      "pre_6_attention_ms": 9.96912,
+      "full_vision_attention_ms": 15.86016,
+      "post_18_attention_ms": 5.89104,
+      "post_K32_head_cycles": 4091,
+      "historical_prefix_1G_margin_ms": -5.423371000000004,
+      "historical_prefix_zero_link_margin_ms": 0.9520529999999958,
+      "whole_vision_margin_ms": [
+        7.561059000000007,
+        9.24212600000002
+      ],
+      "whole_vision_margin_with_ideal_post_ms": [
+        10.341699000000007,
+        12.02276600000002
+      ]
+    }
+  },
+  "source_sha256": {
+    "tools/audit_resident_kv_system_r1.py": "cd084859dbca9ead779ca1a1080835e08e34690d8a5663d78984a7b98263ba1d",
+    "runs/resident_kv_post_k3218_r1/RESULT.json": "318721c16a4044bc51c4460a8bf98b396d72354ce3eeef98421e153e04154160",
+    "runs/resident_k_head18_r1/RESULT.json": "e60feac936f1f3864c653f0c218defad0a45aed285e87270d8fba9304fc3addf",
+    "runs/resident_k_head18_r1/transactions.tsv": "3e85bf9f188058cfa035d3fd0ac611a49311379dc1342e00550b1e8e9fc4a51a",
+    "runs/resident_k_head18_r1/typed_math.tsv": "eb34b70c8ef7f15152b8b4875a8a49a21c3dd7dc81ae6bb1993da5dff25671b2",
+    "runs/resident_k_head18_r1/head_lifetimes.tsv": "bc03e9fab528828ab0a9a179307f02fdaf64ab2ae524a6287a2043168c604456",
+    "runs/resident_kv_head18_r1/RESULT.json": "d2bcf273dfb5cff64a9689331ef077092a1775d1a318a600b84e67bbec2ffaa4",
+    "runs/resident_kv_head18_r1/transactions.tsv": "735f9a89b0b2f5f2a9fca006509cf3eaebbee96856659a8932f547dfd7db05dd",
+    "runs/resident_kv_head18_r1/typed_math.tsv": "cc5d1d510d985aab862c93438684f4ae59b449842712c3f772ecb38baf4194c6",
+    "runs/resident_kv_head18_r1/head_lifetimes.tsv": "8b2a55332acafea76a516ff10f87db28bbfefad87355bcdcd965b45649097ccf",
+    "runs/resident_kv_post_k3218_r1/resident_k/RESULT.json": "d243efdb25c9eb5437ffd600b628edbab4021a3983991673928774e67d494719",
+    "runs/resident_kv_post_k3218_r1/resident_k/transactions.tsv": "821922e1700dd7b7be554ab36380016d46d803816cd07c9a472a397789ae9a09",
+    "runs/resident_kv_post_k3218_r1/resident_k/typed_math.tsv": "8665c7582d4d280f98cf5d8bfa7e3779d1ac5e41b1c4d28fcd2a8dcae7058e98",
+    "runs/resident_kv_post_k3218_r1/resident_k/head_lifetimes.tsv": "e14077fa1bbaf728f5979642be23906bb6a2127f6ba44d9aac44a797f926241f",
+    "runs/resident_kv_post_k3218_r1/resident_kv/RESULT.json": "5304ed8450a2f5e8d2b34dee7f813c8b66abcae673f7f42d274ed12323f32470",
+    "runs/resident_kv_post_k3218_r1/resident_kv/transactions.tsv": "1cbc4804b981a699f458571074a7ae0aee07d39b9355312d81051ee98ac96342",
+    "runs/resident_kv_post_k3218_r1/resident_kv/typed_math.tsv": "b6798340dcd3ec7ba34e6b9c3512c51791a6ab36694b13718b954d0abfdccb43",
+    "runs/resident_kv_post_k3218_r1/resident_kv/head_lifetimes.tsv": "e126bf9bc63e0ac18baadbe32e44d3b9041c3d74af9f97e01b20d05b24b4c7e4",
+    "runs/parallel_pscale_post_k3218_r1/RESULT.json": "a7acb682e25180099bf5eba2ab86ee0035f9de3be2639456f554f5a308028bbf",
+    "runs/parallel_pscale_post_k3218_r1/transactions.tsv": "257a09cc078e324e19b79971cf6318e918298f9da132e61f2ecf6ccd76cf4eb0",
+    "runs/parallel_pscale_post_k3218_r1/typed_math.tsv": "cf0045103506f6a61ddc2af1e4fcf6c427c9cb589b1b90354bfd0deb8b67a483",
+    "runs/parallel_pscale_post_k3218_r1/head_lifetimes.tsv": "3cab39438be28f11b64acf5c91d232a5ffb42d354370fdafcd9ea17b2b9c4cf0",
+    "reports/resident_k_cut_budget_r1/RESULT.json": "2edc469a9b5a153a1f244b761ed10f6aece16fb97a7374fc50f83f1d83a6c3f9",
+    "reports/vision_partition_after_export_r1/RESULT.json": "58b71a92af93970e5faa18bd4ee07e45d63a96122b77512dc37921ea1fc7cefd",
+    "reports/whole_visual_reconciled_r1/RESULT.json": "3ce032221fa7c239c8314ced8971b69db50037534517725ce3b19535e4fe7676",
+    "mirror/project/CURRENT_STATUS.md": "7cbe5d9ec9bc9e2112c65a36dda91738a87ac67b8fb4356ffbbddb6e7196ba0a",
+    "reports/operand_banking_physical_review_r1/RESULT.json": "f43e9177d0c85d1b24d581e761430bd343f974d2a0fdf11279d07ebcc2f8db7c"
+  }
+}

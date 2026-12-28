@@ -1,0 +1,8 @@
+{
+  "target_gpu_execution": false,
+  "lint_mode": "AArch64 -fsyntax-only against local ggml snapshot plus CUDA and MMQ declarations",
+  "target_link_test": false,
+  "parent_source_sha256": "47feb0817d1d3297ef0f1ac361f9893525e333130fe7ca0ddcc2474157d1d8a8",
+  "source_sha256": "5f9e8bf4fe2b1bb2a43dcd46d401d5dac5e33aaac41a12c4efe919ff79cf7839",
+  "exit_code": 0
+}

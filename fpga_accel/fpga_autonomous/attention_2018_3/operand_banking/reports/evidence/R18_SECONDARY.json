@@ -1,0 +1,7 @@
+{
+  "status": "R18_STATIC_SECONDARY_CHECK_SKIPPED",
+  "reason": "NO_FULLY_ROUTED_CLOSED_CHECKPOINT",
+  "measured": null,
+  "policy_sha256": "5ab0e4a9c7866ae641af1d6809cf9639b80b6ca6d206094211491e5b87dbc696",
+  "main_evidence_sha256": "044169884cb7b50365a566bc9f8253214f2d13d2b1cfc3baeacd89836bc1bb23"
+}

@@ -1,0 +1,73 @@
+{
+  "status": "PV_48_BANK_ROTATED_STRIP_ARITHMETIC_REPLAY_PASS",
+  "exact_actual_native_pair_words": 190080,
+  "exact_true_signed_dots": 247808,
+  "groups": 396,
+  "complete_owner_frames": 144,
+  "original_PV_strips": 792,
+  "packed_PV_strips": 540,
+  "two_group_strips": 252,
+  "region_group_by_shape": {
+    "96": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        2
+      ],
+      [
+        2,
+        2,
+        2
+      ]
+    ],
+    "64": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        null
+      ]
+    ]
+  },
+  "assumed_issue_cycles_per_strip": 8,
+  "schedule_issue_only_cycles": {
+    "original_PV": 6336,
+    "packed_PV": 4320,
+    "unchanged_QK_plus_packed_PV": 8928
+  },
+  "actual_R18_head_cycles": 110210,
+  "scope": "CPU replay; 16-bank region selects at most one P group per strip. Retains original group order and pair payload including row and column scales. W addresses are count-checked. No RTL scheduler, tagged writeback/reassembly, cost, Fmax, stalls or complete latency measured.",
+  "required": [
+    "Resident V with rotated banking frozen by physical group and object",
+    "Two simultaneous P headers and banked ordered writeback to old backend",
+    "Full frame/V generation per group, cancel without leaked partial strip",
+    "P-cache credit, output ring bandwidth, note 60 pair words per emitted packet",
+    "Two-group resource and routed-time proof under stalls and tails"
+  ],
+  "source_sha256": {
+    "tools\\audit_pv_column_packing_r2.py": "0e89d5f3f32ff98f0bc43ebd40b9dffb18364d5c97fdf5081ec1353c6deb17e4",
+    "runs\\operand_beats_queued_head35218_r1\\RESULT.json": "c1ee163a24d5aba8f3d9d29e79a620d141c833ca4c96472e815d8f46bc796267",
+    "runs\\operand_beats_queued_head35218_r1\\transactions.tsv": "26916830652f3a2fffc1f979c628beb7068643b32039afda80c16a80b8464cf8",
+    "runs\\operand_beats_queued_head35218_r1\\typed_math.tsv": "eb212fc767bbda6669a80683abc751ff0ed3f5c9d9b8ec4157efd96832b40e81",
+    "runs\\operand_beats_queued_head35218_r1\\head_lifetimes.tsv": "a6adb47faba2ece7a244cb2a30fa858a284662b7786b7d7336cbaa9a243fb5a8"
+  }
+}

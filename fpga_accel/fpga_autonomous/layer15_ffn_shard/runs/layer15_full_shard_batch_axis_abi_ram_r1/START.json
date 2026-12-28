@@ -1,0 +1,18 @@
+{
+  "pins_sha256": {
+    "down_gold.hex": "e3be748c12e5a2a6521585b03bc80f4d9837d3e677b5b720f1bae0376a22d4b0",
+    "glbl.v": "c48753ff3481f46872a09160eee14b5596b37444c1bf2b84bf2acd922e7c982d",
+    "input_g32.hex": "3c5450df69901c35029aa92387f98171a1686156aa7d45514759f633f8f24a8b",
+    "shard_axis_adapter.sv": "413f2759cd40944fe1b7c5780e02dda612b180b116052ac2aac7293e58da7f03",
+    "shard_dma_batch_axis.sv": "95f477ad8af1a60781f9980c7b96d219c0eb6ab2a7eac4c12ab0be3e90d4b5cf",
+    "tb_axis_fixture_core.sv": "3edb929cd4659d8267e695bdd350735cf8d9eca5664b0cdb305b1607bd99d3af",
+    "tb_shard_dma_batch_axis.sv": "af69fb13649f7bcc9024121bb7a5702bc2504476df7cd194c0ce8ad814f036c0",
+    "unit.prj": "4eb026b14734b52115fc5e8c463ca6d1735adae36e7d721c6ac07c4ef7087eb7",
+    "weights.hex": "d504cc164dca92a0fe1023f2f2cfee824d3a218fbf657b63ff228665a6b605b6"
+  },
+  "source_run": "$ARCHIVE/runs\\layer15_full_shard_l64_r1",
+  "fixture_replaces_compute": true,
+  "cold_load_serializer_bypassed": false,
+  "registered_banks": true,
+  "scope": "actual 32-bit stream RTL, all 2,088,960 weight bytes, two real rows, five malformed or failed frames"
+}

@@ -1,0 +1,1292 @@
+{
+  "status": "OPERAND_BEATS_CONNECTED_FROZEN_RTL_PASS",
+  "variant": "region",
+  "source_revision": 19,
+  "case": "head352",
+  "phases": [
+    {
+      "returncode": 0,
+      "elapsed_s": 46.093,
+      "minimum": {
+        "available_physical": 4927496192,
+        "available_commit": 33942315008,
+        "memory_load_pct": 59
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    },
+    {
+      "returncode": 0,
+      "elapsed_s": 1226.75,
+      "minimum": {
+        "available_physical": 5902524416,
+        "available_commit": 35181993984,
+        "memory_load_pct": 59
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    }
+  ],
+  "exact_R15_trace_including_cycles": {
+    "transactions.tsv": false,
+    "typed_math.tsv": false,
+    "head_lifetimes.tsv": false
+  },
+  "check": {
+    "transactions.tsv": {
+      "complete_per_channel_payloads_and_order_equal": true,
+      "cycle_equality_required": false,
+      "cross_channel_interleaving_equality_claimed": false,
+      "actual_rows_by_kind": {
+        "VB": 36,
+        "VO": 36,
+        "VA": 36,
+        "QH": 36,
+        "QI": 26048,
+        "QL": 36,
+        "QB": 36,
+        "F": 144,
+        "Q": 288,
+        "W": 1152,
+        "P": 3872,
+        "C": 396,
+        "S": 144,
+        "J": 25344,
+        "X": 576,
+        "T": 5632,
+        "M": 5632,
+        "K": 144,
+        "O": 5632,
+        "D": 36,
+        "VE": 36,
+        "HEAD352_V_REUSE_COVERAGE": 1
+      },
+      "reference_rows_by_kind": {
+        "VB": 36,
+        "VO": 36,
+        "VA": 36,
+        "QH": 36,
+        "QI": 26048,
+        "QL": 36,
+        "QB": 36,
+        "F": 144,
+        "Q": 288,
+        "W": 1152,
+        "P": 3872,
+        "C": 396,
+        "S": 144,
+        "J": 25344,
+        "X": 576,
+        "T": 5632,
+        "M": 5632,
+        "K": 144,
+        "O": 5632,
+        "D": 36,
+        "VE": 36,
+        "HEAD352_V_REUSE_COVERAGE": 1
+      }
+    },
+    "typed_math.tsv": {
+      "complete_per_channel_payloads_and_order_equal": true,
+      "cycle_equality_required": false,
+      "cross_channel_interleaving_equality_claimed": false,
+      "actual_rows_by_kind": {
+        "B": 288,
+        "C": 288,
+        "P": 5472,
+        "W": 2304,
+        "S": 1152,
+        "D": 288,
+        "E": 288,
+        "L": 396,
+        "V": 25344,
+        "T": 5632
+      },
+      "reference_rows_by_kind": {
+        "B": 288,
+        "C": 288,
+        "P": 5472,
+        "W": 2304,
+        "S": 1152,
+        "D": 288,
+        "E": 288,
+        "L": 396,
+        "V": 25344,
+        "T": 5632
+      }
+    },
+    "head_lifetimes.tsv": {
+      "complete_per_channel_payloads_and_order_equal": true,
+      "cycle_equality_required": false,
+      "cross_channel_interleaving_equality_claimed": false,
+      "actual_rows_by_kind": {
+        "H": 36,
+        "VH": 1,
+        "VD": 704,
+        "A": 36,
+        "B": 36,
+        "D": 36,
+        "R": 36,
+        "VR": 1
+      },
+      "reference_rows_by_kind": {
+        "H": 36,
+        "VH": 1,
+        "VD": 704,
+        "A": 36,
+        "B": 36,
+        "D": 36,
+        "R": 36,
+        "VR": 1
+      }
+    }
+  },
+  "actual_head": {
+    "scope": "One actually connected unpaused synthetic/repeated K352 head; not a model timing",
+    "boundary": "actual V-load VH handshake to matching full-identity V-retire VR handshake; half-open cycles",
+    "begin_cycle": 32,
+    "end_cycle": 109054,
+    "complete_cycles": 109022,
+    "partition_cycles": {
+      "QK_load_and_prescan": 26120,
+      "connected_root": 81512,
+      "other_actual_elapsed": 1390
+    },
+    "actual_nonoverlapping_intervals": [
+      {
+        "query": 0,
+        "phase": "QK_load_and_prescan",
+        "start": 740,
+        "end": 1466,
+        "cycles": 726
+      },
+      {
+        "query": 0,
+        "phase": "connected_root",
+        "start": 1468,
+        "end": 3744,
+        "cycles": 2276
+      },
+      {
+        "query": 1,
+        "phase": "QK_load_and_prescan",
+        "start": 3761,
+        "end": 4487,
+        "cycles": 726
+      },
+      {
+        "query": 1,
+        "phase": "connected_root",
+        "start": 4489,
+        "end": 6765,
+        "cycles": 2276
+      },
+      {
+        "query": 2,
+        "phase": "QK_load_and_prescan",
+        "start": 6782,
+        "end": 7508,
+        "cycles": 726
+      },
+      {
+        "query": 2,
+        "phase": "connected_root",
+        "start": 7510,
+        "end": 9786,
+        "cycles": 2276
+      },
+      {
+        "query": 3,
+        "phase": "QK_load_and_prescan",
+        "start": 9803,
+        "end": 10529,
+        "cycles": 726
+      },
+      {
+        "query": 3,
+        "phase": "connected_root",
+        "start": 10531,
+        "end": 12807,
+        "cycles": 2276
+      },
+      {
+        "query": 4,
+        "phase": "QK_load_and_prescan",
+        "start": 12824,
+        "end": 13550,
+        "cycles": 726
+      },
+      {
+        "query": 4,
+        "phase": "connected_root",
+        "start": 13552,
+        "end": 15828,
+        "cycles": 2276
+      },
+      {
+        "query": 5,
+        "phase": "QK_load_and_prescan",
+        "start": 15845,
+        "end": 16571,
+        "cycles": 726
+      },
+      {
+        "query": 5,
+        "phase": "connected_root",
+        "start": 16573,
+        "end": 18849,
+        "cycles": 2276
+      },
+      {
+        "query": 6,
+        "phase": "QK_load_and_prescan",
+        "start": 18866,
+        "end": 19592,
+        "cycles": 726
+      },
+      {
+        "query": 6,
+        "phase": "connected_root",
+        "start": 19594,
+        "end": 21870,
+        "cycles": 2276
+      },
+      {
+        "query": 7,
+        "phase": "QK_load_and_prescan",
+        "start": 21887,
+        "end": 22613,
+        "cycles": 726
+      },
+      {
+        "query": 7,
+        "phase": "connected_root",
+        "start": 22615,
+        "end": 24891,
+        "cycles": 2276
+      },
+      {
+        "query": 8,
+        "phase": "QK_load_and_prescan",
+        "start": 24908,
+        "end": 25634,
+        "cycles": 726
+      },
+      {
+        "query": 8,
+        "phase": "connected_root",
+        "start": 25636,
+        "end": 27912,
+        "cycles": 2276
+      },
+      {
+        "query": 9,
+        "phase": "QK_load_and_prescan",
+        "start": 27929,
+        "end": 28655,
+        "cycles": 726
+      },
+      {
+        "query": 9,
+        "phase": "connected_root",
+        "start": 28657,
+        "end": 30933,
+        "cycles": 2276
+      },
+      {
+        "query": 10,
+        "phase": "QK_load_and_prescan",
+        "start": 30950,
+        "end": 31676,
+        "cycles": 726
+      },
+      {
+        "query": 10,
+        "phase": "connected_root",
+        "start": 31678,
+        "end": 33954,
+        "cycles": 2276
+      },
+      {
+        "query": 11,
+        "phase": "QK_load_and_prescan",
+        "start": 33971,
+        "end": 34697,
+        "cycles": 726
+      },
+      {
+        "query": 11,
+        "phase": "connected_root",
+        "start": 34699,
+        "end": 36975,
+        "cycles": 2276
+      },
+      {
+        "query": 12,
+        "phase": "QK_load_and_prescan",
+        "start": 36992,
+        "end": 37718,
+        "cycles": 726
+      },
+      {
+        "query": 12,
+        "phase": "connected_root",
+        "start": 37720,
+        "end": 39996,
+        "cycles": 2276
+      },
+      {
+        "query": 13,
+        "phase": "QK_load_and_prescan",
+        "start": 40013,
+        "end": 40739,
+        "cycles": 726
+      },
+      {
+        "query": 13,
+        "phase": "connected_root",
+        "start": 40741,
+        "end": 43017,
+        "cycles": 2276
+      },
+      {
+        "query": 14,
+        "phase": "QK_load_and_prescan",
+        "start": 43034,
+        "end": 43760,
+        "cycles": 726
+      },
+      {
+        "query": 14,
+        "phase": "connected_root",
+        "start": 43762,
+        "end": 46038,
+        "cycles": 2276
+      },
+      {
+        "query": 15,
+        "phase": "QK_load_and_prescan",
+        "start": 46055,
+        "end": 46781,
+        "cycles": 726
+      },
+      {
+        "query": 15,
+        "phase": "connected_root",
+        "start": 46783,
+        "end": 49059,
+        "cycles": 2276
+      },
+      {
+        "query": 16,
+        "phase": "QK_load_and_prescan",
+        "start": 49076,
+        "end": 49802,
+        "cycles": 726
+      },
+      {
+        "query": 16,
+        "phase": "connected_root",
+        "start": 49804,
+        "end": 52080,
+        "cycles": 2276
+      },
+      {
+        "query": 17,
+        "phase": "QK_load_and_prescan",
+        "start": 52097,
+        "end": 52823,
+        "cycles": 726
+      },
+      {
+        "query": 17,
+        "phase": "connected_root",
+        "start": 52825,
+        "end": 55101,
+        "cycles": 2276
+      },
+      {
+        "query": 18,
+        "phase": "QK_load_and_prescan",
+        "start": 55118,
+        "end": 55844,
+        "cycles": 726
+      },
+      {
+        "query": 18,
+        "phase": "connected_root",
+        "start": 55846,
+        "end": 58122,
+        "cycles": 2276
+      },
+      {
+        "query": 19,
+        "phase": "QK_load_and_prescan",
+        "start": 58139,
+        "end": 58865,
+        "cycles": 726
+      },
+      {
+        "query": 19,
+        "phase": "connected_root",
+        "start": 58867,
+        "end": 61143,
+        "cycles": 2276
+      },
+      {
+        "query": 20,
+        "phase": "QK_load_and_prescan",
+        "start": 61160,
+        "end": 61886,
+        "cycles": 726
+      },
+      {
+        "query": 20,
+        "phase": "connected_root",
+        "start": 61888,
+        "end": 64164,
+        "cycles": 2276
+      },
+      {
+        "query": 21,
+        "phase": "QK_load_and_prescan",
+        "start": 64181,
+        "end": 64907,
+        "cycles": 726
+      },
+      {
+        "query": 21,
+        "phase": "connected_root",
+        "start": 64909,
+        "end": 67185,
+        "cycles": 2276
+      },
+      {
+        "query": 22,
+        "phase": "QK_load_and_prescan",
+        "start": 67202,
+        "end": 67928,
+        "cycles": 726
+      },
+      {
+        "query": 22,
+        "phase": "connected_root",
+        "start": 67930,
+        "end": 70206,
+        "cycles": 2276
+      },
+      {
+        "query": 23,
+        "phase": "QK_load_and_prescan",
+        "start": 70223,
+        "end": 70949,
+        "cycles": 726
+      },
+      {
+        "query": 23,
+        "phase": "connected_root",
+        "start": 70951,
+        "end": 73227,
+        "cycles": 2276
+      },
+      {
+        "query": 24,
+        "phase": "QK_load_and_prescan",
+        "start": 73244,
+        "end": 73970,
+        "cycles": 726
+      },
+      {
+        "query": 24,
+        "phase": "connected_root",
+        "start": 73972,
+        "end": 76248,
+        "cycles": 2276
+      },
+      {
+        "query": 25,
+        "phase": "QK_load_and_prescan",
+        "start": 76265,
+        "end": 76991,
+        "cycles": 726
+      },
+      {
+        "query": 25,
+        "phase": "connected_root",
+        "start": 76993,
+        "end": 79269,
+        "cycles": 2276
+      },
+      {
+        "query": 26,
+        "phase": "QK_load_and_prescan",
+        "start": 79286,
+        "end": 80012,
+        "cycles": 726
+      },
+      {
+        "query": 26,
+        "phase": "connected_root",
+        "start": 80014,
+        "end": 82290,
+        "cycles": 2276
+      },
+      {
+        "query": 27,
+        "phase": "QK_load_and_prescan",
+        "start": 82307,
+        "end": 83033,
+        "cycles": 726
+      },
+      {
+        "query": 27,
+        "phase": "connected_root",
+        "start": 83035,
+        "end": 85311,
+        "cycles": 2276
+      },
+      {
+        "query": 28,
+        "phase": "QK_load_and_prescan",
+        "start": 85328,
+        "end": 86054,
+        "cycles": 726
+      },
+      {
+        "query": 28,
+        "phase": "connected_root",
+        "start": 86056,
+        "end": 88332,
+        "cycles": 2276
+      },
+      {
+        "query": 29,
+        "phase": "QK_load_and_prescan",
+        "start": 88349,
+        "end": 89075,
+        "cycles": 726
+      },
+      {
+        "query": 29,
+        "phase": "connected_root",
+        "start": 89077,
+        "end": 91353,
+        "cycles": 2276
+      },
+      {
+        "query": 30,
+        "phase": "QK_load_and_prescan",
+        "start": 91370,
+        "end": 92096,
+        "cycles": 726
+      },
+      {
+        "query": 30,
+        "phase": "connected_root",
+        "start": 92098,
+        "end": 94374,
+        "cycles": 2276
+      },
+      {
+        "query": 31,
+        "phase": "QK_load_and_prescan",
+        "start": 94391,
+        "end": 95117,
+        "cycles": 726
+      },
+      {
+        "query": 31,
+        "phase": "connected_root",
+        "start": 95119,
+        "end": 97395,
+        "cycles": 2276
+      },
+      {
+        "query": 32,
+        "phase": "QK_load_and_prescan",
+        "start": 97412,
+        "end": 98138,
+        "cycles": 726
+      },
+      {
+        "query": 32,
+        "phase": "connected_root",
+        "start": 98140,
+        "end": 100416,
+        "cycles": 2276
+      },
+      {
+        "query": 33,
+        "phase": "QK_load_and_prescan",
+        "start": 100433,
+        "end": 101159,
+        "cycles": 726
+      },
+      {
+        "query": 33,
+        "phase": "connected_root",
+        "start": 101161,
+        "end": 103437,
+        "cycles": 2276
+      },
+      {
+        "query": 34,
+        "phase": "QK_load_and_prescan",
+        "start": 103454,
+        "end": 104180,
+        "cycles": 726
+      },
+      {
+        "query": 34,
+        "phase": "connected_root",
+        "start": 104182,
+        "end": 106458,
+        "cycles": 2276
+      },
+      {
+        "query": 35,
+        "phase": "QK_load_and_prescan",
+        "start": 106475,
+        "end": 107185,
+        "cycles": 710
+      },
+      {
+        "query": 35,
+        "phase": "connected_root",
+        "start": 107187,
+        "end": 109039,
+        "cycles": 1852
+      }
+    ],
+    "queries": [
+      {
+        "query": 0,
+        "root": "02ff441a907fff3880000000020000000000b000b0560e6",
+        "tag": 65520,
+        "rows": 10,
+        "fixture": 429,
+        "events": {
+          "VB": 31,
+          "QH": 740,
+          "QL": 1466,
+          "QB": 1468,
+          "D": 3744,
+          "VE": 3757
+        },
+        "root_cycles": 2276,
+        "QK_load_prescan_cycles": 726
+      },
+      {
+        "query": 1,
+        "root": "02ff441a907fff3880000200020005000000b000b0560e6",
+        "tag": 65521,
+        "rows": 10,
+        "fixture": 429,
+        "events": {
+          "VB": 3758,
+          "QH": 3761,
+          "QL": 4487,
+          "QB": 4489,
+          "D": 6765,
+          "VE": 6778
+        },
+        "root_cycles": 2276,
+        "QK_load_prescan_cycles": 726
+      },
+      {
+        "query": 2,
+        "root": "02ff441a907fff388000040002000a000000b000b0560e6",
+        "tag": 65522,
+        "rows": 10,
+        "fixture": 429,
+        "events": {
+          "VB": 6779,
+          "QH": 6782,
+          "QL": 7508,
+          "QB": 7510,
+          "D": 9786,
+          "VE": 9799
+        },
+        "root_cycles": 2276,
+        "QK_load_prescan_cycles": 726
+      },
+      {
+        "query": 3,
+        "root": "02ff441a907fff388000060002000f000000b000b0560e6",
+        "tag": 65523,
+        "rows": 10,
+        "fixture": 429,
+        "events": {
+          "VB": 9800,
+          "QH": 9803,
+          "QL": 10529,
+          "QB": 10531,
+          "D": 12807,
+          "VE": 12820
+        },
+        "root_cycles": 2276,
+        "QK_load_prescan_cycles": 726
+      },
+      {
+        "query": 4,
+        "root": "02ff441a907fff3880000800020014000000b000b0560e6",
+        "tag": 65524,
+        "rows": 10,
+        "fixture": 429,
+        "events": {
+          "VB": 12821,
+          "QH": 12824,
+          "QL": 13550,
+          "QB": 13552,
+          "D": 15828,
+          "VE": 15841
+        },
+        "root_cycles": 2276,
+        "QK_load_prescan_cycles": 726
+      },
+      {
+        "query": 5,
+        "root": "02ff441a907fff3880000a00020019000000b000b0560e6",
+        "tag": 65525,
+        "rows": 10,
+        "fixture": 429,
+        "events": {
+          "VB": 15842,
+          "QH": 15845,
+          "QL": 16571,
+          "QB": 16573,
+          "D": 18849,
+          "VE": 18862
+        },
+        "root_cycles": 2276,
+        "QK_load_prescan_cycles": 726
+      },
+      {
+        "query": 6,
+        "root": "02ff441a907fff3880000c0002001e000000b000b0560e6",
+        "tag": 65526,
+        "rows": 10,
+        "fixture": 429,
+        "events": {
+          "VB": 18863,
+          "QH": 18866,
+          "QL": 19592,
+          "QB": 19594,
+          "D": 21870,
+          "VE": 21883
+        },
+        "root_cycles": 2276,
+        "QK_load_prescan_cycles": 726
+      },
+      {
+        "query": 7,
+        "root": "02ff441a907fff3880000e00020023000000b000b0560e6",
+        "tag": 65527,
+        "rows": 10,
+        "fixture": 429,
+        "events": {
+          "VB": 21884,
+          "QH": 21887,
+          "QL": 22613,
+          "QB": 22615,
+          "D": 24891,
+          "VE": 24904
+        },
+        "root_cycles": 2276,
+        "QK_load_prescan_cycles": 726
+      },
+      {
+        "query": 8,
+        "root": "02ff441a907fff3880001000020028000000b000b0560e6",
+        "tag": 65528,
+        "rows": 10,
+        "fixture": 429,
+        "events": {
+          "VB": 24905,
+          "QH": 24908,
+          "QL": 25634,
+          "QB": 25636,
+          "D": 27912,
+          "VE": 27925
+        },
+        "root_cycles": 2276,
+        "QK_load_prescan_cycles": 726
+      },
+      {
+        "query": 9,
+        "root": "02ff441a907fff388000120002002d000000b000b0560e6",
+        "tag": 65529,
+        "rows": 10,
+        "fixture": 429,
+        "events": {
+          "VB": 27926,
+          "QH": 27929,
+          "QL": 28655,
+          "QB": 28657,
+          "D": 30933,
+          "VE": 30946
+        },
+        "root_cycles": 2276,
+        "QK_load_prescan_cycles": 726
+      },
+      {
+        "query": 10,
+        "root": "02ff441a907fff3880001400020032000000b000b0560e6",
+        "tag": 65530,
+        "rows": 10,
+        "fixture": 429,
+        "events": {
+          "VB": 30947,
+          "QH": 30950,
+          "QL": 31676,
+          "QB": 31678,
+          "D": 33954,
+          "VE": 33967
+        },
+        "root_cycles": 2276,
+        "QK_load_prescan_cycles": 726
+      },
+      {
+        "query": 11,
+        "root": "02ff441a907fff3880001600020037000000b000b0560e6",
+        "tag": 65531,
+        "rows": 10,
+        "fixture": 429,
+        "events": {
+          "VB": 33968,
+          "QH": 33971,
+          "QL": 34697,
+          "QB": 34699,
+          "D": 36975,
+          "VE": 36988
+        },
+        "root_cycles": 2276,
+        "QK_load_prescan_cycles": 726
+      },
+      {
+        "query": 12,
+        "root": "02ff441a907fff388000180002003c000000b000b0560e6",
+        "tag": 65532,
+        "rows": 10,
+        "fixture": 429,
+        "events": {
+          "VB": 36989,
+          "QH": 36992,
+          "QL": 37718,
+          "QB": 37720,
+          "D": 39996,
+          "VE": 40009
+        },
+        "root_cycles": 2276,
+        "QK_load_prescan_cycles": 726
+      },
+      {
+        "query": 13,
+        "root": "02ff441a907fff3880001a00020041000000b000b0560e6",
+        "tag": 65533,
+        "rows": 10,
+        "fixture": 429,
+        "events": {
+          "VB": 40010,
+          "QH": 40013,
+          "QL": 40739,
+          "QB": 40741,
+          "D": 43017,
+          "VE": 43030
+        },
+        "root_cycles": 2276,
+        "QK_load_prescan_cycles": 726
+      },
+      {
+        "query": 14,
+        "root": "02ff441a907fff3880001c00020046000000b000b0560e6",
+        "tag": 65534,
+        "rows": 10,
+        "fixture": 429,
+        "events": {
+          "VB": 43031,
+          "QH": 43034,
+          "QL": 43760,
+          "QB": 43762,
+          "D": 46038,
+          "VE": 46051
+        },
+        "root_cycles": 2276,
+        "QK_load_prescan_cycles": 726
+      },
+      {
+        "query": 15,
+        "root": "02ff441a907fff3880001e0002004b000000b000b0560e6",
+        "tag": 65535,
+        "rows": 10,
+        "fixture": 429,
+        "events": {
+          "VB": 46052,
+          "QH": 46055,
+          "QL": 46781,
+          "QB": 46783,
+          "D": 49059,
+          "VE": 49072
+        },
+        "root_cycles": 2276,
+        "QK_load_prescan_cycles": 726
+      },
+      {
+        "query": 16,
+        "root": "02ff441a907fff3880002000020050000000b000b0560e6",
+        "tag": 0,
+        "rows": 10,
+        "fixture": 429,
+        "events": {
+          "VB": 49073,
+          "QH": 49076,
+          "QL": 49802,
+          "QB": 49804,
+          "D": 52080,
+          "VE": 52093
+        },
+        "root_cycles": 2276,
+        "QK_load_prescan_cycles": 726
+      },
+      {
+        "query": 17,
+        "root": "02ff441a907fff3880002200020055000000b000b0560e6",
+        "tag": 1,
+        "rows": 10,
+        "fixture": 429,
+        "events": {
+          "VB": 52094,
+          "QH": 52097,
+          "QL": 52823,
+          "QB": 52825,
+          "D": 55101,
+          "VE": 55114
+        },
+        "root_cycles": 2276,
+        "QK_load_prescan_cycles": 726
+      },
+      {
+        "query": 18,
+        "root": "02ff441a907fff388000240002005a000000b000b0560e6",
+        "tag": 2,
+        "rows": 10,
+        "fixture": 429,
+        "events": {
+          "VB": 55115,
+          "QH": 55118,
+          "QL": 55844,
+          "QB": 55846,
+          "D": 58122,
+          "VE": 58135
+        },
+        "root_cycles": 2276,
+        "QK_load_prescan_cycles": 726
+      },
+      {
+        "query": 19,
+        "root": "02ff441a907fff388000260002005f000000b000b0560e6",
+        "tag": 3,
+        "rows": 10,
+        "fixture": 429,
+        "events": {
+          "VB": 58136,
+          "QH": 58139,
+          "QL": 58865,
+          "QB": 58867,
+          "D": 61143,
+          "VE": 61156
+        },
+        "root_cycles": 2276,
+        "QK_load_prescan_cycles": 726
+      },
+      {
+        "query": 20,
+        "root": "02ff441a907fff3880002800020064000000b000b0560e6",
+        "tag": 4,
+        "rows": 10,
+        "fixture": 429,
+        "events": {
+          "VB": 61157,
+          "QH": 61160,
+          "QL": 61886,
+          "QB": 61888,
+          "D": 64164,
+          "VE": 64177
+        },
+        "root_cycles": 2276,
+        "QK_load_prescan_cycles": 726
+      },
+      {
+        "query": 21,
+        "root": "02ff441a907fff3880002a00020069000000b000b0560e6",
+        "tag": 5,
+        "rows": 10,
+        "fixture": 429,
+        "events": {
+          "VB": 64178,
+          "QH": 64181,
+          "QL": 64907,
+          "QB": 64909,
+          "D": 67185,
+          "VE": 67198
+        },
+        "root_cycles": 2276,
+        "QK_load_prescan_cycles": 726
+      },
+      {
+        "query": 22,
+        "root": "02ff441a907fff3880002c0002006e000000b000b0560e6",
+        "tag": 6,
+        "rows": 10,
+        "fixture": 429,
+        "events": {
+          "VB": 67199,
+          "QH": 67202,
+          "QL": 67928,
+          "QB": 67930,
+          "D": 70206,
+          "VE": 70219
+        },
+        "root_cycles": 2276,
+        "QK_load_prescan_cycles": 726
+      },
+      {
+        "query": 23,
+        "root": "02ff441a907fff3880002e00020073000000b000b0560e6",
+        "tag": 7,
+        "rows": 10,
+        "fixture": 429,
+        "events": {
+          "VB": 70220,
+          "QH": 70223,
+          "QL": 70949,
+          "QB": 70951,
+          "D": 73227,
+          "VE": 73240
+        },
+        "root_cycles": 2276,
+        "QK_load_prescan_cycles": 726
+      },
+      {
+        "query": 24,
+        "root": "02ff441a907fff3880003000020078000000b000b0560e6",
+        "tag": 8,
+        "rows": 10,
+        "fixture": 429,
+        "events": {
+          "VB": 73241,
+          "QH": 73244,
+          "QL": 73970,
+          "QB": 73972,
+          "D": 76248,
+          "VE": 76261
+        },
+        "root_cycles": 2276,
+        "QK_load_prescan_cycles": 726
+      },
+      {
+        "query": 25,
+        "root": "02ff441a907fff388000320002007d000000b000b0560e6",
+        "tag": 9,
+        "rows": 10,
+        "fixture": 429,
+        "events": {
+          "VB": 76262,
+          "QH": 76265,
+          "QL": 76991,
+          "QB": 76993,
+          "D": 79269,
+          "VE": 79282
+        },
+        "root_cycles": 2276,
+        "QK_load_prescan_cycles": 726
+      },
+      {
+        "query": 26,
+        "root": "02ff441a907fff3880003400020082000000b000b0560e6",
+        "tag": 10,
+        "rows": 10,
+        "fixture": 429,
+        "events": {
+          "VB": 79283,
+          "QH": 79286,
+          "QL": 80012,
+          "QB": 80014,
+          "D": 82290,
+          "VE": 82303
+        },
+        "root_cycles": 2276,
+        "QK_load_prescan_cycles": 726
+      },
+      {
+        "query": 27,
+        "root": "02ff441a907fff3880003600020087000000b000b0560e6",
+        "tag": 11,
+        "rows": 10,
+        "fixture": 429,
+        "events": {
+          "VB": 82304,
+          "QH": 82307,
+          "QL": 83033,
+          "QB": 83035,
+          "D": 85311,
+          "VE": 85324
+        },
+        "root_cycles": 2276,
+        "QK_load_prescan_cycles": 726
+      },
+      {
+        "query": 28,
+        "root": "02ff441a907fff388000380002008c000000b000b0560e6",
+        "tag": 12,
+        "rows": 10,
+        "fixture": 429,
+        "events": {
+          "VB": 85325,
+          "QH": 85328,
+          "QL": 86054,
+          "QB": 86056,
+          "D": 88332,
+          "VE": 88345
+        },
+        "root_cycles": 2276,
+        "QK_load_prescan_cycles": 726
+      },
+      {
+        "query": 29,
+        "root": "02ff441a907fff3880003a00020091000000b000b0560e6",
+        "tag": 13,
+        "rows": 10,
+        "fixture": 429,
+        "events": {
+          "VB": 88346,
+          "QH": 88349,
+          "QL": 89075,
+          "QB": 89077,
+          "D": 91353,
+          "VE": 91366
+        },
+        "root_cycles": 2276,
+        "QK_load_prescan_cycles": 726
+      },
+      {
+        "query": 30,
+        "root": "02ff441a907fff3880003c00020096000000b000b0560e6",
+        "tag": 14,
+        "rows": 10,
+        "fixture": 429,
+        "events": {
+          "VB": 91367,
+          "QH": 91370,
+          "QL": 92096,
+          "QB": 92098,
+          "D": 94374,
+          "VE": 94387
+        },
+        "root_cycles": 2276,
+        "QK_load_prescan_cycles": 726
+      },
+      {
+        "query": 31,
+        "root": "02ff441a907fff3880003e0002009b000000b000b0560e6",
+        "tag": 15,
+        "rows": 10,
+        "fixture": 429,
+        "events": {
+          "VB": 94388,
+          "QH": 94391,
+          "QL": 95117,
+          "QB": 95119,
+          "D": 97395,
+          "VE": 97408
+        },
+        "root_cycles": 2276,
+        "QK_load_prescan_cycles": 726
+      },
+      {
+        "query": 32,
+        "root": "02ff441a907fff38800040000200a0000000b000b0560e6",
+        "tag": 16,
+        "rows": 10,
+        "fixture": 429,
+        "events": {
+          "VB": 97409,
+          "QH": 97412,
+          "QL": 98138,
+          "QB": 98140,
+          "D": 100416,
+          "VE": 100429
+        },
+        "root_cycles": 2276,
+        "QK_load_prescan_cycles": 726
+      },
+      {
+        "query": 33,
+        "root": "02ff441a907fff38800042000200a5000000b000b0560e6",
+        "tag": 17,
+        "rows": 10,
+        "fixture": 429,
+        "events": {
+          "VB": 100430,
+          "QH": 100433,
+          "QL": 101159,
+          "QB": 101161,
+          "D": 103437,
+          "VE": 103450
+        },
+        "root_cycles": 2276,
+        "QK_load_prescan_cycles": 726
+      },
+      {
+        "query": 34,
+        "root": "02ff441a907fff38800044000200aa000000b000b0560e6",
+        "tag": 18,
+        "rows": 10,
+        "fixture": 429,
+        "events": {
+          "VB": 103451,
+          "QH": 103454,
+          "QL": 104180,
+          "QB": 104182,
+          "D": 106458,
+          "VE": 106471
+        },
+        "root_cycles": 2276,
+        "QK_load_prescan_cycles": 726
+      },
+      {
+        "query": 35,
+        "root": "02ff441a907fff38800046000200af000000b000b0160e6",
+        "tag": 19,
+        "rows": 2,
+        "fixture": 421,
+        "events": {
+          "VB": 106472,
+          "QH": 106475,
+          "QL": 107185,
+          "QB": 107187,
+          "D": 109039,
+          "VE": 109052
+        },
+        "root_cycles": 1852,
+        "QK_load_prescan_cycles": 710
+      }
+    ],
+    "final_packets": 5632,
+    "Q_words": 704,
+    "K_words": 25344,
+    "V_words": 704,
+    "physical_clock_measured": false,
+    "external_IO_DDR_QKV_scale_production_or_model_included": false
+  },
+  "trace_sha256": {
+    "transactions.tsv": "5fde03dc3306c7ae1cfb795df85e29112fd8629cb33387097fb2ba453774624b",
+    "typed_math.tsv": "1ff1792f85c52d0308fe583e3e48020d771252f65e307fa630b0beb1c8792228",
+    "head_lifetimes.tsv": "afd4b6643e8ccce0df9431de41a7c46781625d31cbb22de125ad03ea1d7c253e"
+  },
+  "start_sha256": "f8e6034c91f6ea8998ea7aa31e29bc45b92bbc0ab70bfa0320f2f3cc4afeaadf"
+}

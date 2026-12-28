@@ -1,0 +1,34 @@
+{
+  "status": "ZCU102_BUILD_NOT_QUALIFIED",
+  "phase": {
+    "returncode": 0,
+    "elapsed_s": 3653.703,
+    "minimum": {
+      "available_physical": 1335537664,
+      "available_commit": 30912118784,
+      "memory_load_pct": 55
+    },
+    "stop_reason": null,
+    "max_threads": 4,
+    "affinity_mask": "0xF",
+    "vivado_version": "2018.3"
+  },
+  "setup_ns": -0.504,
+  "hold_ns": 0.0,
+  "nets": {
+    "routable": 219831,
+    "routed": 219831,
+    "errors": 0
+  },
+  "resources": {
+    "LUT": 84155.0,
+    "logic_LUT": 81068.0,
+    "LUTRAM": 3087.0,
+    "FF": 139546.0,
+    "BRAM36eq": 577.0,
+    "DSP": 248.0
+  },
+  "mapped_checkpoint_sha256": "76c428aac60f09bb1f3d95f604498fde4283d2ec6871b9ec627a51f1c2d24db9",
+  "routed_checkpoint_sha256": "986763337e79949417d93e7564f9a8fd6c6a99b653687529fe73e7d36257aefb",
+  "bitstream_sha256": null
+}

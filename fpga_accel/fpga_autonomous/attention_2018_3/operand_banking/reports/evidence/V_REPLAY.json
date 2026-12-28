@@ -1,0 +1,38 @@
+{
+  "status": "OBSERVED_V_STAGING_AND_CONDITIONAL_RESIDENT_LAYOUT_VERIFIED",
+  "V_object_owner_tag_generation": [
+    "02ff441a907fff35d6ffff80020000000000b000b0560e6",
+    "65535",
+    "37292"
+  ],
+  "V_object_input_words": 704,
+  "exact_internal_V_word_value_matches": 25344,
+  "internal_V_groups": 396,
+  "words_per_group": 64,
+  "accepted_words_reused_per_index": 36,
+  "V_intergroup_staging_span_sum_inclusive": 25344,
+  "internal_words_avoided_if_loaded_once": 24640,
+  "external_V_words_avoided": 0,
+  "proposed_layout": {
+    "banks": 48,
+    "port_width_bits": 68,
+    "depth": 256,
+    "K_addresses_per_half": "0..7",
+    "V_absolute_group_addresses": "8..18",
+    "zero": "31",
+    "distinct_locations": 6272
+  },
+  "required_design": [
+    "Qualified full K/V object identities separate from per-query identity",
+    "Independent K scale aggregate associated with K generation and per-query Q scale prescan",
+    "Per-query active read and full generation check on every source transition",
+    "Release, retire, abort and partial-load barriers preserved",
+    "Part-specific mapping, full RTL and actual end-to-end connected cycle comparison"
+  ],
+  "full_implementation_or_model_speedup": null,
+  "source_sha256": {
+    "tools\\audit_resident_kv_trace_r1.py": "80ce5f2b38318538fa066adaaa439926af229cfd433e1165e66a8d1c221e4702",
+    "runs\\r15_column_fold_head352_2018_3_r1\\head_lifetimes.tsv": "af576686355cebc9cb4606906fe6ce2a0999ee38717f97696ea347dcfbdd999c",
+    "runs\\r15_column_fold_head352_2018_3_r1\\typed_math.tsv": "88f7f0e87d4009af8711ea8282a2d2ccaa2ea0e2af717c362b8aa915cda22d09"
+  }
+}

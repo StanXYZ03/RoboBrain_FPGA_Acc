@@ -1,0 +1,617 @@
+{
+  "status": "CONDITIONAL_K32_FRONTIER_RECONCILED",
+  "measured_static": {
+    "values": 24960,
+    "separate": 1014,
+    "parallel_shared": 1006,
+    "serialized": 1735,
+    "tile_starts": [
+      1137,
+      2005,
+      1672,
+      72,
+      47
+    ]
+  },
+  "selected": {
+    "clock_MHz": 200,
+    "useful_DDR_GB_s": 8,
+    "weight_words_per_cycle": 1,
+    "link_Mbps": 900,
+    "parallel": {
+      "required_window_ms": 66.3799288888889,
+      "layer_linear_ms": 39.07584,
+      "one_projection_matmul_ms": 4.26112,
+      "attention_ms": 15.46992
+    },
+    "serialized": {
+      "required_window_ms": 105.31880888888888,
+      "layer_linear_ms": 78.01344,
+      "one_projection_matmul_ms": 4.2624,
+      "attention_ms": 15.46992
+    },
+    "extra_ms": 38.93887999999998
+  },
+  "comparisons": [
+    {
+      "clock_MHz": 175,
+      "useful_DDR_GB_s": 6.4,
+      "weight_words_per_cycle": 1,
+      "link_Mbps": 900,
+      "parallel": {
+        "required_window_ms": 74.78091174603175,
+        "layer_linear_ms": 44.65810285714286,
+        "one_projection_matmul_ms": 4.869851428571429,
+        "attention_ms": 17.679908571428573
+      },
+      "serialized": {
+        "required_window_ms": 119.28248888888889,
+        "layer_linear_ms": 89.15821714285714,
+        "one_projection_matmul_ms": 4.871314285714286,
+        "attention_ms": 17.679908571428573
+      },
+      "extra_ms": 44.501577142857144
+    },
+    {
+      "clock_MHz": 175,
+      "useful_DDR_GB_s": 6.4,
+      "weight_words_per_cycle": 2,
+      "link_Mbps": 900,
+      "parallel": {
+        "required_window_ms": 74.4274946031746,
+        "layer_linear_ms": 44.646994285714285,
+        "one_projection_matmul_ms": 4.5275428571428575,
+        "attention_ms": 17.679908571428573
+      },
+      "serialized": {
+        "required_window_ms": 118.9356546031746,
+        "layer_linear_ms": 89.14710857142857,
+        "one_projection_matmul_ms": 4.535588571428572,
+        "attention_ms": 17.679908571428573
+      },
+      "extra_ms": 44.508160000000004
+    },
+    {
+      "clock_MHz": 175,
+      "useful_DDR_GB_s": 8,
+      "weight_words_per_cycle": 1,
+      "link_Mbps": 900,
+      "parallel": {
+        "required_window_ms": 74.78091174603175,
+        "layer_linear_ms": 44.65810285714286,
+        "one_projection_matmul_ms": 4.869851428571429,
+        "attention_ms": 17.679908571428573
+      },
+      "serialized": {
+        "required_window_ms": 119.28248888888889,
+        "layer_linear_ms": 89.15821714285714,
+        "one_projection_matmul_ms": 4.871314285714286,
+        "attention_ms": 17.679908571428573
+      },
+      "extra_ms": 44.501577142857144
+    },
+    {
+      "clock_MHz": 175,
+      "useful_DDR_GB_s": 8,
+      "weight_words_per_cycle": 2,
+      "link_Mbps": 900,
+      "parallel": {
+        "required_window_ms": 73.4982603174603,
+        "layer_linear_ms": 44.617782857142856,
+        "one_projection_matmul_ms": 3.62752,
+        "attention_ms": 17.679908571428573
+      },
+      "serialized": {
+        "required_window_ms": 118.02360888888889,
+        "layer_linear_ms": 89.11789714285715,
+        "one_projection_matmul_ms": 3.652754285714286,
+        "attention_ms": 17.679908571428573
+      },
+      "extra_ms": 44.52534857142858
+    },
+    {
+      "clock_MHz": 175,
+      "useful_DDR_GB_s": 10,
+      "weight_words_per_cycle": 1,
+      "link_Mbps": 900,
+      "parallel": {
+        "required_window_ms": 74.78091174603175,
+        "layer_linear_ms": 44.65810285714286,
+        "one_projection_matmul_ms": 4.869851428571429,
+        "attention_ms": 17.679908571428573
+      },
+      "serialized": {
+        "required_window_ms": 119.28248888888889,
+        "layer_linear_ms": 89.15821714285714,
+        "one_projection_matmul_ms": 4.871314285714286,
+        "attention_ms": 17.679908571428573
+      },
+      "extra_ms": 44.501577142857144
+    },
+    {
+      "clock_MHz": 175,
+      "useful_DDR_GB_s": 10,
+      "weight_words_per_cycle": 2,
+      "link_Mbps": 900,
+      "parallel": {
+        "required_window_ms": 72.75215746031746,
+        "layer_linear_ms": 44.59433142857143,
+        "one_projection_matmul_ms": 2.9048685714285716,
+        "attention_ms": 17.679908571428573
+      },
+      "serialized": {
+        "required_window_ms": 117.62682031746033,
+        "layer_linear_ms": 89.09444571428571,
+        "one_projection_matmul_ms": 3.279417142857143,
+        "attention_ms": 17.679908571428573
+      },
+      "extra_ms": 44.874662857142866
+    },
+    {
+      "clock_MHz": 175,
+      "useful_DDR_GB_s": 12,
+      "weight_words_per_cycle": 1,
+      "link_Mbps": 900,
+      "parallel": {
+        "required_window_ms": 74.78091174603175,
+        "layer_linear_ms": 44.65810285714286,
+        "one_projection_matmul_ms": 4.869851428571429,
+        "attention_ms": 17.679908571428573
+      },
+      "serialized": {
+        "required_window_ms": 119.28248888888889,
+        "layer_linear_ms": 89.15821714285714,
+        "one_projection_matmul_ms": 4.871314285714286,
+        "attention_ms": 17.679908571428573
+      },
+      "extra_ms": 44.501577142857144
+    },
+    {
+      "clock_MHz": 175,
+      "useful_DDR_GB_s": 12,
+      "weight_words_per_cycle": 2,
+      "link_Mbps": 900,
+      "parallel": {
+        "required_window_ms": 72.26772317460316,
+        "layer_linear_ms": 44.57910857142857,
+        "one_projection_matmul_ms": 2.435657142857143,
+        "attention_ms": 17.679908571428573
+      },
+      "serialized": {
+        "required_window_ms": 117.6111746031746,
+        "layer_linear_ms": 89.07922285714285,
+        "one_projection_matmul_ms": 3.2789942857142855,
+        "attention_ms": 17.679908571428573
+      },
+      "extra_ms": 45.34345142857144
+    },
+    {
+      "clock_MHz": 175,
+      "useful_DDR_GB_s": 16,
+      "weight_words_per_cycle": 1,
+      "link_Mbps": 900,
+      "parallel": {
+        "required_window_ms": 74.78091174603175,
+        "layer_linear_ms": 44.65810285714286,
+        "one_projection_matmul_ms": 4.869851428571429,
+        "attention_ms": 17.679908571428573
+      },
+      "serialized": {
+        "required_window_ms": 119.28248888888889,
+        "layer_linear_ms": 89.15821714285714,
+        "one_projection_matmul_ms": 4.871314285714286,
+        "attention_ms": 17.679908571428573
+      },
+      "extra_ms": 44.501577142857144
+    },
+    {
+      "clock_MHz": 175,
+      "useful_DDR_GB_s": 16,
+      "weight_words_per_cycle": 2,
+      "link_Mbps": 900,
+      "parallel": {
+        "required_window_ms": 72.26772317460316,
+        "layer_linear_ms": 44.57910857142857,
+        "one_projection_matmul_ms": 2.435657142857143,
+        "attention_ms": 17.679908571428573
+      },
+      "serialized": {
+        "required_window_ms": 117.6111746031746,
+        "layer_linear_ms": 89.07922285714285,
+        "one_projection_matmul_ms": 3.2789942857142855,
+        "attention_ms": 17.679908571428573
+      },
+      "extra_ms": 45.34345142857144
+    },
+    {
+      "clock_MHz": 200,
+      "useful_DDR_GB_s": 6.4,
+      "weight_words_per_cycle": 1,
+      "link_Mbps": 900,
+      "parallel": {
+        "required_window_ms": 66.65480888888888,
+        "layer_linear_ms": 39.08448,
+        "one_projection_matmul_ms": 4.52736,
+        "attention_ms": 15.46992
+      },
+      "serialized": {
+        "required_window_ms": 105.59368888888888,
+        "layer_linear_ms": 78.02207999999999,
+        "one_projection_matmul_ms": 4.52864,
+        "attention_ms": 15.46992
+      },
+      "extra_ms": 38.93888
+    },
+    {
+      "clock_MHz": 200,
+      "useful_DDR_GB_s": 6.4,
+      "weight_words_per_cycle": 2,
+      "link_Mbps": 900,
+      "parallel": {
+        "required_window_ms": 66.65480888888888,
+        "layer_linear_ms": 39.08448,
+        "one_projection_matmul_ms": 4.52736,
+        "attention_ms": 15.46992
+      },
+      "serialized": {
+        "required_window_ms": 105.59368888888888,
+        "layer_linear_ms": 78.02207999999999,
+        "one_projection_matmul_ms": 4.52864,
+        "attention_ms": 15.46992
+      },
+      "extra_ms": 38.93888
+    },
+    {
+      "clock_MHz": 200,
+      "useful_DDR_GB_s": 8,
+      "weight_words_per_cycle": 1,
+      "link_Mbps": 900,
+      "parallel": {
+        "required_window_ms": 66.3799288888889,
+        "layer_linear_ms": 39.07584,
+        "one_projection_matmul_ms": 4.26112,
+        "attention_ms": 15.46992
+      },
+      "serialized": {
+        "required_window_ms": 105.31880888888888,
+        "layer_linear_ms": 78.01344,
+        "one_projection_matmul_ms": 4.2624,
+        "attention_ms": 15.46992
+      },
+      "extra_ms": 38.93887999999998
+    },
+    {
+      "clock_MHz": 200,
+      "useful_DDR_GB_s": 8,
+      "weight_words_per_cycle": 2,
+      "link_Mbps": 900,
+      "parallel": {
+        "required_window_ms": 65.72708888888889,
+        "layer_linear_ms": 39.05532,
+        "one_projection_matmul_ms": 3.6288,
+        "attention_ms": 15.46992
+      },
+      "serialized": {
+        "required_window_ms": 104.67812888888889,
+        "layer_linear_ms": 77.99292,
+        "one_projection_matmul_ms": 3.64224,
+        "attention_ms": 15.46992
+      },
+      "extra_ms": 38.951040000000006
+    },
+    {
+      "clock_MHz": 200,
+      "useful_DDR_GB_s": 10,
+      "weight_words_per_cycle": 1,
+      "link_Mbps": 900,
+      "parallel": {
+        "required_window_ms": 66.3799288888889,
+        "layer_linear_ms": 39.07584,
+        "one_projection_matmul_ms": 4.26112,
+        "attention_ms": 15.46992
+      },
+      "serialized": {
+        "required_window_ms": 105.31880888888888,
+        "layer_linear_ms": 78.01344,
+        "one_projection_matmul_ms": 4.2624,
+        "attention_ms": 15.46992
+      },
+      "extra_ms": 38.93887999999998
+    },
+    {
+      "clock_MHz": 200,
+      "useful_DDR_GB_s": 10,
+      "weight_words_per_cycle": 2,
+      "link_Mbps": 900,
+      "parallel": {
+        "required_window_ms": 64.98272888888889,
+        "layer_linear_ms": 39.03192,
+        "one_projection_matmul_ms": 2.90784,
+        "attention_ms": 15.46992
+      },
+      "serialized": {
+        "required_window_ms": 103.94752888888888,
+        "layer_linear_ms": 77.96952,
+        "one_projection_matmul_ms": 2.93504,
+        "attention_ms": 15.46992
+      },
+      "extra_ms": 38.9648
+    },
+    {
+      "clock_MHz": 200,
+      "useful_DDR_GB_s": 12,
+      "weight_words_per_cycle": 1,
+      "link_Mbps": 900,
+      "parallel": {
+        "required_window_ms": 66.3799288888889,
+        "layer_linear_ms": 39.07584,
+        "one_projection_matmul_ms": 4.26112,
+        "attention_ms": 15.46992
+      },
+      "serialized": {
+        "required_window_ms": 105.31880888888888,
+        "layer_linear_ms": 78.01344,
+        "one_projection_matmul_ms": 4.2624,
+        "attention_ms": 15.46992
+      },
+      "extra_ms": 38.93887999999998
+    },
+    {
+      "clock_MHz": 200,
+      "useful_DDR_GB_s": 12,
+      "weight_words_per_cycle": 2,
+      "link_Mbps": 900,
+      "parallel": {
+        "required_window_ms": 64.47888888888889,
+        "layer_linear_ms": 39.01608,
+        "one_projection_matmul_ms": 2.41984,
+        "attention_ms": 15.46992
+      },
+      "serialized": {
+        "required_window_ms": 103.86602888888889,
+        "layer_linear_ms": 77.95367999999999,
+        "one_projection_matmul_ms": 2.86938,
+        "attention_ms": 15.46992
+      },
+      "extra_ms": 39.38714
+    },
+    {
+      "clock_MHz": 200,
+      "useful_DDR_GB_s": 16,
+      "weight_words_per_cycle": 1,
+      "link_Mbps": 900,
+      "parallel": {
+        "required_window_ms": 66.3799288888889,
+        "layer_linear_ms": 39.07584,
+        "one_projection_matmul_ms": 4.26112,
+        "attention_ms": 15.46992
+      },
+      "serialized": {
+        "required_window_ms": 105.31880888888888,
+        "layer_linear_ms": 78.01344,
+        "one_projection_matmul_ms": 4.2624,
+        "attention_ms": 15.46992
+      },
+      "extra_ms": 38.93887999999998
+    },
+    {
+      "clock_MHz": 200,
+      "useful_DDR_GB_s": 16,
+      "weight_words_per_cycle": 2,
+      "link_Mbps": 900,
+      "parallel": {
+        "required_window_ms": 64.18088888888889,
+        "layer_linear_ms": 39.00672,
+        "one_projection_matmul_ms": 2.1312,
+        "attention_ms": 15.46992
+      },
+      "serialized": {
+        "required_window_ms": 103.85640888888888,
+        "layer_linear_ms": 77.94432,
+        "one_projection_matmul_ms": 2.86912,
+        "attention_ms": 15.46992
+      },
+      "extra_ms": 39.67551999999999
+    },
+    {
+      "clock_MHz": 225,
+      "useful_DDR_GB_s": 6.4,
+      "weight_words_per_cycle": 1,
+      "link_Mbps": 900,
+      "parallel": {
+        "required_window_ms": 64.00810666666666,
+        "layer_linear_ms": 38.156800000000004,
+        "one_projection_matmul_ms": 4.527217777777778,
+        "attention_ms": 13.75104
+      },
+      "serialized": {
+        "required_window_ms": 95.22172444444443,
+        "layer_linear_ms": 69.36928,
+        "one_projection_matmul_ms": 4.528355555555556,
+        "attention_ms": 13.75104
+      },
+      "extra_ms": 31.21361777777777
+    },
+    {
+      "clock_MHz": 225,
+      "useful_DDR_GB_s": 6.4,
+      "weight_words_per_cycle": 2,
+      "link_Mbps": 900,
+      "parallel": {
+        "required_window_ms": 64.00810666666666,
+        "layer_linear_ms": 38.156800000000004,
+        "one_projection_matmul_ms": 4.527217777777778,
+        "attention_ms": 13.75104
+      },
+      "serialized": {
+        "required_window_ms": 95.22172444444443,
+        "layer_linear_ms": 69.36928,
+        "one_projection_matmul_ms": 4.528355555555556,
+        "attention_ms": 13.75104
+      },
+      "extra_ms": 31.21361777777777
+    },
+    {
+      "clock_MHz": 225,
+      "useful_DDR_GB_s": 8,
+      "weight_words_per_cycle": 1,
+      "link_Mbps": 900,
+      "parallel": {
+        "required_window_ms": 59.84583111111111,
+        "layer_linear_ms": 34.73408,
+        "one_projection_matmul_ms": 3.787662222222222,
+        "attention_ms": 13.75104
+      },
+      "serialized": {
+        "required_window_ms": 94.45816888888889,
+        "layer_linear_ms": 69.34528,
+        "one_projection_matmul_ms": 3.7888,
+        "attention_ms": 13.75104
+      },
+      "extra_ms": 34.61233777777778
+    },
+    {
+      "clock_MHz": 225,
+      "useful_DDR_GB_s": 8,
+      "weight_words_per_cycle": 2,
+      "link_Mbps": 900,
+      "parallel": {
+        "required_window_ms": 59.68284444444444,
+        "layer_linear_ms": 34.72896,
+        "one_projection_matmul_ms": 3.6297955555555554,
+        "attention_ms": 13.75104
+      },
+      "serialized": {
+        "required_window_ms": 94.29831111111112,
+        "layer_linear_ms": 69.34016,
+        "one_projection_matmul_ms": 3.634062222222222,
+        "attention_ms": 13.75104
+      },
+      "extra_ms": 34.61546666666668
+    },
+    {
+      "clock_MHz": 225,
+      "useful_DDR_GB_s": 10,
+      "weight_words_per_cycle": 1,
+      "link_Mbps": 900,
+      "parallel": {
+        "required_window_ms": 59.84583111111111,
+        "layer_linear_ms": 34.73408,
+        "one_projection_matmul_ms": 3.787662222222222,
+        "attention_ms": 13.75104
+      },
+      "serialized": {
+        "required_window_ms": 94.45816888888889,
+        "layer_linear_ms": 69.34528,
+        "one_projection_matmul_ms": 3.7888,
+        "attention_ms": 13.75104
+      },
+      "extra_ms": 34.61233777777778
+    },
+    {
+      "clock_MHz": 225,
+      "useful_DDR_GB_s": 10,
+      "weight_words_per_cycle": 2,
+      "link_Mbps": 900,
+      "parallel": {
+        "required_window_ms": 58.92956444444445,
+        "layer_linear_ms": 34.70528,
+        "one_projection_matmul_ms": 2.9001955555555554,
+        "attention_ms": 13.75104
+      },
+      "serialized": {
+        "required_window_ms": 93.55896888888888,
+        "layer_linear_ms": 69.31648,
+        "one_projection_matmul_ms": 2.9184,
+        "attention_ms": 13.75104
+      },
+      "extra_ms": 34.62940444444443
+    },
+    {
+      "clock_MHz": 225,
+      "useful_DDR_GB_s": 12,
+      "weight_words_per_cycle": 1,
+      "link_Mbps": 900,
+      "parallel": {
+        "required_window_ms": 59.84583111111111,
+        "layer_linear_ms": 34.73408,
+        "one_projection_matmul_ms": 3.787662222222222,
+        "attention_ms": 13.75104
+      },
+      "serialized": {
+        "required_window_ms": 94.45816888888889,
+        "layer_linear_ms": 69.34528,
+        "one_projection_matmul_ms": 3.7888,
+        "attention_ms": 13.75104
+      },
+      "extra_ms": 34.61233777777778
+    },
+    {
+      "clock_MHz": 225,
+      "useful_DDR_GB_s": 12,
+      "weight_words_per_cycle": 2,
+      "link_Mbps": 900,
+      "parallel": {
+        "required_window_ms": 58.43089777777777,
+        "layer_linear_ms": 34.6896,
+        "one_projection_matmul_ms": 2.4172088888888887,
+        "attention_ms": 13.75104
+      },
+      "serialized": {
+        "required_window_ms": 93.17568888888889,
+        "layer_linear_ms": 69.3008,
+        "one_projection_matmul_ms": 2.5508,
+        "attention_ms": 13.75104
+      },
+      "extra_ms": 34.74479111111111
+    },
+    {
+      "clock_MHz": 225,
+      "useful_DDR_GB_s": 16,
+      "weight_words_per_cycle": 1,
+      "link_Mbps": 900,
+      "parallel": {
+        "required_window_ms": 59.84583111111111,
+        "layer_linear_ms": 34.73408,
+        "one_projection_matmul_ms": 3.787662222222222,
+        "attention_ms": 13.75104
+      },
+      "serialized": {
+        "required_window_ms": 94.45816888888889,
+        "layer_linear_ms": 69.34528,
+        "one_projection_matmul_ms": 3.7888,
+        "attention_ms": 13.75104
+      },
+      "extra_ms": 34.61233777777778
+    },
+    {
+      "clock_MHz": 225,
+      "useful_DDR_GB_s": 16,
+      "weight_words_per_cycle": 2,
+      "link_Mbps": 900,
+      "parallel": {
+        "required_window_ms": 57.891128888888886,
+        "layer_linear_ms": 34.67264,
+        "one_projection_matmul_ms": 1.8944,
+        "attention_ms": 13.75104
+      },
+      "serialized": {
+        "required_window_ms": 93.15825777777778,
+        "layer_linear_ms": 69.28384,
+        "one_projection_matmul_ms": 2.550328888888889,
+        "attention_ms": 13.75104
+      },
+      "extra_ms": 35.26712888888889
+    }
+  ],
+  "measured_NX_window_ms": null,
+  "scope": [
+    "Observed 16 cycles between sustained static commands replaces 8 in the K128 matrix recurrence.",
+    "BRAM and link parameters are scenarios. Original physical K128 head and NX projection assumptions unchanged.",
+    "Extra array/FP32 boundary, nonlinear work, PS/host/DDR interactions, and actual NX comparison remain unpaid."
+  ],
+  "source_sha256": {
+    "reports/post_k32_weight_tiles_r1/RESULT.json": "17f09408119f3d00677106d3e9efe875f2748262bff39c89eb8c8a902e91c99b",
+    "runs/df18_1/NATIVE.json": "c4f488be64a870d126dcbe7e88fffb77f90e08cbb73bd80e53cd82ec19d7576f"
+  }
+}

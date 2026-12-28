@@ -1,0 +1,78 @@
+{
+  "status": "FULL_FPGA_SHARD_FUNCTIONAL_PASS",
+  "lanes": 64,
+  "complete_rows": 3,
+  "registered_banks": true,
+  "malformed_requests_isolated": 2,
+  "fp32_down_values_bitwise_same": 7680,
+  "paused_cycles": 20,
+  "weight_fill_cycles": 8640,
+  "weight_resident_bytes": 2088960,
+  "rows": [
+    {
+      "row": 0,
+      "tag": "ffffffff",
+      "first_tile_cycles": 13672,
+      "last_tile_cycles": 20614
+    },
+    {
+      "row": 1,
+      "tag": "00000000",
+      "first_tile_cycles": 13682,
+      "last_tile_cycles": 20639
+    },
+    {
+      "row": 0,
+      "tag": "80020000",
+      "first_tile_cycles": 13672,
+      "last_tile_cycles": 20614
+    }
+  ],
+  "numeric_cases": [
+    {
+      "source_case_id": "vsr-zs-train-2930",
+      "row": 0,
+      "down_relative_l2_vs_double_exp": 4.751145097425407e-07,
+      "down_max_abs_vs_double_exp": 7.078051567077637e-08
+    },
+    {
+      "source_case_id": "vsr-zs-train-3344",
+      "row": 39,
+      "down_relative_l2_vs_double_exp": 3.684828996496064e-07,
+      "down_max_abs_vs_double_exp": 4.0978193283081055e-08
+    }
+  ],
+  "approximation_gate_pass": true,
+  "raw_cuda_activation_abi_checked": false,
+  "whole_netlist_placed_routed": false,
+  "physical_board_operations": 0,
+  "nx_fpga_e2e_measured": false,
+  "phases": [
+    {
+      "returncode": 0,
+      "elapsed_s": 34.078,
+      "minimum": {
+        "available_physical": 6004469760,
+        "available_commit": 37555216384,
+        "memory_load_pct": 56
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    },
+    {
+      "returncode": 0,
+      "elapsed_s": 337.484,
+      "minimum": {
+        "available_physical": 6907527168,
+        "available_commit": 38430527488,
+        "memory_load_pct": 56
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    }
+  ]
+}

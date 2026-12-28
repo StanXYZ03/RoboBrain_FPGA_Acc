@@ -1,0 +1,36 @@
+{
+  "status": "Q8_SERIAL_LOADER_COMPLETE_FIXTURE_PASS",
+  "original_weight_bytes": 2088960,
+  "pair_writes": 245760,
+  "cycle_count": 768273,
+  "mid_write_reset_tested": true,
+  "current_board_uses_this_loader": false,
+  "phase": [
+    {
+      "returncode": 0,
+      "elapsed_s": 7.047,
+      "minimum": {
+        "available_physical": 3294355456,
+        "available_commit": 35132510208,
+        "memory_load_pct": 80
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    },
+    {
+      "returncode": 0,
+      "elapsed_s": 18.047,
+      "minimum": {
+        "available_physical": 2626121728,
+        "available_commit": 34290827264,
+        "memory_load_pct": 79
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    }
+  ]
+}

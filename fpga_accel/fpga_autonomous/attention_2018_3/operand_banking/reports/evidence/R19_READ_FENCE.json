@@ -1,0 +1,23 @@
+{
+  "status": "DISJOINT_V_WRITE_TAIL_AND_READ_ADDRESS_MODEL_VALIDATED",
+  "legal_tail_gap_classes": 64,
+  "raw_check_edges": 1024,
+  "concurrent_prior_dispatch_write_edges": 244,
+  "min_upper_final_write_to_first_upper_read_cycles": 6,
+  "fence_combinations_allowed": 64,
+  "fence_combinations_blocked": 311,
+  "assumptions": [
+    "Single clock",
+    "Maximum three future beats with the reorder queue empty",
+    "No new W writes while PV computation is active",
+    "Read paired with same bank but distinct physical address"
+  ],
+  "predeclared_K352_head_cycles": 109022,
+  "source_sha256": {
+    "tools\\audit_pv_strip_overlap_r1.py": "eecd03ae0efd726b351c4dd166e8acbc9fc86067c790843e35932199a710a87a",
+    "ports\\vivado2018_3_r19_operand_region_r1\\PORT_MANIFEST.json": "3740e6a1d211ccaa329fe9d7bb33e41780f38af9b8436a6df227a7b649d16ea0",
+    "ports\\vivado2018_3_r19_operand_region_r1\\src_r19\\typed_r6\\banked_dot_array_live_r1.sv": "5c19c8ccddbf8bdfb576167bb9374845a7ae46f1ee1277be2a1cbc9c834d10af",
+    "ports\\vivado2018_3_r19_operand_region_r1\\src_r19\\typed_r6\\banked_operand_store_r1.sv": "2670cfe233590d1cd73e5a9b436cf9594a92590d854eab23b59139ce8c28a036"
+  },
+  "native_R19_full_head_timing_or_model_qualified": false
+}

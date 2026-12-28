@@ -1,0 +1,64 @@
+{
+  "status": "ACTUAL_LOCAL2018_3_KEEP_ONLY_COMPOSITE_COST_COMPARISON_REVIEWED",
+  "source_revision": 13,
+  "variant": "KEEP_ONLY_2018_3",
+  "metrics": {
+    "LUT": 208135,
+    "FF": 170963,
+    "BRAM36_equivalent": 633,
+    "DSP": 2150
+  },
+  "baseline_metrics": {
+    "LUT": 226326,
+    "FF": 170967,
+    "BRAM36_equivalent": 633,
+    "DSP": 2150
+  },
+  "delta_candidate_minus_baseline": {
+    "LUT": -18191,
+    "FF": -4,
+    "BRAM36_equivalent": 0,
+    "DSP": 0
+  },
+  "timing_mapped_only": {
+    "max_slack_ns": -1.909,
+    "min_slack_ns": 0.033
+  },
+  "baseline_timing_mapped_only": {
+    "max_slack_ns": -2.084,
+    "min_slack_ns": 0.033
+  },
+  "critical_mapped_path": {
+    "source": "tile_index_reg[0]_rep__0/C",
+    "destination": "native/native/mass_unit/expected_local_row_reg[1][0]/R",
+    "logic_levels": "25  (CARRY8=6 LUT2=5 LUT3=2 LUT4=3 LUT5=2 LUT6=7)",
+    "data_path_delay": "6.800ns  (logic 1.407ns (20.691%)  route 5.393ns (79.309%))"
+  },
+  "same_tool_and_native_flow_and_clock": true,
+  "changed_actual_source_files": [
+    "banked_dot_array_live_r1.sv"
+  ],
+  "canonical_RTL_equal_R12": true,
+  "black_boxes": 0,
+  "latches": 0,
+  "LUT_loops": 0,
+  "checkpoint_CRC_pass": true,
+  "physical_fit_clock_IO_or_full_model_gain_qualified": false,
+  "candidate_adopted": false,
+  "local_candidate_RTL_regressions_executed": false,
+  "evidence_sha256": {
+    "runs\\r13_keep_ckpt18_r1\\START.json": "d9c8d406c0e3c3685ed068a5b2978b8eaee1055ccc364d60bdb004b443e1f57a",
+    "runs\\r13_keep_ckpt18_r1\\RESULT.json": "5df53abcd691041dd66e49652c070574b6dece6e5f111e01c390a83492707ace",
+    "runs\\r13_keep_ckpt18_r1\\CHECKPOINT_REVIEW.json": "ab0b5cc07f581437f840c6d38843f4f23db1703bff6dc4da83d6f1f45ca79e1a",
+    "runs\\r13_keep_ckpt18_r1\\mapped.dcp": "05cc018edc05bf7d00868d035dec6a950ebbd7cd2c786f469cbafd280ae0965d",
+    "runs\\r13_keep_ckpt18_r1\\utilization_flat.rpt": "288631d2349350ea4168227c022eec8dc1f7d691f98406f0a5c5b8edc996db4a",
+    "runs\\r13_keep_ckpt18_r1\\mapped_max.rpt": "0884429a69b12be3af8dd8571e71c8768a759b2ff21dc68656d0ab8007aa4ac1",
+    "runs\\r13_keep_ckpt18_r1\\mapped_min.rpt": "cc3b623b281d4d7ee7352c33439c9db21a39690b0d182c9fa9ebc6b9afe1d98b",
+    "runs\\r13_keep_ckpt18_r1\\structural_counts.tsv": "385e9291f723fd4baabc5bd31f92ddfb2ce12389d50bdd88ffd54062161d7c86",
+    "runs\\r13_keep_ckpt18_r1\\synthesis_clocks.rpt": "01e264e76f7c071825a13ecb8429b93731a47493ffdb5a43e69b0de5f16fbb52",
+    "runs\\r13_keep_ckpt18_r1\\synth_loops.rpt": "dd82dea6d7ea011ef125657ab9a032e4939bd3ac9f8d79cf8178a6da949b70fd",
+    "runs\\r13_keep_ckpt18_r1\\synthesis_console.log": "ec8c64f1c4e8d7c9d2847f8f93796e78e2458294d9357d55f9c1fc54e85e614f",
+    "runs\\r13_keep_ckpt18_r1\\diagnostics_console.log": "252b1e0faae8449c9c02fb5b1c0ddf49c3efdd47e533bb8856f45f66170de37e",
+    "reports\\r12_local2018_3_baseline_review_r3\\RESULT.json": "4274fe3728d028814a5a902b9a4ce0c5ffbbb96fe12b7cf102c65209c81b613c"
+  }
+}

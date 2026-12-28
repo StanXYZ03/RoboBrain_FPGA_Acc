@@ -1,0 +1,2 @@
+`define INPUT_WORDS 7713
+`define OUTPUT_WORDS 6879

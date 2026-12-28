@@ -1,0 +1,108 @@
+{
+  "status": "TIMING_QUALIFIED_177_8MHZ_IMAGE_BOARD_PAIRING_PENDING",
+  "scope": "RoboBrain layer 15, unchanged Q8 tail width and row identity, ZCU102",
+  "board_program_operations": 0,
+  "paired_physical_nx_fpga_runs": 0,
+  "verified_end_to_end_ms": null,
+  "rtl_evidence": {
+    "real_cold_weight_words": 522240,
+    "cold_cycles": 768011,
+    "warm_fp32_bitwise_words": 5120,
+    "baseline_warm_cycles": 33922,
+    "candidate_warm_cycles": 34018
+  },
+  "isolated_routed_5ns": {
+    "baseline_setup_ns": 0.905,
+    "candidate_setup_ns": 1.287,
+    "both_hold_ns": 0.01
+  },
+  "source_sha256": {
+    "ports/layer15_fpga_shard_full_r7/tiled_q8_projection.sv": "d5fcca67faa08ca7bf955b976841c88881e6863a3ec776880c4eceb610a295cf",
+    "ports/layer15_fpga_shard_full_r7/run_projection_queue.py": "c3be6cc987f4cba31bac80c37f4962278a1cb5f314ea99844f3069852713bda7",
+    "ports/layer15_fpga_shard_full_r7/probe_delta_slot_map.py": "aadcb80ac075c7cc960a35a4fb49ed180a29725c9dc1928b14ec735ca543e6f1",
+    "ports/layer15_fpga_shard_full_r7/implement_delta_slot.py": "8c7bcdbc3345b5e23ac79a49fc0fa723f46b32982c1276eec4f3fa6b610352d5",
+    "ports/layer15_fpga_shard_hybrid_r3/review_branch_budget.py": "20f27aa71792d379361d30b7b61ed22634e90c9a773fce1d5c5cad81f4365b22",
+    "ports/layer15_fpga_shard_full_r7/recover_board_placement.py": "947287451a05bf0c08879f520de5b139db4e215e71c7aed3635f02d056932ae2"
+  },
+  "evidence_sha256": {
+    "runs/layer15_shard_delta_slot_projection_r1/RESULT.json": "785d41d6accc13c557d52ca47f3b9e44704f8b5fd4f3b189434ecefc37db46fb",
+    "runs/layer15_delta_slot_isolated_map_r1/RESULT.json": "d8986a1c2a80cd9222c8d910ade37ca4b412a0f5980a59ec310b034d8fd98bb7",
+    "runs/layer15_delta_slot_isolated_route_r1/RESULT.json": "61a3ecd4035a9c2065aa943fcce11200f607862270e2dca72d8cc718bff847b6",
+    "runs/layer15_shard_delta_slot_batch_r1/RESULT.json": "90907d00dbf80f91a3d5411f581c0b41481a6b7f2e43aeae2782fe3635874c3d",
+    "runs/layer15_branch_budget_audit_test_r1/RESULT.json": "5d54ac224a1064b47ffd23bb593641862151fb104b259801001603a7e3c319c4",
+    "runs/layer15_full_shard_axis_map_r6/RESULT.json": "2ea569f40a851a11882c0396643aa41c600458594dc0c59bd9b9b17c718513cd",
+    "runs/layer15_full_shard_axis_map_r6/mapped_structural_drc.rpt": "ce9db10f2b22230704910db933dc017afaf8261d2f1fdbb796ff1c066c915c1f",
+    "runs/layer15_full_shard_axis_board_impl_r9/START.json": "b3cc7cbe7455e5b63564fc4ee985c6b31324c55f63e3b575c0eb2ef448813d85",
+    "runs/layer15_full_shard_axis_board_impl_r9/implement.json": "383b29f2e810baeeac1bfce78e2edb10d680f05ed72afdd9847a910243f4fa9b",
+    "runs/layer15_full_shard_axis_board_impl_r10/RESULT.json": "4f51d53008526b31731dfc3a7a45fb85b238c73912f2b3d06cecba645e93b17d",
+    "runs/layer15_full_shard_axis_board_impl_r11/START.json": "84e6d123418f2cdf69cf9f44b47d5918ac1376f85d0a4f24e486b32569c41f63",
+    "reports/layer15_projection_delta_slot_r1/DEVICE_RECHECK.json": "411cca00d8aeb00423de9201e0eca9736035478d61d2687ddfc71d5d65d6be7c",
+    "runs/layer15_full_shard_axis_board_impl_r11/RESULT.json": "f9afe0a7495901139504b7b656e319530014ddc5a7e01e16a5391950a1c49af8",
+    "runs/layer15_full_shard_axis_board_impl_r11/board_setup.rpt": "f8f3a43767a6b00365d3f34af7a28bc5cc6267d071bf05cd13f181b144cac67a",
+    "runs/layer15_zcu102_physical_review_r7/RESULT.json": "f0d7bbd1267b3d28812df43c46904529c6fb4334ec606d3983d67137ff84afe9",
+    "runs/layer15_zcu102_clock_divider_eco_r3/RESULT.json": "09837804ba87ec9a63eb4e5debef234b7a55d858680b295179e24c526956a78f",
+    "runs/layer15_zcu102_clock_divider_eco_r3/board_timing_summary.rpt": "2532d7755401fb021837b3f33ff63096df57bdd1382bbe07fa48843f6c40ab52",
+    "runs/layer15_zcu102_clock_divider_eco_bit_r3/RESULT.json": "cbfa31442a456df8d15a4f2019c72c9e7a3f71addc0131f9720a4d23751a0107",
+    "runs/layer15_zcu102_clock_divider_eco_bit_r3/BITSTREAM_HEADER_REVIEW.json": "bf3c28b3880be200bfb4416f5bd9ccf30fd09952a720b475e9e726c348518e3c",
+    "runs/layer15_zcu102_clock_divider_eco_bit_r3/generate_bit_console.log": "e07d3e0b2bbe58ed7adca671aeb1a0c19fd746ace2256cd840545c1be0eca00f",
+    "runs/layer15_zcu102_clock_divider_eco_bit_r3/layer15_zcu102.bit": "cf2cf7b7e9bbf038d1fbd79958cff5ae8478f77044de1321ca9a4fecdd5538be",
+    "reports/layer15_fpga_shard_full_r1/FPGA_HANDOFF_RESULT.json": "8ae04ea9e37345145e09d95a5c0a4ca9c246145a3bd2fa948948b44d413478a6",
+    "reports/layer15_projection_delta_slot_r1/RESULT_CN.md": "7038206b8d5495b8d531043b1337fe8459d8fc1e7ab439826f1eb490ef3956b8"
+  },
+  "physical_comparison_blocker": "User confirmed the two boards have not been connected yet.",
+  "timing_qualified_hardware_image": {
+    "path": "runs/layer15_zcu102_clock_divider_eco_bit_r3/layer15_zcu102.bit",
+    "sha256": "cf2cf7b7e9bbf038d1fbd79958cff5ae8478f77044de1321ca9a4fecdd5538be",
+    "device": "xczu9eg-ffvb1156-2-e",
+    "compute_hz": 177777777.7777778,
+    "timing": {
+      "registers_without_clock": 0,
+      "unconstrained_maximum_delay_pins": 0,
+      "unbound_generated_clocks": 0,
+      "combinational_loops": 0,
+      "unconstrained_due_to_constant_clock": 0,
+      "wns_ns": 0.12,
+      "setup_endpoints": 364812,
+      "whs_ns": 0.0,
+      "hold_endpoints": 364812,
+      "wpws_ns": 1.31,
+      "pulse_width_endpoints": 145557
+    },
+    "resources": {
+      "LUT": 84155.0,
+      "logic_LUT": 81068.0,
+      "LUTRAM": 3087.0,
+      "FF": 139546.0,
+      "BRAM36eq": 577.0,
+      "DSP": 248.0
+    },
+    "route": {
+      "routable": 219831,
+      "routed": 219831,
+      "errors": 0
+    },
+    "drc": {
+      "errors": 0,
+      "warnings": 160,
+      "advisories": 6,
+      "PDRC_153_reported": false
+    },
+    "programmed": false
+  },
+  "simulated_fpga_two_row_conversion": {
+    "old_us": 201.428836,
+    "new_us": 191.35125,
+    "decrease_percent": 5.003050308050232,
+    "scope": "RTL cycle counts multiplied by each locally timing-qualified period, no physical measurement"
+  },
+  "routed_at_200mhz": {
+    "setup_ns": -0.504,
+    "hold_ns": 0.0,
+    "worst_path": "synchronous platform reset register to BRAM weight-bank enable"
+  },
+  "physical_board_acceptance": {
+    "next_fixture_source": "runs/layer15_link_capture_geometry_r1/RESULT.json",
+    "previous_timing_qualified_images": "reports/layer15_fpga_shard_full_r1/FPGA_HANDOFF_RESULT.json",
+    "local_only": true
+  }
+}

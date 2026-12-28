@@ -1,0 +1,56 @@
+{
+  "status": "ROUTED_HARDWARE_IMAGE_PENDING_QUALIFICATION",
+  "implementation_evidence": "$ARCHIVE/runs\\layer15_full_shard_axis_board_impl_r11",
+  "fpga_nx_net_gain_ms": null,
+  "physical_board_programmed": false,
+  "mapped_checkpoint_sha256": "76c428aac60f09bb1f3d95f604498fde4283d2ec6871b9ec627a51f1c2d24db9",
+  "mapped_resources": {
+    "LUT": 87158.0,
+    "logic_LUT": 82946.0,
+    "LUTRAM": 4212.0,
+    "FF": 142626.0,
+    "BRAM36eq": 577.0,
+    "DSP": 248.0
+  },
+  "mapped_timing": {
+    "registers_without_clock": 8,
+    "unconstrained_maximum_delay_pins": 0,
+    "unbound_generated_clocks": 0,
+    "combinational_loops": 0,
+    "unconstrained_due_to_constant_clock": 1,
+    "wns_ns": 1.041,
+    "setup_endpoints": 376805,
+    "whs_ns": -0.112,
+    "hold_endpoints": 376805,
+    "wpws_ns": 0.998,
+    "pulse_width_endpoints": 149575
+  },
+  "routed_checkpoint_sha256": "986763337e79949417d93e7564f9a8fd6c6a99b653687529fe73e7d36257aefb",
+  "routed_resources": {
+    "LUT": 84155.0,
+    "logic_LUT": 81068.0,
+    "LUTRAM": 3087.0,
+    "FF": 139546.0,
+    "BRAM36eq": 577.0,
+    "DSP": 248.0
+  },
+  "routed_timing": {
+    "registers_without_clock": 0,
+    "unconstrained_maximum_delay_pins": 0,
+    "unbound_generated_clocks": 0,
+    "combinational_loops": 0,
+    "unconstrained_due_to_constant_clock": 0,
+    "wns_ns": -0.504,
+    "setup_endpoints": 364812,
+    "whs_ns": 0.0,
+    "hold_endpoints": 364812,
+    "wpws_ns": 0.998,
+    "pulse_width_endpoints": 145557
+  },
+  "route_status": {
+    "routable": 219831,
+    "routed": 219831,
+    "errors": 0
+  },
+  "bitstream_sha256": null
+}

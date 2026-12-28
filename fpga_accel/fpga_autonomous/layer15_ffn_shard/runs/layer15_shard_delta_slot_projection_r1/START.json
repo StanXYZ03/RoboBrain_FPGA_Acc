@@ -1,0 +1,19 @@
+{
+  "source_run": "$ARCHIVE/runs\\layer15_shard_serial_projection_r1\\serial",
+  "source_sha256": {
+    "dual_mode_scaled_mac_r1.sv": "247dceab4f61fce6508ed955f7d6a491493bb0e1b68e0e19dfdf37f15d3c454d",
+    "fp_pair_unit_ap_fadd_8_no_dsp_32.vhd": "907ba634d65933725ed8d03b861e76d25dd47abfe81c5cf12d58e37fcb912a5c",
+    "glbl.v": "c48753ff3481f46872a09160eee14b5596b37444c1bf2b84bf2acd922e7c982d",
+    "packed_mac8.sv": "7810f012e19b2bab48c75cd5829147f9eccd7383c07a08e11023cb2bacd9c2d0",
+    "paired_mode_scaled_mac_r3.sv": "409d0797e679c001e68acadaead95f2828f489704ddddc2c6ab574303291ac36",
+    "projection_gold.hex": "5b92d35b5f7252da6ca8808852cd3d0436fbae046ff9c2f47bcef70e693549ff",
+    "q8_weight_pair_loader.sv": "66d661dc4962543b0a10ff82bb4b61ae862054743a2f5def6a7443a04ad0d7fc",
+    "requests.hex": "9c628ceb979461db04edf2324d2087bda0f3e73cb471edbc6bb7d2961570e560",
+    "resident_q8_g32_compact.sv": "e2b8d04e94ef1412fd82c59811477ecd6d3a87ee18046e0468fb88a8cef0d7bd",
+    "tb_resident_q8_projection.sv": "a96e705b3e984e9d0fc60155ee412a336e350d44ed9c764fb50c101377ecd24b",
+    "tiled_q8_projection.sv": "d5fcca67faa08ca7bf955b976841c88881e6863a3ec776880c4eceb610a295cf",
+    "unit.prj": "182f26a8515860a3cb335dc52dad690739b4dd9438c0d64165f0966d81a26c51",
+    "weights.hex": "b0be00a3d7a0ff3b75dce1538e6265e8e55f13d9ccbdf51bfde10b58efd0fd11"
+  },
+  "replaced_baseline_sha256": "97f3ba171c6c85235b19f6557f9e15d7fbd2458ed0cefc029a21059a3220d603"
+}

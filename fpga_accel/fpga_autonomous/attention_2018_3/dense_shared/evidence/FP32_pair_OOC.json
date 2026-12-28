@@ -1,0 +1,91 @@
+{
+  "status": "STATIC_FP32_PAIR_BINDING_COMPARISON_OOC",
+  "measurements": {
+    "max": {
+      "resource": {
+        "LUT": 1792.0,
+        "logic_LUT": 1758.0,
+        "LUTRAM": 34.0,
+        "FF": 3775.0,
+        "BRAM36eq": 0.0,
+        "DSP": 10.0
+      },
+      "counts": {
+        "DSP48E2": 10,
+        "blackboxes": 0,
+        "latches": 0
+      },
+      "phase": {
+        "returncode": 0,
+        "elapsed_s": 102.172,
+        "minimum": {
+          "available_physical": 3300204544,
+          "available_commit": 32013148160,
+          "memory_load_pct": 60
+        },
+        "stop_reason": null,
+        "max_threads": 4,
+        "affinity_mask": "0xF",
+        "vivado_version": "2018.3"
+      },
+      "utilization_sha256": "33921af0d3eeb65e3cc33da05dfb6b4d80f03f3b61fcab50f412c978ad5fe5aa",
+      "reused_from": "runs/sp18_1/max"
+    },
+    "medium": {
+      "resource": {
+        "LUT": 2090.0,
+        "logic_LUT": 2056.0,
+        "LUTRAM": 34.0,
+        "FF": 3907.0,
+        "BRAM36eq": 0.0,
+        "DSP": 6.0
+      },
+      "counts": {
+        "DSP48E2": 6,
+        "blackboxes": 0,
+        "latches": 0
+      },
+      "phase": {
+        "returncode": 0,
+        "elapsed_s": 99.156,
+        "minimum": {
+          "available_physical": 3067686912,
+          "available_commit": 31825141760,
+          "memory_load_pct": 60
+        },
+        "stop_reason": null,
+        "max_threads": 4,
+        "affinity_mask": "0xF",
+        "vivado_version": "2018.3"
+      },
+      "utilization_sha256": "2af35b3f56d6614c97f50a1a21de8fb08c03ff0bbecee9860818405c20cc066a"
+    }
+  },
+  "source_sha256": {
+    "runs/sf18_3/p/s/syn/verilog/fp_pair_unit.v": "9a9acc0ffd8f471e202ed8ee12aae57036683b318d7132b6be2f7f703eac2766",
+    "runs/sf18_3/p/s/syn/verilog/fp_pair_unit_faddbkb.v": "3f869c0e5780a74c65be0b22b6e5a36824ddafac7deb19b5ee8da2fbdbb21caf",
+    "runs/sf18_3/p/s/syn/verilog/fp_pair_unit_fmulcud.v": "7e03ed2e49e448ab36e6f907209ac3c7436e121207839fcff9925128056fe07e",
+    "runs/sf18_3/p/s/syn/verilog/fp_pair_unit_sitodEe.v": "affbcd6d4ed25cb99a393560661f05cdced3a71644116dd64856e3ce6d5c9a2e",
+    "runs/sf18_3/p/s/syn/verilog/fp_pair_unit_ap_fadd_8_no_dsp_32_ip.tcl": "66f9f917868d4487fa2aab992d3a7a0c84454dabce334fd53dbf6a3d23e6a602",
+    "runs/sf18_3/p/s/syn/verilog/fp_pair_unit_ap_fmul_4_max_dsp_32_ip.tcl": "f8531a692207baced2080aaf85e0a3b957f74ca9ddc8113756c9e35514db37d2",
+    "runs/sf18_3/p/s/syn/verilog/fp_pair_unit_ap_sitofp_4_no_dsp_32_ip.tcl": "c7cea2b555a999014a88d77832429d25085b36b1b282414ea6c20b43b0f064b5",
+    "runs/sp18_1/START.json": "d69b750a9447909fe835da6bf05730cfd27e0109a2407c015cf65e933555763e",
+    "runs/sp18_1/FAILURE.json": "e8cde3ab56512bca430acdc29a7cc98191ec4377a95b327e5512bf514055b875",
+    "runs/sp18_1/medium/medium_console.log": "a0394173578b66e197329116e14e70b36cfbde60b8706ee12662d95fc7b48be2",
+    "runs/sp18_1/max/utilization.rpt": "33921af0d3eeb65e3cc33da05dfb6b4d80f03f3b61fcab50f412c978ad5fe5aa",
+    "runs/sp18_1/max/setup.rpt": "2526a19e1a614b1d23f266ab9b807eaf5d9d35bfd9c993f7e3d6c4054e6a117f",
+    "runs/sp18_1/max/hold.rpt": "38e4551ebf9a60f976a57e3d986c38d21f4bc8971813d8179d061d8cc4eaab1c",
+    "runs/sp18_1/max/counts.tsv": "6e7d41266f001eb32bac76efe4bbb4a6d9278b6ebcf08dd366b88f073edb7c94",
+    "runs/sp18_1/max/max_console.log": "e68c0721a3d96c9358619fd3b3a1fa67d34636b8fea94673e6de5cf2dea335da",
+    "runs/sp18_1/max/run.tcl": "2310196fa3baae52fd95245cc1a7908c19ebd67d2438538313d9f62ae8fa64c9",
+    "runs/sp18_1/max/pair.xdc": "9b4666181b5a289f8b605000615a4b8e4f462556de0fac544d5a9700a479f698",
+    "runs/sf18_5/p/s/syn/verilog/fp_pair_unit.v": "a863b3b752e20597afb1a1bb313035fd19d98d403f2167b10f51cb01a6f5cb38",
+    "runs/sf18_5/p/s/syn/verilog/fp_pair_unit_faddbkb.v": "25b4fd26abad908db6e42691d54e594e862b4fcfbd0059d133370c8fcadaf460",
+    "runs/sf18_5/p/s/syn/verilog/fp_pair_unit_fmulcud.v": "66469368c9795f9aa5a77509cb84764b5126605a07441f52263d6fad5c2a79bd",
+    "runs/sf18_5/p/s/syn/verilog/fp_pair_unit_sitodEe.v": "c9087ab716973ed9de7a63d982f9e6a569fe77926ac4827bf8dbe2a9a3d047a3",
+    "runs/sf18_5/p/s/syn/verilog/fp_pair_unit_ap_fadd_8_no_dsp_32_ip.tcl": "66f9f917868d4487fa2aab992d3a7a0c84454dabce334fd53dbf6a3d23e6a602",
+    "runs/sf18_5/p/s/syn/verilog/fp_pair_unit_ap_fmul_4_med_dsp_32_ip.tcl": "2a48cbf875bb1de37316f438af38eb0d6378c0188e41deddf8707190fc8c54a4",
+    "runs/sf18_5/p/s/syn/verilog/fp_pair_unit_ap_sitofp_4_no_dsp_32_ip.tcl": "c7cea2b555a999014a88d77832429d25085b36b1b282414ea6c20b43b0f064b5"
+  },
+  "qualification": "One lane pair in isolated synthesis. Connected native RTL has separate validation records."
+}

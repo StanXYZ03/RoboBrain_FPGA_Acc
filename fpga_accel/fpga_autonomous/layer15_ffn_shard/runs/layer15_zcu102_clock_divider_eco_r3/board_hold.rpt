@@ -1,0 +1,847 @@
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+-----------------------------------------------------------------------------------------
+| Tool Version      : Vivado v.2018.3 (win64) Build 2405991 Thu Dec  6 23:38:27 MST 2018
+| Date              : Sat Dec 12 15:22:22 2026
+| Design            : layer15_zcu102_top
+| Device            : xczu9eg-ffvb1156
+| Speed File        : -2  PRODUCTION 1.23 10-29-2018
+| Temperature Grade : E
+-----------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (MET) :             0.000ns  (arrival time - required time)
+  Source:                 compute/shard/shard/nonlinearity[6].group_unit/hidden_values_reg[154]/C
+                            (rising edge-triggered cell FDRE clocked by clk_out1_layer15_zcu102_pl_clock_0  {rise@0.000ns fall@2.813ns period=5.625ns})
+  Destination:            compute/shard/shard/nonlinearity[6].group_unit/quant/values_reg[154]/D
+                            (rising edge-triggered cell FDRE clocked by clk_out1_layer15_zcu102_pl_clock_0  {rise@0.000ns fall@2.813ns period=5.625ns})
+  Path Group:             clk_out1_layer15_zcu102_pl_clock_0
+  Path Type:              Hold (Min at Slow Process Corner)
+  Requirement:            0.000ns  (clk_out1_layer15_zcu102_pl_clock_0 rise@0.000ns - clk_out1_layer15_zcu102_pl_clock_0 rise@0.000ns)
+  Data Path Delay:        0.178ns  (logic 0.058ns (32.584%)  route 0.120ns (67.416%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.118ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    4.515ns
+    Source Clock Delay      (SCD):    4.735ns
+    Clock Pessimism Removal (CPR):    -0.338ns
+  Clock Net Delay (Source):      2.299ns (routing 0.841ns, distribution 1.458ns)
+  Clock Net Delay (Destination): 2.599ns (routing 0.920ns, distribution 1.679ns)
+
+    Pin Reuse     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  ---------------------------------------------------------------------------------    -------------------
+                                       (clock clk_out1_layer15_zcu102_pl_clock_0 rise edge)
+                                                                    0.000     0.000 r  
+                  PS8_X0Y0             PS8                          0.000     0.000 r  board/layer15_zcu102_i/ps/inst/PS8_i/PLCLK[0]
+                                       net (fo=1, routed)           0.105     0.105    board/layer15_zcu102_i/ps/inst/pl_clk_unbuffered[0]
+                  BUFG_PS_X0Y65                                                     r  board/layer15_zcu102_i/ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/I
+                  BUFG_PS_X0Y65        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                                    0.025     0.130 r  board/layer15_zcu102_i/ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+                                       net (fo=1, routed)           1.438     1.568    board/layer15_zcu102_i/pl_clock/inst/clk_in1
+                  MMCM_X0Y3                                                         r  board/layer15_zcu102_i/pl_clock/inst/mmcme4_adv_inst/CLKIN1
+                  MMCM_X0Y3            MMCME4_ADV (Prop_MMCM_CLKIN1_CLKOUT0)
+                                                                    0.630     2.198 r  board/layer15_zcu102_i/pl_clock/inst/mmcme4_adv_inst/CLKOUT0
+                                       net (fo=1, routed)           0.214     2.412    board/layer15_zcu102_i/pl_clock/inst/clk_out1_layer15_zcu102_pl_clock_0
+                  BUFGCE_X0Y74                                                      r  board/layer15_zcu102_i/pl_clock/inst/clkout1_buf/I
+                  BUFGCE_X0Y74         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                                    0.024     2.436 r  board/layer15_zcu102_i/pl_clock/inst/clkout1_buf/O
+                  X1Y3 (CLOCK_ROOT)    net (fo=146762, routed)      2.299     4.735    compute/shard/shard/nonlinearity[6].group_unit/clk
+                  SLICE_X81Y372        FDRE                                         r  compute/shard/shard/nonlinearity[6].group_unit/hidden_values_reg[154]/C
+  ---------------------------------------------------------------------------------    -------------------
+    Routing       SLICE_X81Y372        FDRE (Prop_FFF_SLICEL_C_Q)
+                                                                    0.058     4.793 r  compute/shard/shard/nonlinearity[6].group_unit/hidden_values_reg[154]/Q
+                                       net (fo=1, routed)           0.120     4.913    compute/shard/shard/nonlinearity[6].group_unit/quant/in_values[154]
+    Routing       SLICE_X82Y371        FDRE                                         r  compute/shard/shard/nonlinearity[6].group_unit/quant/values_reg[154]/D
+  ---------------------------------------------------------------------------------    -------------------
+
+                                       (clock clk_out1_layer15_zcu102_pl_clock_0 rise edge)
+                                                                    0.000     0.000 r  
+                  PS8_X0Y0             PS8                          0.000     0.000 r  board/layer15_zcu102_i/ps/inst/PS8_i/PLCLK[0]
+                                       net (fo=1, routed)           0.135     0.135    board/layer15_zcu102_i/ps/inst/pl_clk_unbuffered[0]
+                  BUFG_PS_X0Y65                                                     r  board/layer15_zcu102_i/ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/I
+                  BUFG_PS_X0Y65        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                                    0.028     0.163 r  board/layer15_zcu102_i/ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+                                       net (fo=1, routed)           1.608     1.771    board/layer15_zcu102_i/pl_clock/inst/clk_in1
+                  MMCM_X0Y3                                                         r  board/layer15_zcu102_i/pl_clock/inst/mmcme4_adv_inst/CLKIN1
+                  MMCM_X0Y3            MMCME4_ADV (Prop_MMCM_CLKIN1_CLKOUT0)
+                                                                   -0.127     1.644 r  board/layer15_zcu102_i/pl_clock/inst/mmcme4_adv_inst/CLKOUT0
+                                       net (fo=1, routed)           0.244     1.888    board/layer15_zcu102_i/pl_clock/inst/clk_out1_layer15_zcu102_pl_clock_0
+                  BUFGCE_X0Y74                                                      r  board/layer15_zcu102_i/pl_clock/inst/clkout1_buf/I
+                  BUFGCE_X0Y74         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                                    0.028     1.916 r  board/layer15_zcu102_i/pl_clock/inst/clkout1_buf/O
+                  X1Y3 (CLOCK_ROOT)    net (fo=146762, routed)      2.599     4.515    compute/shard/shard/nonlinearity[6].group_unit/quant/clk
+                  SLICE_X82Y371        FDRE                                         r  compute/shard/shard/nonlinearity[6].group_unit/quant/values_reg[154]/C
+                                       clock pessimism              0.338     4.853    
+                  SLICE_X82Y371        FDRE (Hold_EFF_SLICEM_C_D)
+                                                                    0.060     4.913    compute/shard/shard/nonlinearity[6].group_unit/quant/values_reg[154]
+  ---------------------------------------------------------------------------------
+                                       required time                         -4.913    
+                                       arrival time                           4.913    
+  ---------------------------------------------------------------------------------
+                                       slack                                  0.000    
+
+Slack (MET) :             0.000ns  (arrival time - required time)
+  Source:                 compute/shard/shard/nonlinearity[1].group_unit/hidden_values_reg[260]/C
+                            (rising edge-triggered cell FDRE clocked by clk_out1_layer15_zcu102_pl_clock_0  {rise@0.000ns fall@2.813ns period=5.625ns})
+  Destination:            compute/shard/shard/nonlinearity[1].group_unit/quant/values_reg[260]/D
+                            (rising edge-triggered cell FDRE clocked by clk_out1_layer15_zcu102_pl_clock_0  {rise@0.000ns fall@2.813ns period=5.625ns})
+  Path Group:             clk_out1_layer15_zcu102_pl_clock_0
+  Path Type:              Hold (Min at Slow Process Corner)
+  Requirement:            0.000ns  (clk_out1_layer15_zcu102_pl_clock_0 rise@0.000ns - clk_out1_layer15_zcu102_pl_clock_0 rise@0.000ns)
+  Data Path Delay:        0.170ns  (logic 0.058ns (34.118%)  route 0.112ns (65.882%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.108ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    4.319ns
+    Source Clock Delay      (SCD):    4.565ns
+    Clock Pessimism Removal (CPR):    -0.354ns
+  Clock Net Delay (Source):      2.129ns (routing 0.841ns, distribution 1.288ns)
+  Clock Net Delay (Destination): 2.403ns (routing 0.920ns, distribution 1.483ns)
+
+    Pin Reuse     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  ---------------------------------------------------------------------------------    -------------------
+                                       (clock clk_out1_layer15_zcu102_pl_clock_0 rise edge)
+                                                                    0.000     0.000 r  
+                  PS8_X0Y0             PS8                          0.000     0.000 r  board/layer15_zcu102_i/ps/inst/PS8_i/PLCLK[0]
+                                       net (fo=1, routed)           0.105     0.105    board/layer15_zcu102_i/ps/inst/pl_clk_unbuffered[0]
+                  BUFG_PS_X0Y65                                                     r  board/layer15_zcu102_i/ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/I
+                  BUFG_PS_X0Y65        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                                    0.025     0.130 r  board/layer15_zcu102_i/ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+                                       net (fo=1, routed)           1.438     1.568    board/layer15_zcu102_i/pl_clock/inst/clk_in1
+                  MMCM_X0Y3                                                         r  board/layer15_zcu102_i/pl_clock/inst/mmcme4_adv_inst/CLKIN1
+                  MMCM_X0Y3            MMCME4_ADV (Prop_MMCM_CLKIN1_CLKOUT0)
+                                                                    0.630     2.198 r  board/layer15_zcu102_i/pl_clock/inst/mmcme4_adv_inst/CLKOUT0
+                                       net (fo=1, routed)           0.214     2.412    board/layer15_zcu102_i/pl_clock/inst/clk_out1_layer15_zcu102_pl_clock_0
+                  BUFGCE_X0Y74                                                      r  board/layer15_zcu102_i/pl_clock/inst/clkout1_buf/I
+                  BUFGCE_X0Y74         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                                    0.024     2.436 r  board/layer15_zcu102_i/pl_clock/inst/clkout1_buf/O
+                  X1Y3 (CLOCK_ROOT)    net (fo=146762, routed)      2.129     4.565    compute/shard/shard/nonlinearity[1].group_unit/clk
+                  SLICE_X47Y374        FDRE                                         r  compute/shard/shard/nonlinearity[1].group_unit/hidden_values_reg[260]/C
+  ---------------------------------------------------------------------------------    -------------------
+    Routing       SLICE_X47Y374        FDRE (Prop_FFF_SLICEL_C_Q)
+                                                                    0.058     4.623 r  compute/shard/shard/nonlinearity[1].group_unit/hidden_values_reg[260]/Q
+                                       net (fo=1, routed)           0.112     4.735    compute/shard/shard/nonlinearity[1].group_unit/quant/in_values[260]
+    Routing       SLICE_X45Y372        FDRE                                         r  compute/shard/shard/nonlinearity[1].group_unit/quant/values_reg[260]/D
+  ---------------------------------------------------------------------------------    -------------------
+
+                                       (clock clk_out1_layer15_zcu102_pl_clock_0 rise edge)
+                                                                    0.000     0.000 r  
+                  PS8_X0Y0             PS8                          0.000     0.000 r  board/layer15_zcu102_i/ps/inst/PS8_i/PLCLK[0]
+                                       net (fo=1, routed)           0.135     0.135    board/layer15_zcu102_i/ps/inst/pl_clk_unbuffered[0]
+                  BUFG_PS_X0Y65                                                     r  board/layer15_zcu102_i/ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/I
+                  BUFG_PS_X0Y65        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                                    0.028     0.163 r  board/layer15_zcu102_i/ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+                                       net (fo=1, routed)           1.608     1.771    board/layer15_zcu102_i/pl_clock/inst/clk_in1
+                  MMCM_X0Y3                                                         r  board/layer15_zcu102_i/pl_clock/inst/mmcme4_adv_inst/CLKIN1
+                  MMCM_X0Y3            MMCME4_ADV (Prop_MMCM_CLKIN1_CLKOUT0)
+                                                                   -0.127     1.644 r  board/layer15_zcu102_i/pl_clock/inst/mmcme4_adv_inst/CLKOUT0
+                                       net (fo=1, routed)           0.244     1.888    board/layer15_zcu102_i/pl_clock/inst/clk_out1_layer15_zcu102_pl_clock_0
+                  BUFGCE_X0Y74                                                      r  board/layer15_zcu102_i/pl_clock/inst/clkout1_buf/I
+                  BUFGCE_X0Y74         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                                    0.028     1.916 r  board/layer15_zcu102_i/pl_clock/inst/clkout1_buf/O
+                  X1Y3 (CLOCK_ROOT)    net (fo=146762, routed)      2.403     4.319    compute/shard/shard/nonlinearity[1].group_unit/quant/clk
+                  SLICE_X45Y372        FDRE                                         r  compute/shard/shard/nonlinearity[1].group_unit/quant/values_reg[260]/C
+                                       clock pessimism              0.354     4.673    
+                  SLICE_X45Y372        FDRE (Hold_EFF2_SLICEL_C_D)
+                                                                    0.062     4.735    compute/shard/shard/nonlinearity[1].group_unit/quant/values_reg[260]
+  ---------------------------------------------------------------------------------
+                                       required time                         -4.735    
+                                       arrival time                           4.735    
+  ---------------------------------------------------------------------------------
+                                       slack                                  0.000    
+
+Slack (MET) :             0.000ns  (arrival time - required time)
+  Source:                 compute/shard/shard/projection/scales[5].lane_pair/first_value_reg[10]/C
+                            (rising edge-triggered cell FDRE clocked by clk_out1_layer15_zcu102_pl_clock_0  {rise@0.000ns fall@2.813ns period=5.625ns})
+  Destination:            compute/shard/shard/projection/scales[5].pending_values_reg[10]/D
+                            (rising edge-triggered cell FDRE clocked by clk_out1_layer15_zcu102_pl_clock_0  {rise@0.000ns fall@2.813ns period=5.625ns})
+  Path Group:             clk_out1_layer15_zcu102_pl_clock_0
+  Path Type:              Hold (Min at Slow Process Corner)
+  Requirement:            0.000ns  (clk_out1_layer15_zcu102_pl_clock_0 rise@0.000ns - clk_out1_layer15_zcu102_pl_clock_0 rise@0.000ns)
+  Data Path Delay:        0.165ns  (logic 0.059ns (35.758%)  route 0.106ns (64.242%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.105ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    4.332ns
+    Source Clock Delay      (SCD):    4.582ns
+    Clock Pessimism Removal (CPR):    -0.355ns
+  Clock Net Delay (Source):      2.146ns (routing 0.841ns, distribution 1.305ns)
+  Clock Net Delay (Destination): 2.416ns (routing 0.920ns, distribution 1.496ns)
+
+    Pin Reuse     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  ---------------------------------------------------------------------------------    -------------------
+                                       (clock clk_out1_layer15_zcu102_pl_clock_0 rise edge)
+                                                                    0.000     0.000 r  
+                  PS8_X0Y0             PS8                          0.000     0.000 r  board/layer15_zcu102_i/ps/inst/PS8_i/PLCLK[0]
+                                       net (fo=1, routed)           0.105     0.105    board/layer15_zcu102_i/ps/inst/pl_clk_unbuffered[0]
+                  BUFG_PS_X0Y65                                                     r  board/layer15_zcu102_i/ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/I
+                  BUFG_PS_X0Y65        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                                    0.025     0.130 r  board/layer15_zcu102_i/ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+                                       net (fo=1, routed)           1.438     1.568    board/layer15_zcu102_i/pl_clock/inst/clk_in1
+                  MMCM_X0Y3                                                         r  board/layer15_zcu102_i/pl_clock/inst/mmcme4_adv_inst/CLKIN1
+                  MMCM_X0Y3            MMCME4_ADV (Prop_MMCM_CLKIN1_CLKOUT0)
+                                                                    0.630     2.198 r  board/layer15_zcu102_i/pl_clock/inst/mmcme4_adv_inst/CLKOUT0
+                                       net (fo=1, routed)           0.214     2.412    board/layer15_zcu102_i/pl_clock/inst/clk_out1_layer15_zcu102_pl_clock_0
+                  BUFGCE_X0Y74                                                      r  board/layer15_zcu102_i/pl_clock/inst/clkout1_buf/I
+                  BUFGCE_X0Y74         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                                    0.024     2.436 r  board/layer15_zcu102_i/pl_clock/inst/clkout1_buf/O
+                  X1Y3 (CLOCK_ROOT)    net (fo=146762, routed)      2.146     4.582    compute/shard/shard/projection/scales[5].lane_pair/clk
+                  SLICE_X25Y262        FDRE                                         r  compute/shard/shard/projection/scales[5].lane_pair/first_value_reg[10]/C
+  ---------------------------------------------------------------------------------    -------------------
+    Placement     SLICE_X25Y262        FDRE (Prop_HFF2_SLICEM_C_Q)
+                                                                    0.059     4.641 r  compute/shard/shard/projection/scales[5].lane_pair/first_value_reg[10]/Q
+                                       net (fo=1, routed)           0.106     4.747    compute/shard/shard/projection/delta_result[5][10]
+    New           SLICE_X26Y262        FDRE                                         r  compute/shard/shard/projection/scales[5].pending_values_reg[10]/D
+  ---------------------------------------------------------------------------------    -------------------
+
+                                       (clock clk_out1_layer15_zcu102_pl_clock_0 rise edge)
+                                                                    0.000     0.000 r  
+                  PS8_X0Y0             PS8                          0.000     0.000 r  board/layer15_zcu102_i/ps/inst/PS8_i/PLCLK[0]
+                                       net (fo=1, routed)           0.135     0.135    board/layer15_zcu102_i/ps/inst/pl_clk_unbuffered[0]
+                  BUFG_PS_X0Y65                                                     r  board/layer15_zcu102_i/ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/I
+                  BUFG_PS_X0Y65        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                                    0.028     0.163 r  board/layer15_zcu102_i/ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+                                       net (fo=1, routed)           1.608     1.771    board/layer15_zcu102_i/pl_clock/inst/clk_in1
+                  MMCM_X0Y3                                                         r  board/layer15_zcu102_i/pl_clock/inst/mmcme4_adv_inst/CLKIN1
+                  MMCM_X0Y3            MMCME4_ADV (Prop_MMCM_CLKIN1_CLKOUT0)
+                                                                   -0.127     1.644 r  board/layer15_zcu102_i/pl_clock/inst/mmcme4_adv_inst/CLKOUT0
+                                       net (fo=1, routed)           0.244     1.888    board/layer15_zcu102_i/pl_clock/inst/clk_out1_layer15_zcu102_pl_clock_0
+                  BUFGCE_X0Y74                                                      r  board/layer15_zcu102_i/pl_clock/inst/clkout1_buf/I
+                  BUFGCE_X0Y74         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                                    0.028     1.916 r  board/layer15_zcu102_i/pl_clock/inst/clkout1_buf/O
+                  X1Y3 (CLOCK_ROOT)    net (fo=146762, routed)      2.416     4.332    compute/shard/shard/projection/clk
+                  SLICE_X26Y262        FDRE                                         r  compute/shard/shard/projection/scales[5].pending_values_reg[10]/C
+                                       clock pessimism              0.355     4.687    
+                  SLICE_X26Y262        FDRE (Hold_GFF_SLICEM_C_D)
+                                                                    0.060     4.747    compute/shard/shard/projection/scales[5].pending_values_reg[10]
+  ---------------------------------------------------------------------------------
+                                       required time                         -4.747    
+                                       arrival time                           4.747    
+  ---------------------------------------------------------------------------------
+                                       slack                                  0.000    
+
+Slack (MET) :             0.001ns  (arrival time - required time)
+  Source:                 compute/shard/shard/nonlinearity[3].group_unit/hidden_values_reg[657]/C
+                            (rising edge-triggered cell FDRE clocked by clk_out1_layer15_zcu102_pl_clock_0  {rise@0.000ns fall@2.813ns period=5.625ns})
+  Destination:            compute/shard/shard/nonlinearity[3].group_unit/quant/values_reg[657]/D
+                            (rising edge-triggered cell FDRE clocked by clk_out1_layer15_zcu102_pl_clock_0  {rise@0.000ns fall@2.813ns period=5.625ns})
+  Path Group:             clk_out1_layer15_zcu102_pl_clock_0
+  Path Type:              Hold (Min at Slow Process Corner)
+  Requirement:            0.000ns  (clk_out1_layer15_zcu102_pl_clock_0 rise@0.000ns - clk_out1_layer15_zcu102_pl_clock_0 rise@0.000ns)
+  Data Path Delay:        0.163ns  (logic 0.060ns (36.810%)  route 0.103ns (63.190%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.100ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    4.424ns
+    Source Clock Delay      (SCD):    4.670ns
+    Clock Pessimism Removal (CPR):    -0.346ns
+  Clock Net Delay (Source):      2.234ns (routing 0.841ns, distribution 1.393ns)
+  Clock Net Delay (Destination): 2.508ns (routing 0.920ns, distribution 1.588ns)
+
+    Pin Reuse     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  ---------------------------------------------------------------------------------    -------------------
+                                       (clock clk_out1_layer15_zcu102_pl_clock_0 rise edge)
+                                                                    0.000     0.000 r  
+                  PS8_X0Y0             PS8                          0.000     0.000 r  board/layer15_zcu102_i/ps/inst/PS8_i/PLCLK[0]
+                                       net (fo=1, routed)           0.105     0.105    board/layer15_zcu102_i/ps/inst/pl_clk_unbuffered[0]
+                  BUFG_PS_X0Y65                                                     r  board/layer15_zcu102_i/ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/I
+                  BUFG_PS_X0Y65        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                                    0.025     0.130 r  board/layer15_zcu102_i/ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+                                       net (fo=1, routed)           1.438     1.568    board/layer15_zcu102_i/pl_clock/inst/clk_in1
+                  MMCM_X0Y3                                                         r  board/layer15_zcu102_i/pl_clock/inst/mmcme4_adv_inst/CLKIN1
+                  MMCM_X0Y3            MMCME4_ADV (Prop_MMCM_CLKIN1_CLKOUT0)
+                                                                    0.630     2.198 r  board/layer15_zcu102_i/pl_clock/inst/mmcme4_adv_inst/CLKOUT0
+                                       net (fo=1, routed)           0.214     2.412    board/layer15_zcu102_i/pl_clock/inst/clk_out1_layer15_zcu102_pl_clock_0
+                  BUFGCE_X0Y74                                                      r  board/layer15_zcu102_i/pl_clock/inst/clkout1_buf/I
+                  BUFGCE_X0Y74         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                                    0.024     2.436 r  board/layer15_zcu102_i/pl_clock/inst/clkout1_buf/O
+                  X1Y3 (CLOCK_ROOT)    net (fo=146762, routed)      2.234     4.670    compute/shard/shard/nonlinearity[3].group_unit/clk
+                  SLICE_X71Y374        FDRE                                         r  compute/shard/shard/nonlinearity[3].group_unit/hidden_values_reg[657]/C
+  ---------------------------------------------------------------------------------    -------------------
+    Routing       SLICE_X71Y374        FDRE (Prop_GFF2_SLICEL_C_Q)
+                                                                    0.060     4.730 r  compute/shard/shard/nonlinearity[3].group_unit/hidden_values_reg[657]/Q
+                                       net (fo=1, routed)           0.103     4.833    compute/shard/shard/nonlinearity[3].group_unit/quant/in_values[657]
+    Routing       SLICE_X69Y374        FDRE                                         r  compute/shard/shard/nonlinearity[3].group_unit/quant/values_reg[657]/D
+  ---------------------------------------------------------------------------------    -------------------
+
+                                       (clock clk_out1_layer15_zcu102_pl_clock_0 rise edge)
+                                                                    0.000     0.000 r  
+                  PS8_X0Y0             PS8                          0.000     0.000 r  board/layer15_zcu102_i/ps/inst/PS8_i/PLCLK[0]
+                                       net (fo=1, routed)           0.135     0.135    board/layer15_zcu102_i/ps/inst/pl_clk_unbuffered[0]
+                  BUFG_PS_X0Y65                                                     r  board/layer15_zcu102_i/ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/I
+                  BUFG_PS_X0Y65        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                                    0.028     0.163 r  board/layer15_zcu102_i/ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+                                       net (fo=1, routed)           1.608     1.771    board/layer15_zcu102_i/pl_clock/inst/clk_in1
+                  MMCM_X0Y3                                                         r  board/layer15_zcu102_i/pl_clock/inst/mmcme4_adv_inst/CLKIN1
+                  MMCM_X0Y3            MMCME4_ADV (Prop_MMCM_CLKIN1_CLKOUT0)
+                                                                   -0.127     1.644 r  board/layer15_zcu102_i/pl_clock/inst/mmcme4_adv_inst/CLKOUT0
+                                       net (fo=1, routed)           0.244     1.888    board/layer15_zcu102_i/pl_clock/inst/clk_out1_layer15_zcu102_pl_clock_0
+                  BUFGCE_X0Y74                                                      r  board/layer15_zcu102_i/pl_clock/inst/clkout1_buf/I
+                  BUFGCE_X0Y74         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                                    0.028     1.916 r  board/layer15_zcu102_i/pl_clock/inst/clkout1_buf/O
+                  X1Y3 (CLOCK_ROOT)    net (fo=146762, routed)      2.508     4.424    compute/shard/shard/nonlinearity[3].group_unit/quant/clk
+                  SLICE_X69Y374        FDRE                                         r  compute/shard/shard/nonlinearity[3].group_unit/quant/values_reg[657]/C
+                                       clock pessimism              0.346     4.770    
+                  SLICE_X69Y374        FDRE (Hold_FFF2_SLICEL_C_D)
+                                                                    0.062     4.832    compute/shard/shard/nonlinearity[3].group_unit/quant/values_reg[657]
+  ---------------------------------------------------------------------------------
+                                       required time                         -4.832    
+                                       arrival time                           4.833    
+  ---------------------------------------------------------------------------------
+                                       slack                                  0.001    
+
+Slack (MET) :             0.002ns  (arrival time - required time)
+  Source:                 compute/shard/shard/nonlinearity[2].group_unit/quant/divide/U0/i_synth/DIV_OP.SPD.OP/MANT_DIV/RT[5].MANT_DEL/i_pipe/opt_has_pipe.first_q_reg[11]/C
+                            (rising edge-triggered cell FDRE clocked by clk_out1_layer15_zcu102_pl_clock_0  {rise@0.000ns fall@2.813ns period=5.625ns})
+  Destination:            compute/shard/shard/nonlinearity[2].group_unit/quant/divide/U0/i_synth/DIV_OP.SPD.OP/MANT_DIV/RT[7].MANT_DEL/i_pipe/opt_has_pipe.first_q_reg[11]/D
+                            (rising edge-triggered cell FDRE clocked by clk_out1_layer15_zcu102_pl_clock_0  {rise@0.000ns fall@2.813ns period=5.625ns})
+  Path Group:             clk_out1_layer15_zcu102_pl_clock_0
+  Path Type:              Hold (Min at Slow Process Corner)
+  Requirement:            0.000ns  (clk_out1_layer15_zcu102_pl_clock_0 rise@0.000ns - clk_out1_layer15_zcu102_pl_clock_0 rise@0.000ns)
+  Data Path Delay:        0.233ns  (logic 0.060ns (25.751%)  route 0.173ns (74.249%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.169ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    4.484ns
+    Source Clock Delay      (SCD):    4.663ns
+    Clock Pessimism Removal (CPR):    -0.348ns
+  Clock Net Delay (Source):      2.227ns (routing 0.841ns, distribution 1.386ns)
+  Clock Net Delay (Destination): 2.568ns (routing 0.920ns, distribution 1.648ns)
+
+    Pin Reuse     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  ---------------------------------------------------------------------------------    -------------------
+                                       (clock clk_out1_layer15_zcu102_pl_clock_0 rise edge)
+                                                                    0.000     0.000 r  
+                  PS8_X0Y0             PS8                          0.000     0.000 r  board/layer15_zcu102_i/ps/inst/PS8_i/PLCLK[0]
+                                       net (fo=1, routed)           0.105     0.105    board/layer15_zcu102_i/ps/inst/pl_clk_unbuffered[0]
+                  BUFG_PS_X0Y65                                                     r  board/layer15_zcu102_i/ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/I
+                  BUFG_PS_X0Y65        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                                    0.025     0.130 r  board/layer15_zcu102_i/ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+                                       net (fo=1, routed)           1.438     1.568    board/layer15_zcu102_i/pl_clock/inst/clk_in1
+                  MMCM_X0Y3                                                         r  board/layer15_zcu102_i/pl_clock/inst/mmcme4_adv_inst/CLKIN1
+                  MMCM_X0Y3            MMCME4_ADV (Prop_MMCM_CLKIN1_CLKOUT0)
+                                                                    0.630     2.198 r  board/layer15_zcu102_i/pl_clock/inst/mmcme4_adv_inst/CLKOUT0
+                                       net (fo=1, routed)           0.214     2.412    board/layer15_zcu102_i/pl_clock/inst/clk_out1_layer15_zcu102_pl_clock_0
+                  BUFGCE_X0Y74                                                      r  board/layer15_zcu102_i/pl_clock/inst/clkout1_buf/I
+                  BUFGCE_X0Y74         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                                    0.024     2.436 r  board/layer15_zcu102_i/pl_clock/inst/clkout1_buf/O
+                  X1Y3 (CLOCK_ROOT)    net (fo=146762, routed)      2.227     4.663    compute/shard/shard/nonlinearity[2].group_unit/quant/divide/U0/i_synth/DIV_OP.SPD.OP/MANT_DIV/RT[5].MANT_DEL/i_pipe/CLK
+                  SLICE_X75Y305        FDRE                                         r  compute/shard/shard/nonlinearity[2].group_unit/quant/divide/U0/i_synth/DIV_OP.SPD.OP/MANT_DIV/RT[5].MANT_DEL/i_pipe/opt_has_pipe.first_q_reg[11]/C
+  ---------------------------------------------------------------------------------    -------------------
+    Routing       SLICE_X75Y305        FDRE (Prop_FFF2_SLICEL_C_Q)
+                                                                    0.060     4.723 r  compute/shard/shard/nonlinearity[2].group_unit/quant/divide/U0/i_synth/DIV_OP.SPD.OP/MANT_DIV/RT[5].MANT_DEL/i_pipe/opt_has_pipe.first_q_reg[11]/Q
+                                       net (fo=3, routed)           0.173     4.896    compute/shard/shard/nonlinearity[2].group_unit/quant/divide/U0/i_synth/DIV_OP.SPD.OP/MANT_DIV/RT[7].MANT_DEL/i_pipe/D[11]
+    Routing       SLICE_X79Y305        FDRE                                         r  compute/shard/shard/nonlinearity[2].group_unit/quant/divide/U0/i_synth/DIV_OP.SPD.OP/MANT_DIV/RT[7].MANT_DEL/i_pipe/opt_has_pipe.first_q_reg[11]/D
+  ---------------------------------------------------------------------------------    -------------------
+
+                                       (clock clk_out1_layer15_zcu102_pl_clock_0 rise edge)
+                                                                    0.000     0.000 r  
+                  PS8_X0Y0             PS8                          0.000     0.000 r  board/layer15_zcu102_i/ps/inst/PS8_i/PLCLK[0]
+                                       net (fo=1, routed)           0.135     0.135    board/layer15_zcu102_i/ps/inst/pl_clk_unbuffered[0]
+                  BUFG_PS_X0Y65                                                     r  board/layer15_zcu102_i/ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/I
+                  BUFG_PS_X0Y65        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                                    0.028     0.163 r  board/layer15_zcu102_i/ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+                                       net (fo=1, routed)           1.608     1.771    board/layer15_zcu102_i/pl_clock/inst/clk_in1
+                  MMCM_X0Y3                                                         r  board/layer15_zcu102_i/pl_clock/inst/mmcme4_adv_inst/CLKIN1
+                  MMCM_X0Y3            MMCME4_ADV (Prop_MMCM_CLKIN1_CLKOUT0)
+                                                                   -0.127     1.644 r  board/layer15_zcu102_i/pl_clock/inst/mmcme4_adv_inst/CLKOUT0
+                                       net (fo=1, routed)           0.244     1.888    board/layer15_zcu102_i/pl_clock/inst/clk_out1_layer15_zcu102_pl_clock_0
+                  BUFGCE_X0Y74                                                      r  board/layer15_zcu102_i/pl_clock/inst/clkout1_buf/I
+                  BUFGCE_X0Y74         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                                    0.028     1.916 r  board/layer15_zcu102_i/pl_clock/inst/clkout1_buf/O
+                  X1Y3 (CLOCK_ROOT)    net (fo=146762, routed)      2.568     4.484    compute/shard/shard/nonlinearity[2].group_unit/quant/divide/U0/i_synth/DIV_OP.SPD.OP/MANT_DIV/RT[7].MANT_DEL/i_pipe/CLK
+                  SLICE_X79Y305        FDRE                                         r  compute/shard/shard/nonlinearity[2].group_unit/quant/divide/U0/i_synth/DIV_OP.SPD.OP/MANT_DIV/RT[7].MANT_DEL/i_pipe/opt_has_pipe.first_q_reg[11]/C
+                                       clock pessimism              0.348     4.832    
+                  SLICE_X79Y305        FDRE (Hold_BFF2_SLICEM_C_D)
+                                                                    0.062     4.894    compute/shard/shard/nonlinearity[2].group_unit/quant/divide/U0/i_synth/DIV_OP.SPD.OP/MANT_DIV/RT[7].MANT_DEL/i_pipe/opt_has_pipe.first_q_reg[11]
+  ---------------------------------------------------------------------------------
+                                       required time                         -4.894    
+                                       arrival time                           4.896    
+  ---------------------------------------------------------------------------------
+                                       slack                                  0.002    
+
+Slack (MET) :             0.002ns  (arrival time - required time)
+  Source:                 compute/shard/shard/projection/scales[9].lane_pair/first_value_reg[7]/C
+                            (rising edge-triggered cell FDRE clocked by clk_out1_layer15_zcu102_pl_clock_0  {rise@0.000ns fall@2.813ns period=5.625ns})
+  Destination:            compute/shard/shard/projection/scales[9].pending_values_reg[7]/D
+                            (rising edge-triggered cell FDRE clocked by clk_out1_layer15_zcu102_pl_clock_0  {rise@0.000ns fall@2.813ns period=5.625ns})
+  Path Group:             clk_out1_layer15_zcu102_pl_clock_0
+  Path Type:              Hold (Min at Slow Process Corner)
+  Requirement:            0.000ns  (clk_out1_layer15_zcu102_pl_clock_0 rise@0.000ns - clk_out1_layer15_zcu102_pl_clock_0 rise@0.000ns)
+  Data Path Delay:        0.227ns  (logic 0.059ns (25.991%)  route 0.168ns (74.009%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.163ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    4.337ns
+    Source Clock Delay      (SCD):    4.532ns
+    Clock Pessimism Removal (CPR):    -0.358ns
+  Clock Net Delay (Source):      2.096ns (routing 0.841ns, distribution 1.255ns)
+  Clock Net Delay (Destination): 2.421ns (routing 0.920ns, distribution 1.501ns)
+
+    Pin Reuse     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  ---------------------------------------------------------------------------------    -------------------
+                                       (clock clk_out1_layer15_zcu102_pl_clock_0 rise edge)
+                                                                    0.000     0.000 r  
+                  PS8_X0Y0             PS8                          0.000     0.000 r  board/layer15_zcu102_i/ps/inst/PS8_i/PLCLK[0]
+                                       net (fo=1, routed)           0.105     0.105    board/layer15_zcu102_i/ps/inst/pl_clk_unbuffered[0]
+                  BUFG_PS_X0Y65                                                     r  board/layer15_zcu102_i/ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/I
+                  BUFG_PS_X0Y65        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                                    0.025     0.130 r  board/layer15_zcu102_i/ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+                                       net (fo=1, routed)           1.438     1.568    board/layer15_zcu102_i/pl_clock/inst/clk_in1
+                  MMCM_X0Y3                                                         r  board/layer15_zcu102_i/pl_clock/inst/mmcme4_adv_inst/CLKIN1
+                  MMCM_X0Y3            MMCME4_ADV (Prop_MMCM_CLKIN1_CLKOUT0)
+                                                                    0.630     2.198 r  board/layer15_zcu102_i/pl_clock/inst/mmcme4_adv_inst/CLKOUT0
+                                       net (fo=1, routed)           0.214     2.412    board/layer15_zcu102_i/pl_clock/inst/clk_out1_layer15_zcu102_pl_clock_0
+                  BUFGCE_X0Y74                                                      r  board/layer15_zcu102_i/pl_clock/inst/clkout1_buf/I
+                  BUFGCE_X0Y74         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                                    0.024     2.436 r  board/layer15_zcu102_i/pl_clock/inst/clkout1_buf/O
+                  X1Y3 (CLOCK_ROOT)    net (fo=146762, routed)      2.096     4.532    compute/shard/shard/projection/scales[9].lane_pair/clk
+                  SLICE_X32Y251        FDRE                                         r  compute/shard/shard/projection/scales[9].lane_pair/first_value_reg[7]/C
+  ---------------------------------------------------------------------------------    -------------------
+    Moved         SLICE_X32Y251        FDRE (Prop_HFF2_SLICEL_C_Q)
+                                                                    0.059     4.591 r  compute/shard/shard/projection/scales[9].lane_pair/first_value_reg[7]/Q
+                                       net (fo=1, routed)           0.168     4.759    compute/shard/shard/projection/delta_result[9][7]
+    New           SLICE_X27Y251        FDRE                                         r  compute/shard/shard/projection/scales[9].pending_values_reg[7]/D
+  ---------------------------------------------------------------------------------    -------------------
+
+                                       (clock clk_out1_layer15_zcu102_pl_clock_0 rise edge)
+                                                                    0.000     0.000 r  
+                  PS8_X0Y0             PS8                          0.000     0.000 r  board/layer15_zcu102_i/ps/inst/PS8_i/PLCLK[0]
+                                       net (fo=1, routed)           0.135     0.135    board/layer15_zcu102_i/ps/inst/pl_clk_unbuffered[0]
+                  BUFG_PS_X0Y65                                                     r  board/layer15_zcu102_i/ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/I
+                  BUFG_PS_X0Y65        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                                    0.028     0.163 r  board/layer15_zcu102_i/ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+                                       net (fo=1, routed)           1.608     1.771    board/layer15_zcu102_i/pl_clock/inst/clk_in1
+                  MMCM_X0Y3                                                         r  board/layer15_zcu102_i/pl_clock/inst/mmcme4_adv_inst/CLKIN1
+                  MMCM_X0Y3            MMCME4_ADV (Prop_MMCM_CLKIN1_CLKOUT0)
+                                                                   -0.127     1.644 r  board/layer15_zcu102_i/pl_clock/inst/mmcme4_adv_inst/CLKOUT0
+                                       net (fo=1, routed)           0.244     1.888    board/layer15_zcu102_i/pl_clock/inst/clk_out1_layer15_zcu102_pl_clock_0
+                  BUFGCE_X0Y74                                                      r  board/layer15_zcu102_i/pl_clock/inst/clkout1_buf/I
+                  BUFGCE_X0Y74         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                                    0.028     1.916 r  board/layer15_zcu102_i/pl_clock/inst/clkout1_buf/O
+                  X1Y3 (CLOCK_ROOT)    net (fo=146762, routed)      2.421     4.337    compute/shard/shard/projection/clk
+                  SLICE_X27Y251        FDRE                                         r  compute/shard/shard/projection/scales[9].pending_values_reg[7]/C
+                                       clock pessimism              0.358     4.695    
+                  SLICE_X27Y251        FDRE (Hold_EFF2_SLICEL_C_D)
+                                                                    0.062     4.757    compute/shard/shard/projection/scales[9].pending_values_reg[7]
+  ---------------------------------------------------------------------------------
+                                       required time                         -4.757    
+                                       arrival time                           4.759    
+  ---------------------------------------------------------------------------------
+                                       slack                                  0.002    
+
+Slack (MET) :             0.002ns  (arrival time - required time)
+  Source:                 compute/shard/shard/nonlinearity[0].group_unit/quant/scan_values_reg[120]/C
+                            (rising edge-triggered cell FDRE clocked by clk_out1_layer15_zcu102_pl_clock_0  {rise@0.000ns fall@2.813ns period=5.625ns})
+  Destination:            compute/shard/shard/nonlinearity[0].group_unit/quant/pair_right_reg[24]/D
+                            (rising edge-triggered cell FDRE clocked by clk_out1_layer15_zcu102_pl_clock_0  {rise@0.000ns fall@2.813ns period=5.625ns})
+  Path Group:             clk_out1_layer15_zcu102_pl_clock_0
+  Path Type:              Hold (Min at Slow Process Corner)
+  Requirement:            0.000ns  (clk_out1_layer15_zcu102_pl_clock_0 rise@0.000ns - clk_out1_layer15_zcu102_pl_clock_0 rise@0.000ns)
+  Data Path Delay:        0.166ns  (logic 0.090ns (54.217%)  route 0.076ns (45.783%))
+  Logic Levels:           1  (LUT3=1)
+  Clock Path Skew:        0.102ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    4.337ns
+    Source Clock Delay      (SCD):    4.592ns
+    Clock Pessimism Removal (CPR):    -0.357ns
+  Clock Net Delay (Source):      2.156ns (routing 0.841ns, distribution 1.315ns)
+  Clock Net Delay (Destination): 2.421ns (routing 0.920ns, distribution 1.501ns)
+
+    Pin Reuse     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  ---------------------------------------------------------------------------------    -------------------
+                                       (clock clk_out1_layer15_zcu102_pl_clock_0 rise edge)
+                                                                    0.000     0.000 r  
+                  PS8_X0Y0             PS8                          0.000     0.000 r  board/layer15_zcu102_i/ps/inst/PS8_i/PLCLK[0]
+                                       net (fo=1, routed)           0.105     0.105    board/layer15_zcu102_i/ps/inst/pl_clk_unbuffered[0]
+                  BUFG_PS_X0Y65                                                     r  board/layer15_zcu102_i/ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/I
+                  BUFG_PS_X0Y65        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                                    0.025     0.130 r  board/layer15_zcu102_i/ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+                                       net (fo=1, routed)           1.438     1.568    board/layer15_zcu102_i/pl_clock/inst/clk_in1
+                  MMCM_X0Y3                                                         r  board/layer15_zcu102_i/pl_clock/inst/mmcme4_adv_inst/CLKIN1
+                  MMCM_X0Y3            MMCME4_ADV (Prop_MMCM_CLKIN1_CLKOUT0)
+                                                                    0.630     2.198 r  board/layer15_zcu102_i/pl_clock/inst/mmcme4_adv_inst/CLKOUT0
+                                       net (fo=1, routed)           0.214     2.412    board/layer15_zcu102_i/pl_clock/inst/clk_out1_layer15_zcu102_pl_clock_0
+                  BUFGCE_X0Y74                                                      r  board/layer15_zcu102_i/pl_clock/inst/clkout1_buf/I
+                  BUFGCE_X0Y74         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                                    0.024     2.436 r  board/layer15_zcu102_i/pl_clock/inst/clkout1_buf/O
+                  X1Y3 (CLOCK_ROOT)    net (fo=146762, routed)      2.156     4.592    compute/shard/shard/nonlinearity[0].group_unit/quant/clk
+                  SLICE_X76Y238        FDRE                                         r  compute/shard/shard/nonlinearity[0].group_unit/quant/scan_values_reg[120]/C
+  ---------------------------------------------------------------------------------    -------------------
+    Routing       SLICE_X76Y238        FDRE (Prop_DFF_SLICEM_C_Q)
+                                                                    0.058     4.650 r  compute/shard/shard/nonlinearity[0].group_unit/quant/scan_values_reg[120]/Q
+                                       net (fo=5, routed)           0.067     4.717    compute/shard/shard/nonlinearity[0].group_unit/quant/scan_values_reg_n_0_[120]
+    Routing       SLICE_X75Y238                                                     r  compute/shard/shard/nonlinearity[0].group_unit/quant/pair_right[24]_i_1/I2
+    Routing       SLICE_X75Y238        LUT3 (Prop_C5LUT_SLICEL_I2_O)
+                                                                    0.032     4.749 r  compute/shard/shard/nonlinearity[0].group_unit/quant/pair_right[24]_i_1/O
+                                       net (fo=1, routed)           0.009     4.758    compute/shard/shard/nonlinearity[0].group_unit/quant/abs_max0_return[24]
+    Routing       SLICE_X75Y238        FDRE                                         r  compute/shard/shard/nonlinearity[0].group_unit/quant/pair_right_reg[24]/D
+  ---------------------------------------------------------------------------------    -------------------
+
+                                       (clock clk_out1_layer15_zcu102_pl_clock_0 rise edge)
+                                                                    0.000     0.000 r  
+                  PS8_X0Y0             PS8                          0.000     0.000 r  board/layer15_zcu102_i/ps/inst/PS8_i/PLCLK[0]
+                                       net (fo=1, routed)           0.135     0.135    board/layer15_zcu102_i/ps/inst/pl_clk_unbuffered[0]
+                  BUFG_PS_X0Y65                                                     r  board/layer15_zcu102_i/ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/I
+                  BUFG_PS_X0Y65        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                                    0.028     0.163 r  board/layer15_zcu102_i/ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+                                       net (fo=1, routed)           1.608     1.771    board/layer15_zcu102_i/pl_clock/inst/clk_in1
+                  MMCM_X0Y3                                                         r  board/layer15_zcu102_i/pl_clock/inst/mmcme4_adv_inst/CLKIN1
+                  MMCM_X0Y3            MMCME4_ADV (Prop_MMCM_CLKIN1_CLKOUT0)
+                                                                   -0.127     1.644 r  board/layer15_zcu102_i/pl_clock/inst/mmcme4_adv_inst/CLKOUT0
+                                       net (fo=1, routed)           0.244     1.888    board/layer15_zcu102_i/pl_clock/inst/clk_out1_layer15_zcu102_pl_clock_0
+                  BUFGCE_X0Y74                                                      r  board/layer15_zcu102_i/pl_clock/inst/clkout1_buf/I
+                  BUFGCE_X0Y74         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                                    0.028     1.916 r  board/layer15_zcu102_i/pl_clock/inst/clkout1_buf/O
+                  X1Y3 (CLOCK_ROOT)    net (fo=146762, routed)      2.421     4.337    compute/shard/shard/nonlinearity[0].group_unit/quant/clk
+                  SLICE_X75Y238        FDRE                                         r  compute/shard/shard/nonlinearity[0].group_unit/quant/pair_right_reg[24]/C
+                                       clock pessimism              0.357     4.694    
+                  SLICE_X75Y238        FDRE (Hold_CFF2_SLICEL_C_D)
+                                                                    0.062     4.756    compute/shard/shard/nonlinearity[0].group_unit/quant/pair_right_reg[24]
+  ---------------------------------------------------------------------------------
+                                       required time                         -4.756    
+                                       arrival time                           4.758    
+  ---------------------------------------------------------------------------------
+                                       slack                                  0.002    
+
+Slack (MET) :             0.002ns  (arrival time - required time)
+  Source:                 compute/shard/shard/projection/scales[12].lane_pair/first_value_reg[22]/C
+                            (rising edge-triggered cell FDRE clocked by clk_out1_layer15_zcu102_pl_clock_0  {rise@0.000ns fall@2.813ns period=5.625ns})
+  Destination:            compute/shard/shard/projection/scales[12].pending_values_reg[22]/D
+                            (rising edge-triggered cell FDRE clocked by clk_out1_layer15_zcu102_pl_clock_0  {rise@0.000ns fall@2.813ns period=5.625ns})
+  Path Group:             clk_out1_layer15_zcu102_pl_clock_0
+  Path Type:              Hold (Min at Slow Process Corner)
+  Requirement:            0.000ns  (clk_out1_layer15_zcu102_pl_clock_0 rise@0.000ns - clk_out1_layer15_zcu102_pl_clock_0 rise@0.000ns)
+  Data Path Delay:        0.161ns  (logic 0.059ns (36.646%)  route 0.102ns (63.354%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.099ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    4.264ns
+    Source Clock Delay      (SCD):    4.526ns
+    Clock Pessimism Removal (CPR):    -0.361ns
+  Clock Net Delay (Source):      2.090ns (routing 0.841ns, distribution 1.249ns)
+  Clock Net Delay (Destination): 2.348ns (routing 0.920ns, distribution 1.428ns)
+
+    Pin Reuse     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  ---------------------------------------------------------------------------------    -------------------
+                                       (clock clk_out1_layer15_zcu102_pl_clock_0 rise edge)
+                                                                    0.000     0.000 r  
+                  PS8_X0Y0             PS8                          0.000     0.000 r  board/layer15_zcu102_i/ps/inst/PS8_i/PLCLK[0]
+                                       net (fo=1, routed)           0.105     0.105    board/layer15_zcu102_i/ps/inst/pl_clk_unbuffered[0]
+                  BUFG_PS_X0Y65                                                     r  board/layer15_zcu102_i/ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/I
+                  BUFG_PS_X0Y65        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                                    0.025     0.130 r  board/layer15_zcu102_i/ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+                                       net (fo=1, routed)           1.438     1.568    board/layer15_zcu102_i/pl_clock/inst/clk_in1
+                  MMCM_X0Y3                                                         r  board/layer15_zcu102_i/pl_clock/inst/mmcme4_adv_inst/CLKIN1
+                  MMCM_X0Y3            MMCME4_ADV (Prop_MMCM_CLKIN1_CLKOUT0)
+                                                                    0.630     2.198 r  board/layer15_zcu102_i/pl_clock/inst/mmcme4_adv_inst/CLKOUT0
+                                       net (fo=1, routed)           0.214     2.412    board/layer15_zcu102_i/pl_clock/inst/clk_out1_layer15_zcu102_pl_clock_0
+                  BUFGCE_X0Y74                                                      r  board/layer15_zcu102_i/pl_clock/inst/clkout1_buf/I
+                  BUFGCE_X0Y74         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                                    0.024     2.436 r  board/layer15_zcu102_i/pl_clock/inst/clkout1_buf/O
+                  X1Y3 (CLOCK_ROOT)    net (fo=146762, routed)      2.090     4.526    compute/shard/shard/projection/scales[12].lane_pair/clk
+                  SLICE_X43Y283        FDRE                                         r  compute/shard/shard/projection/scales[12].lane_pair/first_value_reg[22]/C
+  ---------------------------------------------------------------------------------    -------------------
+    Moved         SLICE_X43Y283        FDRE (Prop_HFF2_SLICEM_C_Q)
+                                                                    0.059     4.585 r  compute/shard/shard/projection/scales[12].lane_pair/first_value_reg[22]/Q
+                                       net (fo=1, routed)           0.102     4.687    compute/shard/shard/projection/delta_result[12][22]
+    New           SLICE_X41Y283        FDRE                                         r  compute/shard/shard/projection/scales[12].pending_values_reg[22]/D
+  ---------------------------------------------------------------------------------    -------------------
+
+                                       (clock clk_out1_layer15_zcu102_pl_clock_0 rise edge)
+                                                                    0.000     0.000 r  
+                  PS8_X0Y0             PS8                          0.000     0.000 r  board/layer15_zcu102_i/ps/inst/PS8_i/PLCLK[0]
+                                       net (fo=1, routed)           0.135     0.135    board/layer15_zcu102_i/ps/inst/pl_clk_unbuffered[0]
+                  BUFG_PS_X0Y65                                                     r  board/layer15_zcu102_i/ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/I
+                  BUFG_PS_X0Y65        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                                    0.028     0.163 r  board/layer15_zcu102_i/ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+                                       net (fo=1, routed)           1.608     1.771    board/layer15_zcu102_i/pl_clock/inst/clk_in1
+                  MMCM_X0Y3                                                         r  board/layer15_zcu102_i/pl_clock/inst/mmcme4_adv_inst/CLKIN1
+                  MMCM_X0Y3            MMCME4_ADV (Prop_MMCM_CLKIN1_CLKOUT0)
+                                                                   -0.127     1.644 r  board/layer15_zcu102_i/pl_clock/inst/mmcme4_adv_inst/CLKOUT0
+                                       net (fo=1, routed)           0.244     1.888    board/layer15_zcu102_i/pl_clock/inst/clk_out1_layer15_zcu102_pl_clock_0
+                  BUFGCE_X0Y74                                                      r  board/layer15_zcu102_i/pl_clock/inst/clkout1_buf/I
+                  BUFGCE_X0Y74         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                                    0.028     1.916 r  board/layer15_zcu102_i/pl_clock/inst/clkout1_buf/O
+                  X1Y3 (CLOCK_ROOT)    net (fo=146762, routed)      2.348     4.264    compute/shard/shard/projection/clk
+                  SLICE_X41Y283        FDRE                                         r  compute/shard/shard/projection/scales[12].pending_values_reg[22]/C
+                                       clock pessimism              0.361     4.625    
+                  SLICE_X41Y283        FDRE (Hold_FFF_SLICEM_C_D)
+                                                                    0.060     4.685    compute/shard/shard/projection/scales[12].pending_values_reg[22]
+  ---------------------------------------------------------------------------------
+                                       required time                         -4.685    
+                                       arrival time                           4.687    
+  ---------------------------------------------------------------------------------
+                                       slack                                  0.002    
+
+Slack (MET) :             0.002ns  (arrival time - required time)
+  Source:                 compute/shard/shard/nonlinearity[5].group_unit/hidden_values_reg[291]/C
+                            (rising edge-triggered cell FDRE clocked by clk_out1_layer15_zcu102_pl_clock_0  {rise@0.000ns fall@2.813ns period=5.625ns})
+  Destination:            compute/shard/shard/nonlinearity[5].group_unit/quant/values_reg[291]/D
+                            (rising edge-triggered cell FDRE clocked by clk_out1_layer15_zcu102_pl_clock_0  {rise@0.000ns fall@2.813ns period=5.625ns})
+  Path Group:             clk_out1_layer15_zcu102_pl_clock_0
+  Path Type:              Hold (Min at Slow Process Corner)
+  Requirement:            0.000ns  (clk_out1_layer15_zcu102_pl_clock_0 rise@0.000ns - clk_out1_layer15_zcu102_pl_clock_0 rise@0.000ns)
+  Data Path Delay:        0.155ns  (logic 0.058ns (37.419%)  route 0.097ns (62.581%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.091ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    4.364ns
+    Source Clock Delay      (SCD):    4.624ns
+    Clock Pessimism Removal (CPR):    -0.351ns
+  Clock Net Delay (Source):      2.188ns (routing 0.841ns, distribution 1.347ns)
+  Clock Net Delay (Destination): 2.448ns (routing 0.920ns, distribution 1.528ns)
+
+    Pin Reuse     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  ---------------------------------------------------------------------------------    -------------------
+                                       (clock clk_out1_layer15_zcu102_pl_clock_0 rise edge)
+                                                                    0.000     0.000 r  
+                  PS8_X0Y0             PS8                          0.000     0.000 r  board/layer15_zcu102_i/ps/inst/PS8_i/PLCLK[0]
+                                       net (fo=1, routed)           0.105     0.105    board/layer15_zcu102_i/ps/inst/pl_clk_unbuffered[0]
+                  BUFG_PS_X0Y65                                                     r  board/layer15_zcu102_i/ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/I
+                  BUFG_PS_X0Y65        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                                    0.025     0.130 r  board/layer15_zcu102_i/ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+                                       net (fo=1, routed)           1.438     1.568    board/layer15_zcu102_i/pl_clock/inst/clk_in1
+                  MMCM_X0Y3                                                         r  board/layer15_zcu102_i/pl_clock/inst/mmcme4_adv_inst/CLKIN1
+                  MMCM_X0Y3            MMCME4_ADV (Prop_MMCM_CLKIN1_CLKOUT0)
+                                                                    0.630     2.198 r  board/layer15_zcu102_i/pl_clock/inst/mmcme4_adv_inst/CLKOUT0
+                                       net (fo=1, routed)           0.214     2.412    board/layer15_zcu102_i/pl_clock/inst/clk_out1_layer15_zcu102_pl_clock_0
+                  BUFGCE_X0Y74                                                      r  board/layer15_zcu102_i/pl_clock/inst/clkout1_buf/I
+                  BUFGCE_X0Y74         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                                    0.024     2.436 r  board/layer15_zcu102_i/pl_clock/inst/clkout1_buf/O
+                  X1Y3 (CLOCK_ROOT)    net (fo=146762, routed)      2.188     4.624    compute/shard/shard/nonlinearity[5].group_unit/clk
+                  SLICE_X60Y346        FDRE                                         r  compute/shard/shard/nonlinearity[5].group_unit/hidden_values_reg[291]/C
+  ---------------------------------------------------------------------------------    -------------------
+    Routing       SLICE_X60Y346        FDRE (Prop_HFF_SLICEL_C_Q)
+                                                                    0.058     4.682 r  compute/shard/shard/nonlinearity[5].group_unit/hidden_values_reg[291]/Q
+                                       net (fo=1, routed)           0.097     4.779    compute/shard/shard/nonlinearity[5].group_unit/quant/in_values[291]
+    Routing       SLICE_X59Y346        FDRE                                         r  compute/shard/shard/nonlinearity[5].group_unit/quant/values_reg[291]/D
+  ---------------------------------------------------------------------------------    -------------------
+
+                                       (clock clk_out1_layer15_zcu102_pl_clock_0 rise edge)
+                                                                    0.000     0.000 r  
+                  PS8_X0Y0             PS8                          0.000     0.000 r  board/layer15_zcu102_i/ps/inst/PS8_i/PLCLK[0]
+                                       net (fo=1, routed)           0.135     0.135    board/layer15_zcu102_i/ps/inst/pl_clk_unbuffered[0]
+                  BUFG_PS_X0Y65                                                     r  board/layer15_zcu102_i/ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/I
+                  BUFG_PS_X0Y65        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                                    0.028     0.163 r  board/layer15_zcu102_i/ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+                                       net (fo=1, routed)           1.608     1.771    board/layer15_zcu102_i/pl_clock/inst/clk_in1
+                  MMCM_X0Y3                                                         r  board/layer15_zcu102_i/pl_clock/inst/mmcme4_adv_inst/CLKIN1
+                  MMCM_X0Y3            MMCME4_ADV (Prop_MMCM_CLKIN1_CLKOUT0)
+                                                                   -0.127     1.644 r  board/layer15_zcu102_i/pl_clock/inst/mmcme4_adv_inst/CLKOUT0
+                                       net (fo=1, routed)           0.244     1.888    board/layer15_zcu102_i/pl_clock/inst/clk_out1_layer15_zcu102_pl_clock_0
+                  BUFGCE_X0Y74                                                      r  board/layer15_zcu102_i/pl_clock/inst/clkout1_buf/I
+                  BUFGCE_X0Y74         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                                    0.028     1.916 r  board/layer15_zcu102_i/pl_clock/inst/clkout1_buf/O
+                  X1Y3 (CLOCK_ROOT)    net (fo=146762, routed)      2.448     4.364    compute/shard/shard/nonlinearity[5].group_unit/quant/clk
+                  SLICE_X59Y346        FDRE                                         r  compute/shard/shard/nonlinearity[5].group_unit/quant/values_reg[291]/C
+                                       clock pessimism              0.351     4.715    
+                  SLICE_X59Y346        FDRE (Hold_GFF2_SLICEL_C_D)
+                                                                    0.062     4.777    compute/shard/shard/nonlinearity[5].group_unit/quant/values_reg[291]
+  ---------------------------------------------------------------------------------
+                                       required time                         -4.777    
+                                       arrival time                           4.779    
+  ---------------------------------------------------------------------------------
+                                       slack                                  0.002    
+
+Slack (MET) :             0.003ns  (arrival time - required time)
+  Source:                 compute/shard/shard/projection/scales[26].lane_pair/first_value_reg[19]/C
+                            (rising edge-triggered cell FDRE clocked by clk_out1_layer15_zcu102_pl_clock_0  {rise@0.000ns fall@2.813ns period=5.625ns})
+  Destination:            compute/shard/shard/projection/scales[26].pending_values_reg[19]/D
+                            (rising edge-triggered cell FDRE clocked by clk_out1_layer15_zcu102_pl_clock_0  {rise@0.000ns fall@2.813ns period=5.625ns})
+  Path Group:             clk_out1_layer15_zcu102_pl_clock_0
+  Path Type:              Hold (Min at Slow Process Corner)
+  Requirement:            0.000ns  (clk_out1_layer15_zcu102_pl_clock_0 rise@0.000ns - clk_out1_layer15_zcu102_pl_clock_0 rise@0.000ns)
+  Data Path Delay:        0.199ns  (logic 0.058ns (29.146%)  route 0.141ns (70.854%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.134ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    4.301ns
+    Source Clock Delay      (SCD):    4.525ns
+    Clock Pessimism Removal (CPR):    -0.358ns
+  Clock Net Delay (Source):      2.089ns (routing 0.841ns, distribution 1.248ns)
+  Clock Net Delay (Destination): 2.385ns (routing 0.920ns, distribution 1.465ns)
+
+    Pin Reuse     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  ---------------------------------------------------------------------------------    -------------------
+                                       (clock clk_out1_layer15_zcu102_pl_clock_0 rise edge)
+                                                                    0.000     0.000 r  
+                  PS8_X0Y0             PS8                          0.000     0.000 r  board/layer15_zcu102_i/ps/inst/PS8_i/PLCLK[0]
+                                       net (fo=1, routed)           0.105     0.105    board/layer15_zcu102_i/ps/inst/pl_clk_unbuffered[0]
+                  BUFG_PS_X0Y65                                                     r  board/layer15_zcu102_i/ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/I
+                  BUFG_PS_X0Y65        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                                    0.025     0.130 r  board/layer15_zcu102_i/ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+                                       net (fo=1, routed)           1.438     1.568    board/layer15_zcu102_i/pl_clock/inst/clk_in1
+                  MMCM_X0Y3                                                         r  board/layer15_zcu102_i/pl_clock/inst/mmcme4_adv_inst/CLKIN1
+                  MMCM_X0Y3            MMCME4_ADV (Prop_MMCM_CLKIN1_CLKOUT0)
+                                                                    0.630     2.198 r  board/layer15_zcu102_i/pl_clock/inst/mmcme4_adv_inst/CLKOUT0
+                                       net (fo=1, routed)           0.214     2.412    board/layer15_zcu102_i/pl_clock/inst/clk_out1_layer15_zcu102_pl_clock_0
+                  BUFGCE_X0Y74                                                      r  board/layer15_zcu102_i/pl_clock/inst/clkout1_buf/I
+                  BUFGCE_X0Y74         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                                    0.024     2.436 r  board/layer15_zcu102_i/pl_clock/inst/clkout1_buf/O
+                  X1Y3 (CLOCK_ROOT)    net (fo=146762, routed)      2.089     4.525    compute/shard/shard/projection/scales[26].lane_pair/clk
+                  SLICE_X31Y267        FDRE                                         r  compute/shard/shard/projection/scales[26].lane_pair/first_value_reg[19]/C
+  ---------------------------------------------------------------------------------    -------------------
+    Moved         SLICE_X31Y267        FDRE (Prop_CFF_SLICEM_C_Q)
+                                                                    0.058     4.583 r  compute/shard/shard/projection/scales[26].lane_pair/first_value_reg[19]/Q
+                                       net (fo=1, routed)           0.141     4.724    compute/shard/shard/projection/delta_result[26][19]
+    New           SLICE_X28Y267        FDRE                                         r  compute/shard/shard/projection/scales[26].pending_values_reg[19]/D
+  ---------------------------------------------------------------------------------    -------------------
+
+                                       (clock clk_out1_layer15_zcu102_pl_clock_0 rise edge)
+                                                                    0.000     0.000 r  
+                  PS8_X0Y0             PS8                          0.000     0.000 r  board/layer15_zcu102_i/ps/inst/PS8_i/PLCLK[0]
+                                       net (fo=1, routed)           0.135     0.135    board/layer15_zcu102_i/ps/inst/pl_clk_unbuffered[0]
+                  BUFG_PS_X0Y65                                                     r  board/layer15_zcu102_i/ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/I
+                  BUFG_PS_X0Y65        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                                    0.028     0.163 r  board/layer15_zcu102_i/ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+                                       net (fo=1, routed)           1.608     1.771    board/layer15_zcu102_i/pl_clock/inst/clk_in1
+                  MMCM_X0Y3                                                         r  board/layer15_zcu102_i/pl_clock/inst/mmcme4_adv_inst/CLKIN1
+                  MMCM_X0Y3            MMCME4_ADV (Prop_MMCM_CLKIN1_CLKOUT0)
+                                                                   -0.127     1.644 r  board/layer15_zcu102_i/pl_clock/inst/mmcme4_adv_inst/CLKOUT0
+                                       net (fo=1, routed)           0.244     1.888    board/layer15_zcu102_i/pl_clock/inst/clk_out1_layer15_zcu102_pl_clock_0
+                  BUFGCE_X0Y74                                                      r  board/layer15_zcu102_i/pl_clock/inst/clkout1_buf/I
+                  BUFGCE_X0Y74         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                                    0.028     1.916 r  board/layer15_zcu102_i/pl_clock/inst/clkout1_buf/O
+                  X1Y3 (CLOCK_ROOT)    net (fo=146762, routed)      2.385     4.301    compute/shard/shard/projection/clk
+                  SLICE_X28Y267        FDRE                                         r  compute/shard/shard/projection/scales[26].pending_values_reg[19]/C
+                                       clock pessimism              0.358     4.659    
+                  SLICE_X28Y267        FDRE (Hold_FFF2_SLICEM_C_D)
+                                                                    0.062     4.721    compute/shard/shard/projection/scales[26].pending_values_reg[19]
+  ---------------------------------------------------------------------------------
+                                       required time                         -4.721    
+                                       arrival time                           4.724    
+  ---------------------------------------------------------------------------------
+                                       slack                                  0.003    
+
+Slack (MET) :             0.004ns  (arrival time - required time)
+  Source:                 compute/shard/shard/projection/scales[23].lane_pair/first_value_reg[29]/C
+                            (rising edge-triggered cell FDRE clocked by clk_out1_layer15_zcu102_pl_clock_0  {rise@0.000ns fall@2.813ns period=5.625ns})
+  Destination:            compute/shard/shard/projection/scales[23].pending_values_reg[29]/D
+                            (rising edge-triggered cell FDRE clocked by clk_out1_layer15_zcu102_pl_clock_0  {rise@0.000ns fall@2.813ns period=5.625ns})
+  Path Group:             clk_out1_layer15_zcu102_pl_clock_0
+  Path Type:              Hold (Min at Slow Process Corner)
+  Requirement:            0.000ns  (clk_out1_layer15_zcu102_pl_clock_0 rise@0.000ns - clk_out1_layer15_zcu102_pl_clock_0 rise@0.000ns)
+  Data Path Delay:        0.171ns  (logic 0.059ns (34.503%)  route 0.112ns (65.497%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.105ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    4.283ns
+    Source Clock Delay      (SCD):    4.539ns
+    Clock Pessimism Removal (CPR):    -0.361ns
+  Clock Net Delay (Source):      2.103ns (routing 0.841ns, distribution 1.262ns)
+  Clock Net Delay (Destination): 2.367ns (routing 0.920ns, distribution 1.447ns)
+
+    Pin Reuse     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  ---------------------------------------------------------------------------------    -------------------
+                                       (clock clk_out1_layer15_zcu102_pl_clock_0 rise edge)
+                                                                    0.000     0.000 r  
+                  PS8_X0Y0             PS8                          0.000     0.000 r  board/layer15_zcu102_i/ps/inst/PS8_i/PLCLK[0]
+                                       net (fo=1, routed)           0.105     0.105    board/layer15_zcu102_i/ps/inst/pl_clk_unbuffered[0]
+                  BUFG_PS_X0Y65                                                     r  board/layer15_zcu102_i/ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/I
+                  BUFG_PS_X0Y65        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                                    0.025     0.130 r  board/layer15_zcu102_i/ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+                                       net (fo=1, routed)           1.438     1.568    board/layer15_zcu102_i/pl_clock/inst/clk_in1
+                  MMCM_X0Y3                                                         r  board/layer15_zcu102_i/pl_clock/inst/mmcme4_adv_inst/CLKIN1
+                  MMCM_X0Y3            MMCME4_ADV (Prop_MMCM_CLKIN1_CLKOUT0)
+                                                                    0.630     2.198 r  board/layer15_zcu102_i/pl_clock/inst/mmcme4_adv_inst/CLKOUT0
+                                       net (fo=1, routed)           0.214     2.412    board/layer15_zcu102_i/pl_clock/inst/clk_out1_layer15_zcu102_pl_clock_0
+                  BUFGCE_X0Y74                                                      r  board/layer15_zcu102_i/pl_clock/inst/clkout1_buf/I
+                  BUFGCE_X0Y74         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                                    0.024     2.436 r  board/layer15_zcu102_i/pl_clock/inst/clkout1_buf/O
+                  X1Y3 (CLOCK_ROOT)    net (fo=146762, routed)      2.103     4.539    compute/shard/shard/projection/scales[23].lane_pair/clk
+                  SLICE_X49Y299        FDRE                                         r  compute/shard/shard/projection/scales[23].lane_pair/first_value_reg[29]/C
+  ---------------------------------------------------------------------------------    -------------------
+    Moved         SLICE_X49Y299        FDRE (Prop_CFF2_SLICEM_C_Q)
+                                                                    0.059     4.598 r  compute/shard/shard/projection/scales[23].lane_pair/first_value_reg[29]/Q
+                                       net (fo=1, routed)           0.112     4.710    compute/shard/shard/projection/delta_result[23][29]
+    New           SLICE_X48Y298        FDRE                                         r  compute/shard/shard/projection/scales[23].pending_values_reg[29]/D
+  ---------------------------------------------------------------------------------    -------------------
+
+                                       (clock clk_out1_layer15_zcu102_pl_clock_0 rise edge)
+                                                                    0.000     0.000 r  
+                  PS8_X0Y0             PS8                          0.000     0.000 r  board/layer15_zcu102_i/ps/inst/PS8_i/PLCLK[0]
+                                       net (fo=1, routed)           0.135     0.135    board/layer15_zcu102_i/ps/inst/pl_clk_unbuffered[0]
+                  BUFG_PS_X0Y65                                                     r  board/layer15_zcu102_i/ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/I
+                  BUFG_PS_X0Y65        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                                    0.028     0.163 r  board/layer15_zcu102_i/ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+                                       net (fo=1, routed)           1.608     1.771    board/layer15_zcu102_i/pl_clock/inst/clk_in1
+                  MMCM_X0Y3                                                         r  board/layer15_zcu102_i/pl_clock/inst/mmcme4_adv_inst/CLKIN1
+                  MMCM_X0Y3            MMCME4_ADV (Prop_MMCM_CLKIN1_CLKOUT0)
+                                                                   -0.127     1.644 r  board/layer15_zcu102_i/pl_clock/inst/mmcme4_adv_inst/CLKOUT0
+                                       net (fo=1, routed)           0.244     1.888    board/layer15_zcu102_i/pl_clock/inst/clk_out1_layer15_zcu102_pl_clock_0
+                  BUFGCE_X0Y74                                                      r  board/layer15_zcu102_i/pl_clock/inst/clkout1_buf/I
+                  BUFGCE_X0Y74         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                                    0.028     1.916 r  board/layer15_zcu102_i/pl_clock/inst/clkout1_buf/O
+                  X1Y3 (CLOCK_ROOT)    net (fo=146762, routed)      2.367     4.283    compute/shard/shard/projection/clk
+                  SLICE_X48Y298        FDRE                                         r  compute/shard/shard/projection/scales[23].pending_values_reg[29]/C
+                                       clock pessimism              0.361     4.644    
+                  SLICE_X48Y298        FDRE (Hold_HFF2_SLICEL_C_D)
+                                                                    0.062     4.706    compute/shard/shard/projection/scales[23].pending_values_reg[29]
+  ---------------------------------------------------------------------------------
+                                       required time                         -4.706    
+                                       arrival time                           4.710    
+  ---------------------------------------------------------------------------------
+                                       slack                                  0.004    
+
+Slack (MET) :             0.005ns  (arrival time - required time)
+  Source:                 compute/shard/shard/projection/scales[16].lane_pair/first_value_reg[15]/C
+                            (rising edge-triggered cell FDRE clocked by clk_out1_layer15_zcu102_pl_clock_0  {rise@0.000ns fall@2.813ns period=5.625ns})
+  Destination:            compute/shard/shard/projection/scales[16].pending_values_reg[15]/D
+                            (rising edge-triggered cell FDRE clocked by clk_out1_layer15_zcu102_pl_clock_0  {rise@0.000ns fall@2.813ns period=5.625ns})
+  Path Group:             clk_out1_layer15_zcu102_pl_clock_0
+  Path Type:              Hold (Min at Slow Process Corner)
+  Requirement:            0.000ns  (clk_out1_layer15_zcu102_pl_clock_0 rise@0.000ns - clk_out1_layer15_zcu102_pl_clock_0 rise@0.000ns)
+  Data Path Delay:        0.224ns  (logic 0.060ns (26.786%)  route 0.164ns (73.214%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.157ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    4.317ns
+    Source Clock Delay      (SCD):    4.518ns
+    Clock Pessimism Removal (CPR):    -0.358ns
+  Clock Net Delay (Source):      2.082ns (routing 0.841ns, distribution 1.241ns)
+  Clock Net Delay (Destination): 2.401ns (routing 0.920ns, distribution 1.481ns)
+
+    Pin Reuse     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  ---------------------------------------------------------------------------------    -------------------
+                                       (clock clk_out1_layer15_zcu102_pl_clock_0 rise edge)
+                                                                    0.000     0.000 r  
+                  PS8_X0Y0             PS8                          0.000     0.000 r  board/layer15_zcu102_i/ps/inst/PS8_i/PLCLK[0]
+                                       net (fo=1, routed)           0.105     0.105    board/layer15_zcu102_i/ps/inst/pl_clk_unbuffered[0]
+                  BUFG_PS_X0Y65                                                     r  board/layer15_zcu102_i/ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/I
+                  BUFG_PS_X0Y65        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                                    0.025     0.130 r  board/layer15_zcu102_i/ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+                                       net (fo=1, routed)           1.438     1.568    board/layer15_zcu102_i/pl_clock/inst/clk_in1
+                  MMCM_X0Y3                                                         r  board/layer15_zcu102_i/pl_clock/inst/mmcme4_adv_inst/CLKIN1
+                  MMCM_X0Y3            MMCME4_ADV (Prop_MMCM_CLKIN1_CLKOUT0)
+                                                                    0.630     2.198 r  board/layer15_zcu102_i/pl_clock/inst/mmcme4_adv_inst/CLKOUT0
+                                       net (fo=1, routed)           0.214     2.412    board/layer15_zcu102_i/pl_clock/inst/clk_out1_layer15_zcu102_pl_clock_0
+                  BUFGCE_X0Y74                                                      r  board/layer15_zcu102_i/pl_clock/inst/clkout1_buf/I
+                  BUFGCE_X0Y74         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                                    0.024     2.436 r  board/layer15_zcu102_i/pl_clock/inst/clkout1_buf/O
+                  X1Y3 (CLOCK_ROOT)    net (fo=146762, routed)      2.082     4.518    compute/shard/shard/projection/scales[16].lane_pair/clk
+                  SLICE_X30Y275        FDRE                                         r  compute/shard/shard/projection/scales[16].lane_pair/first_value_reg[15]/C
+  ---------------------------------------------------------------------------------    -------------------
+    Moved         SLICE_X30Y275        FDRE (Prop_AFF2_SLICEL_C_Q)
+                                                                    0.060     4.578 r  compute/shard/shard/projection/scales[16].lane_pair/first_value_reg[15]/Q
+                                       net (fo=1, routed)           0.164     4.742    compute/shard/shard/projection/delta_result[16][15]
+    New           SLICE_X27Y274        FDRE                                         r  compute/shard/shard/projection/scales[16].pending_values_reg[15]/D
+  ---------------------------------------------------------------------------------    -------------------
+
+                                       (clock clk_out1_layer15_zcu102_pl_clock_0 rise edge)
+                                                                    0.000     0.000 r  
+                  PS8_X0Y0             PS8                          0.000     0.000 r  board/layer15_zcu102_i/ps/inst/PS8_i/PLCLK[0]
+                                       net (fo=1, routed)           0.135     0.135    board/layer15_zcu102_i/ps/inst/pl_clk_unbuffered[0]
+                  BUFG_PS_X0Y65                                                     r  board/layer15_zcu102_i/ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/I
+                  BUFG_PS_X0Y65        BUFG_PS (Prop_BUFG_PS_I_O)
+                                                                    0.028     0.163 r  board/layer15_zcu102_i/ps/inst/buffer_pl_clk_0.PL_CLK_0_BUFG/O
+                                       net (fo=1, routed)           1.608     1.771    board/layer15_zcu102_i/pl_clock/inst/clk_in1
+                  MMCM_X0Y3                                                         r  board/layer15_zcu102_i/pl_clock/inst/mmcme4_adv_inst/CLKIN1
+                  MMCM_X0Y3            MMCME4_ADV (Prop_MMCM_CLKIN1_CLKOUT0)
+                                                                   -0.127     1.644 r  board/layer15_zcu102_i/pl_clock/inst/mmcme4_adv_inst/CLKOUT0
+                                       net (fo=1, routed)           0.244     1.888    board/layer15_zcu102_i/pl_clock/inst/clk_out1_layer15_zcu102_pl_clock_0
+                  BUFGCE_X0Y74                                                      r  board/layer15_zcu102_i/pl_clock/inst/clkout1_buf/I
+                  BUFGCE_X0Y74         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                                    0.028     1.916 r  board/layer15_zcu102_i/pl_clock/inst/clkout1_buf/O
+                  X1Y3 (CLOCK_ROOT)    net (fo=146762, routed)      2.401     4.317    compute/shard/shard/projection/clk
+                  SLICE_X27Y274        FDRE                                         r  compute/shard/shard/projection/scales[16].pending_values_reg[15]/C
+                                       clock pessimism              0.358     4.675    
+                  SLICE_X27Y274        FDRE (Hold_FFF2_SLICEL_C_D)
+                                                                    0.062     4.737    compute/shard/shard/projection/scales[16].pending_values_reg[15]
+  ---------------------------------------------------------------------------------
+                                       required time                         -4.737    
+                                       arrival time                           4.742    
+  ---------------------------------------------------------------------------------
+                                       slack                                  0.005    
+
+
+
+

@@ -1,0 +1,32 @@
+{
+  "cuda_symbol": "0000000000569108 T quantize_mmq_q8_1_cuda(float const*, int const*, void*, ggml_type, long, long, long, long, long, long, long, long, CUstream_st*)",
+  "local_cuda_stub": true,
+  "headers": {
+    "ggml.h": {
+      "sha256": "c65c30fdb4dce95eac71c26bb38ae8423fbc80d79db91d2b2ffaea8c4e46276a",
+      "local": "fpga_autonomous_20261126\\progress_review_20261130_r4\\contents\\phase3_layercontract\\source_snapshot\\ggml\\include\\ggml.h",
+      "original": "$USER_HOME/RoboBrain2.5/fpga_accel/jetson_q8/src/ggml/include/ggml.h"
+    },
+    "ggml-backend.h": {
+      "sha256": "a620e815b43a44cc72d5f216629a3a91980335b61bc37eb6b2d0813368c3704f",
+      "local": "fpga_autonomous_20261126\\progress_review_20261130_r4\\contents\\phase3_layercontract\\source_snapshot\\ggml\\include\\ggml-backend.h",
+      "original": "$USER_HOME/RoboBrain2.5/fpga_accel/jetson_q8/src/ggml/include/ggml-backend.h"
+    },
+    "ggml-alloc.h": {
+      "sha256": "94e4cd069b9313b2ceb35dacec901981e0bb478d8bb31035b7126be091998c23",
+      "local": "fpga_autonomous_20261126\\progress_review_20261130_r4\\contents\\phase3_layercontract\\source_snapshot\\ggml\\include\\ggml-alloc.h",
+      "original": "$USER_HOME/RoboBrain2.5/fpga_accel/jetson_q8/src/ggml/include/ggml-alloc.h"
+    },
+    "ggml-cuda.h": {
+      "sha256": "9cbfcea49f6da4d07f41dc22fa8dbf870825faaa2a68e34e65fe30ea6c41e042",
+      "local": "fpga_autonomous_20261126\\progress_review_20261130_r4\\contents\\phase3_layercontract\\source_snapshot\\ggml\\include\\ggml-cuda.h",
+      "original": "$USER_HOME/RoboBrain2.5/fpga_accel/jetson_q8/src/ggml/include/ggml-cuda.h"
+    },
+    "gguf.h": {
+      "sha256": "e56714aab702e5ce62ee587a409643c08f7e93e8fbb77f48ef7cc85075f96fa4",
+      "local": "fpga_autonomous_20261126\\progress_review_20261130_r4\\contents\\phase3_layercontract\\source_snapshot\\ggml\\include\\gguf.h",
+      "original": "$USER_HOME/RoboBrain2.5/fpga_accel/jetson_q8/src/ggml/include/gguf.h"
+    }
+  },
+  "local_mmq_policy_stub": true
+}

@@ -1,0 +1,31 @@
+{
+  "status": "MAPPED_CHECKPOINT_VERIFIED",
+  "implementation_evidence": "$ARCHIVE/runs\\layer15_full_shard_axis_board_impl_r6",
+  "fpga_nx_net_gain_ms": null,
+  "physical_board_programmed": false,
+  "mapped_checkpoint_sha256": "0359676bd6f43d26189f4a11c5636c739990174808d6c150eb941b9265375e76",
+  "mapped_resources": {
+    "LUT": 90787.0,
+    "logic_LUT": 86575.0,
+    "LUTRAM": 4212.0,
+    "FF": 173062.0,
+    "BRAM36eq": 577.0,
+    "DSP": 248.0
+  },
+  "mapped_timing": {
+    "registers_without_clock": 8,
+    "unconstrained_maximum_delay_pins": 0,
+    "unbound_generated_clocks": 0,
+    "combinational_loops": 0,
+    "unconstrained_due_to_constant_clock": 1,
+    "wns_ns": -0.122,
+    "setup_endpoints": 437858,
+    "whs_ns": -0.112,
+    "hold_endpoints": 437858,
+    "wpws_ns": 0.998,
+    "pulse_width_endpoints": 180011
+  },
+  "native_failure": {
+    "error": "RuntimeError(('implement', 98, 'timeout'))"
+  }
+}

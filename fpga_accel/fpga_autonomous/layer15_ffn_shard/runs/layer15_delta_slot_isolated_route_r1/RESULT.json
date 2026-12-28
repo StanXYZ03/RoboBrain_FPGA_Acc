@@ -1,0 +1,69 @@
+{
+  "status": "FOUR_LANE_ROUTED_AB_COMPLETE",
+  "period_ns": 5,
+  "arms": {
+    "baseline": {
+      "phase": {
+        "returncode": 0,
+        "elapsed_s": 227.312,
+        "minimum": {
+          "available_physical": 2964140032,
+          "available_commit": 33270763520,
+          "memory_load_pct": 63
+        },
+        "stop_reason": null,
+        "max_threads": 4,
+        "affinity_mask": "0xF",
+        "vivado_version": "2018.3"
+      },
+      "setup_ns": 0.905,
+      "hold_ns": 0.01,
+      "nets": {
+        "routable": 7312,
+        "routed": 7312,
+        "errors": 0
+      },
+      "resources": {
+        "LUT": 2817.0,
+        "logic_LUT": 2711.0,
+        "LUTRAM": 106.0,
+        "FF": 4149.0,
+        "BRAM36eq": 32.0,
+        "DSP": 14.0
+      },
+      "dcp_sha256": "19483457ef1a4adf37dd99fa8b83f2f12ca898d45c180beaa44369256f436cca"
+    },
+    "delta_slot": {
+      "phase": {
+        "returncode": 0,
+        "elapsed_s": 232.344,
+        "minimum": {
+          "available_physical": 2819629056,
+          "available_commit": 33142231040,
+          "memory_load_pct": 62
+        },
+        "stop_reason": null,
+        "max_threads": 4,
+        "affinity_mask": "0xF",
+        "vivado_version": "2018.3"
+      },
+      "setup_ns": 1.287,
+      "hold_ns": 0.01,
+      "nets": {
+        "routable": 7479,
+        "routed": 7479,
+        "errors": 0
+      },
+      "resources": {
+        "LUT": 2834.0,
+        "logic_LUT": 2728.0,
+        "LUTRAM": 106.0,
+        "FF": 4280.0,
+        "BRAM36eq": 32.0,
+        "DSP": 14.0
+      },
+      "dcp_sha256": "a65ed4514ca67f432c8960712e6f57fa273099246b6fdbd005186034f18194d4"
+    }
+  },
+  "scope": "four-lane internal routed timing, no ZCU102 shell or I/O"
+}

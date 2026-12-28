@@ -1,0 +1,21 @@
+{
+  "status": "ISOLATED_RESIDENT_K_V_OPERAND_LAYOUT",
+  "operand_R18_source_sha256": "922cd897d818e6d1c21f7aaf5e7e55481ec4956598e03ee368556f6d858c1df7",
+  "R18_manifest_sha256": "d9195a262d06f7d48bad56d3db402a35d29d3597bc4061325734447f6fc36186",
+  "source_sha256": "7b96f9ee93f8f665647404fd3ac5a5eb5d89a8c7adffc95da1d6b044f1d7aa95",
+  "actual_frozen_V_trace_sha256": "af576686355cebc9cb4606906fe6ce2a0999ee38717f97696ea347dcfbdd999c",
+  "fixture_sha256": "927e0775e8a04471dfc6a2ebf2ab9e95551f6d7c164c46304c26b300f9615a3f",
+  "script_sha256": "815f279d93ca4a41143b86361e59a921fde6fa93536a1600537dbcd7dd97f242",
+  "scope": "Physical layout and data preservation only; new public lifetime integration pending",
+  "width": 68,
+  "depth": 256,
+  "private_K_addresses": [
+    0,
+    7
+  ],
+  "private_V_addresses": [
+    8,
+    18
+  ],
+  "zero_address": 31
+}

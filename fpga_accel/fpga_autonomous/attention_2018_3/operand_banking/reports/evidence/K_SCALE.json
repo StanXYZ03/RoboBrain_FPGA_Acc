@@ -1,0 +1,275 @@
+{
+  "status": "K_SCALE_RESIDENCY_EXACT_ON_OBSERVED_RAW_WORDS",
+  "observed_queries": 36,
+  "actual_K_word_loads": 25344,
+  "actual_unique_K_word_payload_sequences": 1,
+  "K_words_per_load": 704,
+  "merged_scale_summary_random_cpu_cases": 600,
+  "actual_preferred_and_minimum_radix": [
+    {
+      "owner": "02ff441a907fff3880000000020000000000b000b0560e6",
+      "tag": 65520,
+      "rows": 10,
+      "preferred_radix": -26,
+      "minimum_radix": -27
+    },
+    {
+      "owner": "02ff441a907fff3880000200020005000000b000b0560e6",
+      "tag": 65521,
+      "rows": 10,
+      "preferred_radix": -26,
+      "minimum_radix": -27
+    },
+    {
+      "owner": "02ff441a907fff388000040002000a000000b000b0560e6",
+      "tag": 65522,
+      "rows": 10,
+      "preferred_radix": -26,
+      "minimum_radix": -27
+    },
+    {
+      "owner": "02ff441a907fff388000060002000f000000b000b0560e6",
+      "tag": 65523,
+      "rows": 10,
+      "preferred_radix": -26,
+      "minimum_radix": -27
+    },
+    {
+      "owner": "02ff441a907fff3880000800020014000000b000b0560e6",
+      "tag": 65524,
+      "rows": 10,
+      "preferred_radix": -26,
+      "minimum_radix": -27
+    },
+    {
+      "owner": "02ff441a907fff3880000a00020019000000b000b0560e6",
+      "tag": 65525,
+      "rows": 10,
+      "preferred_radix": -26,
+      "minimum_radix": -27
+    },
+    {
+      "owner": "02ff441a907fff3880000c0002001e000000b000b0560e6",
+      "tag": 65526,
+      "rows": 10,
+      "preferred_radix": -26,
+      "minimum_radix": -27
+    },
+    {
+      "owner": "02ff441a907fff3880000e00020023000000b000b0560e6",
+      "tag": 65527,
+      "rows": 10,
+      "preferred_radix": -26,
+      "minimum_radix": -27
+    },
+    {
+      "owner": "02ff441a907fff3880001000020028000000b000b0560e6",
+      "tag": 65528,
+      "rows": 10,
+      "preferred_radix": -26,
+      "minimum_radix": -27
+    },
+    {
+      "owner": "02ff441a907fff388000120002002d000000b000b0560e6",
+      "tag": 65529,
+      "rows": 10,
+      "preferred_radix": -26,
+      "minimum_radix": -27
+    },
+    {
+      "owner": "02ff441a907fff3880001400020032000000b000b0560e6",
+      "tag": 65530,
+      "rows": 10,
+      "preferred_radix": -26,
+      "minimum_radix": -27
+    },
+    {
+      "owner": "02ff441a907fff3880001600020037000000b000b0560e6",
+      "tag": 65531,
+      "rows": 10,
+      "preferred_radix": -26,
+      "minimum_radix": -27
+    },
+    {
+      "owner": "02ff441a907fff388000180002003c000000b000b0560e6",
+      "tag": 65532,
+      "rows": 10,
+      "preferred_radix": -26,
+      "minimum_radix": -27
+    },
+    {
+      "owner": "02ff441a907fff3880001a00020041000000b000b0560e6",
+      "tag": 65533,
+      "rows": 10,
+      "preferred_radix": -26,
+      "minimum_radix": -27
+    },
+    {
+      "owner": "02ff441a907fff3880001c00020046000000b000b0560e6",
+      "tag": 65534,
+      "rows": 10,
+      "preferred_radix": -26,
+      "minimum_radix": -27
+    },
+    {
+      "owner": "02ff441a907fff3880001e0002004b000000b000b0560e6",
+      "tag": 65535,
+      "rows": 10,
+      "preferred_radix": -26,
+      "minimum_radix": -27
+    },
+    {
+      "owner": "02ff441a907fff3880002000020050000000b000b0560e6",
+      "tag": 0,
+      "rows": 10,
+      "preferred_radix": -26,
+      "minimum_radix": -27
+    },
+    {
+      "owner": "02ff441a907fff3880002200020055000000b000b0560e6",
+      "tag": 1,
+      "rows": 10,
+      "preferred_radix": -26,
+      "minimum_radix": -27
+    },
+    {
+      "owner": "02ff441a907fff388000240002005a000000b000b0560e6",
+      "tag": 2,
+      "rows": 10,
+      "preferred_radix": -26,
+      "minimum_radix": -27
+    },
+    {
+      "owner": "02ff441a907fff388000260002005f000000b000b0560e6",
+      "tag": 3,
+      "rows": 10,
+      "preferred_radix": -26,
+      "minimum_radix": -27
+    },
+    {
+      "owner": "02ff441a907fff3880002800020064000000b000b0560e6",
+      "tag": 4,
+      "rows": 10,
+      "preferred_radix": -26,
+      "minimum_radix": -27
+    },
+    {
+      "owner": "02ff441a907fff3880002a00020069000000b000b0560e6",
+      "tag": 5,
+      "rows": 10,
+      "preferred_radix": -26,
+      "minimum_radix": -27
+    },
+    {
+      "owner": "02ff441a907fff3880002c0002006e000000b000b0560e6",
+      "tag": 6,
+      "rows": 10,
+      "preferred_radix": -26,
+      "minimum_radix": -27
+    },
+    {
+      "owner": "02ff441a907fff3880002e00020073000000b000b0560e6",
+      "tag": 7,
+      "rows": 10,
+      "preferred_radix": -26,
+      "minimum_radix": -27
+    },
+    {
+      "owner": "02ff441a907fff3880003000020078000000b000b0560e6",
+      "tag": 8,
+      "rows": 10,
+      "preferred_radix": -26,
+      "minimum_radix": -27
+    },
+    {
+      "owner": "02ff441a907fff388000320002007d000000b000b0560e6",
+      "tag": 9,
+      "rows": 10,
+      "preferred_radix": -26,
+      "minimum_radix": -27
+    },
+    {
+      "owner": "02ff441a907fff3880003400020082000000b000b0560e6",
+      "tag": 10,
+      "rows": 10,
+      "preferred_radix": -26,
+      "minimum_radix": -27
+    },
+    {
+      "owner": "02ff441a907fff3880003600020087000000b000b0560e6",
+      "tag": 11,
+      "rows": 10,
+      "preferred_radix": -26,
+      "minimum_radix": -27
+    },
+    {
+      "owner": "02ff441a907fff388000380002008c000000b000b0560e6",
+      "tag": 12,
+      "rows": 10,
+      "preferred_radix": -26,
+      "minimum_radix": -27
+    },
+    {
+      "owner": "02ff441a907fff3880003a00020091000000b000b0560e6",
+      "tag": 13,
+      "rows": 10,
+      "preferred_radix": -26,
+      "minimum_radix": -27
+    },
+    {
+      "owner": "02ff441a907fff3880003c00020096000000b000b0560e6",
+      "tag": 14,
+      "rows": 10,
+      "preferred_radix": -26,
+      "minimum_radix": -27
+    },
+    {
+      "owner": "02ff441a907fff3880003e0002009b000000b000b0560e6",
+      "tag": 15,
+      "rows": 10,
+      "preferred_radix": -26,
+      "minimum_radix": -27
+    },
+    {
+      "owner": "02ff441a907fff38800040000200a0000000b000b0560e6",
+      "tag": 16,
+      "rows": 10,
+      "preferred_radix": -26,
+      "minimum_radix": -27
+    },
+    {
+      "owner": "02ff441a907fff38800042000200a5000000b000b0560e6",
+      "tag": 17,
+      "rows": 10,
+      "preferred_radix": -26,
+      "minimum_radix": -27
+    },
+    {
+      "owner": "02ff441a907fff38800044000200aa000000b000b0560e6",
+      "tag": 18,
+      "rows": 10,
+      "preferred_radix": -26,
+      "minimum_radix": -27
+    },
+    {
+      "owner": "02ff441a907fff38800046000200af000000b000b0160e6",
+      "tag": 19,
+      "rows": 2,
+      "preferred_radix": -26,
+      "minimum_radix": -27
+    }
+  ],
+  "reusable_k_summary": {
+    "maximum_exclusive_power": -5,
+    "nonzero": true,
+    "count": 704,
+    "invalid": false
+  },
+  "required_qualification": "Object lease and exact count per generation; identical content in a trace does not transfer ownership",
+  "domain": "Frozen connector inputs and actual RTL formula, no new application data or integrated reusable K cache",
+  "source_sha256": {
+    "tools\\audit_resident_k_scale_r1.py": "a9e9036fdc0b7adf7e7363ab4c14d5b371bd2bb52172c2acab84c591b3d4057e",
+    "runs\\r15_column_fold_head352_2018_3_r1\\transactions.tsv": "70aa54b22e696520a3430fb63d25545c21eea005cf0fc1e5e0b9f55f1e5fc61b",
+    "ports\\vivado2018_3_r18_operand_queued_r3\\src_r18\\typed_r6\\qk_point_guard_r1.sv": "4c6e38a3c2cea3e609ff690db900def0c1a8f8c66227d158656258ba735ee79d"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "status": "MAPPED",
+  "phase": {
+    "returncode": 0,
+    "elapsed_s": 1249.594,
+    "minimum": {
+      "available_physical": 1516322816,
+      "available_commit": 32326463488,
+      "memory_load_pct": 53
+    },
+    "stop_reason": null,
+    "max_threads": 4,
+    "affinity_mask": "0xF",
+    "vivado_version": "2018.3"
+  },
+  "resources": {
+    "LUT": 82877.0,
+    "logic_LUT": 79565.0,
+    "LUTRAM": 3312.0,
+    "FF": 158960.0,
+    "BRAM36eq": 572.0,
+    "DSP": 248.0
+  },
+  "primitives": {
+    "RAMB36E2": 568,
+    "RAMB18E2": 8,
+    "DSP48E2": 248,
+    "blackboxes": 0,
+    "latches": 0
+  },
+  "estimated_setup_ns": -1.283,
+  "estimated_hold_ns": 0.033,
+  "mapped_dcp_sha256": "5ac23bfc9c0283b0ce5fbe553fab7e119f9bd82bd988681a2f5ce458362dcb2b",
+  "board_operations": 0,
+  "nx_fpga_e2e_measured": false
+}

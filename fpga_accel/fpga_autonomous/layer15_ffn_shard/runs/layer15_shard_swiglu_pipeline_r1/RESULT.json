@@ -1,0 +1,41 @@
+{
+  "status": "PIPELINED_SWIGLU_FP32_BITWISE_PASS",
+  "real_channels": 2048,
+  "paused_cycles": 73,
+  "cycles": [
+    13,
+    13
+  ],
+  "baseline_cycles": [
+    11,
+    11
+  ],
+  "phases": [
+    {
+      "returncode": 0,
+      "elapsed_s": 15.063,
+      "minimum": {
+        "available_physical": 7487795200,
+        "available_commit": 38663995392,
+        "memory_load_pct": 54
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    },
+    {
+      "returncode": 0,
+      "elapsed_s": 8.047,
+      "minimum": {
+        "available_physical": 7508725760,
+        "available_commit": 38647984128,
+        "memory_load_pct": 54
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    }
+  ]
+}

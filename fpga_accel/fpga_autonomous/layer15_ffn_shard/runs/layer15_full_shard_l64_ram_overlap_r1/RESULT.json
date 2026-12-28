@@ -1,0 +1,82 @@
+{
+  "status": "FULL_FPGA_SHARD_FUNCTIONAL_PASS",
+  "lanes": 64,
+  "complete_rows": 3,
+  "registered_banks": true,
+  "overlap_feedback": true,
+  "uses_supplied_d4_bytes": false,
+  "malformed_requests_isolated": 2,
+  "fp32_down_values_bitwise_same": 7680,
+  "paused_cycles": 20,
+  "weight_fill_cycles": 8640,
+  "weight_resident_bytes": 2088960,
+  "rows": [
+    {
+      "row": 0,
+      "tag": "ffffffff",
+      "first_tile_cycles": 10550,
+      "last_tile_cycles": 16166
+    },
+    {
+      "row": 1,
+      "tag": "00000000",
+      "first_tile_cycles": 10560,
+      "last_tile_cycles": 16191
+    },
+    {
+      "row": 0,
+      "tag": "80020000",
+      "first_tile_cycles": 10550,
+      "last_tile_cycles": 16166
+    }
+  ],
+  "numeric_cases": [
+    {
+      "source_case_id": "vsr-zs-train-2930",
+      "row": 0,
+      "provided_d4": null,
+      "down_relative_l2_vs_double_exp": 4.751145097425407e-07,
+      "down_max_abs_vs_double_exp": 7.078051567077637e-08
+    },
+    {
+      "source_case_id": "vsr-zs-train-3344",
+      "row": 39,
+      "provided_d4": null,
+      "down_relative_l2_vs_double_exp": 3.684828996496064e-07,
+      "down_max_abs_vs_double_exp": 4.0978193283081055e-08
+    }
+  ],
+  "approximation_gate_pass": true,
+  "raw_cuda_activation_abi_checked": false,
+  "whole_netlist_placed_routed": false,
+  "physical_board_operations": 0,
+  "nx_fpga_e2e_measured": false,
+  "phases": [
+    {
+      "returncode": 0,
+      "elapsed_s": 42.094,
+      "minimum": {
+        "available_physical": 6360633344,
+        "available_commit": 37535973376,
+        "memory_load_pct": 54
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    },
+    {
+      "returncode": 0,
+      "elapsed_s": 311.453,
+      "minimum": {
+        "available_physical": 6982070272,
+        "available_commit": 38217244672,
+        "memory_load_pct": 54
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    }
+  ]
+}

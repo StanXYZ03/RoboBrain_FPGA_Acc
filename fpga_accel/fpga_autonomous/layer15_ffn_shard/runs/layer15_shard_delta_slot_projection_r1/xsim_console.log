@@ -1,0 +1,16 @@
+
+****** xsim v2018.3 (64-bit)
+  **** SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+  **** IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+    ** Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+
+source xsim.dir/delta_slot_tb/xsim_script.tcl
+# xsim {delta_slot_tb} -autoloadwcfg -runall
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+run -all
+RESIDENT_Q8_PROJECTION_PASS true_vectors=24 true_values=96 retired=27 paused=58 gate_min=1222 gate_max=1222 down_min=142 down_max=142
+$finish called at time : 389390 ns : File "$ARCHIVE/runs/layer15_shard_delta_slot_projection_r1/tb_resident_q8_projection.sv" Line 130
+run: Time (s): cpu = 00:00:00 ; elapsed = 00:00:07 . Memory (MB): peak = 219.602 ; gain = 0.000
+exit
+INFO: [Common 17-206] Exiting xsim at Sat Dec 12 12:38:48 2026...

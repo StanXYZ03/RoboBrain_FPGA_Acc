@@ -1,0 +1,72 @@
+{
+  "status": "REPLAYED_FIXED_GEOMETRY_ARITHMETIC_AND_INGRESS_LOWER_BOUNDS",
+  "operations": 288,
+  "contexts": {
+    "QK": 288,
+    "PV": 396
+  },
+  "backend_pair_packets": 5472,
+  "actual_head_cycles": 110210,
+  "actual_QK_load_prescan_cycles": 26120,
+  "current_array_issue_cycles_by_phase": {
+    "QK": 4608,
+    "PV": 6336
+  },
+  "current_array_issue_only_floor_cycles": 10944,
+  "separate_QK_ingress_only_floor_cycles": 26048,
+  "V_words_on_separate_port": 704,
+  "hypothetical_ideal_use_of_all_column_lanes_floor_cycles": 8448,
+  "hypothetical_ideal_use_of_all_row_and_column_lanes_floor_cycles": 8261,
+  "assumption": {
+    "clock_MHz": 200,
+    "sequential_heads": 96
+  },
+  "historical_scenarios": {
+    "1_FP32": {
+      "historical_residual_ms": -1.942315,
+      "available_cycles_per_head_if_positive": 0.0,
+      "residual_after_array_issue_only_ms": -7.195435,
+      "residual_after_QK_ingress_only_ms": -14.445355
+    },
+    "1_RGB8_ready_resize": {
+      "historical_residual_ms": 4.545749,
+      "available_cycles_per_head_if_positive": 9470.310416666667,
+      "residual_after_array_issue_only_ms": -0.707371,
+      "residual_after_QK_ingress_only_ms": -7.957291
+    },
+    "2.5_FP32": {
+      "historical_residual_ms": 5.775778,
+      "available_cycles_per_head_if_positive": 12032.870833333332,
+      "residual_after_array_issue_only_ms": 0.522658,
+      "residual_after_QK_ingress_only_ms": -6.727262
+    },
+    "2.5_RGB8_ready_resize": {
+      "historical_residual_ms": 8.371003,
+      "available_cycles_per_head_if_positive": 17439.589583333334,
+      "residual_after_array_issue_only_ms": 3.117883,
+      "residual_after_QK_ingress_only_ms": -4.132037
+    },
+    "10_FP32": {
+      "historical_residual_ms": 9.634824,
+      "available_cycles_per_head_if_positive": 20072.55,
+      "residual_after_array_issue_only_ms": 4.381704,
+      "residual_after_QK_ingress_only_ms": -2.868216
+    },
+    "10_RGB8_ready_resize": {
+      "historical_residual_ms": 10.283631,
+      "available_cycles_per_head_if_positive": 21424.23125,
+      "residual_after_array_issue_only_ms": 5.030511,
+      "residual_after_QK_ingress_only_ms": -2.219409
+    }
+  },
+  "scope": "One full K352 repeated head, current 48 physical columns, two strips, 8 issue cycles per strip. Issue and ingress are separate optimistic bounds and are never added. Hypothetical packing floors omit routing, legal dependencies, idle cycles, and every non-array operator. 200 MHz is conditional.",
+  "source_sha256": {
+    "tools\\audit_attention_structural_floor_r1.py": "3de3fdca2cb2708f68f5189356f02327377d7c58a7e90efb0903aade598c0c4f",
+    "runs\\operand_beats_queued_head35218_r1\\RESULT.json": "c1ee163a24d5aba8f3d9d29e79a620d141c833ca4c96472e815d8f46bc796267",
+    "runs\\operand_beats_queued_head35218_r1\\typed_math.tsv": "eb212fc767bbda6669a80683abc751ff0ed3f5c9d9b8ec4157efd96832b40e81",
+    "runs\\operand_beats_queued_head35218_r1\\START.json": "13039edbc0388a441ed313221b8815933963e67b16ab08857cacefe117e3c1e9",
+    "reports\\prefix_attention_budget_audit_r2\\RESULT.json": "35bd28d87fec3d68031141f447196b488c2136f4c5b1f6fc9ac39c1c0806e6f9",
+    "runs\\operand_beats_queued_head35218_r1\\banked_dot_array_live_r1.sv": "d6c0d3b9a917ca457cb20ff30960353b302e87c7c3870e27e8807ae46af03b5e",
+    "runs\\operand_beats_queued_head35218_r1\\typed_shared_matrix_r1.sv": "262fb74f7ee52bde8c3e34e0db7f410607e662798c10ee47b5d4135db3c4b651"
+  }
+}

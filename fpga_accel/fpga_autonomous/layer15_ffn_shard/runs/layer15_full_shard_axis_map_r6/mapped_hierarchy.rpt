@@ -1,0 +1,40 @@
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2018.3 (win64) Build 2405991 Thu Dec  6 23:38:27 MST 2018
+| Date         : Sat Dec 12 13:18:21 2026
+| Design       : shard_stream_bd
+| Device       : xczu9egffvb1156-2
+| Design State : Synthesized
+---------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++----------------------------------+-----------------------------------------+------------+------------+---------+------+--------+--------+--------+------+--------------+
+|             Instance             |                  Module                 | Total LUTs | Logic LUTs | LUTRAMs | SRLs |   FFs  | RAMB36 | RAMB18 | URAM | DSP48 Blocks |
++----------------------------------+-----------------------------------------+------------+------------+---------+------+--------+--------+--------+------+--------------+
+| shard_stream_bd                  |                                   (top) |      78128 |      75936 |       0 | 2192 | 129622 |    568 |      8 |    0 |          248 |
+|   (shard_stream_bd)              |                                   (top) |          1 |          1 |       0 |    0 |      0 |      0 |      0 |    0 |            0 |
+|   batch_dma.bridge               |                    shard_dma_batch_axis |        126 |        126 |       0 |    0 |     36 |      0 |      0 |    0 |            0 |
+|   shard                          |                      shard_axis_adapter |      78001 |      75809 |       0 | 2192 | 129586 |    568 |      8 |    0 |          248 |
+|     (shard)                      |                      shard_axis_adapter |        908 |        908 |       0 |    0 |   2446 |      4 |      0 |    0 |            0 |
+|     shard                        |                          full_ffn_shard |      77093 |      74901 |       0 | 2192 | 127140 |    564 |      8 |    0 |          248 |
+|       (shard)                    |                          full_ffn_shard |       2166 |       2166 |       0 |    0 |  20810 |      4 |      0 |    0 |            0 |
+|       nonlinearity[0].group_unit | shard_swiglu_quantized_group__xdcDup__1 |       3948 |       3946 |       0 |    2 |   6497 |      6 |      1 |    0 |            3 |
+|       nonlinearity[1].group_unit | shard_swiglu_quantized_group__xdcDup__2 |       3948 |       3946 |       0 |    2 |   6497 |      6 |      1 |    0 |            3 |
+|       nonlinearity[2].group_unit | shard_swiglu_quantized_group__xdcDup__3 |       3948 |       3946 |       0 |    2 |   6497 |      6 |      1 |    0 |            3 |
+|       nonlinearity[3].group_unit | shard_swiglu_quantized_group__xdcDup__4 |       3948 |       3946 |       0 |    2 |   6497 |      6 |      1 |    0 |            3 |
+|       nonlinearity[4].group_unit | shard_swiglu_quantized_group__xdcDup__5 |       3948 |       3946 |       0 |    2 |   6497 |      6 |      1 |    0 |            3 |
+|       nonlinearity[5].group_unit | shard_swiglu_quantized_group__xdcDup__6 |       3948 |       3946 |       0 |    2 |   6497 |      6 |      1 |    0 |            3 |
+|       nonlinearity[6].group_unit | shard_swiglu_quantized_group__xdcDup__7 |       3948 |       3946 |       0 |    2 |   6497 |      6 |      1 |    0 |            3 |
+|       nonlinearity[7].group_unit |            shard_swiglu_quantized_group |       3948 |       3946 |       0 |    2 |   6497 |      6 |      1 |    0 |            3 |
+|       projection                 |                     tiled_q8_projection |      43343 |      41167 |       0 | 2176 |  54354 |    512 |      0 |    0 |          224 |
++----------------------------------+-----------------------------------------+------------+------------+---------+------+--------+--------+--------+------+--------------+
+
+

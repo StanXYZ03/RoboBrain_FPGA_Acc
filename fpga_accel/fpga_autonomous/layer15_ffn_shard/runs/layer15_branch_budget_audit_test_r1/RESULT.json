@@ -1,0 +1,132 @@
+{
+  "status": "SYNTHETIC_BRANCH_BUDGET_TEST_PASS",
+  "source": "synthetic fixtures only",
+  "single_pair_nx_limited": {
+    "fpga_branch_ms": 5.6,
+    "nx_prefix_ms": 5.8,
+    "nx_compute_budget_saved_ms": 0.20000000000000018,
+    "recorded_serial_phases_ms": 0.30000000000000004,
+    "outer_and_serial_overhead_ms": 0.40000000000000036,
+    "zero_fpga_hybrid_ms_with_fixed_observed_overhead": 6.2,
+    "headroom_with_zero_fpga_ms": -0.20000000000000018,
+    "headroom_with_zero_fpga_and_only_recorded_serial_ms": -0.09999999999999987,
+    "maximum_fpga_branch_to_match_nx_ms": 5.6,
+    "actual_paired_savings_ms": -0.20000000000000018
+  },
+  "single_pair_fpga_limited": {
+    "fpga_branch_ms": 6.0,
+    "nx_prefix_ms": 4.8,
+    "nx_compute_budget_saved_ms": 1.2000000000000002,
+    "recorded_serial_phases_ms": 0.30000000000000004,
+    "outer_and_serial_overhead_ms": 0.40000000000000036,
+    "zero_fpga_hybrid_ms_with_fixed_observed_overhead": 5.2,
+    "headroom_with_zero_fpga_ms": 0.7999999999999998,
+    "headroom_with_zero_fpga_and_only_recorded_serial_ms": 0.9000000000000001,
+    "maximum_fpga_branch_to_match_nx_ms": 5.6,
+    "actual_paired_savings_ms": -0.40000000000000036
+  },
+  "replay": {
+    "scope": "paired Layer 15 trace only",
+    "full_model_speedup_measured": false,
+    "input_sha256": "fc5ed5e9b9fa3af61e1be8ce588b329c999194b589e218f4e77f0d5a619804b0",
+    "counterfactual": "The FPGA branch is assigned zero time while the observed NX prefix and other costs are held fixed. This attributes the measured schedule and gives no estimate of contention changes.",
+    "cases": {
+      "fixture-68": {
+        "pairs": 19,
+        "median_ms": {
+          "fpga_branch_ms": 4.13,
+          "nx_prefix_ms": 5.7,
+          "nx_compute_budget_saved_ms": 0.7999999999999998,
+          "recorded_serial_phases_ms": 0.35,
+          "outer_and_serial_overhead_ms": 0.5,
+          "zero_fpga_hybrid_ms_with_fixed_observed_overhead": 6.2,
+          "headroom_with_zero_fpga_ms": 0.2999999999999998,
+          "headroom_with_zero_fpga_and_only_recorded_serial_ms": 0.44999999999999984,
+          "maximum_fpga_branch_to_match_nx_ms": 6.0,
+          "actual_paired_savings_ms": 0.2999999999999998
+        },
+        "fpga_branch_longer_pairs": 0,
+        "nx_branch_longer_pairs": 19,
+        "instantaneous_fpga_still_has_no_gain_pairs": 0,
+        "instantaneous_fpga_still_has_no_gain_ignoring_unattributed_pairs": 0
+      },
+      "fixture-69": {
+        "pairs": 19,
+        "median_ms": {
+          "fpga_branch_ms": 4.13,
+          "nx_prefix_ms": 5.7,
+          "nx_compute_budget_saved_ms": 0.7999999999999998,
+          "recorded_serial_phases_ms": 0.35,
+          "outer_and_serial_overhead_ms": 0.5,
+          "zero_fpga_hybrid_ms_with_fixed_observed_overhead": 6.2,
+          "headroom_with_zero_fpga_ms": 0.2999999999999998,
+          "headroom_with_zero_fpga_and_only_recorded_serial_ms": 0.44999999999999984,
+          "maximum_fpga_branch_to_match_nx_ms": 6.0,
+          "actual_paired_savings_ms": 0.2999999999999998
+        },
+        "fpga_branch_longer_pairs": 0,
+        "nx_branch_longer_pairs": 19,
+        "instantaneous_fpga_still_has_no_gain_pairs": 0,
+        "instantaneous_fpga_still_has_no_gain_ignoring_unattributed_pairs": 0
+      },
+      "fixture-70": {
+        "pairs": 19,
+        "median_ms": {
+          "fpga_branch_ms": 4.13,
+          "nx_prefix_ms": 5.7,
+          "nx_compute_budget_saved_ms": 0.7999999999999998,
+          "recorded_serial_phases_ms": 0.35,
+          "outer_and_serial_overhead_ms": 0.5,
+          "zero_fpga_hybrid_ms_with_fixed_observed_overhead": 6.2,
+          "headroom_with_zero_fpga_ms": 0.2999999999999998,
+          "headroom_with_zero_fpga_and_only_recorded_serial_ms": 0.44999999999999984,
+          "maximum_fpga_branch_to_match_nx_ms": 6.0,
+          "actual_paired_savings_ms": 0.2999999999999998
+        },
+        "fpga_branch_longer_pairs": 0,
+        "nx_branch_longer_pairs": 19,
+        "instantaneous_fpga_still_has_no_gain_pairs": 0,
+        "instantaneous_fpga_still_has_no_gain_ignoring_unattributed_pairs": 0
+      },
+      "fixture-71": {
+        "pairs": 19,
+        "median_ms": {
+          "fpga_branch_ms": 4.13,
+          "nx_prefix_ms": 5.7,
+          "nx_compute_budget_saved_ms": 0.7999999999999998,
+          "recorded_serial_phases_ms": 0.35,
+          "outer_and_serial_overhead_ms": 0.5,
+          "zero_fpga_hybrid_ms_with_fixed_observed_overhead": 6.2,
+          "headroom_with_zero_fpga_ms": 0.2999999999999998,
+          "headroom_with_zero_fpga_and_only_recorded_serial_ms": 0.44999999999999984,
+          "maximum_fpga_branch_to_match_nx_ms": 6.0,
+          "actual_paired_savings_ms": 0.2999999999999998
+        },
+        "fpga_branch_longer_pairs": 0,
+        "nx_branch_longer_pairs": 19,
+        "instantaneous_fpga_still_has_no_gain_pairs": 0,
+        "instantaneous_fpga_still_has_no_gain_ignoring_unattributed_pairs": 0
+      },
+      "fixture-72": {
+        "pairs": 19,
+        "median_ms": {
+          "fpga_branch_ms": 4.13,
+          "nx_prefix_ms": 5.7,
+          "nx_compute_budget_saved_ms": 0.7999999999999998,
+          "recorded_serial_phases_ms": 0.35,
+          "outer_and_serial_overhead_ms": 0.5,
+          "zero_fpga_hybrid_ms_with_fixed_observed_overhead": 6.2,
+          "headroom_with_zero_fpga_ms": 0.2999999999999998,
+          "headroom_with_zero_fpga_and_only_recorded_serial_ms": 0.44999999999999984,
+          "maximum_fpga_branch_to_match_nx_ms": 6.0,
+          "actual_paired_savings_ms": 0.2999999999999998
+        },
+        "fpga_branch_longer_pairs": 0,
+        "nx_branch_longer_pairs": 19,
+        "instantaneous_fpga_still_has_no_gain_pairs": 0,
+        "instantaneous_fpga_still_has_no_gain_ignoring_unattributed_pairs": 0
+      }
+    }
+  },
+  "physical_runs": 0
+}

@@ -1,0 +1,549 @@
+{
+  "status": "LOCAL_FPGA_EXPERIMENTS_CLOSED_SYSTEM_ACCEPTANCE_PENDING",
+  "hardware_goal_achieved": false,
+  "gate_progress": {
+    "equal_weight_definition": true,
+    "passed": 2,
+    "total": 5,
+    "percent": 40,
+    "gates": [
+      {
+        "name": "Matched NX reference and historical cut budget",
+        "passed": true
+      },
+      {
+        "name": "Verified exact connected RTL and measured mapping for a reusable prototype",
+        "passed": true
+      },
+      {
+        "name": "An adopted partition with complete end-to-end costs and positive margin",
+        "passed": false
+      },
+      {
+        "name": "Complete placed and routed implementation with actual link and I/O",
+        "passed": false
+      },
+      {
+        "name": "Same-model dual-board net latency or energy benefit with independent validation",
+        "passed": false
+      }
+    ]
+  },
+  "report": "REPORT_CN.md",
+  "interface": "INTERFACE_CN.md",
+  "source_and_fixture": "native",
+  "static_FP32_connected": {
+    "status": "SHARED_STATIC_AND_ATTENTION_ARRAY_WITH_NATIVE_FP32_PASS",
+    "phases": {
+      "xelab": {
+        "returncode": 0,
+        "elapsed_s": 116.188,
+        "minimum": {
+          "available_physical": 435945472,
+          "available_commit": 28977586176,
+          "memory_load_pct": 62
+        },
+        "stop_reason": null,
+        "max_threads": 4,
+        "affinity_mask": "0xF",
+        "vivado_version": "2018.3"
+      },
+      "xsim": {
+        "returncode": 0,
+        "elapsed_s": 171.281,
+        "minimum": {
+          "available_physical": 5579157504,
+          "available_commit": 34267320320,
+          "memory_load_pct": 61
+        },
+        "stop_reason": null,
+        "max_threads": 4,
+        "affinity_mask": "0xF",
+        "vivado_version": "2018.3"
+      }
+    },
+    "fp32_packets": 208,
+    "fp32_scalar_checks": 24960,
+    "fp32_active_scalars": 20480,
+    "FP32_output_paused_cycles": 21,
+    "first_FP32": 1510,
+    "last_FP32": 2151,
+    "issue_gaps_above_8": 1,
+    "native_issue_timestamps": [
+      1137,
+      1593,
+      872,
+      48,
+      21
+    ],
+    "original_static_FP32_backend": true,
+    "scope": "Existing static FP32 arithmetic and QK/PV integer mode on shared datapath. No complete model."
+  },
+  "static_FP32_area_model_comparison": "evidence/FP32_alternative_HLS.rpt",
+  "isolated_FP32_pair_synthesis": {
+    "status": "STATIC_FP32_PAIR_BINDING_COMPARISON_OOC",
+    "measurements": {
+      "max": {
+        "resource": {
+          "LUT": 1792.0,
+          "logic_LUT": 1758.0,
+          "LUTRAM": 34.0,
+          "FF": 3775.0,
+          "BRAM36eq": 0.0,
+          "DSP": 10.0
+        },
+        "counts": {
+          "DSP48E2": 10,
+          "blackboxes": 0,
+          "latches": 0
+        },
+        "phase": {
+          "returncode": 0,
+          "elapsed_s": 102.172,
+          "minimum": {
+            "available_physical": 3300204544,
+            "available_commit": 32013148160,
+            "memory_load_pct": 60
+          },
+          "stop_reason": null,
+          "max_threads": 4,
+          "affinity_mask": "0xF",
+          "vivado_version": "2018.3"
+        },
+        "utilization_sha256": "33921af0d3eeb65e3cc33da05dfb6b4d80f03f3b61fcab50f412c978ad5fe5aa",
+        "reused_from": "runs/sp18_1/max"
+      },
+      "medium": {
+        "resource": {
+          "LUT": 2090.0,
+          "logic_LUT": 2056.0,
+          "LUTRAM": 34.0,
+          "FF": 3907.0,
+          "BRAM36eq": 0.0,
+          "DSP": 6.0
+        },
+        "counts": {
+          "DSP48E2": 6,
+          "blackboxes": 0,
+          "latches": 0
+        },
+        "phase": {
+          "returncode": 0,
+          "elapsed_s": 99.156,
+          "minimum": {
+            "available_physical": 3067686912,
+            "available_commit": 31825141760,
+            "memory_load_pct": 60
+          },
+          "stop_reason": null,
+          "max_threads": 4,
+          "affinity_mask": "0xF",
+          "vivado_version": "2018.3"
+        },
+        "utilization_sha256": "2af35b3f56d6614c97f50a1a21de8fb08c03ff0bbecee9860818405c20cc066a"
+      }
+    },
+    "source_sha256": {
+      "runs/sf18_3/p/s/syn/verilog/fp_pair_unit.v": "9a9acc0ffd8f471e202ed8ee12aae57036683b318d7132b6be2f7f703eac2766",
+      "runs/sf18_3/p/s/syn/verilog/fp_pair_unit_faddbkb.v": "3f869c0e5780a74c65be0b22b6e5a36824ddafac7deb19b5ee8da2fbdbb21caf",
+      "runs/sf18_3/p/s/syn/verilog/fp_pair_unit_fmulcud.v": "7e03ed2e49e448ab36e6f907209ac3c7436e121207839fcff9925128056fe07e",
+      "runs/sf18_3/p/s/syn/verilog/fp_pair_unit_sitodEe.v": "affbcd6d4ed25cb99a393560661f05cdced3a71644116dd64856e3ce6d5c9a2e",
+      "runs/sf18_3/p/s/syn/verilog/fp_pair_unit_ap_fadd_8_no_dsp_32_ip.tcl": "66f9f917868d4487fa2aab992d3a7a0c84454dabce334fd53dbf6a3d23e6a602",
+      "runs/sf18_3/p/s/syn/verilog/fp_pair_unit_ap_fmul_4_max_dsp_32_ip.tcl": "f8531a692207baced2080aaf85e0a3b957f74ca9ddc8113756c9e35514db37d2",
+      "runs/sf18_3/p/s/syn/verilog/fp_pair_unit_ap_sitofp_4_no_dsp_32_ip.tcl": "c7cea2b555a999014a88d77832429d25085b36b1b282414ea6c20b43b0f064b5",
+      "runs/sp18_1/START.json": "d69b750a9447909fe835da6bf05730cfd27e0109a2407c015cf65e933555763e",
+      "runs/sp18_1/FAILURE.json": "e8cde3ab56512bca430acdc29a7cc98191ec4377a95b327e5512bf514055b875",
+      "runs/sp18_1/medium/medium_console.log": "a0394173578b66e197329116e14e70b36cfbde60b8706ee12662d95fc7b48be2",
+      "runs/sp18_1/max/utilization.rpt": "33921af0d3eeb65e3cc33da05dfb6b4d80f03f3b61fcab50f412c978ad5fe5aa",
+      "runs/sp18_1/max/setup.rpt": "2526a19e1a614b1d23f266ab9b807eaf5d9d35bfd9c993f7e3d6c4054e6a117f",
+      "runs/sp18_1/max/hold.rpt": "38e4551ebf9a60f976a57e3d986c38d21f4bc8971813d8179d061d8cc4eaab1c",
+      "runs/sp18_1/max/counts.tsv": "6e7d41266f001eb32bac76efe4bbb4a6d9278b6ebcf08dd366b88f073edb7c94",
+      "runs/sp18_1/max/max_console.log": "e68c0721a3d96c9358619fd3b3a1fa67d34636b8fea94673e6de5cf2dea335da",
+      "runs/sp18_1/max/run.tcl": "2310196fa3baae52fd95245cc1a7908c19ebd67d2438538313d9f62ae8fa64c9",
+      "runs/sp18_1/max/pair.xdc": "9b4666181b5a289f8b605000615a4b8e4f462556de0fac544d5a9700a479f698",
+      "runs/sf18_5/p/s/syn/verilog/fp_pair_unit.v": "a863b3b752e20597afb1a1bb313035fd19d98d403f2167b10f51cb01a6f5cb38",
+      "runs/sf18_5/p/s/syn/verilog/fp_pair_unit_faddbkb.v": "25b4fd26abad908db6e42691d54e594e862b4fcfbd0059d133370c8fcadaf460",
+      "runs/sf18_5/p/s/syn/verilog/fp_pair_unit_fmulcud.v": "66469368c9795f9aa5a77509cb84764b5126605a07441f52263d6fad5c2a79bd",
+      "runs/sf18_5/p/s/syn/verilog/fp_pair_unit_sitodEe.v": "c9087ab716973ed9de7a63d982f9e6a569fe77926ac4827bf8dbe2a9a3d047a3",
+      "runs/sf18_5/p/s/syn/verilog/fp_pair_unit_ap_fadd_8_no_dsp_32_ip.tcl": "66f9f917868d4487fa2aab992d3a7a0c84454dabce334fd53dbf6a3d23e6a602",
+      "runs/sf18_5/p/s/syn/verilog/fp_pair_unit_ap_fmul_4_med_dsp_32_ip.tcl": "2a48cbf875bb1de37316f438af38eb0d6378c0188e41deddf8707190fc8c54a4",
+      "runs/sf18_5/p/s/syn/verilog/fp_pair_unit_ap_sitofp_4_no_dsp_32_ip.tcl": "c7cea2b555a999014a88d77832429d25085b36b1b282414ea6c20b43b0f064b5"
+    },
+    "qualification": "One lane pair in isolated synthesis. Connected native RTL has separate validation records."
+  },
+  "same_input_dual_board_latency_ms": null,
+  "same_input_dual_board_energy_J": null,
+  "installed_tool": "Vivado and Vivado HLS 2018.3 on personal Windows",
+  "pending_acceptance": [
+    "Exact NX post-K32 removable time and asynchronous projection timing.",
+    "Production shared data supply, owner validation, static/dynamic backend combination and physical I/O.",
+    "Complete placed/routed design, preserved task quality and paired dual-board latency or energy."
+  ],
+  "files": {
+    "REPORT_CN.md": {
+      "sha256": "ea348cdb9bb3a2ec7a309e4740494f0f455621e7321097c5f9712b0dd47700a1",
+      "source": "reports/FPGA_CLOSEOUT_20261210_CN.md",
+      "bytes": 5311
+    },
+    "INTERFACE_CN.md": {
+      "sha256": "1428c12e813069e367e5eb60a3fd6b85f52281ae1b00df91b289a8605bbe8c36",
+      "source": "reports/FPGA_CLOSEOUT_INTERFACE_20261210_CN.md",
+      "bytes": 2104
+    },
+    "REPRODUCE_CN.md": {
+      "sha256": "5c081c9d795df03df38860038f663153ead38e7c3d8d0d60ab3c7c7fb95a63e8",
+      "source": "reports/FPGA_CLOSEOUT_REPRODUCE_20261210_CN.md",
+      "bytes": 1220
+    },
+    "evidence/connected_fp32.json": {
+      "sha256": "52a878c100d3c2a22a2940840773956b742ed8d6116042726592768fbf904ec7",
+      "source": "runs/sc18_2/RESULT.json",
+      "bytes": 2329
+    },
+    "evidence/FP32_local_arithmetic.json": {
+      "sha256": "5c4201c5e583324d144f4acb037d429074469eb08949342a0357bc477dce84e7",
+      "source": "runs/sf18_6/RESULT.json",
+      "bytes": 2552
+    },
+    "evidence/weights_and_boundary_budget.json": {
+      "sha256": "17f09408119f3d00677106d3e9efe875f2748262bff39c89eb8c8a902e91c99b",
+      "source": "reports/post_k32_weight_tiles_r1/RESULT.json",
+      "bytes": 1778405
+    },
+    "evidence/prior_resident_KV.json": {
+      "sha256": "9ebfc489d1e340b809c71bcdbd60e8c03a1110d68a9cb9311963c30b493d6c66",
+      "source": "reports/resident_kv_system_handoff_r1/FPGA_HANDOFF_RESULT.json",
+      "bytes": 84093
+    },
+    "evidence/prior_shared_array.json": {
+      "sha256": "a3eef927795bb57746cb60f31ee6ace3840014049d12a22cb0a87d07dd8fd7e3",
+      "source": "reports/fullwidth_shared_handoff_r1/FPGA_HANDOFF_RESULT.json",
+      "bytes": 19924
+    },
+    "evidence/prior_bank_cost.json": {
+      "sha256": "8c72edf39d7e837c42a03ccb8dfa707aa06b830de34903da613451f039bc1d92",
+      "source": "runs/fb18_1/RESULT.json",
+      "bytes": 3576
+    },
+    "evidence/bank_cost_original.rpt": {
+      "sha256": "bbd327529d4b3c1c32322d972ef2303f7c8155beafbda38820cbb4a7d600e90d",
+      "source": "runs/fb18_1/a/utilization.rpt",
+      "bytes": 6882
+    },
+    "evidence/bank_cost_shared.rpt": {
+      "sha256": "bdee6d446980228a3f6637c04606f294b6a34d71881f982ba9082063286501b5",
+      "source": "runs/fb18_1/b/utilization.rpt",
+      "bytes": 6882
+    },
+    "evidence/FP32_HLS_report.rpt": {
+      "sha256": "71c57731d4ce544a3e18ba82068cbef740750f8f9a4bde034116d18b7ea2b87e",
+      "source": "runs/sf18_6/fp_pair_unit_csynth.rpt",
+      "bytes": 51896
+    },
+    "evidence/FP32_ip_status.rpt": {
+      "sha256": "329b380773d064e3184e1dff59b3de5c1e208ab4b535c2394525f39695d5bfbf",
+      "source": "runs/sf18_6/ip_status.rpt",
+      "bytes": 3751
+    },
+    "evidence/K352_native_attention.json": {
+      "sha256": "d2bcf273dfb5cff64a9689331ef077092a1775d1a318a600b84e67bbec2ffaa4",
+      "source": "runs/resident_kv_head18_r1/RESULT.json",
+      "bytes": 11120
+    },
+    "evidence/K128_native_attention.json": {
+      "sha256": "a7acb682e25180099bf5eba2ab86ee0035f9de3be2639456f554f5a308028bbf",
+      "source": "runs/parallel_pscale_post_k3218_r1/RESULT.json",
+      "bytes": 5981
+    },
+    "evidence/R13_attention_OOC.json": {
+      "sha256": "a9a81f0ea5dd07d99b93d146bbffd8503790194ee127a5e901a4e440557c4388",
+      "source": "reports/r13_keep_composite_review_r1/RESULT.json",
+      "bytes": 2998
+    },
+    "native/tb_fullwidth_shared_array_r1.sv": {
+      "sha256": "48d71d2746d8455cd0ea13a13467b374207058a13755a1390bb98daa29ff5684",
+      "source": "runs/sc18_2/tb_fullwidth_shared_array_r1.sv",
+      "bytes": 12929
+    },
+    "native/banked_dot_array_live_r1.sv": {
+      "sha256": "813cac0c822853131efbbc1783063cdcb94779cef6259f6ed8ca4305d6375a86",
+      "source": "runs/sc18_2/banked_dot_array_live_r1.sv",
+      "bytes": 13472
+    },
+    "native/banked_operand_store_r1.sv": {
+      "sha256": "3dd5f083d734ad0a5338c6103f49096539e7f4a236480998d4d363db695e01a2",
+      "source": "runs/sc18_2/banked_operand_store_r1.sv",
+      "bytes": 4793
+    },
+    "native/packed_mac8_control_r1.sv": {
+      "sha256": "6dcaa053e75aaf371130c936625f75907e9246b20fb4fbbac58f5a0a26544344",
+      "source": "runs/sc18_2/packed_mac8_control_r1.sv",
+      "bytes": 873
+    },
+    "native/packed_mac8_shared_datapath_r1.sv": {
+      "sha256": "7d438abf8cd8e7b9c62cb2171dcd1a34a860d6ed17e435c0677309a3e8116a43",
+      "source": "runs/sc18_2/packed_mac8_shared_datapath_r1.sv",
+      "bytes": 1810
+    },
+    "native/glbl.v": {
+      "sha256": "c48753ff3481f46872a09160eee14b5596b37444c1bf2b84bf2acd922e7c982d",
+      "source": "runs/sc18_2/glbl.v",
+      "bytes": 1474
+    },
+    "native/banked_accumulator_stream.sv": {
+      "sha256": "371ad8673fb2adde4a8a12a073092b34bf67bd4e161887fbdec3163a098ee4eb",
+      "source": "runs/sc18_2/banked_accumulator_stream.sv",
+      "bytes": 6463
+    },
+    "native/fp_pair_unit.v": {
+      "sha256": "a863b3b752e20597afb1a1bb313035fd19d98d403f2167b10f51cb01a6f5cb38",
+      "source": "runs/sc18_2/fp_pair_unit.v",
+      "bytes": 120444
+    },
+    "native/fp_pair_unit_ap_fadd_8_no_dsp_32.vhd": {
+      "sha256": "907ba634d65933725ed8d03b861e76d25dd47abfe81c5cf12d58e37fcb912a5c",
+      "source": "runs/sc18_2/fp_pair_unit_ap_fadd_8_no_dsp_32.vhd",
+      "bytes": 12049
+    },
+    "native/fp_pair_unit_ap_fmul_4_med_dsp_32.vhd": {
+      "sha256": "494362daaf0a08e25e1a62b73226fd99dbfd3984dd1ca81ea7a23f3eb63d70e6",
+      "source": "runs/sc18_2/fp_pair_unit_ap_fmul_4_med_dsp_32.vhd",
+      "bytes": 12055
+    },
+    "native/fp_pair_unit_ap_sitofp_4_no_dsp_32.vhd": {
+      "sha256": "05c0679823cec4d68f6bc66cdbca8bbe21ada5d414348f8687e3c41613939a5c",
+      "source": "runs/sc18_2/fp_pair_unit_ap_sitofp_4_no_dsp_32.vhd",
+      "bytes": 11484
+    },
+    "native/fp_pair_unit_faddbkb.v": {
+      "sha256": "25b4fd26abad908db6e42691d54e594e862b4fcfbd0059d133370c8fcadaf460",
+      "source": "runs/sc18_2/fp_pair_unit_faddbkb.v",
+      "bytes": 2340
+    },
+    "native/fp_pair_unit_fmulcud.v": {
+      "sha256": "66469368c9795f9aa5a77509cb84764b5126605a07441f52263d6fad5c2a79bd",
+      "source": "runs/sc18_2/fp_pair_unit_fmulcud.v",
+      "bytes": 2341
+    },
+    "native/fp_pair_unit_sitodEe.v": {
+      "sha256": "c9087ab716973ed9de7a63d982f9e6a569fe77926ac4827bf8dbe2a9a3d047a3",
+      "source": "runs/sc18_2/fp_pair_unit_sitodEe.v",
+      "bytes": 2018
+    },
+    "native/unit.prj": {
+      "sha256": "bb2f76efd1bc52b3ba4307c36960c581610a7ea2136c3002be0c5f6ffc6d15fd",
+      "source": "runs/sc18_2/unit.prj",
+      "bytes": 686
+    },
+    "native/fp_gold.mem": {
+      "sha256": "4619ed8a4710e5bf3e647ffa49300538bfb923898ed6112f4ad4fa78534a6a35",
+      "source": "runs/sc18_2/fp_gold.mem",
+      "bytes": 200096
+    },
+    "evidence/START.json": {
+      "sha256": "06ea21d00803628cc87c8519f99cfd5878059fee4c6cbe71a8cde02c3069b787",
+      "source": "runs/sc18_2/START.json",
+      "bytes": 4145
+    },
+    "evidence/xelab_console.log": {
+      "sha256": "8b214b2ac46b93df269b9f6c9ad922a059b5402d33c57170548458e29b27c1eb",
+      "source": "runs/sc18_2/xelab_console.log",
+      "bytes": 39543
+    },
+    "evidence/xsim_console.log": {
+      "sha256": "b3a04165fc52785ee7fea67243cd3c46e30574bb141302db5a9cdd2041a51cad",
+      "source": "runs/sc18_2/xsim_console.log",
+      "bytes": 866
+    },
+    "evidence/hls_attempt_1.log": {
+      "sha256": "a168bdfdd2d3ce6278ff9aa29aafd5e723d29a9ff05b8e4576e8b1f56fdbfc82",
+      "source": "runs/sf18_1/hls_console.log",
+      "bytes": 7754
+    },
+    "evidence/hls_attempt_2.log": {
+      "sha256": "5aeb340ddeafa09e7ec10798a4baa9aa2358b4555f9c69ade06a8078df629bed",
+      "source": "runs/sf18_2/hls_console.log",
+      "bytes": 5597
+    },
+    "evidence/hls_attempt_3.log": {
+      "sha256": "47e75a60667fe233fee88e07f03740f198fbe7afb3bbf1529daeb9e2c9d4ac47",
+      "source": "runs/sf18_3/hls_console.log",
+      "bytes": 11292
+    },
+    "generated_IP/fp_pair_unit.v": {
+      "sha256": "a863b3b752e20597afb1a1bb313035fd19d98d403f2167b10f51cb01a6f5cb38",
+      "source": "runs/sf18_6/rtl/fp_pair_unit.v",
+      "bytes": 120444
+    },
+    "generated_IP/fp_pair_unit_ap_fadd_8_no_dsp_32.vhd": {
+      "sha256": "907ba634d65933725ed8d03b861e76d25dd47abfe81c5cf12d58e37fcb912a5c",
+      "source": "runs/sf18_6/rtl/fp_pair_unit_ap_fadd_8_no_dsp_32.vhd",
+      "bytes": 12049
+    },
+    "generated_IP/fp_pair_unit_ap_fadd_8_no_dsp_32_ip.tcl": {
+      "sha256": "66f9f917868d4487fa2aab992d3a7a0c84454dabce334fd53dbf6a3d23e6a602",
+      "source": "runs/sf18_6/rtl/fp_pair_unit_ap_fadd_8_no_dsp_32_ip.tcl",
+      "bytes": 2540
+    },
+    "generated_IP/fp_pair_unit_ap_fmul_4_med_dsp_32.vhd": {
+      "sha256": "494362daaf0a08e25e1a62b73226fd99dbfd3984dd1ca81ea7a23f3eb63d70e6",
+      "source": "runs/sf18_6/rtl/fp_pair_unit_ap_fmul_4_med_dsp_32.vhd",
+      "bytes": 12055
+    },
+    "generated_IP/fp_pair_unit_ap_fmul_4_med_dsp_32_ip.tcl": {
+      "sha256": "2a48cbf875bb1de37316f438af38eb0d6378c0188e41deddf8707190fc8c54a4",
+      "source": "runs/sf18_6/rtl/fp_pair_unit_ap_fmul_4_med_dsp_32_ip.tcl",
+      "bytes": 2546
+    },
+    "generated_IP/fp_pair_unit_ap_sitofp_4_no_dsp_32.vhd": {
+      "sha256": "05c0679823cec4d68f6bc66cdbca8bbe21ada5d414348f8687e3c41613939a5c",
+      "source": "runs/sf18_6/rtl/fp_pair_unit_ap_sitofp_4_no_dsp_32.vhd",
+      "bytes": 11484
+    },
+    "generated_IP/fp_pair_unit_ap_sitofp_4_no_dsp_32_ip.tcl": {
+      "sha256": "c7cea2b555a999014a88d77832429d25085b36b1b282414ea6c20b43b0f064b5",
+      "source": "runs/sf18_6/rtl/fp_pair_unit_ap_sitofp_4_no_dsp_32_ip.tcl",
+      "bytes": 2553
+    },
+    "generated_IP/fp_pair_unit_faddbkb.v": {
+      "sha256": "25b4fd26abad908db6e42691d54e594e862b4fcfbd0059d133370c8fcadaf460",
+      "source": "runs/sf18_6/rtl/fp_pair_unit_faddbkb.v",
+      "bytes": 2340
+    },
+    "generated_IP/fp_pair_unit_fmulcud.v": {
+      "sha256": "66469368c9795f9aa5a77509cb84764b5126605a07441f52263d6fad5c2a79bd",
+      "source": "runs/sf18_6/rtl/fp_pair_unit_fmulcud.v",
+      "bytes": 2341
+    },
+    "generated_IP/fp_pair_unit_sitodEe.v": {
+      "sha256": "c9087ab716973ed9de7a63d982f9e6a569fe77926ac4827bf8dbe2a9a3d047a3",
+      "source": "runs/sf18_6/rtl/fp_pair_unit_sitodEe.v",
+      "bytes": 2018
+    },
+    "evidence/FP32_alternative_HLS.rpt": {
+      "sha256": "71c57731d4ce544a3e18ba82068cbef740750f8f9a4bde034116d18b7ea2b87e",
+      "source": "runs/sf18_5/p/s/syn/report/fp_pair_unit_csynth.rpt",
+      "bytes": 51896
+    },
+    "evidence/FP32_alternative_build.json": {
+      "sha256": "57f638a761138c9410c0775f1d290d49c422407270234b8ec4db89df07a9ec1e",
+      "source": "runs/sf18_5/RESULT.json",
+      "bytes": 1942
+    },
+    "evidence/FP32_pair_OOC.json": {
+      "sha256": "9c35616279cb7974772838b2603a77ca30c6dc273ac101ad1d72695519dbebd2",
+      "source": "runs/sp18_2/RESULT.json",
+      "bytes": 5806
+    },
+    "evidence/FP32_pair_OOC/max/utilization.rpt": {
+      "sha256": "33921af0d3eeb65e3cc33da05dfb6b4d80f03f3b61fcab50f412c978ad5fe5aa",
+      "source": "runs/sp18_2/max/utilization.rpt",
+      "bytes": 7298
+    },
+    "evidence/FP32_pair_OOC/max/setup.rpt": {
+      "sha256": "2526a19e1a614b1d23f266ab9b807eaf5d9d35bfd9c993f7e3d6c4054e6a117f",
+      "source": "runs/sp18_2/max/setup.rpt",
+      "bytes": 40668
+    },
+    "evidence/FP32_pair_OOC/max/hold.rpt": {
+      "sha256": "38e4551ebf9a60f976a57e3d986c38d21f4bc8971813d8179d061d8cc4eaab1c",
+      "source": "runs/sp18_2/max/hold.rpt",
+      "bytes": 32135
+    },
+    "evidence/FP32_pair_OOC/max/counts.tsv": {
+      "sha256": "6e7d41266f001eb32bac76efe4bbb4a6d9278b6ebcf08dd366b88f073edb7c94",
+      "source": "runs/sp18_2/max/counts.tsv",
+      "bytes": 37
+    },
+    "evidence/FP32_pair_OOC/max/max_console.log": {
+      "sha256": "e68c0721a3d96c9358619fd3b3a1fa67d34636b8fea94673e6de5cf2dea335da",
+      "source": "runs/sp18_2/max/max_console.log",
+      "bytes": 111464
+    },
+    "evidence/FP32_pair_OOC/medium/utilization.rpt": {
+      "sha256": "2af35b3f56d6614c97f50a1a21de8fb08c03ff0bbecee9860818405c20cc066a",
+      "source": "runs/sp18_2/medium/utilization.rpt",
+      "bytes": 7298
+    },
+    "evidence/FP32_pair_OOC/medium/setup.rpt": {
+      "sha256": "1374cd025b3b878327a9244d212dd037da0c925de7a08ed62592cdd70a67093e",
+      "source": "runs/sp18_2/medium/setup.rpt",
+      "bytes": 76190
+    },
+    "evidence/FP32_pair_OOC/medium/hold.rpt": {
+      "sha256": "95e0d2c3b7423ac4a8895fdc55bf2a6c8532148090b34cee7125c0367dd0855d",
+      "source": "runs/sp18_2/medium/hold.rpt",
+      "bytes": 41757
+    },
+    "evidence/FP32_pair_OOC/medium/counts.tsv": {
+      "sha256": "2e1e49bd954ea4503742785de52d765bc0e1c1daa5a439de0dfb91a0af17628a",
+      "source": "runs/sp18_2/medium/counts.tsv",
+      "bytes": 36
+    },
+    "evidence/FP32_pair_OOC/medium/medium_console.log": {
+      "sha256": "fefe75b785981e1063bab4ac72f068f44c482a1bf45d2bc571a4f7fa3bb6c6cf",
+      "source": "runs/sp18_2/medium/medium_console.log",
+      "bytes": 113318
+    },
+    "evidence/FP32_pair_OOC/first_medium_failure.log": {
+      "sha256": "a0394173578b66e197329116e14e70b36cfbde60b8706ee12662d95fc7b48be2",
+      "source": "runs/sp18_1/medium/medium_console.log",
+      "bytes": 11179
+    },
+    "evidence/static_FP32_max_dsp/RESULT.json": {
+      "sha256": "d06d1059a4c184a970906165b9de560317abbac1facc5cc2043e3bd297e2ef72",
+      "source": "runs/sc18_1/RESULT.json",
+      "bytes": 2330
+    },
+    "evidence/static_FP32_max_dsp/xsim_console.log": {
+      "sha256": "6d1eba7a774624b814c83837bcdeb6ada5e72a6315209e84cfb961481e14ad46",
+      "source": "runs/sc18_1/xsim_console.log",
+      "bytes": 866
+    },
+    "evidence/FP32_conditional_system_cost.json": {
+      "sha256": "2f31a6f6413a3f613fb0b9fd2cc8fe136531ed973771283c9fdaec5274bd4190",
+      "source": "reports/static_fp32_closeout_cost_r1/RESULT.json",
+      "bytes": 2625
+    },
+    "reproduction/build_static_fp_hls_r1.py": {
+      "sha256": "61a658c44eb468cc5b918a36ad90de6ad2a9ff63b8a1ed70fd9838c86c724d87",
+      "source": "tools/build_static_fp_hls_r1.py",
+      "bytes": 4362
+    },
+    "reproduction/materialize_static_fp_r1.py": {
+      "sha256": "5bf578377576626f595778144a36607e3abc728056e9acf90cccd427b886a259",
+      "source": "tools/materialize_static_fp_r1.py",
+      "bytes": 3702
+    },
+    "reproduction/run_shared_static_fp_r1.py": {
+      "sha256": "0c16d70647ce8fa2b0e7a102200fb4aef21e652058fea738c5128bbec4d33f76",
+      "source": "tools/run_shared_static_fp_r1.py",
+      "bytes": 11547
+    },
+    "reproduction/audit_post_k32_weight_tiles_r1.py": {
+      "sha256": "c73039de105fd45c0e26965b01a14ba63a30fc54190ae62fc7f6150ff202f00d",
+      "source": "tools/audit_post_k32_weight_tiles_r1.py",
+      "bytes": 8154
+    },
+    "reproduction/check_post_k32_nx_pairs_r1.py": {
+      "sha256": "525926018786f4db4520bc308bc2827142f02f93b2f669c9e0c827b376cbb10f",
+      "source": "tools/check_post_k32_nx_pairs_r1.py",
+      "bytes": 3287
+    },
+    "reproduction/map_static_fp_pair_closeout_r1.py": {
+      "sha256": "bb912a2242798249df4e23e58f13ca45f9b58842fca4c9fc0a43cbdb8a10029b",
+      "source": "tools/map_static_fp_pair_closeout_r1.py",
+      "bytes": 5789
+    },
+    "reproduction/audit_closeout_cost_r1.py": {
+      "sha256": "7eb4aede15f665ecbc69fcc6250bcf8419bbbc36e954f1b237e25c8811df6ebc",
+      "source": "tools/audit_closeout_cost_r1.py",
+      "bytes": 4201
+    },
+    "reproduction/package_fpga_closeout_r1.py": {
+      "sha256": "396a9ae33bf3beee7ddb4b30a95b90396d6aaaa41b8ccf8fee4bfa8e3d2fc535",
+      "source": "tools/package_fpga_closeout_r1.py",
+      "bytes": 8586
+    }
+  }
+}

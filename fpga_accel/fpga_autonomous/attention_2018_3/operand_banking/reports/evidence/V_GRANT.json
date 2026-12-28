@@ -1,0 +1,48 @@
+{
+  "status": "NATIVE_RESIDENT_V_GROUP_LIFETIME_AND_DATA_PASS",
+  "written_words": 3527,
+  "published_objects": 5,
+  "granted_groups": 33,
+  "checked_68bit_beats": 12672,
+  "injected_qualified_failures": 4,
+  "ingress_stall_cycles": 339,
+  "first_V_object_reused_by_two_exact_queries_with_704_writes": true,
+  "source_sha256": {
+    "$ARCHIVE/ports\\vivado2018_3_resident_v_group_guard_r1\\actual_V_words.mem": "927e0775e8a04471dfc6a2ebf2ab9e95551f6d7c164c46304c26b300f9615a3f",
+    "$ARCHIVE/ports\\vivado2018_3_resident_v_group_guard_r1\\banked_operand_store_r1.sv": "7b96f9ee93f8f665647404fd3ac5a5eb5d89a8c7adffc95da1d6b044f1d7aa95",
+    "$ARCHIVE/ports\\vivado2018_3_resident_v_group_guard_r1\\pv_head_radix_prescan_r1.sv": "2b177cd675057fe9670bdd1c3adfed601a5315ded2662caf255e25ca83f6451b",
+    "$ARCHIVE/ports\\vivado2018_3_resident_v_group_guard_r1\\vbank_resident_group_provider_r1.sv": "0390f44800ba1dc2241d59340cc3436c6057ede61916ebc3502967bf4eb66093",
+    "$ARCHIVE/tests\\operand_banking_r1\\tb_resident_v_group_r1.sv": "c163479771c9187c92f22e46b2d037df7c072753ce1ac64ebcf53a082e836289",
+    "$ARCHIVE/ports\\vivado2018_3_resident_v_group_guard_r1\\PORT_MANIFEST.json": "1c9183975fe67ccc7a7e71b456c5701cc167e159f3707f9760aca341614d450c",
+    "$ARCHIVE/tools\\run_resident_v_group_guard_r1.py": "d9121370fe2d5ca84e8a1094d9d39f8be95c0607c0cc448821659593f4635577"
+  },
+  "native": [
+    {
+      "returncode": 0,
+      "elapsed_s": 10.032,
+      "minimum": {
+        "available_physical": 6695137280,
+        "available_commit": 35724107776,
+        "memory_load_pct": 59
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    },
+    {
+      "returncode": 0,
+      "elapsed_s": 8.046,
+      "minimum": {
+        "available_physical": 6648721408,
+        "available_commit": 35618201600,
+        "memory_load_pct": 59
+      },
+      "stop_reason": null,
+      "max_threads": 4,
+      "affinity_mask": "0xF",
+      "vivado_version": "2018.3"
+    }
+  ],
+  "live_attention_core_or_physical_qualified": false
+}
