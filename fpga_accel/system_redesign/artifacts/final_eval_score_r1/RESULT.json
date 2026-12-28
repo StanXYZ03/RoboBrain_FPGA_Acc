@@ -1,0 +1,294 @@
+{
+  "status": "FROZEN_FINAL_SUBSET_EVALUATION_NOT_FULL_OFFICIAL_SCORE",
+  "questions": 1182,
+  "unique_images": 686,
+  "timing_unique_images": 64,
+  "timing_formal_per_arm": 192,
+  "image_cluster_bootstrap_draws": 10000,
+  "bootstrap_seed": 20261207,
+  "descriptive_uncorrected_intervals": true,
+  "profiles": [
+    {
+      "profile": "native_q8",
+      "correct": 902,
+      "questions": 1182,
+      "accuracy_percent": 76.31133671742809,
+      "delta_native_pp": 0.0,
+      "paired_improvements": 0,
+      "paired_regressions": 0,
+      "delta_native_image_cluster_CI95": null,
+      "format_failures": 0,
+      "truncated_outputs": 0,
+      "complete_ms": {
+        "n": 192,
+        "mean": 1559.4862191822917,
+        "median": 1555.6448875,
+        "min": 1527.139505,
+        "max": 1702.476944,
+        "std": 23.55498752479643,
+        "p95": 1574.33244345
+      },
+      "first_logits_available_ms": {
+        "n": 192,
+        "mean": 1439.9589307552083,
+        "median": 1436.28872,
+        "min": 1407.570076,
+        "max": 1583.208583,
+        "std": 23.52498773664116,
+        "p95": 1454.5633111
+      },
+      "decode_including_EOS_ms": {
+        "n": 192,
+        "mean": 119.52234693229167,
+        "median": 119.44080149999999,
+        "min": 118.960473,
+        "max": 120.442985,
+        "std": 0.29659401026510307,
+        "p95": 120.01233885
+      },
+      "standard_TPOT_ms": null,
+      "energy_module_J": {
+        "n": 192,
+        "mean": 23.147095716964664,
+        "median": 23.207887735666223,
+        "min": 21.375934274923225,
+        "max": 24.066523298738293,
+        "std": 0.3224079048530542,
+        "p95": 23.48024976460648
+      },
+      "energy_errors": [],
+      "power_boundary": "VDD_IN NX module input;not wall/carrier/FPGA",
+      "sensor_hardware_update_period_confirmed": false
+    },
+    {
+      "profile": "quality_first",
+      "correct": 905,
+      "questions": 1182,
+      "accuracy_percent": 76.56514382402707,
+      "delta_native_pp": 0.25380710659898476,
+      "paired_improvements": 4,
+      "paired_regressions": 1,
+      "delta_native_image_cluster_CI95": {
+        "low_pp": -0.08613450057916779,
+        "high_pp": 0.6405252407053846
+      },
+      "format_failures": 0,
+      "truncated_outputs": 0,
+      "complete_ms": {
+        "n": 192,
+        "mean": 984.2694823229167,
+        "median": 980.7442325,
+        "min": 950.018373,
+        "max": 1145.094922,
+        "std": 24.746669367157594,
+        "p95": 1003.5177615
+      },
+      "first_logits_available_ms": {
+        "n": 192,
+        "mean": 863.34670425,
+        "median": 859.7475019999999,
+        "min": 828.876168,
+        "max": 1022.822995,
+        "std": 24.691014063992533,
+        "p95": 882.7753282
+      },
+      "decode_including_EOS_ms": {
+        "n": 192,
+        "mean": 120.91758640625,
+        "median": 120.8404915,
+        "min": 120.389687,
+        "max": 122.503383,
+        "std": 0.3481868082603098,
+        "p95": 121.45419725
+      },
+      "standard_TPOT_ms": null,
+      "energy_module_J": {
+        "n": 192,
+        "mean": 14.547246107739461,
+        "median": 14.668952169864813,
+        "min": 12.628304504472723,
+        "max": 16.58399642735663,
+        "std": 0.5703414097790693,
+        "p95": 14.940330254333984
+      },
+      "energy_errors": [],
+      "power_boundary": "VDD_IN NX module input;not wall/carrier/FPGA",
+      "sensor_hardware_update_period_confirmed": false
+    },
+    {
+      "profile": "early_k32",
+      "correct": 783,
+      "questions": 1182,
+      "accuracy_percent": 66.24365482233503,
+      "delta_native_pp": -10.067681895093063,
+      "paired_improvements": 45,
+      "paired_regressions": 164,
+      "delta_native_image_cluster_CI95": {
+        "low_pp": -12.458498639916568,
+        "high_pp": -7.640053338385421
+      },
+      "format_failures": 0,
+      "truncated_outputs": 0,
+      "complete_ms": {
+        "n": 192,
+        "mean": 729.7166360989584,
+        "median": 729.3126925,
+        "min": 716.627717,
+        "max": 745.539382,
+        "std": 5.084513056629443,
+        "p95": 739.00984545
+      },
+      "first_logits_available_ms": {
+        "n": 192,
+        "mean": 609.32677303125,
+        "median": 609.0471399999999,
+        "min": 596.194298,
+        "max": 624.37375,
+        "std": 4.938913785870262,
+        "p95": 618.7473639
+      },
+      "decode_including_EOS_ms": {
+        "n": 192,
+        "mean": 120.384526234375,
+        "median": 120.29790449999999,
+        "min": 119.758513,
+        "max": 122.034601,
+        "std": 0.4098805611506589,
+        "p95": 121.20921904999999
+      },
+      "standard_TPOT_ms": null,
+      "energy_module_J": {
+        "n": 192,
+        "mean": 9.503692412133626,
+        "median": 9.563580780496224,
+        "min": 8.496322036619281,
+        "max": 9.757467510945578,
+        "std": 0.20009246554904228,
+        "p95": 9.675149432682762
+      },
+      "energy_errors": [],
+      "power_boundary": "VDD_IN NX module input;not wall/carrier/FPGA",
+      "sensor_hardware_update_period_confirmed": false
+    },
+    {
+      "profile": "latency_quality_tradeoff",
+      "correct": 784,
+      "questions": 1182,
+      "accuracy_percent": 66.32825719120136,
+      "delta_native_pp": -9.983079526226735,
+      "paired_improvements": 51,
+      "paired_regressions": 169,
+      "delta_native_image_cluster_CI95": {
+        "low_pp": -12.490115571776157,
+        "high_pp": -7.527621561663987
+      },
+      "format_failures": 0,
+      "truncated_outputs": 0,
+      "complete_ms": {
+        "n": 192,
+        "mean": 686.8269823385417,
+        "median": 681.563335,
+        "min": 662.937861,
+        "max": 741.939191,
+        "std": 18.39036747287756,
+        "p95": 727.76730025
+      },
+      "first_logits_available_ms": {
+        "n": 192,
+        "mean": 566.0735439322916,
+        "median": 560.6630175,
+        "min": 542.442724,
+        "max": 620.91497,
+        "std": 18.331066639209727,
+        "p95": 606.99768275
+      },
+      "decode_including_EOS_ms": {
+        "n": 192,
+        "mean": 120.74770707291667,
+        "median": 120.67265499999999,
+        "min": 120.186209,
+        "max": 122.71606,
+        "std": 0.3261940614773806,
+        "p95": 121.39782579999999
+      },
+      "standard_TPOT_ms": null,
+      "energy_module_J": {
+        "n": 192,
+        "mean": 8.896648513721495,
+        "median": 8.835631338372723,
+        "min": 7.7656512082034,
+        "max": 9.671082952052156,
+        "std": 0.31712182328224503,
+        "p95": 9.590603477076415
+      },
+      "energy_errors": [],
+      "power_boundary": "VDD_IN NX module input;not wall/carrier/FPGA",
+      "sensor_hardware_update_period_confirmed": false
+    },
+    {
+      "profile": "latency_first",
+      "correct": 688,
+      "questions": 1182,
+      "accuracy_percent": 58.206429780033844,
+      "delta_native_pp": -18.104906937394247,
+      "paired_improvements": 68,
+      "paired_regressions": 282,
+      "delta_native_image_cluster_CI95": {
+        "low_pp": -21.251123726352773,
+        "high_pp": -15.004050702732288
+      },
+      "format_failures": 0,
+      "truncated_outputs": 0,
+      "complete_ms": {
+        "n": 192,
+        "mean": 673.534438546875,
+        "median": 666.6723165000001,
+        "min": 646.644893,
+        "max": 793.158805,
+        "std": 26.9158164891875,
+        "p95": 729.8112143
+      },
+      "first_logits_available_ms": {
+        "n": 192,
+        "mean": 552.6914719739583,
+        "median": 545.7658635,
+        "min": 525.939062,
+        "max": 672.384461,
+        "std": 26.91063560965399,
+        "p95": 608.7510824
+      },
+      "decode_including_EOS_ms": {
+        "n": 192,
+        "mean": 120.83797273958334,
+        "median": 120.8458785,
+        "min": 120.258053,
+        "max": 121.992777,
+        "std": 0.24530219503760164,
+        "p95": 121.20198094999999
+      },
+      "standard_TPOT_ms": null,
+      "energy_module_J": {
+        "n": 192,
+        "mean": 8.660089740552424,
+        "median": 8.564370455910058,
+        "min": 7.044906663448982,
+        "max": 9.715653299992034,
+        "std": 0.44554302552655495,
+        "p95": 9.579221659389463
+      },
+      "energy_errors": [],
+      "power_boundary": "VDD_IN NX module input;not wall/carrier/FPGA",
+      "sensor_hardware_update_period_confirmed": false
+    }
+  ],
+  "cross_run_disagreements": [],
+  "main_novelty_established": false,
+  "FPGA_acceleration_proven": false,
+  "limitations": [
+    "Officialtest image-filtered subset,not full1222 score.",
+    "Standard TPOT unavailable because decode includes EOS confirmation;TTFT field is first-logits availability.",
+    "Timing includes the same observer on every path;no observer-free timing claim.",
+    "Module sensor calibration/update period not independently characterized;not wall or NX+FPGA energy.",
+    "Final results never authorize tuning,training or restarting algorithm search."
+  ]
+}

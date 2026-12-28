@@ -1,0 +1,10 @@
+item,status,reason
+live_native_Pcache_V_to_shared_state_final,authored_uncompiled,no combined validation or actual combined cost
+real_QK_RAM_common_point_prescan,missing,external QK contexts and shared RAW radix still supplied
+complete_supply_and_arbitration,missing,no complete memory service schedule
+K128_and_small_rows_in_R6_full_query,unqualified,upstream/unit support does not transfer
+complete_new_composite_place_route_real_IO,missing,R6 mapped setup fails; no complete route
+PS_DDR_DMA_NX_transaction_commit_rollback,missing,"source7 ABI unchanged, new private RTL not deployed"
+board_request_latency_and_continuous_energy,unmeasured,no board authorization or measurement this phase
+same_precision_NX_only_vs_heterogeneous_total,unmeasured,no net speedup claim
+original_main_hardware_mechanism,unproven,"ordinary fixed point, queues, buffers not main novelty"

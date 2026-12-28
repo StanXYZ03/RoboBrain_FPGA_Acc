@@ -1,93 +1,70 @@
-# RoboBrain2.5 on Xilinx ZCU102
+# RoboBrain2.5-4B 的边缘推理与 FPGA 加速实验
 
-面向具身智能多模态模型 RoboBrain2.5 的 ZCU102 本地部署与异构加速工程。
+一张图片和一句话交给模型，例如“杯子在盘子左边吗？”，从打开图片到模型答完，需要多久、消耗多少能量？如果把一部分计算交给 FPGA，省下的时间够不够抵消数据传输和结果合并？这个仓库记录了我们在 **Jetson Xavier NX 和 Xilinx ZCU102** 上对这两个问题的研究。
 
-## 项目目标
+**目前可以复核的加速来自 NX 单板。** 在固定的真假短答任务上，不裁剪图像信息的优化方案把平均耗时从 **1,559 ms 降到 984 ms（1.58 倍）**。FPGA 部分有矩阵核、注意力电路、仿真和时序分析，尚未测得两块板一起运行比优化后的 NX 更快。333 ms 的目标仍未达到。
 
-1. 建立可复现的 CPU/GPU 推理基线与端到端性能指标。
-2. 通过量化、视觉词元裁剪和模型拆分降低内存与计算量。
-3. 将高占比的矩阵乘、反量化与缓存访问映射到 ZCU102 PL。
-4. 在 ARM PS 上完成预后处理、调度和机器人应用接口集成。
-5. 用真实板卡数据验证吞吐、首 token 延迟、功耗和任务精度。
+- 想了解整个课题：读 [图文研究报告（13 幅图）](reports/nx_fpga_technical_report_20261215/组会汇报.md)，再看 [PCIe 与千兆以太网的补充核算](fpga_accel/system_redesign/artifacts/pcie_gen2_review_r1/REPORT_CN.md)。
+- 想检查数字：按下方命令离线复算，查看 [实测汇总](fpga_accel/system_redesign/artifacts/final_eval_score_r1/RESULT_CN.md) 和 [逐次计时表](fpga_accel/system_redesign/artifacts/final_eval_score_r1/timing_energy.csv)。
+- 想接手开发：从 [工程导航](docs/ENGINEERING_GUIDE_CN.md) 找到各模块入口、依赖及验证范围。
 
-## 目录
+本分支是研究成果精选。根目录的 `CURRENT_STATUS.md` 和 `TODO.md` 保留早期实验记录，最新结果以本页链接的报告和数据为准。
 
-```text
-RoboBrain2.5-4B/   本地模型检查点（不纳入 Git）
-app/               原始推理、API 与任务基准
-fpga_accel/        量化、性能分析、硬件规格与 Vivado 验证
-docs/              系统设计、部署路线和实验规范
-scripts/           顶层环境与项目自检
-Makefile           常用任务入口
-```
+## 模型怎样处理一张图片
 
-## 快速开始
+![从图片到答案的三个阶段，以及讨论过的 FPGA 分工位置](reports/nx_fpga_technical_report_20261215/figures/fig01_overview.png)
+
+1. **视觉编码**：把图像分成小块，通过 24 层视觉网络，再把相邻图块的特征合成语言模型能读取的视觉词元（Token）。
+2. **预填充（Prefill）**：36 层语言网络一次处理图像信息和问题，建立上下文，给出第一个答案词元的分数。
+3. **解码（Decode）**：利用之前保存的上下文逐步生成后续词元，直到输出结束标记。
+
+视觉网络和语言网络的每一层都有前馈网络（FFN），负责变换每个位置的特征。报告里拆分的 9,728 个通道属于**语言模型预填充时某一层的 FFN**，并非视觉编码与预填充之间另加的阶段。
+
+## NX 实测结果
+
+使用 [RoboBrain2.5-4B](https://huggingface.co/BAAI/RoboBrain2.5-4B) 的 Q8 版本。VSR 是图像空间关系判断任务：模型读图，判断一条描述是真是假。正确率来自预先筛选的 **686 张图、1,182 题**，不代表完整官方测试集。性能另取其中 64 张固定图片，每种方法每图预热 1 次、正式测 3 次。
+
+| 方法 | 答对题数 | 正确率 | 平均耗时 | 95% 请求在此时间内完成 | 每次回答的模块能耗 |
+|---|---:|---:|---:|---:|---:|
+| 原生 Q8 | 902 | 76.31% | 1,559.5 ms | 1,574.3 ms | 23.15 J |
+| **不裁剪，优化执行流程（默认）** | **905** | **76.57%** | **984.3 ms** | **1,003.5 ms** | **14.55 J** |
+| 均匀保留 32 组，完整计算语言 FFN | 783 | 66.24% | 729.7 ms | 739.0 ms | 9.50 J |
+| 保留 32 组，部分层近似计算 | 784 | 66.33% | 686.8 ms | 727.8 ms | 8.90 J |
+| 保留 32 组，扩大近似范围 | 688 | 58.21% | 673.5 ms | 729.8 ms | 8.66 J |
+
+默认方案复用相同输入模板的开头，把同一请求的图像和后续文字一起送入语言模型，使用半精度视觉 FFN 权重副本，并按矩阵尺寸选择 GPU 计算程序。**多答对 3 题不足以说明准确率提高**。如果在第 6 个视觉层后只保留 32 组（K32），短答还能更快，但正确率下降约 10 个百分点。这里用的是均匀选组，早期训练的打分器没有用于最终方案。
+
+计时从打开图片到答案自然结束，不含模型装载和公共初始化。能量由 NX 模块的 VDD_IN 输入功率积分估算，不含整机或 FPGA。长文本需要更多次解码，不能套用上面的短答耗时。
+
+## 在自己的电脑上核对结果
+
+在仓库根目录使用 Python 3.10 或更新版本。下面两条命令只读本地文件，不需要模型、测试集、GPU 或开发板。
 
 ```bash
-cd /home/zhaoxiangyu/RoboBrain2.5
-make check
-make test
-make analyze
+python3 -B scripts/check_published_results.py
+python3 -B fpga_accel/system_redesign/pcie_gen2_review.py
 ```
 
-`make check` 不加载模型权重。`make analyze` 只读取 safetensors 元数据。完整 GPU
-基准、量化实验和 Vivado 流程见 [`fpga_accel/README.md`](fpga_accel/README.md)。
-Makefile 默认使用 `/home/zhaoxiangyu/conda-envs/robobrain25/bin/python`；如环境位置
-不同，可通过 `make PYTHON=/path/to/python test` 覆盖。
+第一条复算 **960 条**正式记录的均值、中位数、95 分位数和能耗，并按公布的答对题数核算百分比。它不读取标准答案，也不重新推理。第二条用记录中的字节数和带宽假设核对 **20 条**传输预算，不能代替 PCIe 实测。
 
-## 推荐架构
+## FPGA 放在哪里才有收益
 
-当前应采用 PS/PL 异构方案，而不是尝试把 4B 多模态模型完整装入 PL：
+| 尝试 | 怎样验证 | 得到的结论 |
+|---|---|---|
+| [把整个解码交给 FPGA](fpga_accel/system_redesign/artifacts/buffer_pruning_goal_r1/REPORT_CN.md) | 双缓冲、2:4 剪枝、稀疏矩阵核仿真和 DDR 读取量核算 | 即使主要矩阵每 4 个权重只留 2 个，每步仍需读 2.64 GB。按 14.928 GB/s 假设，仅读取约需 177 ms，已超过 NX 历史单例的 121 ms/步。 |
+| [让 FPGA 处理视觉网络](fpga_accel/fpga_autonomous/closeout_20261207_r1/README.md) | 矩阵核与注意力电路验证，比较逐层回传和整段回传 | 整段回传能减少通信次数。部分电路已验证；完整数据供给、全核时序及双板实测仍缺。 |
+| [拆分预填充中的 FFN](reports/nx_fpga_technical_report_20261215/组会汇报.md) | 以第 15 层为例，NX 和 FPGA 分担 9,472 和 256 个中间通道 | 48 个词元的算例中，预计少算 163 微秒，准备及合并等开销约 218 微秒，单层反而慢约 55 微秒。这是估算。 |
 
-- PS：tokenizer、图像预处理、算子调度、采样、机器人控制接口。
-- PL：INT4/INT8 权重矩阵乘、反量化融合、RMSNorm/激活等候选热点。
-- DDR：量化权重和 KV cache，采用分块与双缓冲隐藏搬运延迟。
-- 主机：模型转换、量化校准、bitstream 构建和部署包生成。
+## 仓库包括什么
 
-所有估算结果必须与 ZCU102 实测结果分开标注。项目的主要验收指标是任务精度、
-首 token 延迟、解码 tokens/s、峰值内存、板级功耗和相对基线加速比。
+| 目录 | 内容 |
+|---|---|
+| [evaluation](evaluation/) · [configs](configs/) | 任务评测、实验配置和对照方法。 |
+| [deployment](deployment/) | 早期 ZCU102 的 ARM 端启动、模型移植和板端验证。 |
+| [selector_research_runs](selector_research_runs/) | 视觉词元打分、选择、训练与诊断的历史尝试，按实验日期组织。 |
+| [fpga_accel/system_redesign](fpga_accel/system_redesign/) | NX 推理实现、计时和能耗统计、计算与通信预算。 |
+| [fpga_accel/kv_handoff](fpga_accel/kv_handoff/) · [sparse_q8_research](fpga_accel/sparse_q8_research/) | 模型上下文交接、双缓冲与稀疏权重实验。 |
+| [fpga_accel/fpga_autonomous](fpga_accel/fpga_autonomous/) · [q8q8_stream6_system](fpga_accel/q8q8_stream6_system/) | 代表性硬件源码、仿真测试、接口和实现记录。 |
+| [docs](docs/) · [reports](reports/) | 研究设计、结果、插图和各阶段局限。 |
 
-## 当前阶段
-
-现有 `fpga_accel` 已具备模型结构分析、量化敏感性、Roofline 估算、规格导出、
-单元测试以及最小 Vivado 流程。下一里程碑是实现可综合的矩阵乘内核和 PS 端运行时，
-再将真实板卡测量接入统一 benchmark。详见 [`docs/ROADMAP.md`](docs/ROADMAP.md)。
-
-Token Selector 的未来主实验按边缘部署运行域执行：完整 CV-Bench 2638 样本统一限制为
-Patch Merger 后 `G<=576`，Dense 与 K96 Selector 使用相同输入；主质量指标为 CV-Bench
-官方分数及相对 Dense 的保留率，原生高分辨率只作压力测试。General/Pointing/Grounding/
-Trajectory 是 API 路由，不作为 Selector 的独立晋升门。详细规则见
-[`docs/PL_ACCELERATION_RESEARCH_PLAN_2027.md`](docs/PL_ACCELERATION_RESEARCH_PLAN_2027.md)
-顶部 2026-10-07 权威更新。
-
-## Selector v4 HLS IP OOC（2026-09-28）
-
-`fpga_accel/token_selector_hls` 的 packed v4 Token Selector
-（`token_selector_top_packed`）已导出 Verilog IP 并完成 Vivado OOC
-synth/opt/place/route（Vitis HLS/Vivado 2023.2、`xczu9eg-ffvb1156-2-e`、
-`create_clock -period 5.000`，未放宽 clock）：0 error、**WNS +0.689 ns**、
-**WHS +0.036 ns**、unrouted 0、DRC Error 0，LUT/FF/BRAM/DSP 均 <10%。
-这是**单 IP OOC** 结果，不是含 PS/DDR 的整机或上板签核；IP project、cache 与
-zip 均留在 `/tmp`，仓库只保存小报告与 hash。复现脚本
-`scripts/run_selector_v4_ip_ooc.sh`；详见
-[`reports/token_selector/2026-09-28-selector-ooc-v4.md`](reports/token_selector/2026-09-28-selector-ooc-v4.md)。
-
-## Selector→LayerNorm-Q8_0 adapter + QKV bias-add 受控 csynth（2026-09-28）
-
-`fpga_accel/selector_qkv_adapter_hls` 的 `selector_ln_q8_adapter` 与独立
-`qkv_bias_add` 已完成受控 `csynth_design`（Vitis HLS 2023.2、`xczu9eg-ffvb1156-2-e`、
-5.0 ns、默认 uncertainty 不放宽，只综合，无 cosim/route/IP/BD/驱动/板卡）。
-adapter 合法 rows 收紧为严格 `M=192/256/384`（`SQA_MAX_ROWS=384`），
-`norm_gamma/norm_beta` 改为调用开始一次性读入 8 KiB 片上 BRAM cache。
-结果：g++/ASan+UBSan/HLS C-sim 逐字节 golden **0 mismatch**；**bias csynth PASS**
-（estimated 3.650 ns = 3.650 ns，资源全 <50%）；**adapter estimated 3.945 ns >
-3.650 ns，如实判 timing FAIL**（根因：Q8_0 amax 归约 `fcmp→select→store`
-loop-carried 组合路径；2 轮调度/存储 pragma 无法打断），未继续 cosim/route，
-不声称端到端加速。详见
-[`reports/token_selector/2026-09-28-selector-qkv-adapter-csynth.md`](reports/token_selector/2026-09-28-selector-qkv-adapter-csynth.md)。
-
-## Q8_0 只读 SD 部署
-
-`deployment/` 提供 RoboBrain2.5-4B Q8_0 GGUF 的服务器可信门禁、Cortex-A53
-交叉编译、DDR-only 传输、OpenAI 兼容文本测试以及 SD 零写入保护流程。该流程不做
-量化、不写 SD；详细的执行顺序与硬失败条件见 [`deployment/README.md`](deployment/README.md)。
+这里发布的是研究源码和精选实验记录，包含早期选择器的实现与对照。RoboBrain 主模型权重、原始数据集、最终测试逐题答案、私有编译库、Vivado 工程缓存和烧录文件不随仓库分发。报告第 15 层分片的完整电脑端硬件工程未在此服务器找到，当前仅收录其分析和图表。重跑硬件或模型前请先看[环境与文件说明](docs/ENGINEERING_GUIDE_CN.md)。

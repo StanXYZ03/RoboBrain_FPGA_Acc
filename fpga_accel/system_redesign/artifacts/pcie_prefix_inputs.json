@@ -1,0 +1,8 @@
+{
+  "case_id": "fit_01",
+  "input_bytes": 1081408,
+  "output_bytes": 526528,
+  "static_24_linears_and_cache_ms": 38.25408,
+  "native_complete_request_ms": 728.4518486666667,
+  "NX_retained_request_ms": 679.2765956666667
+}

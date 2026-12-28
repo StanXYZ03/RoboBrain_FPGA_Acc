@@ -1,0 +1,16 @@
+mode,assumed_bandwidth_GBps,weight_read_only_ms
+dense,8.0,534.208
+dense,14.928,286.2851018220793
+dense,25.0,170.94656
+dense,40.0,106.8416
+dense,80.0,53.4208
+MLP_only_code3,8.0,397.62688
+MLP_only_code3,14.928,213.09050375133975
+MLP_only_code3,25.0,127.2406016
+MLP_only_code3,40.0,79.525376
+MLP_only_code3,80.0,39.762688
+all_2of4_code3,8.0,329.952
+all_2of4_code3,14.928,176.82315112540192
+all_2of4_code3,25.0,105.58464
+all_2of4_code3,40.0,65.9904
+all_2of4_code3,80.0,32.9952
