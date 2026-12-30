@@ -65,6 +65,60 @@ ZCU102 部分研究了三种分工：解码阶段的权重读取与矩阵运算�
 
 原始开发目录为 `/home/zhaoxiangyu/Documents/Codex/2026-07-20-home-zhaoxiangyu-robobrain2-5-xilinx-zcu102/`，保留了未纳入发布分支的实验记录和构建文件。第 15 层 FFN 分片和视觉注意力硬件对照两项工程请从上表所列的发布目录查阅。
 
+### Jetson Xavier NX 板端工程目录
+
+NX 上的工程根目录为 `/home/zhaoxiangyu/RoboBrain2.5/fpga_accel/jetson_q8/`。服务器保存源码和汇总结果，NX 上另存有模型权重、编译好的程序和逐次推理记录。
+
+单图推理从 `experiments/edge_release_r1/edge_release.py` 启动，脚本检查模型文件和可用内存后调用 `edge_infer`。VSR 批量评测由 `final_eval_runner.py` 调用 `edge_batch`。两个可执行文件都在 `reports/` 下，`build/bin/` 中的通用程序用于早期测试。
+
+<details>
+<summary>NX 上的模型、程序和实验记录（绝对路径）</summary>
+
+| 用途 | NX 板端绝对路径 |
+|---|---|
+| Q8 语言模型 | `/home/zhaoxiangyu/RoboBrain2.5/fpga_accel/jetson_q8/models/RoboBrain2.5-4B.Q8_0.gguf` |
+| 原始 Q8 视觉模型 | `/home/zhaoxiangyu/RoboBrain2.5/fpga_accel/jetson_q8/models/RoboBrain2.5-4B.mmproj-Q8_0.gguf` |
+| 优化版使用的视觉模型（前馈层权重为 FP16） | `/home/zhaoxiangyu/RoboBrain2.5/fpga_accel/jetson_q8/artifacts/vision_ffn_export_r2/vision_ffn_F16.gguf` |
+| 单图推理脚本 | `/home/zhaoxiangyu/RoboBrain2.5/fpga_accel/jetson_q8/experiments/edge_release_r1/edge_release.py` |
+| 单图推理源码 | `/home/zhaoxiangyu/RoboBrain2.5/fpga_accel/jetson_q8/experiments/edge_release_r1/edge_release.cpp` |
+| 单图推理程序 | `/home/zhaoxiangyu/RoboBrain2.5/fpga_accel/jetson_q8/reports/edge_release_r1/edge_infer` |
+| 单图运行配置 | `/home/zhaoxiangyu/RoboBrain2.5/fpga_accel/jetson_q8/experiments/edge_release_r1/RUNTIME.json` |
+| 前馈层近似用的缩放系数和偏置 | `/home/zhaoxiangyu/RoboBrain2.5/fpga_accel/jetson_q8/experiments/edge_release_r1/affine_layers.f32` |
+| 保留全部视觉词元的示例请求 | `/home/zhaoxiangyu/RoboBrain2.5/fpga_accel/jetson_q8/experiments/edge_release_r1/request_quality_first.json` |
+| 批量推理源码 | `/home/zhaoxiangyu/RoboBrain2.5/fpga_accel/jetson_q8/experiments/edge_prediction_gate_r1/edge_batch.cpp` |
+| 最终评测使用的批量推理程序 | `/home/zhaoxiangyu/RoboBrain2.5/fpga_accel/jetson_q8/reports/edge_prediction_gate_r1/edge_batch` |
+| VSR 评测脚本 | `/home/zhaoxiangyu/RoboBrain2.5/fpga_accel/jetson_q8/experiments/final_eval_r1/final_eval_runner.py` |
+| 功耗采集脚本 | `/home/zhaoxiangyu/RoboBrain2.5/fpga_accel/jetson_q8/experiments/final_eval_r1/final_power_observer.py` |
+| 五种配置的答题、计时与功耗原始记录 | `/home/zhaoxiangyu/RoboBrain2.5/fpga_accel/jetson_q8/reports/final_eval_r1/` |
+| 早期分阶段计时 | `/home/zhaoxiangyu/RoboBrain2.5/fpga_accel/jetson_q8/stage_profile/measurements.csv` |
+| 第 15 层 FFN 按视觉词元拆分实验 | `/home/zhaoxiangyu/RoboBrain2.5/fpga_accel/jetson_q8/reports/layer15_visual_split_r1_20261211_r01/` |
+| 第 15 层 FFN 门控与内容投影融合实验 | `/home/zhaoxiangyu/RoboBrain2.5/fpga_accel/jetson_q8/reports/layer15_gate_up_fusion_r1_20261211/` |
+
+在 `reports/final_eval_r1/` 下，`quality_*` 目录保存 1,182 道题的回答，`timing_*` 目录保存 64 张图的计时和功耗记录。例如，不裁剪优化版的回答见 `quality_quality_first/answers.jsonl`，逐次耗时和功耗分别见 `timing_quality_first/runs.csv` 和 `timing_quality_first/power.jsonl`。各方案的汇总结果见[服务器端统计表](fpga_accel/system_redesign/artifacts/final_eval_score_r1/timing_energy.csv)。
+
+</details>
+
+<details>
+<summary>在 NX 上运行一次单图示例</summary>
+
+在 NX 终端执行以下命令。示例保留全部视觉词元，对同一张图片预热 1 次，再正式运行 3 次。
+
+```bash
+(
+  set -e
+  cd /home/zhaoxiangyu/RoboBrain2.5/fpga_accel/jetson_q8
+  out=$(mktemp -d "$PWD/reports/single_image_XXXXXX")
+  echo "结果目录：$out"
+  python3 -B experiments/edge_release_r1/edge_release.py infer \
+    --request experiments/edge_release_r1/request_quality_first.json \
+    --out-dir "$out/result"
+)
+```
+
+在新目录的 `result/` 下，`answers.jsonl` 保存回答，`runs.csv` 记录各阶段耗时。更换图片或问题时，将示例 JSON 复制到实验目录外，修改 `image`（NX 上的图片绝对路径）和 `prompt`，再把 `--request` 指向新文件。原示例文件参与完整性校验，请保留原件。
+
+</details>
+
 ## 交接与复核
 
 [工程指南](docs/ENGINEERING_GUIDE_CN.md) 说明源码依赖、构建条件和测试方法。[研究报告](reports/nx_fpga_technical_report_20261215/组会汇报.md) 给出实验设计、数据和硬件分析。根目录的 `CURRENT_STATUS.md` 与 `TODO.md` 保留早期开发记录。
