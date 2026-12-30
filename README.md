@@ -14,7 +14,7 @@ ZCU102 部分研究了三种分工：解码阶段的权重读取与矩阵运算�
 
 | 板卡 | 本项目使用的配置 |
 |---|---|
-| NVIDIA Jetson Xavier NX | 使用 128 GB 高速 microSD 卡作为系统盘。登录用户名为 `zhaoxiangyu`，密码由设备负责人单独交接。 |
+| NVIDIA Jetson Xavier NX | 使用 128 GB 高速 microSD 卡作为系统盘，登录用户名为 `zhaoxiangyu`。 |
 | Xilinx ZCU102 | 处理系统（PS）端已扩容至 16 GB DDR4。 |
 
 ## 工程目录
@@ -30,6 +30,40 @@ ZCU102 部分研究了三种分工：解码阶段的权重读取与矩阵运算�
 | 视觉注意力硬件对照 | [attention_2018_3](fpga_accel/fpga_autonomous/attention_2018_3/) 保存共享稠密阵列、QK/PV、Softmax、概率缓存和常驻 K/V 的 Vivado 2018.3 资料。 |
 | 部署与评测 | [deployment](deployment/) 保存 ZCU102 处理器端的部署工程；[evaluation](evaluation/) 和 [configs](configs/) 保存评测程序与实验配置。 |
 | 实验记录 | [NX 实测数据](fpga_accel/system_redesign/artifacts/final_eval_score_r1/) 包含逐次计时与评分汇总；[板间通信分析](fpga_accel/system_redesign/artifacts/pcie_gen2_review_r1/) 包含各分工方案的传输量与时间预算。 |
+
+### 服务器本地路径
+
+服务器上的发布分支 `research/nx-fpga-release` 位于 `/home/zhaoxiangyu/Documents/RoboBrain_FPGA_Acc/`。查看本页列出的源码、硬件工程和实验结果，或运行下文的复核命令时，请使用这个目录。
+
+<details>
+<summary>各模块和主要文件的绝对路径</summary>
+
+| 工程或文件 | 服务器绝对路径 |
+|---|---|
+| NX 推理入口 | `/home/zhaoxiangyu/Documents/RoboBrain_FPGA_Acc/fpga_accel/system_redesign/edge_release.cpp` |
+| 视觉词元裁剪 | `/home/zhaoxiangyu/Documents/RoboBrain_FPGA_Acc/fpga_accel/system_redesign/vision_graph_compaction.cpp` |
+| 选择器训练与对照实验 | `/home/zhaoxiangyu/Documents/RoboBrain_FPGA_Acc/selector_research_runs/` |
+| 选择器 HLS 原型 | `/home/zhaoxiangyu/Documents/RoboBrain_FPGA_Acc/fpga_accel/token_selector_hls/` |
+| KV 缓存交接 | `/home/zhaoxiangyu/Documents/RoboBrain_FPGA_Acc/fpga_accel/kv_handoff/` |
+| DDR 读取带宽测试 | `/home/zhaoxiangyu/Documents/RoboBrain_FPGA_Acc/fpga_accel/ddr_read_probe/` |
+| 六通道矩阵核 | `/home/zhaoxiangyu/Documents/RoboBrain_FPGA_Acc/fpga_accel/q8q8_gemv_stream6_hls/` |
+| 六通道系统集成 | `/home/zhaoxiangyu/Documents/RoboBrain_FPGA_Acc/fpga_accel/q8q8_stream6_system/` |
+| 双缓冲与结构化剪枝 | `/home/zhaoxiangyu/Documents/RoboBrain_FPGA_Acc/fpga_accel/sparse_q8_research/` |
+| 视觉编码矩阵电路 | `/home/zhaoxiangyu/Documents/RoboBrain_FPGA_Acc/fpga_accel/fpga_autonomous/phase2_dense/` |
+| 注意力计算与缓存控制 | `/home/zhaoxiangyu/Documents/RoboBrain_FPGA_Acc/fpga_accel/fpga_autonomous/phase3_mass_integration_r6/` |
+| 第 15 层 FFN 分片 | `/home/zhaoxiangyu/Documents/RoboBrain_FPGA_Acc/fpga_accel/fpga_autonomous/layer15_ffn_shard/` |
+| 视觉注意力硬件对照 | `/home/zhaoxiangyu/Documents/RoboBrain_FPGA_Acc/fpga_accel/fpga_autonomous/attention_2018_3/` |
+| ZCU102 处理器端部署 | `/home/zhaoxiangyu/Documents/RoboBrain_FPGA_Acc/deployment/` |
+| 评测程序 | `/home/zhaoxiangyu/Documents/RoboBrain_FPGA_Acc/evaluation/` |
+| 实验配置 | `/home/zhaoxiangyu/Documents/RoboBrain_FPGA_Acc/configs/` |
+| NX 逐次计时与能耗 | `/home/zhaoxiangyu/Documents/RoboBrain_FPGA_Acc/fpga_accel/system_redesign/artifacts/final_eval_score_r1/timing_energy.csv` |
+| 板间通信分析 | `/home/zhaoxiangyu/Documents/RoboBrain_FPGA_Acc/fpga_accel/system_redesign/artifacts/pcie_gen2_review_r1/REPORT_CN.md` |
+| 工程指南 | `/home/zhaoxiangyu/Documents/RoboBrain_FPGA_Acc/docs/ENGINEERING_GUIDE_CN.md` |
+| 组会汇报 | `/home/zhaoxiangyu/Documents/RoboBrain_FPGA_Acc/reports/nx_fpga_technical_report_20261215/组会汇报.md` |
+
+</details>
+
+原始开发目录为 `/home/zhaoxiangyu/Documents/Codex/2026-07-20-home-zhaoxiangyu-robobrain2-5-xilinx-zcu102/`，保留了未纳入发布分支的实验记录和构建文件。第 15 层 FFN 分片和视觉注意力硬件对照两项工程请从上表所列的发布目录查阅。
 
 ## 交接与复核
 
